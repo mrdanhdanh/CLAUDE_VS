@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T18:40:15.885Z",
+  "generatedAt": "2026-12-02T23:54:02.068Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-01",
+    "since": "2026-11-02",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,158 +55,191 @@
   ],
   "articles": [
     {
-      "id": "hnoon-the-day-an-ai-raised-an-ai-and-i-became-the-lab-assistant-sh",
-      "title": "The Day an AI Raised an AI, and I Became the Lab Assistant Shouting Klingon",
-      "summary": "How an AI agent and an engineer built an offline Klingon speech recognizer for Android using frozen encoders, synthetic voices, and scarce human recordings. — by Takahiro Yonemura,PhD. on HackerNoon.",
+      "id": "hnoon-your-coding-agent-runs-a-server-this-one-takes-orders-from-a",
+      "title": "Your Coding Agent Runs a Server - This One Takes Orders From Anyone on the Network",
+      "summary": "Archon, a popular open source agent workflow engine, shipped a control API with no authentication bound to every network interface. Old lessons, new tooling. — by Khushan Adatiya on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/the-day-an-ai-raised-an-ai-and-i-became-the-lab-assistant-shouting-klingon",
-      "category": "products",
-      "date": "2026-12-01",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "speech-recognition",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-how-to-diagnose-electrical-noise-in-fpv-drone-systems",
-      "title": "How to Diagnose Electrical Noise in FPV Drone Systems",
-      "summary": "Learn how to diagnose electrical noise in FPV drones, identify interference sources, test power systems, and reduce signal disruptions. — by yangha on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/how-to-diagnose-electrical-noise-in-fpv-drone-systems",
-      "category": "products",
-      "date": "2026-12-01",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "drone-technology",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-why-north-korean-hackers-keep-targeting-the-crypto-industry",
-      "title": "Why North Korean Hackers Keep Targeting the Crypto Industry",
-      "summary": "An analysis of six major crypto hacks, North Korean cybercrime, exchange security vulnerabilities, asset recovery efforts, and cryptocurrency market risks. — by Evan Ceolini on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/why-north-korean-hackers-keep-targeting-the-crypto-industry",
+      "sourceUrl": "https://hackernoon.com/your-coding-agent-runs-a-server-this-one-takes-orders-from-anyone-on-the-network",
       "category": "safety",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "hot": true,
       "score": 100,
       "tags": [
         "HackerNoon",
-        "crypto-security",
+        "artificial-intelligence",
         "AI"
       ]
     },
     {
-      "id": "hnoon-12-1-2026-newsletter",
-      "title": "The HackerNoon Newsletter: Why Is AI Alignment So Difficult? (12/1/2026)",
-      "summary": "12/1/2026: Top 5 stories on the HackerNoon homepage! — by Noonification on HackerNoon.",
+      "id": "hnoon-500-blog-posts-to-learn-about-decentralized-finance",
+      "title": "500 Blog Posts To Learn About Decentralized Finance",
+      "summary": "Learn everything you need to know about Decentralized Finance via these 500 free HackerNoon blog posts. — by Learn Repo on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/12-1-2026-newsletter",
+      "sourceUrl": "https://hackernoon.com/500-blog-posts-to-learn-about-decentralized-finance",
+      "category": "products",
+      "date": "2026-12-02",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "decentralized-finance",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-deepminds-cellgemma-runs-on-one-gpu-beats-every-baseline-and",
+      "title": "DeepMind's CellGemma Runs on One GPU, Beats Every Baseline, and Cures Nothing Yet",
+      "summary": "DeepMind's CellGemma beats the population-mean baseline in all 32 tests and runs on one GPU. It has also cured nothing, and nobody outside Google has checked. — by Fluxomics on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/deepminds-cellgemma-runs-on-one-gpu-beats-every-baseline-and-cures-nothing-yet",
+      "category": "big-tech",
+      "date": "2026-12-02",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "cellgemma",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-the-dsa-made-every-app-publishers-address-public-heres-what-",
+      "title": "The DSA Made Every App Publisher's Address Public. Here's What It Shows About Europe",
+      "summary": "Where is Europe's app revenue registered? DSA trader addresses put Cyprus level with Ireland in 2025, and first in the EU relative to GDP. — by Roman Medvedev on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/the-dsa-made-every-app-publishers-address-public-heres-what-it-shows-about-europe",
+      "category": "products",
+      "date": "2026-12-02",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "app-store",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-ai-can-now-forge-a-paintings-paperwork-so-i-built-a-certific",
+      "title": "AI Can Now Forge a Painting's Paperwork - So I Built a Certificate It Can't Fake",
+      "summary": "A painter built a three-part provenance system with an AI agent: hologram, signed paper and a public record. Any two verify the third. — by Tijo Gaucher on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/ai-can-now-forge-a-paintings-paperwork-so-i-built-a-certificate-it-cant-fake",
+      "category": "products",
+      "date": "2026-12-02",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "ai-agents",
+        "AI"
+      ]
+    },
+    {
+      "id": "ax-2612.02376v1",
+      "title": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent",
+      "summary": "Recent advances in AI have enabled a new class of self-evolving agents capable of taking in multimodal inputs and feedback for continuous self-adaptation. However, studies have shown that they do not always evolve as int",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.02376v1",
       "category": "self-improving",
       "date": "2026-12-01",
       "hot": true,
-      "score": 100,
+      "score": 800,
       "tags": [
-        "HackerNoon",
-        "hackernoon-newsletter",
+        "arXiv",
+        "paper",
         "AI"
       ]
     },
     {
-      "id": "hnoon-the-limits-of-machine-knowledge-and-the-case-for-independent",
-      "title": "The Limits of Machine Knowledge and the Case for Independent Human Inquiry",
-      "summary": "Why a million sources may not represent a million independent pieces of evidence, and what this means for data reliability and AI. — by nferc on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/the-limits-of-machine-knowledge-and-the-case-for-independent-human-inquiry",
+      "id": "ax-2612.02268v1",
+      "title": "AI Judges in Courts of the Future and the Right to a Fair Trial in the ECHR",
+      "summary": "This chapter examines concerns that AI might replace human judges, potentially compromising the right to a fair trial and other fundamental rule of law values. Rather than dismissing these concerns, we present a balanced",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.02268v1",
+      "category": "fun",
+      "date": "2026-12-01",
+      "hot": true,
+      "score": 800,
+      "tags": [
+        "arXiv",
+        "paper",
+        "AI"
+      ]
+    },
+    {
+      "id": "dev-5147006",
+      "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
+      "summary": "Why standard request-based rate limiting fails for LLM endpoints, how a 10-request test exposed the gap, and a 4-step defense to cap your AI costs. — 44 reactions, 36 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
       "category": "products",
       "date": "2026-12-01",
       "hot": true,
-      "score": 100,
+      "score": 44,
       "tags": [
-        "HackerNoon",
-        "ai-reliability",
+        "DEV.to",
+        "ai",
+        "ai",
+        "security"
+      ]
+    },
+    {
+      "id": "ax-2612.02442v1",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great ",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.02442v1",
+      "category": "products",
+      "date": "2026-12-01",
+      "hot": false,
+      "score": 0,
+      "tags": [
+        "arXiv",
+        "paper",
+        "AI"
+      ]
+    },
+    {
+      "id": "ax-2612.02402v1",
+      "title": "Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry",
+      "summary": "Geometric statistics often change when networks grok, but a global measurement does not show whether the classes moved apart or the geometry within classes changed. We separate these effects by writing each activation as",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.02402v1",
+      "category": "products",
+      "date": "2026-12-01",
+      "hot": false,
+      "score": 0,
+      "tags": [
+        "arXiv",
+        "paper",
         "AI"
       ]
     },
     {
       "id": "hntop-50698797",
       "title": "People report Claude sabotages any ML-related projects/tasks",
-      "summary": "People report Claude sabotages any ML-related projects/tasks — 1087 points, 371 comments on HN.",
+      "summary": "People report Claude sabotages any ML-related projects/tasks — 1112 points, 374 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
       "category": "products",
       "date": "2026-11-30",
       "hot": true,
-      "score": 1087,
+      "score": 1112,
       "tags": [
         "HN",
         "top"
       ]
     },
     {
-      "id": "ax-2611.41839v1",
-      "title": "Flowsh: An Information Flow-Controlled Shell for AI Agents",
-      "summary": "The shell empowers AI agents with filesystem, network, and code execution capabilities. However, these capabilities also create significant risks of file corruption or data leakage, for example, through prompt injection ",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2611.41839v1",
-      "category": "big-tech",
-      "date": "2026-11-30",
-      "hot": true,
-      "score": 800,
-      "tags": [
-        "arXiv",
-        "paper",
-        "AI"
-      ]
-    },
-    {
-      "id": "ax-2611.41820v1",
-      "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
-      "summary": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-bas",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2611.41820v1",
-      "category": "products",
-      "date": "2026-11-30",
-      "hot": true,
-      "score": 800,
-      "tags": [
-        "arXiv",
-        "paper",
-        "AI"
-      ]
-    },
-    {
-      "id": "ax-2611.41723v1",
-      "title": "The second half of harness design: from agents to Bots",
-      "summary": "The second half of harness design is moving AI from agents organized around tasks to Bots that keep taking part in work across tasks. Bots are able to actively accumulate and correct past experience, adjust goals within ",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2611.41723v1",
-      "category": "safety",
-      "date": "2026-11-30",
-      "hot": true,
-      "score": 800,
-      "tags": [
-        "arXiv",
-        "paper",
-        "AI"
-      ]
-    },
-    {
       "id": "dev-5151123",
       "title": "The Third Cup: Still Unfinished Things",
-      "summary": "A Young Visitor, an Old Story, and a Conversation That Continues.     It was a quiet Monday afternoon... — 100 reactions, 49 comments on DEV.to.",
+      "summary": "A Young Visitor, an Old Story, and a Conversation That Continues.     It was a quiet Monday afternoon... — 101 reactions, 52 comments on DEV.to.",
       "source": "DEV.to",
       "sourceUrl": "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia",
       "category": "products",
       "date": "2026-11-30",
       "hot": true,
-      "score": 100,
+      "score": 101,
       "tags": [
         "DEV.to",
         "ai",
@@ -215,15 +248,32 @@
       ]
     },
     {
+      "id": "dev-5153559",
+      "title": "What to do when users create multiple accounts to abuse your AI",
+      "summary": "Someone made six Google accounts to keep playing my AI game for free. Catching them took me deep into what your browser tells any website about you, without asking. — 59 reactions, 82 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
+      "category": "big-tech",
+      "date": "2026-11-30",
+      "hot": true,
+      "score": 59,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "ai",
+        "webdev"
+      ]
+    },
+    {
       "id": "dev-5147322",
       "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
-      "summary": "One static page registers four WebMCP tools. A type check, a headless Chrome test and Google's webmcp-evals smoke runner verify them with no model and no API key. Driven by webmcp-extension with Gemini, the agent made ev — 26 reactions, 14 comments on DEV.to.",
+      "summary": "One static page registers four WebMCP tools. A type check, a headless Chrome test and Google's webmcp-evals smoke runner verify them with no model and no API key. Driven by webmcp-extension with Gemini, the agent made ev — 29 reactions, 17 comments on DEV.to.",
       "source": "DEV.to",
       "sourceUrl": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e",
       "category": "products",
       "date": "2026-11-29",
       "hot": false,
-      "score": 26,
+      "score": 29,
       "tags": [
         "DEV.to",
         "ai",
@@ -245,69 +295,18 @@
         "HN",
         "top"
       ]
-    },
-    {
-      "id": "dev-5137547",
-      "title": "What If Every AI Model Was a Pokémon? I Built It.",
-      "summary": "Every week, there's a new AI model.  GPT, Claude, Gemini, DeepSeek... and then comes Pro, Flash,... — 30 reactions, 19 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
-      "category": "products",
-      "date": "2026-11-28",
-      "hot": false,
-      "score": 30,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "showdev"
-      ]
-    },
-    {
-      "id": "dev-5131295",
-      "title": "How I built my own OS",
-      "summary": "I run my own operating system now. Not a fork with a new wallpaper and a different logo in the... — 73 reactions, 26 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/cloudwerx/how-i-built-my-own-os-942",
-      "category": "products",
-      "date": "2026-11-27",
-      "hot": true,
-      "score": 73,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "linux"
-      ]
-    },
-    {
-      "id": "dev-5134033",
-      "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
-      "summary": "Why we don't code by majority vote, opening our 375-ticket empirical ledger (including what broke), Barry Boehm's $1 : $500 : $25,000 token defect curve, the 4-Layer Verification Stack that lets you ship languages you de — 35 reactions, 54 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857",
-      "category": "safety",
-      "date": "2026-11-27",
-      "hot": true,
-      "score": 35,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "programming"
-      ]
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-01T18:40:15.885Z",
+    "fetchedAt": "2026-12-02T23:54:02.068Z",
     "topic": "AI",
     "total": 15,
-    "hot": 13,
+    "hot": 12,
     "sources": [
       "HackerNoon",
-      "Hacker News",
       "arXiv",
-      "DEV.to"
+      "DEV.to",
+      "Hacker News"
     ]
   }
 }
