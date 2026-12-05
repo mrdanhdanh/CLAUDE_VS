@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T02:52:06.770Z",
+  "generatedAt": "2026-12-05T10:13:27.894Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-04",
+    "since": "2026-11-05",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,97 +55,177 @@
   ],
   "articles": [
     {
-      "id": "hn-50754860",
-      "title": "I quit big tech to build with AI",
-      "summary": "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agent — 123 points, 77 comments on HN.",
+      "id": "hn-50771596",
+      "title": "5-Yr-Old Can't Sleep as Microsoft's AI Data Center Runs 24/7: Microsoft Lawsuit",
+      "summary": "5-Yr-Old Can't Sleep as Microsoft's AI Data Center Runs 24/7: Microsoft Lawsuit — 5 points, 0 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://drawsolve.com/blog/building-with-ai",
-      "category": "products",
-      "date": "2026-12-04",
-      "hot": true,
-      "score": 123,
+      "sourceUrl": "https://www.ibtimes.sg/5-year-old-cant-sleep-microsofts-ai-data-center-runs-24-7-families-sue-over-noise-vibrations-97039",
+      "category": "safety",
+      "date": "2026-12-05",
+      "hot": false,
+      "score": 5,
       "tags": [
         "HN",
         "AI",
         "story",
-        "author_James_Stryker_D"
+        "author_Skywalker19"
       ]
     },
     {
-      "id": "hn-50755051",
-      "title": "NSA Asks AI Labs to Please Stop Trying to Break Cryptography",
-      "summary": "NSA Asks AI Labs to Please Stop Trying to Break Cryptography — 3 points, 2 comments on HN.",
+      "id": "hn-50770858",
+      "title": "Qwen 4 Is Looped, 18.3 pts on LiveCodeBench, 6.7 pts on AIME, Zero Regressions",
+      "summary": "Qwen 4 Is Looped, 18.3 pts on LiveCodeBench, 6.7 pts on AIME, Zero Regressions — 4 points, 0 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817",
+      "sourceUrl": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
       "category": "products",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
+      "hot": false,
+      "score": 4,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_nateb2022"
+      ]
+    },
+    {
+      "id": "hn-50771887",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "summary": "Keep AI under human control or risk extinction, Anthropic investor warns — 3 points, 0 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+      "category": "big-tech",
+      "date": "2026-12-05",
       "hot": false,
       "score": 3,
       "tags": [
         "HN",
         "AI",
         "story",
-        "author_DGAP"
+        "author_jo_in_europe"
       ]
     },
     {
-      "id": "hn-50755001",
-      "title": "Jeff Bezos Is Giving Away His AI for Free. Here's Why [video]",
-      "summary": "Jeff Bezos Is Giving Away His AI for Free. Here's Why [video] — 2 points, 2 comments on HN.",
+      "id": "hn-50771536",
+      "title": "Ask HN: How are human creators distinguishing their work now in a sea of AI slop",
+      "summary": "... in ways that can&#x27;t be trivially copied by AI. — 3 points, 0 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://www.youtube.com/watch?v=e9w-cutHG4c",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50771536",
       "category": "products",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "hot": false,
-      "score": 2,
+      "score": 3,
       "tags": [
         "HN",
         "AI",
         "story",
-        "author_Bender"
+        "author_albert_e"
       ]
     },
     {
-      "id": "hn-50754917",
-      "title": "Show HN: A game I made to practice the word of the day in a sentence",
-      "summary": "I like looking at the word of the day and using it in a sentence. The challenge with that comes from using the word beyond the day that it’s featured. So I made a game that uses the past five days of words and uses a loc — 2 points, 1 comments on HN.",
+      "id": "hn-50771457",
+      "title": "Avoid 256-bit ECC. AI solved elliptic curve discrete logarithm problem",
+      "summary": "Avoid 256-bit ECC. AI solved elliptic curve discrete logarithm problem — 3 points, 0 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://jspann.me/projects/words/",
-      "category": "products",
-      "date": "2026-12-04",
+      "sourceUrl": "https://twitter.com/franzbruckhoff/status/2129058407898300662",
+      "category": "safety",
+      "date": "2026-12-05",
       "hot": false,
-      "score": 2,
+      "score": 3,
       "tags": [
         "HN",
         "AI",
         "story",
-        "author_jspann"
+        "author_oger"
       ]
     },
     {
-      "id": "hn-50754628",
-      "title": "Post Quantum Cryptography: AI merely moved the deadline",
-      "summary": "Post Quantum Cryptography: AI merely moved the deadline — 2 points, 0 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.vincirufus.com/en/posts/post-quantum-cryptography-ai-merely-moved-the-deadline/",
+      "id": "hnoon-stop-sending-advisory-alerts-to-servicenow-architecting-smar",
+      "title": "Stop Sending Advisory Alerts to ServiceNow: Architecting Smarter Azure Monitor Action Groups",
+      "summary": "Stop Sending Advisory Alerts to ServiceNow: Architecting Smarter Azure Monitor Action Groups — by Himashi Meththasena on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/stop-sending-advisory-alerts-to-servicenow-architecting-smarter-azure-monitor-action-groups",
       "category": "products",
       "date": "2026-12-04",
-      "hot": false,
-      "score": 2,
+      "hot": true,
+      "score": 100,
       "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_vincirufus"
+        "HackerNoon",
+        "azure",
+        "AI"
       ]
     },
     {
-      "id": "ax-2612.04877v1",
-      "title": "PDG-CORDIC: A Posit-Decode-Guided Low-Latency CORDIC for Activation Function",
-      "summary": "In edge-AI accelerators, nonlinear activation functions such as tanh, sigmoid, and softmax are key latency and cost contributors in post-accumulation datapaths. CORDIC-based designs provide an efficient hardware approach",
+      "id": "hnoon-5-open-source-and-free-virtual-reality-projects-to-support-v",
+      "title": "5 Open-Source & Free Virtual Reality Projects to Support via Kivach",
+      "summary": "Explore some open-source VR projects, from 3D art to immersive music, and discover how Kivach helps you support the developers bringing virtual worlds to life. — by Obyte on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/5-open-source-and-free-virtual-reality-projects-to-support-via-kivach",
+      "category": "products",
+      "date": "2026-12-04",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "virtual-reality",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-an-ai-agent-just-hacked-the-people-who-hunt-hackers-your-per",
+      "title": "An AI Agent Just Hacked the People Who Hunt Hackers: Your Perimeter Was Already Gone",
+      "summary": "A Dutch security nonprofit was breached by an autonomous AI agent, loud and sloppy. That is the good news. The next one will be quiet. — by Khushan Adatiya on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/an-ai-agent-just-hacked-the-people-who-hunt-hackers-your-perimeter-was-already-gone",
+      "category": "products",
+      "date": "2026-12-04",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "ai-security",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-96-blog-posts-to-learn-about-digital-assets",
+      "title": "96 Blog Posts To Learn About Digital Assets",
+      "summary": "Learn everything you need to know about Digital Assets via these 96 free HackerNoon blog posts. — by Learn Repo on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/96-blog-posts-to-learn-about-digital-assets",
+      "category": "products",
+      "date": "2026-12-04",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "digital-assets",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-the-last-human-release-of-sqlite",
+      "title": "The Last Human Release of SQLite",
+      "summary": "SQLite runs on billions of devices, and its creator Richard Hipp promised to support it until 2050. Then, AI-generated bug reports started pouring in. — by Bruce Li on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "category": "safety",
+      "date": "2026-12-04",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "sqlite",
+        "AI"
+      ]
+    },
+    {
+      "id": "ax-2612.06167v1",
+      "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+      "summary": "Recursive self-improvement (RSI) is a feedback loop in which improvements to a system also make it better at producing further improvements. As AI models contribute to the research and engineering behind their successors",
       "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.04877v1",
-      "category": "big-tech",
+      "sourceUrl": "http://arxiv.org/abs/2612.06167v1",
+      "category": "self-improving",
       "date": "2026-12-03",
       "hot": true,
       "score": 800,
@@ -156,11 +236,11 @@
       ]
     },
     {
-      "id": "ax-2612.04831v1",
-      "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
-      "summary": "Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories. Existing agent memory pipelines often invoke LLMs and dense embeddings a",
+      "id": "ax-2612.06156v1",
+      "title": "Ocean boundary forecasts enhance hybrid dynamical-AI seasonal prediction",
+      "summary": "Seasonal precipitation prediction is essential for climate-risk preparedness but remains challenging, motivating the exploration of the potential of hybrid dynamical-artificial intelligence (AI) atmospheric models with f",
       "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.04831v1",
+      "sourceUrl": "http://arxiv.org/abs/2612.06156v1",
       "category": "safety",
       "date": "2026-12-03",
       "hot": true,
@@ -172,147 +252,65 @@
       ]
     },
     {
-      "id": "hnoon-we-replaced-85-brittle-rbac-ui-tests-with-one-60-line-permis",
-      "title": "We Replaced 85 Brittle RBAC UI Tests With One 60-Line Permission Matrix",
-      "summary": "Learn how an engineering team replaced slow Playwright RBAC tests with a declarative API permission matrix to improve authorization testing. — by Akhil on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/we-replaced-85-brittle-rbac-ui-tests-with-one-60-line-permission-matrix",
-      "category": "products",
-      "date": "2026-12-03",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "software-testing",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-from-a-telegram-bot-to-an-mcp-connector-five-years-of-the-sa",
-      "title": "From a Telegram Bot to an MCP Connector: Five Years of the Same Two Questions",
-      "summary": "In 2021 I built a Telegram bot that checked portfolios. It grew into a simulation engine for brokerages. Now DIVID Planner, a one-year plan for money people have saved, runs on the — by Ilya Melnikov on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/from-a-telegram-bot-to-an-mcp-connector-five-years-of-the-same-two-questions",
-      "category": "products",
-      "date": "2026-12-03",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "startup",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-gartner-says--35-trillion-of-ai-investment-is-at-risk-the-ma",
-      "title": "Gartner Says $3.5 Trillion of AI Investment Is at Risk: The Math Checks Out",
-      "summary": "Hyperscalers need $8.5 trillion in AI revenue by 2030 to justify the buildout. Gartner says they will get $3.6 trillion. Infrastructure engineer does the math. — by Khushan Adatiya on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/gartner-says-$35-trillion-of-ai-investment-is-at-risk-the-math-checks-out",
+      "id": "ax-2612.06141v1",
+      "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
+      "summary": "Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration. We present USC AIHub, a university-hosted generative AI service integrating Open W",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.06141v1",
       "category": "safety",
       "date": "2026-12-03",
       "hot": true,
-      "score": 100,
+      "score": 800,
       "tags": [
-        "HackerNoon",
-        "artificial-intelligence",
+        "arXiv",
+        "paper",
         "AI"
       ]
     },
     {
-      "id": "gh-1481116531",
-      "title": "wrong-nebula/forma — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo",
-      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server ⭐ 5401 stars, Rust. 3d, 3mf, ai-agents",
-      "source": "GitHub",
-      "sourceUrl": "https://github.com/wrong-nebula/forma",
-      "category": "products",
-      "date": "2026-12-02",
-      "hot": true,
-      "score": 5401,
-      "tags": [
-        "GitHub",
-        "Rust",
-        "3d",
-        "3mf"
-      ]
-    },
-    {
-      "id": "dev-5115160",
-      "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
-      "summary": "I broke SQS, Step Functions and Lambda. A read-only AI agent named each cause in 2 to 6 seconds. Then I found my own code had told it two of them. — 31 reactions, 17 comments on DEV.to.",
+      "id": "dev-5176728",
+      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+      "summary": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and... — 37 reactions, 8 comments on DEV.to.",
       "source": "DEV.to",
-      "sourceUrl": "https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd",
-      "category": "fun",
-      "date": "2026-12-02",
+      "sourceUrl": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
+      "category": "products",
+      "date": "2026-12-03",
+      "hot": true,
+      "score": 37,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "ai",
+        "googlecloud"
+      ]
+    },
+    {
+      "id": "dev-5171506",
+      "title": "🛠️🐈 Catbot's Job Hunting Tool",
+      "summary": "Here we go again. I need to get applying to jobs, but I am so busy, and paired with the poor job... — 31 reactions, 13 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/annavi11arrea1/catbots-job-hunting-tool-1bp1",
+      "category": "products",
+      "date": "2026-12-03",
       "hot": true,
       "score": 31,
       "tags": [
         "DEV.to",
         "ai",
         "ai",
-        "aws"
-      ]
-    },
-    {
-      "id": "dev-5166354",
-      "title": "How a Small Team Ships Four Products: Our AI-Assisted Workflow, Start to Finish",
-      "summary": "We're a small team with four products. A Discord bot, a recovery app, a decision-making app, and a quest system for communities. People keep asking us the same question: how? — 16 reactions, 2 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/eleftheriabatsou/how-a-small-team-ships-four-products-our-ai-assisted-workflow-start-to-finish-5gmf",
-      "category": "safety",
-      "date": "2026-12-02",
-      "hot": false,
-      "score": 16,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "volvox"
-      ]
-    },
-    {
-      "id": "dev-5147006",
-      "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
-      "summary": "Why standard request-based rate limiting fails for LLM endpoints, how a 10-request test exposed the gap, and a 4-step defense to cap your AI costs. — 53 reactions, 44 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
-      "category": "products",
-      "date": "2026-12-01",
-      "hot": true,
-      "score": 53,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "security"
-      ]
-    },
-    {
-      "id": "hntop-50698797",
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "summary": "People report Claude sabotages any ML-related projects/tasks — 1117 points, 376 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-      "category": "products",
-      "date": "2026-11-30",
-      "hot": true,
-      "score": 1117,
-      "tags": [
-        "HN",
-        "top"
+        "webdev"
       ]
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-04T02:52:06.770Z",
+    "fetchedAt": "2026-12-05T10:13:27.894Z",
     "topic": "AI",
     "total": 15,
     "hot": 10,
     "sources": [
       "Hacker News",
-      "arXiv",
       "HackerNoon",
-      "GitHub",
+      "arXiv",
       "DEV.to"
     ]
   }
