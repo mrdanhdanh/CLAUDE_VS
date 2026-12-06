@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T10:13:27.894Z",
+  "generatedAt": "2026-12-06T09:54:57.464Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-05",
+    "since": "2026-11-06",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,262 +55,261 @@
   ],
   "articles": [
     {
-      "id": "hn-50771596",
-      "title": "5-Yr-Old Can't Sleep as Microsoft's AI Data Center Runs 24/7: Microsoft Lawsuit",
-      "summary": "5-Yr-Old Can't Sleep as Microsoft's AI Data Center Runs 24/7: Microsoft Lawsuit — 5 points, 0 comments on HN.",
+      "id": "hn-50781318",
+      "title": "AI mathematics does not rely on brute force",
+      "summary": "AI mathematics does not rely on brute force — 5 points, 0 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://www.ibtimes.sg/5-year-old-cant-sleep-microsofts-ai-data-center-runs-24-7-families-sue-over-noise-vibrations-97039",
-      "category": "safety",
-      "date": "2026-12-05",
+      "sourceUrl": "https://www.seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
+      "category": "products",
+      "date": "2026-12-06",
       "hot": false,
       "score": 5,
       "tags": [
         "HN",
         "AI",
         "story",
-        "author_Skywalker19"
+        "author_eigenBasis"
       ]
     },
     {
-      "id": "hn-50770858",
-      "title": "Qwen 4 Is Looped, 18.3 pts on LiveCodeBench, 6.7 pts on AIME, Zero Regressions",
-      "summary": "Qwen 4 Is Looped, 18.3 pts on LiveCodeBench, 6.7 pts on AIME, Zero Regressions — 4 points, 0 comments on HN.",
+      "id": "hn-50781549",
+      "title": "Europe ain't gonna make it",
+      "summary": "Europe ain't gonna make it — 4 points, 4 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
+      "sourceUrl": "https://scottlocklin.substack.com/p/europe-aint-gonna-make-it",
       "category": "products",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "hot": false,
       "score": 4,
       "tags": [
         "HN",
         "AI",
         "story",
-        "author_nateb2022"
+        "author_MrBuddyCasino"
       ]
     },
     {
-      "id": "hn-50771887",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "summary": "Keep AI under human control or risk extinction, Anthropic investor warns — 3 points, 0 comments on HN.",
+      "id": "hn-50781239",
+      "title": "Show HN: Image to Excel – Layout-aware table photos and scanned PDFs to .xlsx",
+      "summary": "Show HN: Image to Excel – Layout-aware table photos and scanned PDFs to .xlsx — 4 points, 1 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+      "sourceUrl": "https://imagetoexcel.io/",
+      "category": "products",
+      "date": "2026-12-06",
+      "hot": false,
+      "score": 4,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_airapcreator"
+      ]
+    },
+    {
+      "id": "hn-50781561",
+      "title": "Show HN: AirMind – Zig and Metal Qwen4-35B engine and local agent for 16GB Macs",
+      "summary": "Show HN: AirMind – Zig and Metal Qwen4-35B engine and local agent for 16GB Macs — 3 points, 0 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://github.com/fxsjy/AirMind",
+      "category": "big-tech",
+      "date": "2026-12-06",
+      "hot": false,
+      "score": 3,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_fxsjy"
+      ]
+    },
+    {
+      "id": "hn-50781409",
+      "title": "Post-Quantum Status of Confidential Computing",
+      "summary": "Post-Quantum Status of Confidential Computing — 3 points, 1 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://confidential.ai/blog/post-quantum-confidential-computing",
+      "category": "products",
+      "date": "2026-12-06",
+      "hot": false,
+      "score": 3,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_grun"
+      ]
+    },
+    {
+      "id": "hntop-50775641",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "summary": "<a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a> — 1101 points, 736 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
       "category": "big-tech",
       "date": "2026-12-05",
-      "hot": false,
-      "score": 3,
+      "hot": true,
+      "score": 1101,
       "tags": [
         "HN",
-        "AI",
-        "story",
-        "author_jo_in_europe"
+        "top"
       ]
     },
     {
-      "id": "hn-50771536",
-      "title": "Ask HN: How are human creators distinguishing their work now in a sea of AI slop",
-      "summary": "... in ways that can&#x27;t be trivially copied by AI. — 3 points, 0 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50771536",
+      "id": "hnoon-i-am-the-phoenix",
+      "title": "I Am the Phoenix",
+      "summary": "A week after my name pulled a phoenix persona and an unrequested image from Grok, I posted only \"@grok\" from the same account, @BJ_Beyond, with no name and no request. Seventy-nine — by BJ Beyond on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/i-am-the-phoenix",
       "category": "products",
       "date": "2026-12-05",
-      "hot": false,
-      "score": 3,
+      "hot": true,
+      "score": 100,
       "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_albert_e"
+        "HackerNoon",
+        "grok",
+        "AI"
       ]
     },
     {
-      "id": "hn-50771457",
-      "title": "Avoid 256-bit ECC. AI solved elliptic curve discrete logarithm problem",
-      "summary": "Avoid 256-bit ECC. AI solved elliptic curve discrete logarithm problem — 3 points, 0 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://twitter.com/franzbruckhoff/status/2129058407898300662",
+      "id": "hnoon-87-blog-posts-to-learn-about-eth",
+      "title": "87 Blog Posts To Learn About Eth",
+      "summary": "Learn everything you need to know about Eth via these 87 free HackerNoon blog posts. — by Learn Repo on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/87-blog-posts-to-learn-about-eth",
+      "category": "products",
+      "date": "2026-12-05",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "eth",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-the-optimization-integrity-framework-for-product-experiments",
+      "title": "The Optimization Integrity Framework for Product Experiments",
+      "summary": "A practical framework for product experiments that helps teams detect false wins, identify hidden trade-offs, and measure real system-level impact. — by Aleksandr Iuskaev on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/the-optimization-integrity-framework-for-product-experiments-fh9lf76",
+      "category": "products",
+      "date": "2026-12-05",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "product-analytics",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-ai-powered-cyberattacks-are-exposing-the-limits-of-enterpris",
+      "title": "AI-Powered Cyberattacks Are Exposing the Limits of Enterprise Identity Security",
+      "summary": "Explore how autonomous AI-powered cyberattacks expose the limitations of periodic access reviews and traditional enterprise identity governance. — by Priyanka Neelakrishnan on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/ai-powered-cyberattacks-are-exposing-the-limits-of-enterprise-identity-security",
       "category": "safety",
       "date": "2026-12-05",
-      "hot": false,
-      "score": 3,
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "ai-agent-security",
+        "AI"
+      ]
+    },
+    {
+      "id": "hntop-50755448",
+      "title": "Qwen4-35B-A3B",
+      "summary": "<a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b</a> — 1021 points, 246 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "category": "products",
+      "date": "2026-12-04",
+      "hot": true,
+      "score": 1021,
       "tags": [
         "HN",
-        "AI",
-        "story",
-        "author_oger"
+        "top"
       ]
     },
     {
-      "id": "hnoon-stop-sending-advisory-alerts-to-servicenow-architecting-smar",
-      "title": "Stop Sending Advisory Alerts to ServiceNow: Architecting Smarter Azure Monitor Action Groups",
-      "summary": "Stop Sending Advisory Alerts to ServiceNow: Architecting Smarter Azure Monitor Action Groups — by Himashi Meththasena on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/stop-sending-advisory-alerts-to-servicenow-architecting-smarter-azure-monitor-action-groups",
-      "category": "products",
-      "date": "2026-12-04",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "azure",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-5-open-source-and-free-virtual-reality-projects-to-support-v",
-      "title": "5 Open-Source & Free Virtual Reality Projects to Support via Kivach",
-      "summary": "Explore some open-source VR projects, from 3D art to immersive music, and discover how Kivach helps you support the developers bringing virtual worlds to life. — by Obyte on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/5-open-source-and-free-virtual-reality-projects-to-support-via-kivach",
-      "category": "products",
-      "date": "2026-12-04",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "virtual-reality",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-an-ai-agent-just-hacked-the-people-who-hunt-hackers-your-per",
-      "title": "An AI Agent Just Hacked the People Who Hunt Hackers: Your Perimeter Was Already Gone",
-      "summary": "A Dutch security nonprofit was breached by an autonomous AI agent, loud and sloppy. That is the good news. The next one will be quiet. — by Khushan Adatiya on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/an-ai-agent-just-hacked-the-people-who-hunt-hackers-your-perimeter-was-already-gone",
-      "category": "products",
-      "date": "2026-12-04",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "ai-security",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-96-blog-posts-to-learn-about-digital-assets",
-      "title": "96 Blog Posts To Learn About Digital Assets",
-      "summary": "Learn everything you need to know about Digital Assets via these 96 free HackerNoon blog posts. — by Learn Repo on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/96-blog-posts-to-learn-about-digital-assets",
-      "category": "products",
-      "date": "2026-12-04",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "digital-assets",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-the-last-human-release-of-sqlite",
-      "title": "The Last Human Release of SQLite",
-      "summary": "SQLite runs on billions of devices, and its creator Richard Hipp promised to support it until 2050. Then, AI-generated bug reports started pouring in. — by Bruce Li on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/the-last-human-release-of-sqlite",
-      "category": "safety",
-      "date": "2026-12-04",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "sqlite",
-        "AI"
-      ]
-    },
-    {
-      "id": "ax-2612.06167v1",
-      "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
-      "summary": "Recursive self-improvement (RSI) is a feedback loop in which improvements to a system also make it better at producing further improvements. As AI models contribute to the research and engineering behind their successors",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.06167v1",
-      "category": "self-improving",
-      "date": "2026-12-03",
-      "hot": true,
-      "score": 800,
-      "tags": [
-        "arXiv",
-        "paper",
-        "AI"
-      ]
-    },
-    {
-      "id": "ax-2612.06156v1",
-      "title": "Ocean boundary forecasts enhance hybrid dynamical-AI seasonal prediction",
-      "summary": "Seasonal precipitation prediction is essential for climate-risk preparedness but remains challenging, motivating the exploration of the potential of hybrid dynamical-artificial intelligence (AI) atmospheric models with f",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.06156v1",
-      "category": "safety",
-      "date": "2026-12-03",
-      "hot": true,
-      "score": 800,
-      "tags": [
-        "arXiv",
-        "paper",
-        "AI"
-      ]
-    },
-    {
-      "id": "ax-2612.06141v1",
-      "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
-      "summary": "Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration. We present USC AIHub, a university-hosted generative AI service integrating Open W",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.06141v1",
-      "category": "safety",
-      "date": "2026-12-03",
-      "hot": true,
-      "score": 800,
-      "tags": [
-        "arXiv",
-        "paper",
-        "AI"
-      ]
-    },
-    {
-      "id": "dev-5176728",
-      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
-      "summary": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and... — 37 reactions, 8 comments on DEV.to.",
+      "id": "dev-5160772",
+      "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+      "summary": "Here's a simplified look at what happens behind the scenes when an AI agent works:   You type a... — 108 reactions, 110 comments on DEV.to.",
       "source": "DEV.to",
-      "sourceUrl": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
+      "sourceUrl": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
       "category": "products",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "hot": true,
-      "score": 37,
+      "score": 108,
       "tags": [
         "DEV.to",
         "ai",
         "ai",
-        "googlecloud"
+        "opensource"
       ]
     },
     {
-      "id": "dev-5171506",
-      "title": "🛠️🐈 Catbot's Job Hunting Tool",
-      "summary": "Here we go again. I need to get applying to jobs, but I am so busy, and paired with the poor job... — 31 reactions, 13 comments on DEV.to.",
+      "id": "dev-5185286",
+      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+      "summary": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd... — 72 reactions, 4 comments on DEV.to.",
       "source": "DEV.to",
-      "sourceUrl": "https://dev.to/annavi11arrea1/catbots-job-hunting-tool-1bp1",
-      "category": "products",
-      "date": "2026-12-03",
+      "sourceUrl": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+      "category": "fun",
+      "date": "2026-12-04",
       "hot": true,
-      "score": 31,
+      "score": 72,
       "tags": [
         "DEV.to",
         "ai",
         "ai",
-        "webdev"
+        "womenintech"
+      ]
+    },
+    {
+      "id": "dev-5183219",
+      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
+      "summary": "Hi friends! 👋  Raise your hand if an AI agent has ever done something to your data that made your... — 23 reactions, 9 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
+      "category": "products",
+      "date": "2026-12-04",
+      "hot": false,
+      "score": 23,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "codenewbie",
+        "ai"
+      ]
+    },
+    {
+      "id": "dev-5153374",
+      "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
+      "summary": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code in eight in a 127k-token document. The 4 GB card takes 27 minutes to read it. — 20 reactions, 5 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj",
+      "category": "products",
+      "date": "2026-12-04",
+      "hot": false,
+      "score": 20,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "gemma",
+        "llm"
       ]
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-05T10:13:27.894Z",
+    "fetchedAt": "2026-12-06T09:54:57.464Z",
     "topic": "AI",
     "total": 15,
-    "hot": 10,
+    "hot": 8,
     "sources": [
       "Hacker News",
       "HackerNoon",
-      "arXiv",
       "DEV.to"
     ]
   }
