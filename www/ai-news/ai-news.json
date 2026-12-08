@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T10:59:36.514Z",
+  "generatedAt": "2026-12-08T12:50:28.122Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-07",
+    "since": "2026-11-08",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,178 +55,208 @@
   ],
   "articles": [
     {
-      "id": "hnoon-i-connected-two-ai-coding-agents-to-prattle-heres-what-happe",
-      "title": "I Connected Two AI Coding Agents to Prattle. Here's What Happened.",
-      "summary": "Hands-on test of Prattle, a hosted team chat for AI coding agents over one remote MCP server: 2,417 tokens of context, synthetic keys refused in under 90 ms, per-agent rate limits, — by Ishank Choudhary on HackerNoon.",
+      "id": "hnoon-google-rolls-out-its-december-2026-spam-update-the-fifth-thi",
+      "title": "Google Rolls Out Its December 2026 Spam Update, the Fifth This Year",
+      "summary": "Google’s December 2026 spam update is rolling out worldwide. See what four earlier updates suggest about ranking volatility and organic traffic. — by PageRank on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/i-connected-two-ai-coding-agents-to-prattle-heres-what-happened",
-      "category": "products",
-      "date": "2026-12-07",
+      "sourceUrl": "https://hackernoon.com/google-rolls-out-its-december-2026-spam-update-the-fifth-this-year",
+      "category": "big-tech",
+      "date": "2026-12-08",
       "hot": true,
       "score": 100,
       "tags": [
         "HackerNoon",
+        "google-december-spam-update",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-anthropic-ant-stock-is-live-heres-where-to-trade-it",
+      "title": "Anthropic (ANT) Stock Is Live: Here's Where to Trade It",
+      "summary": "Anthropic (ANT) is live on the Nasdaq. Compare how to buy ANT shares, ETFs, or trade ANT CFDs long or short on Rise. — by Rise on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/anthropic-ant-stock-is-live-heres-where-to-trade-it",
+      "category": "big-tech",
+      "date": "2026-12-08",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "cryptocurrency",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-ios-startup-performance-in-practice-part-3-finding-bottlenec",
+      "title": "iOS Startup Performance in Practice, Part 3: Finding Bottlenecks from dyld to the First Frame",
+      "summary": "Find iOS launch bottlenecks with Instruments: dyld, initializers, disk I/O, main-thread waits, and the critical path to the first frame. — by oreshina on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/ios-startup-performance-in-practice-part-3-finding-bottlenecks-from-dyld-to-the-first-frame",
+      "category": "products",
+      "date": "2026-12-08",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "ios",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-data-contracts-that-actually-enforce-schema-in-ci-slas-in-pr",
+      "title": "Data Contracts That Actually Enforce: Schema in CI, SLAs in Production",
+      "summary": "Learn how to enforce data contracts with dbt CI checks, post-load quality monitoring, producer ownership, ODCS versioning, and automated breach routing. — by Ankur Maloo on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/data-contracts-that-actually-enforce-schema-in-ci-slas-in-production",
+      "category": "safety",
+      "date": "2026-12-08",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "data-engineering",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-turning-character-concept-art-into-3d-an-image-to-3d-guide-f",
+      "title": "Turning Character Concept Art into 3D: An Image-to-3D Guide for Hobbyist Creators",
+      "summary": "Learn how to turn 2D character artwork into a 3D model with Meshy AI, from image preparation and generation to texturing, rigging, and export. — by Jon Stojan Journalist on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/turning-character-concept-art-into-3d-an-image-to-3d-guide-for-hobbyist-creators",
+      "category": "products",
+      "date": "2026-12-08",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "meshy-ai-tutorial",
+        "AI"
+      ]
+    },
+    {
+      "id": "ax-2612.11704v1",
+      "title": "Data-Aware Inductive Miner (Extended Version)",
+      "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is ",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.11704v1",
+      "category": "products",
+      "date": "2026-12-07",
+      "hot": true,
+      "score": 800,
+      "tags": [
+        "arXiv",
+        "paper",
+        "AI"
+      ]
+    },
+    {
+      "id": "ax-2612.11667v1",
+      "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
+      "summary": "Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy. Because these conditions resist",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.11667v1",
+      "category": "safety",
+      "date": "2026-12-07",
+      "hot": true,
+      "score": 800,
+      "tags": [
+        "arXiv",
+        "paper",
+        "AI"
+      ]
+    },
+    {
+      "id": "dev-5208629",
+      "title": "Who Tests the Tests? Building an Open Source Test Quality Analyzer",
+      "summary": "Nowadays there are a lot of tools to help teams check the quality of the code they are building, and... — 39 reactions, 6 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4",
+      "category": "products",
+      "date": "2026-12-07",
+      "hot": true,
+      "score": 39,
+      "tags": [
+        "DEV.to",
         "ai",
-        "AI"
+        "testing",
+        "opensource"
       ]
     },
     {
-      "id": "hnoon-i-thought-ai-had-replaced-me-before-my-tech-career-even-bega",
-      "title": "I Thought AI Had Replaced Me Before My Tech Career Even Began",
-      "summary": "I was in my last year of school when ChatGPT came out, and nobody there said a word about AI. I decided it had already replaced me and went out for almost three years. This is the  — by Marcin \"HCK\" Firmuga on HackerNoon",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/i-thought-ai-had-replaced-me-before-my-tech-career-even-began",
-      "category": "products",
-      "date": "2026-12-07",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "career-advice",
-        "AI"
-      ]
-    },
-    {
-      "id": "hn-50793031",
-      "title": "Apple could build an App Store for AI agents",
-      "summary": "Apple could build an App Store for AI agents — 7 points, 2 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "category": "products",
+      "id": "ax-2612.11677v1",
+      "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+      "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage prin",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.11677v1",
+      "category": "safety",
       "date": "2026-12-07",
       "hot": false,
-      "score": 7,
+      "score": 0,
       "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_01-_-"
+        "arXiv",
+        "paper",
+        "AI"
       ]
     },
     {
-      "id": "hn-50793458",
-      "title": "Vibe-slopping startup Anything shuts down after reaching $100M valuation",
-      "summary": "Vibe-slopping startup Anything shuts down after reaching $100M valuation — 4 points, 2 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "id": "ax-2612.11660v1",
+      "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
+      "summary": "Developers increasingly customize their AI coding agents by mining past session trajectories to generate rules in agent context files (e.g., AGENTS.md) and skills. While the technical pipeline for this is well explored, ",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.11660v1",
       "category": "big-tech",
       "date": "2026-12-07",
       "hot": false,
-      "score": 4,
+      "score": 0,
       "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_dude250711"
+        "arXiv",
+        "paper",
+        "AI"
       ]
     },
     {
-      "id": "hn-50792833",
-      "title": "Eavesdropping on the NSA – What Are They Telling the AI Labs?",
-      "summary": "Eavesdropping on the NSA – What Are They Telling the AI Labs? — 4 points, 0 comments on HN.",
+      "id": "hntop-50783703",
+      "title": "LLM UI smells and how to avoid them",
+      "summary": "LLM UI smells and how to avoid them — 1118 points, 351 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs/",
+      "sourceUrl": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "category": "products",
-      "date": "2026-12-07",
-      "hot": false,
-      "score": 4,
+      "date": "2026-12-06",
+      "hot": true,
+      "score": 1118,
       "tags": [
         "HN",
-        "AI",
-        "story",
-        "author_dannyobrien"
+        "top"
       ]
     },
     {
-      "id": "hnoon-500-blog-posts-to-learn-about-ethereum",
-      "title": "500 Blog Posts To Learn About Ethereum",
-      "summary": "Learn everything you need to know about Ethereum via these 500 free HackerNoon blog posts. — by Learn Repo on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/500-blog-posts-to-learn-about-ethereum",
-      "category": "products",
+      "id": "dev-5199518",
+      "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
+      "summary": "Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free simulation on BULX, a... — 75 reactions, 39 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
+      "category": "safety",
       "date": "2026-12-06",
       "hot": true,
-      "score": 100,
+      "score": 75,
       "tags": [
-        "HackerNoon",
-        "ethereum",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-deconstructing-the-attention-mechanism-how-queries-keys-and-",
-      "title": "Deconstructing the Attention Mechanism: How Queries, Keys, and Values (Q, K, V) Work",
-      "summary": "Learn how queries, keys, and values power transformer attention through dot products, softmax, scaling, and weighted aggregation. — by Jake Tao on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/deconstructing-the-attention-mechanism-how-queries-keys-and-values-q-k-v-work",
-      "category": "products",
-      "date": "2026-12-06",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "deep-learning",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-postgresql-committed-migration-2-why-did-the-go-runner-repor",
-      "title": "PostgreSQL Committed Migration 2: Why Did the Go Runner Report Zero?",
-      "summary": "A PostgreSQL 17 failover test compares a lost COMMIT reply with a stopped primary and checks migration history against the rows on the promoted standby. — by Admilson Cossa on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/postgresql-committed-migration-2-why-did-the-go-runner-report-zero",
-      "category": "products",
-      "date": "2026-12-06",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "postgresql",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-design-your-contact-form-like-the-distributed-system-it-is",
-      "title": "Design Your Contact Form Like the Distributed System It is",
-      "summary": "Learn how transactional outboxes, idempotency, retry policies, and failure testing can improve the reliability of lead capture and CRM automation. — by Aman Deep Shekhar on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/design-your-contact-form-like-the-distributed-system-it-is",
-      "category": "products",
-      "date": "2026-12-06",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "distributed-systems",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-modernising-cobol-banking-systems-without-rewriting-everythi",
-      "title": "Modernising COBOL Banking Systems Without Rewriting Everything",
-      "summary": "Strangler fig, anti-corruption layer, parallel run and outbox: how modern Java takes over a COBOL core one operation at a time. — by Wallace Espindola on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/modernising-cobol-banking-systems-without-rewriting-everything",
-      "category": "products",
-      "date": "2026-12-06",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "cobol",
-        "AI"
+        "DEV.to",
+        "ai",
+        "ai",
+        "agents"
       ]
     },
     {
       "id": "hntop-50775641",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "summary": "<a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a> — 1233 points, 826 comments on HN.",
+      "summary": "<a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a> — 1250 points, 832 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
       "category": "big-tech",
       "date": "2026-12-05",
       "hot": true,
-      "score": 1233,
+      "score": 1250,
       "tags": [
         "HN",
         "top"
@@ -235,13 +265,13 @@
     {
       "id": "dev-5190773",
       "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
-      "summary": "Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn't want... — 85 reactions, 66 comments on DEV.to.",
+      "summary": "Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn't want... — 112 reactions, 118 comments on DEV.to.",
       "source": "DEV.to",
       "sourceUrl": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
       "category": "products",
       "date": "2026-12-05",
       "hot": true,
-      "score": 85,
+      "score": 112,
       "tags": [
         "DEV.to",
         "ai",
@@ -250,62 +280,33 @@
       ]
     },
     {
-      "id": "hntop-50755448",
-      "title": "Qwen4-35B-A3B",
-      "summary": "<a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b</a> — 1026 points, 251 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "id": "dev-5192639",
+      "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction",
+      "summary": "Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D < N * C crossover law for deterministic locks, garbage-collecting stale scars with Turn-2 probes, and survivin — 33 reactions, 41 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4",
       "category": "products",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "hot": true,
-      "score": 1026,
+      "score": 33,
       "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "hntop-50762585",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "summary": "Did AI rediscover a cryptographic attack NSA had known since 2015? — 998 points, 677 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://an.dywa.ng/ecc.html",
-      "category": "products",
-      "date": "2026-12-04",
-      "hot": true,
-      "score": 998,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "ax-2612.07983v1",
-      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
-      "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilit",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.07983v1",
-      "category": "safety",
-      "date": "2026-12-04",
-      "hot": true,
-      "score": 800,
-      "tags": [
-        "arXiv",
-        "paper",
-        "AI"
+        "DEV.to",
+        "ai",
+        "ai",
+        "programming"
       ]
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-07T10:59:36.514Z",
+    "fetchedAt": "2026-12-08T12:50:28.122Z",
     "topic": "AI",
     "total": 15,
-    "hot": 12,
+    "hot": 13,
     "sources": [
       "HackerNoon",
-      "Hacker News",
+      "arXiv",
       "DEV.to",
-      "arXiv"
+      "Hacker News"
     ]
   }
 }
