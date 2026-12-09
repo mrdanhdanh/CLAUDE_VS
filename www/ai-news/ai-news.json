@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T12:50:28.122Z",
+  "generatedAt": "2026-12-09T14:17:05.906Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-08",
+    "since": "2026-11-09",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,93 +55,123 @@
   ],
   "articles": [
     {
-      "id": "hnoon-google-rolls-out-its-december-2026-spam-update-the-fifth-thi",
-      "title": "Google Rolls Out Its December 2026 Spam Update, the Fifth This Year",
-      "summary": "Google’s December 2026 spam update is rolling out worldwide. See what four earlier updates suggest about ranking volatility and organic traffic. — by PageRank on HackerNoon.",
+      "id": "hnoon-7-git-mistakes-beginners-make-and-how-to-fix-each-one-in-two",
+      "title": "7 Git Mistakes Beginners Make (and How to Fix Each One in Two Minutes)",
+      "summary": "Seven common Git mistakes beginners make, from committing on the wrong branch to leaking secrets, and the short commands that fix each one. — by Yashpal Waghela on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/google-rolls-out-its-december-2026-spam-update-the-fifth-this-year",
-      "category": "big-tech",
-      "date": "2026-12-08",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "google-december-spam-update",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-anthropic-ant-stock-is-live-heres-where-to-trade-it",
-      "title": "Anthropic (ANT) Stock Is Live: Here's Where to Trade It",
-      "summary": "Anthropic (ANT) is live on the Nasdaq. Compare how to buy ANT shares, ETFs, or trade ANT CFDs long or short on Rise. — by Rise on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/anthropic-ant-stock-is-live-heres-where-to-trade-it",
-      "category": "big-tech",
-      "date": "2026-12-08",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "cryptocurrency",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-ios-startup-performance-in-practice-part-3-finding-bottlenec",
-      "title": "iOS Startup Performance in Practice, Part 3: Finding Bottlenecks from dyld to the First Frame",
-      "summary": "Find iOS launch bottlenecks with Instruments: dyld, initializers, disk I/O, main-thread waits, and the critical path to the first frame. — by oreshina on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/ios-startup-performance-in-practice-part-3-finding-bottlenecks-from-dyld-to-the-first-frame",
+      "sourceUrl": "https://hackernoon.com/7-git-mistakes-beginners-make-and-how-to-fix-each-one-in-two-minutes",
       "category": "products",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "hot": true,
       "score": 100,
       "tags": [
         "HackerNoon",
-        "ios",
+        "git",
         "AI"
       ]
     },
     {
-      "id": "hnoon-data-contracts-that-actually-enforce-schema-in-ci-slas-in-pr",
-      "title": "Data Contracts That Actually Enforce: Schema in CI, SLAs in Production",
-      "summary": "Learn how to enforce data contracts with dbt CI checks, post-load quality monitoring, producer ownership, ODCS versioning, and automated breach routing. — by Ankur Maloo on HackerNoon.",
+      "id": "hnoon-who-governs-autonomous-ai-when-a-human-is-asleep",
+      "title": "Who Governs Autonomous AI When a Human Is Asleep?",
+      "summary": "Explore Poorvi Tiwari’s 5A Framework for AI governance and how explicit authority, accountability, arbitration, and fallback rules prevent operational failures. — by Poorvi Tiwari on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/data-contracts-that-actually-enforce-schema-in-ci-slas-in-production",
+      "sourceUrl": "https://hackernoon.com/who-governs-autonomous-ai-when-a-human-is-asleep",
       "category": "safety",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "hot": true,
       "score": 100,
       "tags": [
         "HackerNoon",
-        "data-engineering",
+        "artificial-intelligence",
         "AI"
       ]
     },
     {
-      "id": "hnoon-turning-character-concept-art-into-3d-an-image-to-3d-guide-f",
-      "title": "Turning Character Concept Art into 3D: An Image-to-3D Guide for Hobbyist Creators",
-      "summary": "Learn how to turn 2D character artwork into a 3D model with Meshy AI, from image preparation and generation to texturing, rigging, and export. — by Jon Stojan Journalist on HackerNoon.",
+      "id": "hnoon-cryptographic-accumulators-on-sui-a-developers-guide",
+      "title": "Cryptographic Accumulators on Sui: A Developer's Guide",
+      "summary": "Compare Merkle trees, RSA accumulators, and pairing-based proofs for Sui Move, including membership verification, non-membership, native primitives trade-offs. — by Cantor on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/turning-character-concept-art-into-3d-an-image-to-3d-guide-for-hobbyist-creators",
-      "category": "products",
-      "date": "2026-12-08",
+      "sourceUrl": "https://hackernoon.com/cryptographic-accumulators-on-sui-a-developers-guide",
+      "category": "safety",
+      "date": "2026-12-09",
       "hot": true,
       "score": 100,
       "tags": [
         "HackerNoon",
-        "meshy-ai-tutorial",
+        "sui-membership-proofs",
         "AI"
       ]
     },
     {
-      "id": "ax-2612.11704v1",
-      "title": "Data-Aware Inductive Miner (Extended Version)",
-      "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is ",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.11704v1",
+      "id": "hnoon-proof-of-colony-who-checks-the-compute-when-cheating-is-chea",
+      "title": "Proof of Colony: Who Checks the Compute When Cheating Is Cheap but Audits Aren't?",
+      "summary": "Nobody in a decentralized compute network is paid for being right, only for working. I simulated what happens when the machine's owner is the adversary. — by Rumple Cryptoskin on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/proof-of-colony-who-checks-the-compute-when-cheating-is-cheap-but-audits-arent",
       "category": "products",
-      "date": "2026-12-07",
+      "date": "2026-12-09",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "decentralize-ai",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-flags-not-filters-how-prettyjobs-designs-ai-resume-screening",
+      "title": "Flags, Not Filters: How PrettyJobs Designs AI Resume Screening That Shows Its Work",
+      "summary": "Discover how PrettyJobs uses explainable AI scoring, candidate flags, video resumes, and human approval to make recruitment more transparent. — by Sanya Kapoor on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/flags-not-filters-how-prettyjobs-designs-ai-resume-screening-that-shows-its-work",
+      "category": "products",
+      "date": "2026-12-09",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "prettyjobs-ai-recruitment",
+        "AI"
+      ]
+    },
+    {
+      "id": "hntop-50805617",
+      "title": "Tell HN: Ten years ago I asked HN for help",
+      "summary": "2016: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=13134183\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=13134183</a><p>2018: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=17745688\" — 1491 points, 253 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50805617",
+      "category": "big-tech",
+      "date": "2026-12-08",
+      "hot": true,
+      "score": 1491,
+      "tags": [
+        "HN",
+        "top"
+      ]
+    },
+    {
+      "id": "hntop-50810966",
+      "title": "Nano Banana 3",
+      "summary": "Nano Banana 3 — 1167 points, 537 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "category": "products",
+      "date": "2026-12-08",
+      "hot": true,
+      "score": 1167,
+      "tags": [
+        "HN",
+        "top"
+      ]
+    },
+    {
+      "id": "ax-2612.13623v1",
+      "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
+      "summary": "Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech. Each score depends",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.13623v1",
+      "category": "products",
+      "date": "2026-12-08",
       "hot": true,
       "score": 800,
       "tags": [
@@ -151,31 +181,48 @@
       ]
     },
     {
-      "id": "ax-2612.11667v1",
-      "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
-      "summary": "Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy. Because these conditions resist",
+      "id": "ax-2612.13520v1",
+      "title": "Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds",
+      "summary": "Artificial intelligence (AI) agents can write code and run engineering experiments; we propose a framework that trains them to carry lessons from past wireless experiments forward, so they improve on tasks they have not ",
       "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.11667v1",
-      "category": "safety",
-      "date": "2026-12-07",
+      "sourceUrl": "http://arxiv.org/abs/2612.13520v1",
+      "category": "self-improving",
+      "date": "2026-12-08",
       "hot": true,
       "score": 800,
       "tags": [
         "arXiv",
         "paper",
         "AI"
+      ]
+    },
+    {
+      "id": "dev-5211477",
+      "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+      "summary": "Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half... — 125 reactions, 119 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+      "category": "products",
+      "date": "2026-12-08",
+      "hot": true,
+      "score": 125,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "discuss",
+        "ai"
       ]
     },
     {
       "id": "dev-5208629",
       "title": "Who Tests the Tests? Building an Open Source Test Quality Analyzer",
-      "summary": "Nowadays there are a lot of tools to help teams check the quality of the code they are building, and... — 39 reactions, 6 comments on DEV.to.",
+      "summary": "Nowadays there are a lot of tools to help teams check the quality of the code they are building, and... — 49 reactions, 13 comments on DEV.to.",
       "source": "DEV.to",
       "sourceUrl": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4",
       "category": "products",
       "date": "2026-12-07",
       "hot": true,
-      "score": 39,
+      "score": 49,
       "tags": [
         "DEV.to",
         "ai",
@@ -184,47 +231,32 @@
       ]
     },
     {
-      "id": "ax-2612.11677v1",
-      "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
-      "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage prin",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.11677v1",
-      "category": "safety",
+      "id": "dev-5096683",
+      "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
+      "summary": "Two event briefs pass through the same browser AI feature. The first mentions a venue and date. The... — 28 reactions, 33 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k",
+      "category": "products",
       "date": "2026-12-07",
       "hot": false,
-      "score": 0,
+      "score": 28,
       "tags": [
-        "arXiv",
-        "paper",
-        "AI"
-      ]
-    },
-    {
-      "id": "ax-2612.11660v1",
-      "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
-      "summary": "Developers increasingly customize their AI coding agents by mining past session trajectories to generate rules in agent context files (e.g., AGENTS.md) and skills. While the technical pipeline for this is well explored, ",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.11660v1",
-      "category": "big-tech",
-      "date": "2026-12-07",
-      "hot": false,
-      "score": 0,
-      "tags": [
-        "arXiv",
-        "paper",
-        "AI"
+        "DEV.to",
+        "ai",
+        "ai",
+        "webdev"
       ]
     },
     {
       "id": "hntop-50783703",
       "title": "LLM UI smells and how to avoid them",
-      "summary": "LLM UI smells and how to avoid them — 1118 points, 351 comments on HN.",
+      "summary": "LLM UI smells and how to avoid them — 1143 points, 364 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "category": "products",
       "date": "2026-12-06",
       "hot": true,
-      "score": 1118,
+      "score": 1143,
       "tags": [
         "HN",
         "top"
@@ -233,13 +265,13 @@
     {
       "id": "dev-5199518",
       "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
-      "summary": "Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free simulation on BULX, a... — 75 reactions, 39 comments on DEV.to.",
+      "summary": "Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free simulation on BULX, a... — 88 reactions, 56 comments on DEV.to.",
       "source": "DEV.to",
       "sourceUrl": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
       "category": "safety",
       "date": "2026-12-06",
       "hot": true,
-      "score": 75,
+      "score": 88,
       "tags": [
         "DEV.to",
         "ai",
@@ -250,63 +282,29 @@
     {
       "id": "hntop-50775641",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "summary": "<a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a> — 1250 points, 832 comments on HN.",
+      "summary": "<a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a> — 1260 points, 834 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
       "category": "big-tech",
       "date": "2026-12-05",
       "hot": true,
-      "score": 1250,
+      "score": 1260,
       "tags": [
         "HN",
         "top"
       ]
-    },
-    {
-      "id": "dev-5190773",
-      "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
-      "summary": "Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn't want... — 112 reactions, 118 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
-      "category": "products",
-      "date": "2026-12-05",
-      "hot": true,
-      "score": 112,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "buildinpublic"
-      ]
-    },
-    {
-      "id": "dev-5192639",
-      "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction",
-      "summary": "Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D < N * C crossover law for deterministic locks, garbage-collecting stale scars with Turn-2 probes, and survivin — 33 reactions, 41 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4",
-      "category": "products",
-      "date": "2026-12-05",
-      "hot": true,
-      "score": 33,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "programming"
-      ]
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-08T12:50:28.122Z",
+    "fetchedAt": "2026-12-09T14:17:05.906Z",
     "topic": "AI",
     "total": 15,
-    "hot": 13,
+    "hot": 14,
     "sources": [
       "HackerNoon",
+      "Hacker News",
       "arXiv",
-      "DEV.to",
-      "Hacker News"
+      "DEV.to"
     ]
   }
 }
