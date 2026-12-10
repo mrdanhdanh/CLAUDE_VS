@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T14:17:05.906Z",
+  "generatedAt": "2026-12-10T16:23:09.261Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-09",
+    "since": "2026-11-10",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,95 +55,175 @@
   ],
   "articles": [
     {
-      "id": "hnoon-7-git-mistakes-beginners-make-and-how-to-fix-each-one-in-two",
-      "title": "7 Git Mistakes Beginners Make (and How to Fix Each One in Two Minutes)",
-      "summary": "Seven common Git mistakes beginners make, from committing on the wrong branch to leaking secrets, and the short commands that fix each one. — by Yashpal Waghela on HackerNoon.",
+      "id": "hnoon-i-ran-qwen4-on-a-cpu-with-16gb-ram-and-put-it-up-against-gem",
+      "title": "I Ran Qwen4 on a CPU With 16GB RAM and Put It Up Against Gemini Flash",
+      "summary": "No GPU, 8 cores and a 2-bit quant. Qwen4 fixed two bugs, shipped a feature and passed 17 of 17 tests in 12 minutes, with zero failed tool calls. Gemini 3.6 Flash did the same job i — by Ishank Choudhary on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/7-git-mistakes-beginners-make-and-how-to-fix-each-one-in-two-minutes",
+      "sourceUrl": "https://hackernoon.com/i-ran-qwen4-on-a-cpu-with-16gb-ram-and-put-it-up-against-gemini-flash",
+      "category": "products",
+      "date": "2026-12-10",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "ai",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-5-facts-that-prove-tokenization-is-everywhere-now",
+      "title": "5 Facts That Prove Tokenization Is Everywhere Now",
+      "summary": "Tokenization is everywhere. From governments to everyday creators, discover how this idea is spreading across the financial world and beyond. — by Obyte on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/5-facts-that-prove-tokenization-is-everywhere-now",
+      "category": "products",
+      "date": "2026-12-10",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "tokenization",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-supermarket-freezer-cyberattack-lessons-for-ot-security",
+      "title": "Supermarket Freezer Cyberattack: Lessons for OT Security",
+      "summary": "Attackers disrupted refrigeration systems at hundreds of supermarkets. Secure legacy OT access with a Password Manager and an Identity Security Platform. — by Securden on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/supermarket-freezer-cyberattack-lessons-for-ot-security",
+      "category": "products",
+      "date": "2026-12-10",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "password-security",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-trust-is-the-product-unhashed-co-founder-mia-pandey-on-stabl",
+      "title": "Trust Is the Product: Unhashed Co-founder Mia Pandey on Stablecoins, AI Agents and Identity",
+      "summary": "The hype phase of crypto is over, and I think that's the best thing that could have happened. — by Olayimika Oyebanji on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/trust-is-the-product-unhashed-co-founder-mia-pandey-on-stablecoins-ai-agents-and-identity",
+      "category": "products",
+      "date": "2026-12-10",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "stablecoin",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-sdg-2026-year-in-review-celebrating-the-people-behind-the-pr",
+      "title": "SDG 2026 Year in Review: Celebrating the People Behind the Progress",
+      "summary": "Explore SDG's 2026 Year in Review: celebrating global meetups, 178K+ tacos, 86 promotions, and the vibrant remote-first culture connecting our team worldwide. — by Social Discovery Group on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/sdg-2026-year-in-review-celebrating-the-people-behind-the-progress",
+      "category": "products",
+      "date": "2026-12-10",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "year-in-review",
+        "AI"
+      ]
+    },
+    {
+      "id": "hntop-50826766",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "summary": "<a href=\"https:&#x2F;&#x2F;torrentfreak.com&#x2F;images&#x2F;concord-anthropic-tac.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;torrentfreak.com&#x2F;images&#x2F;concord-anthropic-tac.pdf</a> — 1093 points, 598 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://twitter.com/i/trending/2130681329087906197",
+      "category": "big-tech",
+      "date": "2026-12-09",
+      "hot": true,
+      "score": 1093,
+      "tags": [
+        "HN",
+        "top"
+      ]
+    },
+    {
+      "id": "ax-2612.15466v1",
+      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.15466v1",
       "category": "products",
       "date": "2026-12-09",
       "hot": true,
-      "score": 100,
+      "score": 800,
       "tags": [
-        "HackerNoon",
-        "git",
+        "arXiv",
+        "paper",
         "AI"
       ]
     },
     {
-      "id": "hnoon-who-governs-autonomous-ai-when-a-human-is-asleep",
-      "title": "Who Governs Autonomous AI When a Human Is Asleep?",
-      "summary": "Explore Poorvi Tiwari’s 5A Framework for AI governance and how explicit authority, accountability, arbitration, and fallback rules prevent operational failures. — by Poorvi Tiwari on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/who-governs-autonomous-ai-when-a-human-is-asleep",
-      "category": "safety",
-      "date": "2026-12-09",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "artificial-intelligence",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-cryptographic-accumulators-on-sui-a-developers-guide",
-      "title": "Cryptographic Accumulators on Sui: A Developer's Guide",
-      "summary": "Compare Merkle trees, RSA accumulators, and pairing-based proofs for Sui Move, including membership verification, non-membership, native primitives trade-offs. — by Cantor on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/cryptographic-accumulators-on-sui-a-developers-guide",
-      "category": "safety",
-      "date": "2026-12-09",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "sui-membership-proofs",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-proof-of-colony-who-checks-the-compute-when-cheating-is-chea",
-      "title": "Proof of Colony: Who Checks the Compute When Cheating Is Cheap but Audits Aren't?",
-      "summary": "Nobody in a decentralized compute network is paid for being right, only for working. I simulated what happens when the machine's owner is the adversary. — by Rumple Cryptoskin on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/proof-of-colony-who-checks-the-compute-when-cheating-is-cheap-but-audits-arent",
+      "id": "dev-5218398",
+      "title": "What Actually Determines AI Agent Runtime",
+      "summary": "\"Hey, how long will it take you to audit twenty open source repositories against the PR history on... — 54 reactions, 36 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
       "category": "products",
       "date": "2026-12-09",
       "hot": true,
-      "score": 100,
+      "score": 54,
       "tags": [
-        "HackerNoon",
-        "decentralize-ai",
+        "DEV.to",
+        "ai",
+        "ai",
+        "llm"
+      ]
+    },
+    {
+      "id": "ax-2612.15489v1",
+      "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+      "summary": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transfo",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.15489v1",
+      "category": "products",
+      "date": "2026-12-09",
+      "hot": false,
+      "score": 0,
+      "tags": [
+        "arXiv",
+        "paper",
         "AI"
       ]
     },
     {
-      "id": "hnoon-flags-not-filters-how-prettyjobs-designs-ai-resume-screening",
-      "title": "Flags, Not Filters: How PrettyJobs Designs AI Resume Screening That Shows Its Work",
-      "summary": "Discover how PrettyJobs uses explainable AI scoring, candidate flags, video resumes, and human approval to make recruitment more transparent. — by Sanya Kapoor on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/flags-not-filters-how-prettyjobs-designs-ai-resume-screening-that-shows-its-work",
+      "id": "ax-2612.15482v1",
+      "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+      "summary": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accum",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.15482v1",
       "category": "products",
       "date": "2026-12-09",
-      "hot": true,
-      "score": 100,
+      "hot": false,
+      "score": 0,
       "tags": [
-        "HackerNoon",
-        "prettyjobs-ai-recruitment",
+        "arXiv",
+        "paper",
         "AI"
       ]
     },
     {
       "id": "hntop-50805617",
       "title": "Tell HN: Ten years ago I asked HN for help",
-      "summary": "2016: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=13134183\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=13134183</a><p>2018: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=17745688\" — 1491 points, 253 comments on HN.",
+      "summary": "2016: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=13134183\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=13134183</a><p>2018: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=17745688\" — 1542 points, 260 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com/item?id=50805617",
       "category": "big-tech",
       "date": "2026-12-08",
       "hot": true,
-      "score": 1491,
+      "score": 1542,
       "tags": [
         "HN",
         "top"
@@ -152,154 +232,71 @@
     {
       "id": "hntop-50810966",
       "title": "Nano Banana 3",
-      "summary": "Nano Banana 3 — 1167 points, 537 comments on HN.",
+      "summary": "Nano Banana 3 — 1304 points, 590 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "category": "products",
       "date": "2026-12-08",
       "hot": true,
-      "score": 1167,
+      "score": 1304,
       "tags": [
         "HN",
         "top"
       ]
     },
     {
-      "id": "ax-2612.13623v1",
-      "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
-      "summary": "Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech. Each score depends",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.13623v1",
+      "id": "hntop-50808749",
+      "title": "Ask HN: I'm burned out",
+      "summary": "I don&#x27;t think I&#x27;m alone, or at least I don&#x27;t want to think that I am, when I say that I&#x27;m equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet a — 1132 points, 634 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50808749",
       "category": "products",
       "date": "2026-12-08",
       "hot": true,
-      "score": 800,
+      "score": 1132,
       "tags": [
-        "arXiv",
-        "paper",
-        "AI"
+        "HN",
+        "top"
       ]
     },
     {
-      "id": "ax-2612.13520v1",
-      "title": "Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds",
-      "summary": "Artificial intelligence (AI) agents can write code and run engineering experiments; we propose a framework that trains them to carry lessons from past wireless experiments forward, so they improve on tasks they have not ",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.13520v1",
-      "category": "self-improving",
+      "id": "hntop-50809071",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "summary": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming” — 1100 points, 673 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "category": "products",
       "date": "2026-12-08",
       "hot": true,
-      "score": 800,
+      "score": 1100,
       "tags": [
-        "arXiv",
-        "paper",
-        "AI"
+        "HN",
+        "top"
       ]
     },
     {
       "id": "dev-5211477",
       "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
-      "summary": "Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half... — 125 reactions, 119 comments on DEV.to.",
+      "summary": "Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half... — 142 reactions, 170 comments on DEV.to.",
       "source": "DEV.to",
       "sourceUrl": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
       "category": "products",
       "date": "2026-12-08",
       "hot": true,
-      "score": 125,
+      "score": 142,
       "tags": [
         "DEV.to",
         "ai",
         "discuss",
         "ai"
       ]
-    },
-    {
-      "id": "dev-5208629",
-      "title": "Who Tests the Tests? Building an Open Source Test Quality Analyzer",
-      "summary": "Nowadays there are a lot of tools to help teams check the quality of the code they are building, and... — 49 reactions, 13 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4",
-      "category": "products",
-      "date": "2026-12-07",
-      "hot": true,
-      "score": 49,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "testing",
-        "opensource"
-      ]
-    },
-    {
-      "id": "dev-5096683",
-      "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
-      "summary": "Two event briefs pass through the same browser AI feature. The first mentions a venue and date. The... — 28 reactions, 33 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k",
-      "category": "products",
-      "date": "2026-12-07",
-      "hot": false,
-      "score": 28,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "webdev"
-      ]
-    },
-    {
-      "id": "hntop-50783703",
-      "title": "LLM UI smells and how to avoid them",
-      "summary": "LLM UI smells and how to avoid them — 1143 points, 364 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "category": "products",
-      "date": "2026-12-06",
-      "hot": true,
-      "score": 1143,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "dev-5199518",
-      "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
-      "summary": "Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free simulation on BULX, a... — 88 reactions, 56 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
-      "category": "safety",
-      "date": "2026-12-06",
-      "hot": true,
-      "score": 88,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "agents"
-      ]
-    },
-    {
-      "id": "hntop-50775641",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "summary": "<a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a> — 1260 points, 834 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "category": "big-tech",
-      "date": "2026-12-05",
-      "hot": true,
-      "score": 1260,
-      "tags": [
-        "HN",
-        "top"
-      ]
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-09T14:17:05.906Z",
+    "fetchedAt": "2026-12-10T16:23:09.261Z",
     "topic": "AI",
     "total": 15,
-    "hot": 14,
+    "hot": 13,
     "sources": [
       "HackerNoon",
       "Hacker News",
