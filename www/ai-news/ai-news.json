@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T17:40:42.161Z",
+  "generatedAt": "2026-12-12T16:31:32.764Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-11",
+    "since": "2026-11-12",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,94 +55,157 @@
   ],
   "articles": [
     {
+      "id": "hnoon-comparing-catalog-inclusive-commerce-platforms-with-conventi",
+      "title": "Comparing Catalog-Inclusive Commerce Platforms With Conventional Store Builders",
+      "summary": "Compare ready-made digital product stores and traditional ecommerce platforms by catalog access, licensing, payment settlement, and operating costs. — by Nica Furs on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/comparing-catalog-inclusive-commerce-platforms-with-conventional-store-builders",
+      "category": "products",
+      "date": "2026-12-12",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "digital-products",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-ai-search-has-a-citation-accounting-problem",
+      "title": "AI Search Has a Citation Accounting Problem",
+      "summary": "Learn why AI search citation counts can be misleading and how to measure retrieved, listed, and anchored sources across LLM APIs. — by WhiskeyJack on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/ai-search-has-a-citation-accounting-problem",
+      "category": "products",
+      "date": "2026-12-12",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "ai-search",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-the-kitchen-sink-marketer-what-ai-efficiency-is-costing-tech",
+      "title": "The Kitchen-Sink Marketer: What AI Efficiency Is Costing Tech Marketing Teams",
+      "summary": "Tech companies are shrinking specialized marketing teams and handing the work to one person, expecting AI to make up the difference. The result shows in kitchen-sink job listings t — by Anya Sage on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/the-kitchen-sink-marketer-what-ai-efficiency-is-costing-tech-marketing-teams",
+      "category": "safety",
+      "date": "2026-12-12",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "marketing",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-what-an-autonomous-ai-cat-taught-me-about-the-nature-of-real",
+      "title": "What an Autonomous AI Cat Taught Me About the Nature of Reality",
+      "summary": "In 2017 I built a cube where the words only appeared under ultraviolet light, to argue that what we call reality is something we render. Nine years later I b... — by sammii on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/what-an-autonomous-ai-cat-taught-me-about-the-nature-of-reality",
+      "category": "products",
+      "date": "2026-12-12",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "algorithms",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-whats-inside-a-planet-an-interactive-journey-through-12-worl",
+      "title": "What's Inside a Planet? An Interactive Journey Through 12 Worlds",
+      "summary": "Open a cutaway into twelve planets and moons, and see how a diagram can separate what is well supported from what is still a possibility.... — by sammii on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/whats-inside-a-planet-an-interactive-journey-through-12-worlds",
+      "category": "products",
+      "date": "2026-12-12",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "creative-coding",
+        "AI"
+      ]
+    },
+    {
       "id": "hntop-50852005",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "Dario Amodei wants to destroy open LLMs through the TRACE Act? — 1392 points, 636 comments on HN.",
+      "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856</a> — 2038 points, 983 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "category": "products",
       "date": "2026-12-11",
       "hot": true,
-      "score": 1392,
+      "score": 2038,
       "tags": [
         "HN",
         "top"
       ]
     },
     {
-      "id": "hnoon-meet-the-hackathon-winner-pmb-and-the-quest-to-give-ai-codin",
-      "title": "Meet the Hackathon Winner: PMB and the Quest to Give AI Coding Agents a Memory",
-      "summary": "Oleksii Bondar discusses PMB's hackathon win, local memory for AI coding agents, open-source development, and the changing role of software developers. — by Asher on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/meet-the-hackathon-winner-pmb-and-the-quest-to-give-ai-coding-agents-a-memory",
+      "id": "hntop-50857431",
+      "title": "GPT-6.3 Astra",
+      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418</a> — 1623 points, 897 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "category": "products",
       "date": "2026-12-11",
       "hot": true,
-      "score": 100,
+      "score": 1623,
       "tags": [
-        "HackerNoon",
-        "pmb",
-        "AI"
+        "HN",
+        "top"
       ]
     },
     {
-      "id": "hnoon-architecting-a-multi-tenant-ai-identity-verification-platfor",
-      "title": "Architecting a Multi-Tenant AI Identity Verification Platform",
-      "summary": "Learn how OpenAI, Gemini, computer vision and Node.js can support secure, scalable, multi-tenant identity verification and enterprise AI integration. — by Sdreatech Private Limited on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/architecting-a-multi-tenant-ai-identity-verification-platform",
-      "category": "big-tech",
-      "date": "2026-12-11",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "ai-integration",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-your-ais-memory-should-be-a-folder-you-own",
-      "title": "Your AI's Memory Should Be a Folder You Own",
-      "summary": "One shared folder of Markdown files lets multiple AI agents use the same business context without making any single model or product the source of truth. — by Dylan Powell on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/your-ais-memory-should-be-a-folder-you-own",
+      "id": "hntop-50848787",
+      "title": "Is your son an open source AI hacker?",
+      "summary": "<a href=\"https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-0 — 1129 points, 197 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "category": "products",
       "date": "2026-12-11",
       "hot": true,
-      "score": 100,
+      "score": 1129,
       "tags": [
-        "HackerNoon",
-        "decentralize-ai",
-        "AI"
+        "HN",
+        "top"
       ]
     },
     {
-      "id": "hnoon-open-inference-on-an-8-gb-laptop-how-a-small-business-narrat",
-      "title": "Open Inference on an 8 GB Laptop: How a Small Business Narrates Its Own Videos",
-      "summary": "How a small UK business runs voice and transcript checks for its videos on open-weights models, what it costs, and why rent-by-the-job open inference is next. — by Dylan Powell on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/open-inference-on-an-8-gb-laptop-how-a-small-business-narrates-its-own-videos",
-      "category": "safety",
+      "id": "dev-5236300",
+      "title": "Losing a Hackathon Is Cheap: Study the Winners",
+      "summary": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just... — 45 reactions, 20 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
+      "category": "products",
       "date": "2026-12-11",
       "hot": true,
-      "score": 100,
+      "score": 45,
       "tags": [
-        "HackerNoon",
-        "decentralize-ai",
-        "AI"
+        "DEV.to",
+        "ai",
+        "hackathon",
+        "ai"
       ]
     },
     {
       "id": "gh-1491559010",
       "title": "51bodila/all-uncensored-ai — Your own uncensored AI on your computer or phone. One command checks your device",
-      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. ⭐ 4402 stars, Python. abliterated, cli, gguf",
+      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. ⭐ 5566 stars, Python. abliterated, cli, gguf",
       "source": "GitHub",
       "sourceUrl": "https://github.com/51bodila/all-uncensored-ai",
       "category": "products",
       "date": "2026-12-10",
       "hot": true,
-      "score": 4402,
+      "score": 5566,
       "tags": [
         "GitHub",
         "Python",
@@ -169,13 +232,13 @@
     {
       "id": "dev-5230058",
       "title": "The 36 Stratagems: Beyond the Final Page",
-      "summary": "The 36 Stratagems: Beyond the Final Page   An invitation from The Third Cup to readers who... — 107 reactions, 49 comments on DEV.to.",
+      "summary": "The 36 Stratagems: Beyond the Final Page   An invitation from The Third Cup to readers who... — 115 reactions, 50 comments on DEV.to.",
       "source": "DEV.to",
       "sourceUrl": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
       "category": "products",
       "date": "2026-12-10",
       "hot": true,
-      "score": 107,
+      "score": 115,
       "tags": [
         "DEV.to",
         "ai",
@@ -186,13 +249,13 @@
     {
       "id": "dev-5207716",
       "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
-      "summary": "Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several... — 85 reactions, 89 comments on DEV.to.",
+      "summary": "Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several... — 106 reactions, 103 comments on DEV.to.",
       "source": "DEV.to",
       "sourceUrl": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
       "category": "products",
       "date": "2026-12-10",
       "hot": true,
-      "score": 85,
+      "score": 106,
       "tags": [
         "DEV.to",
         "ai",
@@ -203,13 +266,13 @@
     {
       "id": "dev-5233223",
       "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
-      "summary": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge!  We asked you to... — 56 reactions, 10 comments on DEV.to.",
+      "summary": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge!  We asked you to... — 59 reactions, 12 comments on DEV.to.",
       "source": "DEV.to",
       "sourceUrl": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
       "category": "products",
       "date": "2026-12-10",
       "hot": true,
-      "score": 56,
+      "score": 59,
       "tags": [
         "DEV.to",
         "ai",
@@ -220,75 +283,13 @@
     {
       "id": "hntop-50826766",
       "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-      "summary": "<a href=\"https:&#x2F;&#x2F;torrentfreak.com&#x2F;images&#x2F;concord-anthropic-tac.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;torrentfreak.com&#x2F;images&#x2F;concord-anthropic-tac.pdf</a> — 1141 points, 674 comments on HN.",
+      "summary": "<a href=\"https:&#x2F;&#x2F;torrentfreak.com&#x2F;images&#x2F;concord-anthropic-tac.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;torrentfreak.com&#x2F;images&#x2F;concord-anthropic-tac.pdf</a> — 1150 points, 681 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://twitter.com/i/trending/2130681329087906197",
       "category": "big-tech",
       "date": "2026-12-09",
       "hot": true,
-      "score": 1141,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "dev-5218398",
-      "title": "What Actually Determines AI Agent Runtime",
-      "summary": "\"Hey, how long will it take you to audit twenty open source repositories against the PR history on... — 57 reactions, 41 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
-      "category": "products",
-      "date": "2026-12-09",
-      "hot": true,
-      "score": 57,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "llm"
-      ]
-    },
-    {
-      "id": "hntop-50805617",
-      "title": "Tell HN: Ten years ago I asked HN for help",
-      "summary": "2016: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=13134183\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=13134183</a><p>2018: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=17745688\" — 1546 points, 260 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50805617",
-      "category": "big-tech",
-      "date": "2026-12-08",
-      "hot": true,
-      "score": 1546,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "hntop-50810966",
-      "title": "Nano Banana 3",
-      "summary": "Nano Banana 3 — 1311 points, 592 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "category": "products",
-      "date": "2026-12-08",
-      "hot": true,
-      "score": 1311,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "hntop-50808749",
-      "title": "Ask HN: I'm burned out",
-      "summary": "I don&#x27;t think I&#x27;m alone, or at least I don&#x27;t want to think that I am, when I say that I&#x27;m equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet a — 1148 points, 655 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50808749",
-      "category": "products",
-      "date": "2026-12-08",
-      "hot": true,
-      "score": 1148,
+      "score": 1150,
       "tags": [
         "HN",
         "top"
@@ -296,16 +297,16 @@
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-11T17:40:42.161Z",
+    "fetchedAt": "2026-12-12T16:31:32.764Z",
     "topic": "AI",
     "total": 15,
     "hot": 15,
     "sources": [
-      "Hacker News",
       "HackerNoon",
+      "Hacker News",
+      "DEV.to",
       "GitHub",
-      "arXiv",
-      "DEV.to"
+      "arXiv"
     ]
   }
 }
