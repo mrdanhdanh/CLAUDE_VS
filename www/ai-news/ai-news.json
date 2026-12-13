@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T16:31:32.764Z",
+  "generatedAt": "2026-12-13T15:33:50.132Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-12",
+    "since": "2026-11-13",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,95 +55,127 @@
   ],
   "articles": [
     {
-      "id": "hnoon-comparing-catalog-inclusive-commerce-platforms-with-conventi",
-      "title": "Comparing Catalog-Inclusive Commerce Platforms With Conventional Store Builders",
-      "summary": "Compare ready-made digital product stores and traditional ecommerce platforms by catalog access, licensing, payment settlement, and operating costs. — by Nica Furs on HackerNoon.",
+      "id": "hnoon-anthropics-nasdaq-100-entry-the-demand-is-real-but-so-is-the",
+      "title": "Anthropic’s Nasdaq-100 Entry: The Demand Is Real but So Is the Supply Overhang",
+      "summary": "Explore how Nasdaq’s three-times-float cap and quarterly review rules affect Anthropic’s index inclusion, share unlocks, and passive investment demand. — by Kevin John on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/comparing-catalog-inclusive-commerce-platforms-with-conventional-store-builders",
+      "sourceUrl": "https://hackernoon.com/anthropics-nasdaq-100-entry-the-demand-is-real-but-so-is-the-supply-overhang",
+      "category": "big-tech",
+      "date": "2026-12-13",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "anthropic-ipo",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-how-i-built-a-browser-log-viewer-that-treats-every-log-as-un",
+      "title": "How I Built a Browser Log Viewer That Treats Every Log as Untrusted Input",
+      "summary": "Explore how Logbeam uses regex timeouts, Web Workers, and fixed-length secret masking to make browser-based log analysis safer and faster. — by Andrii Zhukovskyi on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/how-i-built-a-browser-log-viewer-that-treats-every-log-as-untrusted-input",
+      "category": "products",
+      "date": "2026-12-13",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "javascript",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-your-codebase-has-a-design-system-you-havent-documented",
+      "title": "Your Codebase Has a Design System You Haven’t Documented",
+      "summary": "The design system a team actually has lives in its code, not its docs. Saer, a CLI I built, reads that system, and a read-only MCP server lets coding agents ... — by sammii on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/your-codebase-has-a-design-system-you-havent-documented",
+      "category": "products",
+      "date": "2026-12-13",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "design-systems",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-your-parallel-test-suite-is-only-as-fast-as-its-slowest-work",
+      "title": "Your Parallel Test Suite Is Only as Fast as Its Slowest Worker",
+      "summary": "Why an even split of test files can leave one worker doing most of the waiting. Parallel tests finish when the last worker does, not the average one. — by Madison Hope Steiner on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/your-parallel-test-suite-is-only-as-fast-as-its-slowest-worker",
+      "category": "products",
+      "date": "2026-12-13",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "developer-tools",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-when-does-your-organization-actually-need-a-platform-team",
+      "title": "When Does Your Organization Actually Need a Platform Team?",
+      "summary": "Most engineering organizations do not need a platform team yet. The trigger is one repeated handoff whose cost can be measured, and a capability narrow enoug... — by Ricardo Vano on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/when-does-your-organization-actually-need-a-platform-team",
+      "category": "products",
+      "date": "2026-12-13",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "platform-as-a-product-and-internal-developer-platforms-(idp)",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-348-blog-posts-to-learn-about-non-fungible-tokens",
+      "title": "348 Blog Posts To Learn About Non Fungible Tokens",
+      "summary": "Learn everything you need to know about Non Fungible Tokens via these 348 free HackerNoon blog posts. — by Learn Repo on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/348-blog-posts-to-learn-about-non-fungible-tokens",
+      "category": "fun",
+      "date": "2026-12-12",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "non-fungible-tokens",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-by-the-time-your-cto-has-the-answer-it-may-be-too-late",
+      "title": "By the Time Your CTO Has the Answer, It May Be Too Late",
+      "summary": "A practical framework for technology leaders to reduce decision latency, set evidence budgets, assess reversibility, and avoid costly delays. — by Ricardo Vano on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/by-the-time-your-cto-has-the-answer-it-may-be-too-late",
       "category": "products",
       "date": "2026-12-12",
       "hot": true,
       "score": 100,
       "tags": [
         "HackerNoon",
-        "digital-products",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-ai-search-has-a-citation-accounting-problem",
-      "title": "AI Search Has a Citation Accounting Problem",
-      "summary": "Learn why AI search citation counts can be misleading and how to measure retrieved, listed, and anchored sources across LLM APIs. — by WhiskeyJack on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/ai-search-has-a-citation-accounting-problem",
-      "category": "products",
-      "date": "2026-12-12",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "ai-search",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-the-kitchen-sink-marketer-what-ai-efficiency-is-costing-tech",
-      "title": "The Kitchen-Sink Marketer: What AI Efficiency Is Costing Tech Marketing Teams",
-      "summary": "Tech companies are shrinking specialized marketing teams and handing the work to one person, expecting AI to make up the difference. The result shows in kitchen-sink job listings t — by Anya Sage on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/the-kitchen-sink-marketer-what-ai-efficiency-is-costing-tech-marketing-teams",
-      "category": "safety",
-      "date": "2026-12-12",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "marketing",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-what-an-autonomous-ai-cat-taught-me-about-the-nature-of-real",
-      "title": "What an Autonomous AI Cat Taught Me About the Nature of Reality",
-      "summary": "In 2017 I built a cube where the words only appeared under ultraviolet light, to argue that what we call reality is something we render. Nine years later I b... — by sammii on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/what-an-autonomous-ai-cat-taught-me-about-the-nature-of-reality",
-      "category": "products",
-      "date": "2026-12-12",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "algorithms",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-whats-inside-a-planet-an-interactive-journey-through-12-worl",
-      "title": "What's Inside a Planet? An Interactive Journey Through 12 Worlds",
-      "summary": "Open a cutaway into twelve planets and moons, and see how a diagram can separate what is well supported from what is still a possibility.... — by sammii on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/whats-inside-a-planet-an-interactive-journey-through-12-worlds",
-      "category": "products",
-      "date": "2026-12-12",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "creative-coding",
+        "technology-leadership",
         "AI"
       ]
     },
     {
       "id": "hntop-50852005",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856</a> — 2038 points, 983 comments on HN.",
+      "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856</a> — 2087 points, 1009 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "category": "products",
       "date": "2026-12-11",
       "hot": true,
-      "score": 2038,
+      "score": 2087,
       "tags": [
         "HN",
         "top"
@@ -152,13 +184,13 @@
     {
       "id": "hntop-50857431",
       "title": "GPT-6.3 Astra",
-      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418</a> — 1623 points, 897 comments on HN.",
+      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418</a> — 1735 points, 986 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "category": "products",
       "date": "2026-12-11",
       "hot": true,
-      "score": 1623,
+      "score": 1735,
       "tags": [
         "HN",
         "top"
@@ -167,13 +199,13 @@
     {
       "id": "hntop-50848787",
       "title": "Is your son an open source AI hacker?",
-      "summary": "<a href=\"https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-0 — 1129 points, 197 comments on HN.",
+      "summary": "<a href=\"https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-0 — 1156 points, 201 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "category": "products",
       "date": "2026-12-11",
       "hot": true,
-      "score": 1129,
+      "score": 1156,
       "tags": [
         "HN",
         "top"
@@ -182,13 +214,13 @@
     {
       "id": "dev-5236300",
       "title": "Losing a Hackathon Is Cheap: Study the Winners",
-      "summary": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just... — 45 reactions, 20 comments on DEV.to.",
+      "summary": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just... — 46 reactions, 20 comments on DEV.to.",
       "source": "DEV.to",
       "sourceUrl": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
       "category": "products",
       "date": "2026-12-11",
       "hot": true,
-      "score": 45,
+      "score": 46,
       "tags": [
         "DEV.to",
         "ai",
@@ -197,15 +229,32 @@
       ]
     },
     {
+      "id": "dev-5242813",
+      "title": "Apple's free on-device model as a Strands agent backend: CLI, Python and Rust",
+      "summary": "macOS 27 ships fm serve, a local server for Apple's on-device model. It speaks the Chat Completions... — 15 reactions, 4 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/aws-heroes/apples-free-on-device-model-as-a-strands-agent-backend-cli-python-and-rust-19i3",
+      "category": "safety",
+      "date": "2026-12-11",
+      "hot": false,
+      "score": 15,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "llm",
+        "ai"
+      ]
+    },
+    {
       "id": "gh-1491559010",
       "title": "51bodila/all-uncensored-ai — Your own uncensored AI on your computer or phone. One command checks your device",
-      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. ⭐ 5566 stars, Python. abliterated, cli, gguf",
+      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. ⭐ 6093 stars, Python. abliterated, cli, gguf",
       "source": "GitHub",
       "sourceUrl": "https://github.com/51bodila/all-uncensored-ai",
       "category": "products",
       "date": "2026-12-10",
       "hot": true,
-      "score": 5566,
+      "score": 6093,
       "tags": [
         "GitHub",
         "Python",
@@ -230,77 +279,28 @@
       ]
     },
     {
-      "id": "dev-5230058",
-      "title": "The 36 Stratagems: Beyond the Final Page",
-      "summary": "The 36 Stratagems: Beyond the Final Page   An invitation from The Third Cup to readers who... — 115 reactions, 50 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
-      "category": "products",
-      "date": "2026-12-10",
-      "hot": true,
-      "score": 115,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "discuss",
-        "programming"
-      ]
-    },
-    {
       "id": "dev-5207716",
       "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
-      "summary": "Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several... — 106 reactions, 103 comments on DEV.to.",
+      "summary": "Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several... — 118 reactions, 121 comments on DEV.to.",
       "source": "DEV.to",
       "sourceUrl": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
       "category": "products",
       "date": "2026-12-10",
       "hot": true,
-      "score": 106,
+      "score": 118,
       "tags": [
         "DEV.to",
         "ai",
         "ai",
         "testing"
       ]
-    },
-    {
-      "id": "dev-5233223",
-      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
-      "summary": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge!  We asked you to... — 59 reactions, 12 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
-      "category": "products",
-      "date": "2026-12-10",
-      "hot": true,
-      "score": 59,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "presagechallenge",
-        "devchallenge"
-      ]
-    },
-    {
-      "id": "hntop-50826766",
-      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-      "summary": "<a href=\"https:&#x2F;&#x2F;torrentfreak.com&#x2F;images&#x2F;concord-anthropic-tac.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;torrentfreak.com&#x2F;images&#x2F;concord-anthropic-tac.pdf</a> — 1150 points, 681 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://twitter.com/i/trending/2130681329087906197",
-      "category": "big-tech",
-      "date": "2026-12-09",
-      "hot": true,
-      "score": 1150,
-      "tags": [
-        "HN",
-        "top"
-      ]
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-12T16:31:32.764Z",
+    "fetchedAt": "2026-12-13T15:33:50.132Z",
     "topic": "AI",
     "total": 15,
-    "hot": 15,
+    "hot": 14,
     "sources": [
       "HackerNoon",
       "Hacker News",
