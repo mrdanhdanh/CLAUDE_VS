@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T15:33:50.132Z",
+  "generatedAt": "2026-12-14T16:53:11.145Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-13",
+    "since": "2026-11-14",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,127 +55,128 @@
   ],
   "articles": [
     {
-      "id": "hnoon-anthropics-nasdaq-100-entry-the-demand-is-real-but-so-is-the",
-      "title": "Anthropic’s Nasdaq-100 Entry: The Demand Is Real but So Is the Supply Overhang",
-      "summary": "Explore how Nasdaq’s three-times-float cap and quarterly review rules affect Anthropic’s index inclusion, share unlocks, and passive investment demand. — by Kevin John on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/anthropics-nasdaq-100-entry-the-demand-is-real-but-so-is-the-supply-overhang",
-      "category": "big-tech",
-      "date": "2026-12-13",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "anthropic-ipo",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-how-i-built-a-browser-log-viewer-that-treats-every-log-as-un",
-      "title": "How I Built a Browser Log Viewer That Treats Every Log as Untrusted Input",
-      "summary": "Explore how Logbeam uses regex timeouts, Web Workers, and fixed-length secret masking to make browser-based log analysis safer and faster. — by Andrii Zhukovskyi on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/how-i-built-a-browser-log-viewer-that-treats-every-log-as-untrusted-input",
+      "id": "hntop-50889013",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "summary": "DeepSeek-v4.1-Flash-1214 — 1066 points, 511 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://api-docs.deepseek.com/zh-cn/updates/",
       "category": "products",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
+      "hot": true,
+      "score": 1066,
+      "tags": [
+        "HN",
+        "top"
+      ]
+    },
+    {
+      "id": "hnoon-95percent-of-new-saas-wont-survive-heres-the-stage-2-playboo",
+      "title": "95% of New SaaS Won't Survive. Here's the Stage 2 Playbook.",
+      "summary": "SaaS used to sell tools. You bought Asana or Photoshop and the results were up to you. AI made building tools so cheap that the market is flooded with near-identical products, and  — by Dite Gashi on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/95percent-of-new-saas-wont-survive-heres-the-stage-2-playbook",
+      "category": "safety",
+      "date": "2026-12-14",
       "hot": true,
       "score": 100,
       "tags": [
         "HackerNoon",
-        "javascript",
+        "ai",
         "AI"
       ]
     },
     {
-      "id": "hnoon-your-codebase-has-a-design-system-you-havent-documented",
-      "title": "Your Codebase Has a Design System You Haven’t Documented",
-      "summary": "The design system a team actually has lives in its code, not its docs. Saer, a CLI I built, reads that system, and a read-only MCP server lets coding agents ... — by sammii on HackerNoon.",
+      "id": "hnoon-dont-let-your-llm-decide-who-can-read-a-document",
+      "title": "Don’t Let Your LLM Decide Who Can Read a Document",
+      "summary": "Design a secure enterprise AI assistant with authorization boundaries, a Java gateway, and observability patterns. — by Rahul Ratra on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/your-codebase-has-a-design-system-you-havent-documented",
+      "sourceUrl": "https://hackernoon.com/dont-let-your-llm-decide-who-can-read-a-document",
       "category": "products",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "hot": true,
       "score": 100,
       "tags": [
         "HackerNoon",
-        "design-systems",
+        "ai-security",
         "AI"
       ]
     },
     {
-      "id": "hnoon-your-parallel-test-suite-is-only-as-fast-as-its-slowest-work",
-      "title": "Your Parallel Test Suite Is Only as Fast as Its Slowest Worker",
-      "summary": "Why an even split of test files can leave one worker doing most of the waiting. Parallel tests finish when the last worker does, not the average one. — by Madison Hope Steiner on HackerNoon.",
+      "id": "hnoon-3-lessons-i-learned-as-a-pm-in-egress-security-and-what-the-",
+      "title": "3 Lessons I Learned as a PM in Egress Security and What the Hype Gets Wrong",
+      "summary": "Effective egress security isn’t about decrypting everything. It’s about knowing which workload is contacting which destination and enforcing the right policy. Start with visibility — by Priyanka Khandelwal on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/your-parallel-test-suite-is-only-as-fast-as-its-slowest-worker",
-      "category": "products",
-      "date": "2026-12-13",
+      "sourceUrl": "https://hackernoon.com/3-lessons-i-learned-as-a-pm-in-egress-security-and-what-the-hype-gets-wrong",
+      "category": "safety",
+      "date": "2026-12-14",
       "hot": true,
       "score": 100,
       "tags": [
         "HackerNoon",
-        "developer-tools",
+        "ai-workloads",
         "AI"
       ]
     },
     {
-      "id": "hnoon-when-does-your-organization-actually-need-a-platform-team",
-      "title": "When Does Your Organization Actually Need a Platform Team?",
-      "summary": "Most engineering organizations do not need a platform team yet. The trigger is one repeated handoff whose cost can be measured, and a capability narrow enoug... — by Ricardo Vano on HackerNoon.",
+      "id": "hnoon-what-is-predictfun-predict-inside-the-yield-bearing-predicti",
+      "title": "What Is Predict.fun (PREDICT)? Inside the Yield-Bearing Prediction Market Built on BNB Chain",
+      "summary": "Discover Predict.fun (PREDICT), a yield-bearing prediction market on BNB Chain, its token utility, tokenomics, and DeFi integration. — by MEXC Learn on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/when-does-your-organization-actually-need-a-platform-team",
-      "category": "products",
-      "date": "2026-12-13",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "platform-as-a-product-and-internal-developer-platforms-(idp)",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-348-blog-posts-to-learn-about-non-fungible-tokens",
-      "title": "348 Blog Posts To Learn About Non Fungible Tokens",
-      "summary": "Learn everything you need to know about Non Fungible Tokens via these 348 free HackerNoon blog posts. — by Learn Repo on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/348-blog-posts-to-learn-about-non-fungible-tokens",
+      "sourceUrl": "https://hackernoon.com/what-is-predictfun-predict-inside-the-yield-bearing-prediction-market-built-on-bnb-chain",
       "category": "fun",
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "hot": true,
       "score": 100,
       "tags": [
         "HackerNoon",
-        "non-fungible-tokens",
+        "cryptocurrency",
         "AI"
       ]
     },
     {
-      "id": "hnoon-by-the-time-your-cto-has-the-answer-it-may-be-too-late",
-      "title": "By the Time Your CTO Has the Answer, It May Be Too Late",
-      "summary": "A practical framework for technology leaders to reduce decision latency, set evidence budgets, assess reversibility, and avoid costly delays. — by Ricardo Vano on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/by-the-time-your-cto-has-the-answer-it-may-be-too-late",
+      "id": "dev-5254987",
+      "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
+      "summary": "Hello, I'm Maneshwar, and I'm building LiveReview — a blast-radius aware AI code review built for... — 51 reactions, 8 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
       "category": "products",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "hot": true,
-      "score": 100,
+      "score": 51,
       "tags": [
-        "HackerNoon",
-        "technology-leadership",
-        "AI"
+        "DEV.to",
+        "ai",
+        "blender",
+        "ai"
+      ]
+    },
+    {
+      "id": "dev-5252799",
+      "title": "The Keynote Had Me at Hello",
+      "summary": "DevFest LA 2026. Ten questions, one hive of bees, and a to-do list for my builds.   TL;DR: At DevFest... — 50 reactions, 25 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
+      "category": "products",
+      "date": "2026-12-13",
+      "hot": true,
+      "score": 50,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "ai",
+        "google"
       ]
     },
     {
       "id": "hntop-50852005",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856</a> — 2087 points, 1009 comments on HN.",
+      "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856</a> — 2097 points, 1017 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "category": "products",
       "date": "2026-12-11",
       "hot": true,
-      "score": 2087,
+      "score": 2097,
       "tags": [
         "HN",
         "top"
@@ -184,13 +185,13 @@
     {
       "id": "hntop-50857431",
       "title": "GPT-6.3 Astra",
-      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418</a> — 1735 points, 986 comments on HN.",
+      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418</a> — 1767 points, 1001 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "category": "products",
       "date": "2026-12-11",
       "hot": true,
-      "score": 1735,
+      "score": 1767,
       "tags": [
         "HN",
         "top"
@@ -199,22 +200,38 @@
     {
       "id": "hntop-50848787",
       "title": "Is your son an open source AI hacker?",
-      "summary": "<a href=\"https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-0 — 1156 points, 201 comments on HN.",
+      "summary": "<a href=\"https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-0 — 1162 points, 203 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "category": "products",
       "date": "2026-12-11",
       "hot": true,
-      "score": 1156,
+      "score": 1162,
       "tags": [
         "HN",
         "top"
       ]
     },
     {
+      "id": "ax-2612.19017v1",
+      "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+      "summary": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, a",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.19017v1",
+      "category": "big-tech",
+      "date": "2026-12-11",
+      "hot": true,
+      "score": 800,
+      "tags": [
+        "arXiv",
+        "paper",
+        "AI"
+      ]
+    },
+    {
       "id": "dev-5236300",
       "title": "Losing a Hackathon Is Cheap: Study the Winners",
-      "summary": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just... — 46 reactions, 20 comments on DEV.to.",
+      "summary": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just... — 46 reactions, 22 comments on DEV.to.",
       "source": "DEV.to",
       "sourceUrl": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
       "category": "products",
@@ -229,32 +246,15 @@
       ]
     },
     {
-      "id": "dev-5242813",
-      "title": "Apple's free on-device model as a Strands agent backend: CLI, Python and Rust",
-      "summary": "macOS 27 ships fm serve, a local server for Apple's on-device model. It speaks the Chat Completions... — 15 reactions, 4 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/aws-heroes/apples-free-on-device-model-as-a-strands-agent-backend-cli-python-and-rust-19i3",
-      "category": "safety",
-      "date": "2026-12-11",
-      "hot": false,
-      "score": 15,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "llm",
-        "ai"
-      ]
-    },
-    {
       "id": "gh-1491559010",
       "title": "51bodila/all-uncensored-ai — Your own uncensored AI on your computer or phone. One command checks your device",
-      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. ⭐ 6093 stars, Python. abliterated, cli, gguf",
+      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. ⭐ 6590 stars, Python. abliterated, cli, gguf",
       "source": "GitHub",
       "sourceUrl": "https://github.com/51bodila/all-uncensored-ai",
       "category": "products",
       "date": "2026-12-10",
       "hot": true,
-      "score": 6093,
+      "score": 6590,
       "tags": [
         "GitHub",
         "Python",
@@ -263,50 +263,51 @@
       ]
     },
     {
-      "id": "ax-2612.17333v1",
-      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited s",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.17333v1",
-      "category": "big-tech",
-      "date": "2026-12-10",
-      "hot": true,
-      "score": 800,
-      "tags": [
-        "arXiv",
-        "paper",
-        "AI"
-      ]
-    },
-    {
       "id": "dev-5207716",
       "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
-      "summary": "Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several... — 118 reactions, 121 comments on DEV.to.",
+      "summary": "Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several... — 135 reactions, 143 comments on DEV.to.",
       "source": "DEV.to",
       "sourceUrl": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
       "category": "products",
       "date": "2026-12-10",
       "hot": true,
-      "score": 118,
+      "score": 135,
       "tags": [
         "DEV.to",
         "ai",
         "ai",
         "testing"
       ]
+    },
+    {
+      "id": "dev-5230058",
+      "title": "The 36 Stratagems: Beyond the Final Page",
+      "summary": "The 36 Stratagems: Beyond the Final Page   An invitation from The Third Cup to readers who... — 116 reactions, 52 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
+      "category": "products",
+      "date": "2026-12-10",
+      "hot": true,
+      "score": 116,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "discuss",
+        "programming"
+      ]
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-13T15:33:50.132Z",
+    "fetchedAt": "2026-12-14T16:53:11.145Z",
     "topic": "AI",
     "total": 15,
-    "hot": 14,
+    "hot": 15,
     "sources": [
-      "HackerNoon",
       "Hacker News",
+      "HackerNoon",
       "DEV.to",
-      "GitHub",
-      "arXiv"
+      "arXiv",
+      "GitHub"
     ]
   }
 }
