@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T13:11:45.584Z",
+  "generatedAt": "2026-12-17T08:04:21.436Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-16",
+    "since": "2026-11-17",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,207 +55,47 @@
   ],
   "articles": [
     {
-      "id": "hnoon-quickex-vs-changenow-rates-limits-and-kyc-compared",
-      "title": "Quickex vs ChangeNOW: Rates, Limits and KYC Compared",
-      "summary": "Compare Quickex and ChangeNOW for SOL to ETH swaps, including fees, live rates, minimum limits, registration, KYC requirements, and geographic restrictions. — by Jon Stojan Journalist on HackerNoon.",
+      "id": "hnoon-the-ai-speedup-that-wasnt-what-metr-found-when-it-timed-expe",
+      "title": "The AI Speedup That Wasn't: What METR Found When It Timed Expert Developers",
+      "summary": "Experienced developers who used AI coding tools believed they saved 20% of their time, but the tools actually made them 19% slower. The study highlights the importance of measuring — by Daniel Jermaine on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/quickex-vs-changenow-rates-limits-and-kyc-compared",
+      "sourceUrl": "https://hackernoon.com/the-ai-speedup-that-wasnt-what-metr-found-when-it-timed-expert-developers",
       "category": "products",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "hot": true,
       "score": 100,
       "tags": [
         "HackerNoon",
-        "quickex-vs-changenow",
+        "generative-ai",
         "AI"
       ]
     },
     {
-      "id": "hnoon-real-time-personalization-how-to-personalize-websites-based-",
-      "title": "Real-Time Personalization: How to Personalize Websites Based on Live Visitor Behavior (2027)",
-      "summary": "Use Snowplow Signals to track live visitor behavior, update session attributes, and personalize website experiences in real time. — by deployist on HackerNoon.",
+      "id": "hnoon-the-retrieval-layer-did-the-work-not-the-model",
+      "title": "The Retrieval Layer Did the Work, Not the Model",
+      "summary": "Our customer support assistant gave clean, confident, wrong answers. Swapping in a different model changed the tone but not the errors: both models read the same stale, duplicated, — by Pooja Mehta on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/real-time-personalization-how-to-personalize-websites-based-on-live-visitor-behavior-2027",
+      "sourceUrl": "https://hackernoon.com/the-retrieval-layer-did-the-work-not-the-model",
       "category": "products",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "hot": true,
       "score": 100,
       "tags": [
         "HackerNoon",
-        "real-time-personalization",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-ai-powered-cyberattacks-in-2026-why-soc-capacity-will-matter",
-      "title": "AI-Powered Cyberattacks in 2026: Why SOC Capacity Will Matter More Than Ever in 2027",
-      "summary": "Learn how SOCs and MSSPs can prepare for AI-powered attacks in 2027 with behavioral analysis, connected threat intelligence, and AI-assisted investigations. — by ANY.RUN on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/ai-powered-cyberattacks-in-2026-why-soc-capacity-will-matter-more-than-ever-in-2027",
-      "category": "products",
-      "date": "2026-12-16",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "agentic-ai-cybersecurity",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-what-broke-when-we-let-ai-agents-spend-real-money-through-mc",
-      "title": "What Broke When We Let AI Agents Spend Real Money Through MCP",
-      "summary": "Learn six security lessons from building FineProxy's paid MCP tools, including idempotency, price validation, spending limits, and credential protection. — by Jon Stojan Journalist on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/what-broke-when-we-let-ai-agents-spend-real-money-through-mcp",
-      "category": "products",
-      "date": "2026-12-16",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "ai-agent-payment-security",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-building-a-hybrid-ai-evaluation-framework-for-real-world-per",
-      "title": "Building a Hybrid AI Evaluation Framework for Real-World Performance",
-      "summary": "Explore four blind spots in AI evaluation and how combining human testing with automated benchmarks can improve real-world AI product reliability. — by Claudiu Udrea on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/building-a-hybrid-ai-evaluation-framework-for-real-world-performance",
-      "category": "big-tech",
-      "date": "2026-12-16",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "ai-evaluation",
-        "AI"
-      ]
-    },
-    {
-      "id": "ax-2612.24952v1",
-      "title": "Arithmetic means and Dedekind zeta functions, I",
-      "summary": "The Generalized Local--Global Averaging Conjecture compares the mean of a product of divisor sums over the first $X$ integers with its Haar mean over the profinite integers. We prove that the conjectured error $O_\\vareps",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.24952v1",
-      "category": "self-improving",
-      "date": "2026-12-15",
-      "hot": true,
-      "score": 800,
-      "tags": [
-        "arXiv",
-        "paper",
-        "AI"
-      ]
-    },
-    {
-      "id": "ax-2612.24950v1",
-      "title": "Decoding Face Verification Decisions: A Locally Interpretable Boosted Features Approach in Video Archive Documentation",
-      "summary": "Film and video archives hold vast collections of historically relevant content, and the (co-)appearance of specific persons is often one of the most interesting properties. However, while archive documentation often only",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.24950v1",
-      "category": "big-tech",
-      "date": "2026-12-15",
-      "hot": true,
-      "score": 800,
-      "tags": [
-        "arXiv",
-        "paper",
-        "AI"
-      ]
-    },
-    {
-      "id": "ax-2612.24873v1",
-      "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
-      "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and h",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.24873v1",
-      "category": "products",
-      "date": "2026-12-15",
-      "hot": true,
-      "score": 800,
-      "tags": [
-        "arXiv",
-        "paper",
-        "AI"
-      ]
-    },
-    {
-      "id": "dev-5182455",
-      "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
-      "summary": "The Well-Architected review skill found one hole in my read-only AI SRE on AWS. I attacked it live, fixed it and measured the result: steered root causes went from 12/40 to 0/40, with no latency cost. — 33 reactions, 42 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
-      "category": "products",
-      "date": "2026-12-15",
-      "hot": true,
-      "score": 33,
-      "tags": [
-        "DEV.to",
         "ai",
-        "aws",
-        "security"
+        "AI"
       ]
     },
     {
-      "id": "dev-5272684",
-      "title": "Works as Designed: Discarding Too Much of a CSS Rule",
-      "summary": "It was another \"today I relearned\" moment when I rediscovered what I should have known already, and... — 31 reactions, 7 comments on DEV.to.",
+      "id": "dev-5288180",
+      "title": "The Third Cup: Less Is More",
+      "summary": "When Every Fix Adds Another Rule, Perhaps It's Time to Let Something Go.     Lena arrived earlier... — 52 reactions, 16 comments on DEV.to.",
       "source": "DEV.to",
-      "sourceUrl": "https://dev.to/ingosteinke/works-as-designed-discarding-too-much-of-a-css-rule-3e3o",
+      "sourceUrl": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
       "category": "products",
-      "date": "2026-12-15",
+      "date": "2026-12-17",
       "hot": true,
-      "score": 31,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "webdev",
-        "todayilearned"
-      ]
-    },
-    {
-      "id": "hntop-50889013",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "DeepSeek-v4.1-Flash-1214 — 2346 points, 1000 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "category": "products",
-      "date": "2026-12-14",
-      "hot": true,
-      "score": 2346,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "hntop-50895017",
-      "title": "Skydive",
-      "summary": "Skydive — 1680 points, 1463 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://openai.com/index/meet-skydive/",
-      "category": "products",
-      "date": "2026-12-14",
-      "hot": true,
-      "score": 1680,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "dev-5261657",
-      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
-      "summary": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more... — 99 reactions, 71 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
-      "category": "products",
-      "date": "2026-12-14",
-      "hot": true,
-      "score": 99,
+      "score": 52,
       "tags": [
         "DEV.to",
         "ai",
@@ -264,50 +104,209 @@
       ]
     },
     {
-      "id": "dev-5262767",
-      "title": "The 8 Claude Code mods I'm using right now",
-      "summary": "I have two 49-inch monitors stacked on top of each other and I still manage to run out of space in a... — 19 reactions, 8 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5",
-      "category": "products",
-      "date": "2026-12-14",
+      "id": "hn-50931409",
+      "title": "Ireland 'extremely exposed' to risks of AI bubble – ESRI",
+      "summary": "Ireland 'extremely exposed' to risks of AI bubble – ESRI — 7 points, 2 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.rte.ie/news/business/2026/1217/1603158-esri-economy-ai-bubble/",
+      "category": "safety",
+      "date": "2026-12-17",
       "hot": false,
-      "score": 19,
+      "score": 7,
       "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "coding"
+        "HN",
+        "AI",
+        "story",
+        "author_austinallegro"
       ]
     },
     {
-      "id": "dev-5252799",
-      "title": "The Keynote Had Me at Hello",
-      "summary": "DevFest LA 2026. Ten questions, one hive of bees, and a to-do list for my builds.   TL;DR: At DevFest... — 68 reactions, 49 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
+      "id": "hn-50931160",
+      "title": "Jev 1.16",
+      "summary": "Jev 1.16 — 5 points, 1 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://typesafe.ai/blog/jev-1-16",
       "category": "products",
-      "date": "2026-12-13",
+      "date": "2026-12-17",
+      "hot": false,
+      "score": 5,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_emschwartz"
+      ]
+    },
+    {
+      "id": "hntop-50927814",
+      "title": "I don't want your goddamn Claude output",
+      "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not ma — 1466 points, 661 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50927814",
+      "category": "safety",
+      "date": "2026-12-16",
+      "hot": true,
+      "score": 1466,
+      "tags": [
+        "HN",
+        "top"
+      ]
+    },
+    {
+      "id": "hntop-50927980",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their prod — 1300 points, 524 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50927980",
+      "category": "products",
+      "date": "2026-12-16",
+      "hot": true,
+      "score": 1300,
+      "tags": [
+        "HN",
+        "top"
+      ]
+    },
+    {
+      "id": "ax-2612.27214v1",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic conseq",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.27214v1",
+      "category": "safety",
+      "date": "2026-12-16",
+      "hot": true,
+      "score": 800,
+      "tags": [
+        "arXiv",
+        "paper",
+        "AI"
+      ]
+    },
+    {
+      "id": "ax-2612.27063v1",
+      "title": "Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory",
+      "summary": "In open-ended scientific research, the problem may be well defined, while the mathematical structures worth discovering and the criteria for meaningful progress are not known in advance. We explore how AI research system",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.27063v1",
+      "category": "safety",
+      "date": "2026-12-16",
+      "hot": true,
+      "score": 800,
+      "tags": [
+        "arXiv",
+        "paper",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-my-2027-predictions-for-ai",
+      "title": "My 2027 Predictions for AI",
+      "summary": "The speaker is a Fractional CIO with 30 years of experience in enterprise technology, specializing in AI governance in production. They predict that 2027 will be the year the law c — by David Viney on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/my-2027-predictions-for-ai",
+      "category": "safety",
+      "date": "2026-12-16",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "future-of-technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "hntop-50909348",
+      "title": "openpilot 1.0",
+      "summary": "openpilot 1.0 — 1108 points, 437 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://blog.comma.ai/openpilot1.0/",
+      "category": "products",
+      "date": "2026-12-15",
+      "hot": true,
+      "score": 1108,
+      "tags": [
+        "HN",
+        "top"
+      ]
+    },
+    {
+      "id": "dev-5229743",
+      "title": "The Third Cup: My AI Fixed the Test by Skipping It",
+      "summary": "Sometimes the easiest way to make a warning disappear is to turn off the warning—not fix the... — 68 reactions, 79 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5",
+      "category": "safety",
+      "date": "2026-12-15",
       "hot": true,
       "score": 68,
       "tags": [
         "DEV.to",
         "ai",
         "ai",
-        "google"
+        "programming"
+      ]
+    },
+    {
+      "id": "dev-5182455",
+      "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
+      "summary": "The Well-Architected review skill found one hole in my read-only AI SRE on AWS. I attacked it live, fixed it and measured the result: steered root causes went from 12/40 to 0/40, with no latency cost. — 48 reactions, 59 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
+      "category": "products",
+      "date": "2026-12-15",
+      "hot": true,
+      "score": 48,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "aws",
+        "security"
+      ]
+    },
+    {
+      "id": "dev-5274406",
+      "title": "I ask this question 1 year ago and still no one is able to answer it: \"We Automated Writing Code. But WHO Is Going to Understand the System?\"",
+      "summary": "Some considerations after spending a few months keeping my mouth shut and observing the evolution of... — 26 reactions, 15 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb",
+      "category": "products",
+      "date": "2026-12-15",
+      "hot": false,
+      "score": 26,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "ai",
+        "architecture"
+      ]
+    },
+    {
+      "id": "hntop-50889013",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "summary": "DeepSeek-v4.1-Flash-1214 — 2360 points, 1010 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "category": "products",
+      "date": "2026-12-14",
+      "hot": true,
+      "score": 2360,
+      "tags": [
+        "HN",
+        "top"
       ]
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-16T13:11:45.584Z",
+    "fetchedAt": "2026-12-17T08:04:21.436Z",
     "topic": "AI",
     "total": 15,
-    "hot": 14,
+    "hot": 12,
     "sources": [
       "HackerNoon",
-      "arXiv",
       "DEV.to",
-      "Hacker News"
+      "Hacker News",
+      "arXiv"
     ]
   }
 }
