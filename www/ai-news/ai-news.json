@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T07:28:43.476Z",
+  "generatedAt": "2026-12-20T07:37:23.746Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-19",
+    "since": "2026-11-20",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,180 +55,227 @@
   ],
   "articles": [
     {
-      "id": "hn-50960304",
-      "title": "Expanding our safeguards on AI research",
-      "summary": "Expanding our safeguards on AI research — 436 points, 417 comments on HN.",
+      "id": "hnoon-i-tested-googles-medgemma-2-on-a-cpu-promising-tool-calls-da",
+      "title": "I Tested Google's MedGemma 2 on a CPU: Promising Tool Calls, Dangerous Blind Spots",
+      "summary": "No GPU, a 5.6 GB quant and three tools. MedGemma 2 E4B got a synthetic AF workup right in 9 of 10 runs on a 16 GB CPU with zero malformed tool calls. Read All — by Ishank Choudhary on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/i-tested-googles-medgemma-2-on-a-cpu-promising-tool-calls-dangerous-blind-spots",
+      "category": "big-tech",
+      "date": "2026-12-20",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "llm",
+        "AI"
+      ]
+    },
+    {
+      "id": "dev-5315636",
+      "title": "To Ship or Not to Ship... Not Quite",
+      "summary": "A receipt and return tracker, built in one week.   TL;DR: Not Quite is a free receipt and return... — 26 reactions, 3 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+      "category": "safety",
+      "date": "2026-12-20",
+      "hot": false,
+      "score": 26,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "ai",
+        "showdev"
+      ]
+    },
+    {
+      "id": "hn-50973457",
+      "title": "Nora AI chatbot refuses to say who won 2020 and 2024 elections",
+      "summary": "Nora AI chatbot refuses to say who won 2020 and 2024 elections — 4 points, 0 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "sourceUrl": "https://bsky.app/profile/thedavidpakmanshow.bsky.social/post/3n52f3fjeoc22",
+      "category": "products",
+      "date": "2026-12-20",
+      "hot": false,
+      "score": 4,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_jakelazaroff"
+      ]
+    },
+    {
+      "id": "hn-50972795",
+      "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+      "summary": "Open-weight models as good as frontier LLMs for diagnosing outages — 4 points, 0 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+      "category": "products",
+      "date": "2026-12-20",
+      "hot": false,
+      "score": 4,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_sharanrajt"
+      ]
+    },
+    {
+      "id": "hn-50973128",
+      "title": "Show HN: AI Singularity Dashboard – A two-track CES bottleneck index",
+      "summary": "Show HN: AI Singularity Dashboard – A two-track CES bottleneck index — 3 points, 0 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://dyz.io/en/singularity/",
+      "category": "products",
+      "date": "2026-12-20",
+      "hot": false,
+      "score": 3,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_dyzdyz010"
+      ]
+    },
+    {
+      "id": "hntop-50965083",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "summary": "See also <a href=\"https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256\" rel=\"nofollow\">https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256</a> — 2312 points, 784 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://twitter.com/mark_k/status/2134189805395120497",
+      "category": "big-tech",
+      "date": "2026-12-19",
+      "hot": true,
+      "score": 2312,
+      "tags": [
+        "HN",
+        "top"
+      ]
+    },
+    {
+      "id": "hntop-50966598",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "summary": "MIT + NO CLAUDE License (MITNC-1.0) — 1846 points, 439 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://github.com/the-shop/mitnc",
       "category": "products",
       "date": "2026-12-19",
       "hot": true,
-      "score": 436,
+      "score": 1846,
       "tags": [
         "HN",
-        "AI",
-        "story",
-        "author_surprisetalk"
+        "top"
       ]
     },
     {
-      "id": "hn-50960407",
-      "title": "Democrats' AI Plans",
-      "summary": "Democrats' AI Plans — 6 points, 1 comments on HN.",
+      "id": "hntop-50968353",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "summary": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I&#x27;ve been using OpenAI and OpenCode for — 1360 points, 431 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://www.electoral-vote.com/evp2026/Items/Dec18-4.html",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50968353",
       "category": "products",
       "date": "2026-12-19",
-      "hot": false,
-      "score": 6,
+      "hot": true,
+      "score": 1360,
       "tags": [
         "HN",
-        "AI",
-        "story",
-        "author_jamienk"
+        "top"
       ]
     },
     {
-      "id": "hn-50961748",
-      "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
-      "summary": "Leading Google AI researcher resigns, warning of 'AI Chernobyl' — 4 points, 1 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-      "category": "big-tech",
-      "date": "2026-12-19",
-      "hot": false,
-      "score": 4,
-      "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_sandebert"
-      ]
-    },
-    {
-      "id": "hn-50961473",
-      "title": "Onslaught of cyber attacks across Australia and the rest of the world",
-      "summary": "Onslaught of cyber attacks across Australia and the rest of the world — 4 points, 1 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.abc.net.au/news/2026-12-13/ai-cyber-attacks-sweep-australia/107490210",
-      "category": "products",
-      "date": "2026-12-19",
-      "hot": false,
-      "score": 4,
-      "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_asdefghyk"
-      ]
-    },
-    {
-      "id": "hn-50960759",
-      "title": "A naturalistic study of AI goal drift across real-world goals",
-      "summary": "A naturalistic study of AI goal drift across real-world goals — 4 points, 0 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic",
-      "category": "products",
-      "date": "2026-12-19",
-      "hot": false,
-      "score": 4,
-      "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_vinhnx"
-      ]
-    },
-    {
-      "id": "hnoon-clyx-partners-with-coffee-and-chill-to-give-community-organi",
-      "title": "Clyx Partners With Coffee & Chill To Give Community Organizers More Support And Growth Opportunities",
-      "summary": "The partnership makes Clyx the exclusive ticketing platform for Coffee & Chill’s events, combining event discovery and ticketing technology with operational sup — by Technology Wire on HackerNoon.",
+      "id": "hnoon-241-blog-posts-to-learn-about-web3-writing-contest",
+      "title": "241 Blog Posts To Learn About Web3 Writing Contest",
+      "summary": "Learn everything you need to know about Web3 Writing Contest via these 241 free HackerNoon blog posts. — by Learn Repo on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/clyx-partners-with-coffee-and-chill-to-give-community-organizers-more-support-and-growth-opportunities",
+      "sourceUrl": "https://hackernoon.com/241-blog-posts-to-learn-about-web3-writing-contest",
+      "category": "products",
+      "date": "2026-12-19",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "web3-writing-contest",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-build-an-arr-table-that-never-rewrites-history",
+      "title": "Build an ARR Table That Never Rewrites History",
+      "summary": "Malek Damiri on why last quarter's ARR keeps changing when recomputed, and how daily snapshots or two-date tables in SQL freeze it. — by Malek Damiri on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/build-an-arr-table-that-never-rewrites-history",
+      "category": "products",
+      "date": "2026-12-19",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "saas",
+        "AI"
+      ]
+    },
+    {
+      "id": "dev-5301674",
+      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+      "summary": "By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints.  No... — 82 reactions, 81 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
       "category": "safety",
       "date": "2026-12-18",
       "hot": true,
-      "score": 100,
+      "score": 82,
       "tags": [
-        "HackerNoon",
-        "technology",
-        "AI"
+        "DEV.to",
+        "ai",
+        "ai",
+        "security"
       ]
     },
     {
-      "id": "hnoon-202-blog-posts-to-learn-about-web3-development",
-      "title": "202 Blog Posts To Learn About Web3 Development",
-      "summary": "Learn everything you need to know about Web3 Development via these 202 free HackerNoon blog posts. — by Learn Repo on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/202-blog-posts-to-learn-about-web3-development",
+      "id": "dev-5302440",
+      "title": "Execution Is Cheap Now. Attention Isn't.",
+      "summary": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day.... — 63 reactions, 39 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
       "category": "products",
       "date": "2026-12-18",
       "hot": true,
-      "score": 100,
+      "score": 63,
       "tags": [
-        "HackerNoon",
-        "web3-development",
-        "AI"
+        "DEV.to",
+        "ai",
+        "discuss",
+        "ai"
       ]
     },
     {
-      "id": "hnoon-rattle-vs-rust-anthropics-new-programming-language-proves-co",
-      "title": "Rattle vs. Rust: Anthropic's New Programming Language Proves Code Correct Down to the x86 Bytes",
-      "summary": "Anthropic's new Rattle language compares to Rust but proves programs correct down to the x86 bytes. Here's how it differs, the demos, and what devs are saying. — by RustLang on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/rattle-vs-rust-anthropics-new-programming-language-proves-code-correct-down-to-the-x86-bytes",
-      "category": "big-tech",
-      "date": "2026-12-18",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "rust",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-artificial-intelligence-falls-37percent-as-ai-coding-agentss",
-      "title": "Artificial Intelligence Falls 37% as AI Coding Agents Jump 448%, According to the Tech Topic Index",
-      "summary": "The Tech Topic Index shows #artificial-intelligence down 37% while #ai-coding-agents rose 448%. Broad AI labels are fading as specific tools rise. — by David Smooke on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/artificial-intelligence-falls-37percent-as-ai-coding-agentss-jump-448percent-according-to-the-tech-topic-index",
+      "id": "dev-5297846",
+      "title": "Code Review in the Age of Coding Agents: Reviewing Code Without Looking at a Single Line of Code",
+      "summary": "There is a curious thing about code reviews: we spend a lot of time reviewing things that are easy to... — 15 reactions, 16 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/remojansen/code-review-in-the-age-of-coding-agents-reviewing-code-without-looking-at-a-single-line-of-code-368b",
       "category": "products",
       "date": "2026-12-18",
-      "hot": true,
-      "score": 100,
+      "hot": false,
+      "score": 15,
       "tags": [
-        "HackerNoon",
-        "ai-coding-agents",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-how-decision-models-work-a-quick-guide",
-      "title": "How Decision Models Work: A Quick Guide",
-      "summary": "Trace one support ticket through Cloudflare’s Clef, from Qwen token vectors to a separate probability distribution for each multiple-choice question. — by Pavel Yakovlev on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/how-decision-models-work-a-quick-guide",
-      "category": "safety",
-      "date": "2026-12-18",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "machine-learning",
-        "AI"
+        "DEV.to",
+        "ai",
+        "ai",
+        "agents"
       ]
     },
     {
       "id": "hntop-50940325",
       "title": "Mistral 5 Nano and Flash",
-      "summary": "Mistral 5 Nano and Flash — 1650 points, 391 comments on HN.",
+      "summary": "Mistral 5 Nano and Flash — 1684 points, 393 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://mistral.ai/news/mistral-5/",
       "category": "products",
       "date": "2026-12-17",
       "hot": true,
-      "score": 1650,
+      "score": 1684,
       "tags": [
         "HN",
         "top"
@@ -249,68 +296,18 @@
         "paper",
         "AI"
       ]
-    },
-    {
-      "id": "ax-2612.29231v1",
-      "title": "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions",
-      "summary": "The rapid speed of AI advancement raised concerns about whether the labor market can adapt quickly enough. In this paper, we examine how students are adjusting their career expectations and university study choices in re",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.29231v1",
-      "category": "products",
-      "date": "2026-12-17",
-      "hot": true,
-      "score": 800,
-      "tags": [
-        "arXiv",
-        "paper",
-        "AI"
-      ]
-    },
-    {
-      "id": "dev-5288180",
-      "title": "The Third Cup: Less Is More",
-      "summary": "When Every Fix Adds Another Rule, Perhaps It's Time to Let Something Go.     Lena arrived earlier... — 98 reactions, 49 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
-      "category": "products",
-      "date": "2026-12-17",
-      "hot": true,
-      "score": 98,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "discuss",
-        "ai"
-      ]
-    },
-    {
-      "id": "dev-5296922",
-      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
-      "summary": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people... — 34 reactions, 9 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
-      "category": "safety",
-      "date": "2026-12-17",
-      "hot": true,
-      "score": 34,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "gemini"
-      ]
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-19T07:28:43.476Z",
+    "fetchedAt": "2026-12-20T07:37:23.746Z",
     "topic": "AI",
     "total": 15,
-    "hot": 11,
+    "hot": 10,
     "sources": [
-      "Hacker News",
       "HackerNoon",
-      "arXiv",
-      "DEV.to"
+      "DEV.to",
+      "Hacker News",
+      "arXiv"
     ]
   }
 }
