@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T08:24:49.597Z",
+  "generatedAt": "2026-12-22T08:29:29.971Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-21",
+    "since": "2026-11-22",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,237 +55,127 @@
   ],
   "articles": [
     {
-      "id": "hnoon-when-software-becomes-unpredictable-by-design",
-      "title": "When Software Becomes Unpredictable by Design",
-      "summary": "Building an autonomous AI cat reveals why designing possibilities rather than prescribing outcomes could change how developers approach AI. Read All — by sammii on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/when-software-becomes-unpredictable-by-design",
-      "category": "products",
-      "date": "2026-12-21",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "ai",
-        "AI"
-      ]
-    },
-    {
-      "id": "hn-50986393",
-      "title": "I believe Anna's Archive did a planned exit",
-      "summary": "I believe Anna's Archive did a planned exit — 19 points, 3 comments on HN.",
+      "id": "hn-51002442",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "summary": "Claude won't finish an XSS audit on my own website without “Defense Access” — 364 points, 107 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://nonograph.com/i-believe-annas-archive-did-a-planned-exit-after-revenue-from-ai-labs-dried-up-12-21-2026",
+      "sourceUrl": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "category": "products",
-      "date": "2026-12-21",
-      "hot": false,
-      "score": 19,
+      "date": "2026-12-22",
+      "hot": true,
+      "score": 364,
       "tags": [
         "HN",
         "AI",
         "story",
-        "author_han2"
+        "author_hoodied"
       ]
     },
     {
-      "id": "dev-5325494",
-      "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
-      "summary": "59,151 files. 13,271,239 lines. All deleted, zero added.  That is pull request #27 on Anthropic's... — 13 reactions, 0 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
-      "category": "big-tech",
-      "date": "2026-12-21",
-      "hot": false,
-      "score": 13,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "webdev"
-      ]
-    },
-    {
-      "id": "hn-50985821",
-      "title": "Napster – Visible AI Agents with Voice, Video and Memory",
-      "summary": "Napster – Visible AI Agents with Voice, Video and Memory — 6 points, 5 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.napster.com",
-      "category": "products",
-      "date": "2026-12-21",
-      "hot": false,
-      "score": 6,
-      "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_s20n"
-      ]
-    },
-    {
-      "id": "hn-50986329",
-      "title": "AI agents can now do our Christmas shopping. But can we trust them?",
-      "summary": "AI agents can now do our Christmas shopping. But can we trust them? — 5 points, 1 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176",
-      "category": "products",
-      "date": "2026-12-21",
-      "hot": false,
-      "score": 5,
-      "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_billybuckwheat"
-      ]
-    },
-    {
-      "id": "hntop-50976255",
-      "title": "Block Anthropic traffic from your websites",
-      "summary": "Block Anthropic traffic from your websites — 1535 points, 619 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://github.com/LEXUGE/robotic",
-      "category": "big-tech",
-      "date": "2026-12-20",
-      "hot": true,
-      "score": 1535,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "hntop-50983207",
-      "title": "Goodbye, Anthropic",
-      "summary": "Goodbye, Anthropic — 1241 points, 599 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://verne.sh/goodbye-anthropic/",
-      "category": "big-tech",
-      "date": "2026-12-20",
-      "hot": true,
-      "score": 1241,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "hnoon-85-blog-posts-to-learn-about-yield-farming",
-      "title": "85 Blog Posts To Learn About Yield Farming",
-      "summary": "Learn everything you need to know about Yield Farming via these 85 free HackerNoon blog posts. — by Learn Repo on HackerNoon.",
+      "id": "hnoon-fewer-choices-better-decisions-making-figma-design-systems-a",
+      "title": "Fewer Choices, Better Decisions: Making Figma Design Systems AI-Ready",
+      "summary": "Design systems should be restructured to prioritize templates over individual components to make them AI-readable. This involves creating templates with slots that lock in relation — by Jinson Johny on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/85-blog-posts-to-learn-about-yield-farming",
-      "category": "products",
-      "date": "2026-12-20",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "yield-farming",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-i-wanted-a-cookie-consent-guide-my-directory-had-fewer-than-",
-      "title": "I Wanted a Cookie Consent Guide: My Directory Had Fewer Than 8 Listings for It",
-      "summary": "Write the guide your data can back up, not the keyword you wish you had. — by Praneet Brar on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/i-wanted-a-cookie-consent-guide-my-directory-had-fewer-than-8-listings-for-it",
-      "category": "products",
-      "date": "2026-12-20",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "content-strategy",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-i-built-a-tiny-world-model-and-gave-it-5-commands-and-it-und",
-      "title": "I Built a Tiny World Model and Gave It 5 Commands & It Understood Me",
-      "summary": "How I built and tested a tiny world model for autonomous navigation for drones and robots — by vishwa vimukthi gammuduwaththage on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/i-built-a-tiny-world-model-and-gave-it-5-commands-and-it-understood-me",
-      "category": "products",
-      "date": "2026-12-20",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "drones",
-        "AI"
-      ]
-    },
-    {
-      "id": "hntop-50965083",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "summary": "See also <a href=\"https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256\" rel=\"nofollow\">https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256</a> — 2893 points, 944 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://twitter.com/mark_k/status/2134189805395120497",
-      "category": "big-tech",
-      "date": "2026-12-19",
-      "hot": true,
-      "score": 2893,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "hntop-50966598",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "MIT + NO CLAUDE License (MITNC-1.0) — 2114 points, 512 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://github.com/the-shop/mitnc",
-      "category": "products",
-      "date": "2026-12-19",
-      "hot": true,
-      "score": 2114,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "hntop-50968353",
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "summary": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I&#x27;ve been using OpenAI and OpenCode for — 1851 points, 550 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50968353",
-      "category": "products",
-      "date": "2026-12-19",
-      "hot": true,
-      "score": 1851,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "dev-5314049",
-      "title": "Can you prove why your AI declined a customer?",
-      "summary": "If your product uses AI to make a decision about a person, write down why it made that decision at... — 89 reactions, 105 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
-      "category": "products",
-      "date": "2026-12-19",
-      "hot": true,
-      "score": 89,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "discuss",
-        "ai"
-      ]
-    },
-    {
-      "id": "ax-2612.31310v1",
-      "title": "Spot: Coupled Document and Affinity Diagram Views for Inductive Qualitative Data Analysis, with or without AI",
-      "summary": "Whether AI has a role to play in interpretivist, inductive qualitative research remains hotly contested. We present Spot, a system that couples document and affinity diagramming views for inductive qualitative coding, gr",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.31310v1",
+      "sourceUrl": "https://hackernoon.com/fewer-choices-better-decisions-making-figma-design-systems-ai-ready",
       "category": "safety",
-      "date": "2026-12-18",
+      "date": "2026-12-22",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "figma-workflow",
+        "AI"
+      ]
+    },
+    {
+      "id": "hn-51002942",
+      "title": "Ask HN: Has anyone found a decent way of immortalising 'chats' alongside code?",
+      "summary": "My dev process is fairly vanilla: write code -&gt; commit to git -&gt; push live.<p>AI &#x27;chats&#x27; are stored i) if I manually copy&#x2F;paste bits into a markdown file inside docs&#x2F; or ii) by the model provide — 4 points, 5 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51002942",
+      "category": "safety",
+      "date": "2026-12-22",
+      "hot": false,
+      "score": 4,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_nomilk"
+      ]
+    },
+    {
+      "id": "hn-51002443",
+      "title": "250% More Concurrent Requests: Optimizing DeepSeek-v4.1-Flash on an AI Appliance",
+      "summary": "250% More Concurrent Requests: Optimizing DeepSeek-v4.1-Flash on an AI Appliance — 3 points, 0 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://neutree.ai/blog/neutree-deepseek-v41-flash-optimization",
+      "category": "products",
+      "date": "2026-12-22",
+      "hot": false,
+      "score": 3,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_calicoca"
+      ]
+    },
+    {
+      "id": "hn-51003235",
+      "title": "An AI Agent Broke into Portugal's Public Sector with Old Tricks",
+      "summary": "An AI Agent Broke into Portugal's Public Sector with Old Tricks — 2 points, 0 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://modat.io/blog/when-the-attacker-is-an-ai-agent/",
+      "category": "products",
+      "date": "2026-12-22",
+      "hot": false,
+      "score": 2,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_lastdong"
+      ]
+    },
+    {
+      "id": "hntop-50999227",
+      "title": "\"I can't give you that tokenizer\"",
+      "summary": "\"I can't give you that tokenizer\" — 1856 points, 547 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "category": "products",
+      "date": "2026-12-21",
+      "hot": true,
+      "score": 1856,
+      "tags": [
+        "HN",
+        "top"
+      ]
+    },
+    {
+      "id": "hntop-50995718",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "summary": "System card: <a href=\"https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb...</a> — 1157 points, 1264 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "category": "products",
+      "date": "2026-12-21",
+      "hot": true,
+      "score": 1157,
+      "tags": [
+        "HN",
+        "top"
+      ]
+    },
+    {
+      "id": "ax-2612.35283v1",
+      "title": "xAct_bench: Testing AI for theoretical cosmology and gravitational wave physics",
+      "summary": "We present xAct_bench, a benchmark that measures how capable current large language models (LLMs) are at research-level calculations in theoretical cosmology and gravitational wave physics. The benchmark contains 20 task",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.35283v1",
+      "category": "products",
+      "date": "2026-12-21",
       "hot": true,
       "score": 800,
       "tags": [
@@ -293,18 +183,131 @@
         "paper",
         "AI"
       ]
+    },
+    {
+      "id": "ax-2612.35218v1",
+      "title": "AgentENV: Scaling Execution Environments for AI Agents",
+      "summary": "AI agents introduce a new class of cloud workloads that construct workflows at runtime, progressively modifying files, processes, and other environment state. Unlike conventional serverless workloads, agent environments ",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.35218v1",
+      "category": "products",
+      "date": "2026-12-21",
+      "hot": true,
+      "score": 800,
+      "tags": [
+        "arXiv",
+        "paper",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-ai-cocktail-machine-a-symptom-of-joy-stolen-from-the-world",
+      "title": "AI Cocktail Machine: A Symptom of Joy Stolen From the World",
+      "summary": "An AI cocktail machine like the Barsys 360 takes away all the fun of making a cocktail, while leaving you with all the actual labour. Symptomatic of a wider world where automation  — by James Bore on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/ai-cocktail-machine-a-symptom-of-joy-stolen-from-the-world",
+      "category": "fun",
+      "date": "2026-12-21",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "ai",
+        "AI"
+      ]
+    },
+    {
+      "id": "hntop-50983207",
+      "title": "Goodbye, Anthropic",
+      "summary": "Goodbye, Anthropic — 1734 points, 903 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://verne.sh/goodbye-anthropic/",
+      "category": "big-tech",
+      "date": "2026-12-20",
+      "hot": true,
+      "score": 1734,
+      "tags": [
+        "HN",
+        "top"
+      ]
+    },
+    {
+      "id": "hntop-50976255",
+      "title": "Block Anthropic traffic from your websites",
+      "summary": "Block Anthropic traffic from your websites — 1640 points, 653 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://github.com/LEXUGE/robotic",
+      "category": "big-tech",
+      "date": "2026-12-20",
+      "hot": true,
+      "score": 1640,
+      "tags": [
+        "HN",
+        "top"
+      ]
+    },
+    {
+      "id": "dev-5310272",
+      "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
+      "summary": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that... — 85 reactions, 40 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+      "category": "safety",
+      "date": "2026-12-20",
+      "hot": true,
+      "score": 85,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "ai",
+        "productivity"
+      ]
+    },
+    {
+      "id": "dev-5315636",
+      "title": "To Ship or Not to Ship... Not Quite",
+      "summary": "A receipt and return tracker, built in one week.   TL;DR: Not Quite is a free receipt and return... — 45 reactions, 40 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+      "category": "safety",
+      "date": "2026-12-20",
+      "hot": true,
+      "score": 45,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "ai",
+        "showdev"
+      ]
+    },
+    {
+      "id": "dev-5315522",
+      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+      "summary": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefi — 39 reactions, 74 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+      "category": "products",
+      "date": "2026-12-20",
+      "hot": true,
+      "score": 39,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "ai",
+        "programming"
+      ]
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-21T08:24:49.598Z",
+    "fetchedAt": "2026-12-22T08:29:29.971Z",
     "topic": "AI",
     "total": 15,
-    "hot": 11,
+    "hot": 12,
     "sources": [
-      "HackerNoon",
       "Hacker News",
-      "DEV.to",
-      "arXiv"
+      "HackerNoon",
+      "arXiv",
+      "DEV.to"
     ]
   }
 }
