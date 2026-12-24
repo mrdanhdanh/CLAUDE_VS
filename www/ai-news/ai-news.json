@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T08:21:06.401Z",
+  "generatedAt": "2026-12-24T08:19:16.263Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-23",
+    "since": "2026-11-24",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,99 +55,179 @@
   ],
   "articles": [
     {
-      "id": "hnoon-hire-last-how-i-built-a-company-with-ai-first-and-people-sec",
-      "title": "Hire Last: How I Built a Company With AI First and People Second",
-      "summary": "Two companies, one order of work: standardise, automate, let AI handle it, and only then hire. What I learned building both. Read All — by Robert Groenendijk on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/hire-last-how-i-built-a-company-with-ai-first-and-people-second",
+      "id": "dev-5353164",
+      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
+      "summary": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs.   TL;DR: I built A Gitmas Carol... — 45 reactions, 4 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
       "category": "products",
+      "date": "2026-12-24",
+      "hot": true,
+      "score": 45,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "ai",
+        "showdev"
+      ]
+    },
+    {
+      "id": "dev-5345774",
+      "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
+      "summary": "Three years of trust in a working relationship between an imperfect human and AI.   Just the... — 33 reactions, 6 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m",
+      "category": "safety",
+      "date": "2026-12-24",
+      "hot": true,
+      "score": 33,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "discuss",
+        "ai"
+      ]
+    },
+    {
+      "id": "hn-51033881",
+      "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race",
+      "summary": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race — 17 points, 11 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
+      "category": "big-tech",
+      "date": "2026-12-24",
+      "hot": false,
+      "score": 17,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_noufalibrahim"
+      ]
+    },
+    {
+      "id": "hn-51034492",
+      "title": "Sam Altman Calls for New U.S. Agency to Oversee Advanced AI",
+      "summary": "Sam Altman Calls for New U.S. Agency to Oversee Advanced AI — 6 points, 3 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://twitter.com/sama/status/2135841878721589325",
+      "category": "products",
+      "date": "2026-12-24",
+      "hot": false,
+      "score": 6,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_dhruv3006"
+      ]
+    },
+    {
+      "id": "hn-51034665",
+      "title": "Martin Fowler's Take on Coding in the Age of AI Agents",
+      "summary": "Martin Fowler's Take on Coding in the Age of AI Agents — 4 points, 0 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://martinfowler.com/fragments/2026-12-21.html",
+      "category": "products",
+      "date": "2026-12-24",
+      "hot": false,
+      "score": 4,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_ambre222"
+      ]
+    },
+    {
+      "id": "hntop-51019938",
+      "title": "Tell HN: Claude is stopping my everything",
+      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#x27;t doing earlier. — 1601 points, 723 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51019938",
+      "category": "products",
+      "date": "2026-12-23",
+      "hot": true,
+      "score": 1601,
+      "tags": [
+        "HN",
+        "top"
+      ]
+    },
+    {
+      "id": "ax-2612.39766v1",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference we",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.39766v1",
+      "category": "products",
+      "date": "2026-12-23",
+      "hot": true,
+      "score": 800,
+      "tags": [
+        "arXiv",
+        "paper",
+        "AI"
+      ]
+    },
+    {
+      "id": "ax-2612.39655v1",
+      "title": "From Artificial Intelligence to Synthesized Intelligence: Toward Honest, Capable, and Deterministic Cognition",
+      "summary": "Contemporary artificial intelligence systems compress the surface regularities of human-generated data and continue them with remarkable fluency, yet routinely generate plausible but fabricated content. Recent theoretica",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.39655v1",
+      "category": "big-tech",
+      "date": "2026-12-23",
+      "hot": true,
+      "score": 800,
+      "tags": [
+        "arXiv",
+        "paper",
+        "AI"
+      ]
+    },
+    {
+      "id": "ax-2612.39625v1",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while s",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.39625v1",
+      "category": "safety",
+      "date": "2026-12-23",
+      "hot": true,
+      "score": 800,
+      "tags": [
+        "arXiv",
+        "paper",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-simpleswap-launches-gem-hunter-a-token-research-tool-that-pe",
+      "title": "SimpleSwap Launches Gem Hunter, a Token Research Tool That Penalizes Pump-Style Price Spikes",
+      "summary": "Designed by the company's in-house market analysts, the tool scores newer tokens and labels risk separately, without recommending what to buy. — by BTCWire on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/simpleswap-launches-gem-hunter-a-token-research-tool-that-penalizes-pump-style-price-spikes",
+      "category": "safety",
       "date": "2026-12-23",
       "hot": true,
       "score": 100,
       "tags": [
         "HackerNoon",
-        "startups",
+        "web3",
         "AI"
-      ]
-    },
-    {
-      "id": "hn-51019176",
-      "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "Moonshot Kimi 3.2 Flash — 32 points, 4 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "category": "products",
-      "date": "2026-12-23",
-      "hot": false,
-      "score": 32,
-      "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_ma2kx"
-      ]
-    },
-    {
-      "id": "hn-51019267",
-      "title": "Update: Google took down the blog post on AI search and traffic declines",
-      "summary": "Update: Google took down the blog post on AI search and traffic declines — 24 points, 2 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "category": "big-tech",
-      "date": "2026-12-23",
-      "hot": false,
-      "score": 24,
-      "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_SockThief"
-      ]
-    },
-    {
-      "id": "hn-51018815",
-      "title": "SpaceXSI Admits to 'Ongoing' Air Pollution Violations at Colossus 2 Data Center",
-      "summary": "SpaceXSI Admits to 'Ongoing' Air Pollution Violations at Colossus 2 Data Center — 9 points, 0 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://gizmodo.com/spacexsi-admits-to-ongoing-air-pollution-violations-at-its-colossus-2-data-center-2000853275",
-      "category": "products",
-      "date": "2026-12-23",
-      "hot": false,
-      "score": 9,
-      "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_dataflow"
-      ]
-    },
-    {
-      "id": "hn-51019356",
-      "title": "Show HN: Shelp – open-source AI terminal assistant runs on CPU",
-      "summary": "Show HN: Shelp – open-source AI terminal assistant runs on CPU — 8 points, 0 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://github.com/Kanai2003/shelp",
-      "category": "products",
-      "date": "2026-12-23",
-      "hot": false,
-      "score": 8,
-      "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_kanai2003"
       ]
     },
     {
       "id": "hntop-51002442",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "Claude won't finish an XSS audit on my own website without “Defense Access” — 1707 points, 515 comments on HN.",
+      "summary": "Claude won't finish an XSS audit on my own website without “Defense Access” — 1752 points, 522 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "category": "products",
       "date": "2026-12-22",
       "hot": true,
-      "score": 1707,
+      "score": 1752,
       "tags": [
         "HN",
         "top"
@@ -156,13 +236,13 @@
     {
       "id": "hntop-51008586",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "Mistral Discovery: Frontier AI in the hands of scientists — 1469 points, 304 comments on HN.",
+      "summary": "Mistral Discovery: Frontier AI in the hands of scientists — 1574 points, 330 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://mistral.ai/news/mistral-discovery/",
       "category": "products",
       "date": "2026-12-22",
       "hot": true,
-      "score": 1469,
+      "score": 1574,
       "tags": [
         "HN",
         "top"
@@ -171,28 +251,13 @@
     {
       "id": "hntop-51002896",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your  — 1322 points, 528 comments on HN.",
+      "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your  — 1379 points, 550 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com/item?id=51002896",
       "category": "products",
       "date": "2026-12-22",
       "hot": true,
-      "score": 1322,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "hntop-51002983",
-      "title": "I'm canceling my Anthropic Max subscription",
-      "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. — 1277 points, 350 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51002983",
-      "category": "big-tech",
-      "date": "2026-12-22",
-      "hot": true,
-      "score": 1277,
+      "score": 1379,
       "tags": [
         "HN",
         "top"
@@ -201,92 +266,28 @@
     {
       "id": "hntop-51004044",
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. — 1273 points, 568 comments on HN.",
+      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. — 1320 points, 581 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com/item?id=51004044",
       "category": "products",
       "date": "2026-12-22",
       "hot": true,
-      "score": 1273,
+      "score": 1320,
       "tags": [
         "HN",
         "top"
       ]
     },
     {
-      "id": "hntop-50999227",
-      "title": "“I can't give you that tokenizer”",
-      "summary": "“I can't give you that tokenizer” — 2847 points, 789 comments on HN.",
+      "id": "hntop-51002983",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. — 1307 points, 358 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "category": "products",
-      "date": "2026-12-21",
-      "hot": true,
-      "score": 2847,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "hntop-50995718",
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "summary": "System card: <a href=\"https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb...</a> — 1287 points, 1383 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "category": "products",
-      "date": "2026-12-21",
-      "hot": true,
-      "score": 1287,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "dev-5329643",
-      "title": "The Third Cup: My Build Passed, My First Video Didn't",
-      "summary": "Sometimes the fastest way to make your work look finished is also the fastest way to make people... — 73 reactions, 49 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc",
-      "category": "products",
-      "date": "2026-12-21",
-      "hot": true,
-      "score": 73,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "programming"
-      ]
-    },
-    {
-      "id": "dev-5325494",
-      "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
-      "summary": "59,151 files. 13,271,239 lines. All deleted, zero added.  That is pull request #27 on Anthropic's... — 46 reactions, 38 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51002983",
       "category": "big-tech",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "hot": true,
-      "score": 46,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "webdev"
-      ]
-    },
-    {
-      "id": "hntop-50983207",
-      "title": "Goodbye, Anthropic",
-      "summary": "Goodbye, Anthropic — 1787 points, 917 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://verne.sh/goodbye-anthropic/",
-      "category": "big-tech",
-      "date": "2026-12-20",
-      "hot": true,
-      "score": 1787,
+      "score": 1307,
       "tags": [
         "HN",
         "top"
@@ -294,14 +295,15 @@
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-23T08:21:06.401Z",
+    "fetchedAt": "2026-12-24T08:19:16.263Z",
     "topic": "AI",
     "total": 15,
-    "hot": 11,
+    "hot": 12,
     "sources": [
-      "HackerNoon",
+      "DEV.to",
       "Hacker News",
-      "DEV.to"
+      "arXiv",
+      "HackerNoon"
     ]
   }
 }
