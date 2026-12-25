@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T08:19:16.263Z",
+  "generatedAt": "2026-12-25T08:35:49.071Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-24",
+    "since": "2026-11-25",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,113 +55,113 @@
   ],
   "articles": [
     {
-      "id": "dev-5353164",
-      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
-      "summary": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs.   TL;DR: I built A Gitmas Carol... — 45 reactions, 4 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
-      "category": "products",
-      "date": "2026-12-24",
-      "hot": true,
-      "score": 45,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "showdev"
-      ]
-    },
-    {
-      "id": "dev-5345774",
-      "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
-      "summary": "Three years of trust in a working relationship between an imperfect human and AI.   Just the... — 33 reactions, 6 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m",
-      "category": "safety",
-      "date": "2026-12-24",
-      "hot": true,
-      "score": 33,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "discuss",
-        "ai"
-      ]
-    },
-    {
-      "id": "hn-51033881",
-      "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race",
-      "summary": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race — 17 points, 11 comments on HN.",
+      "id": "hn-51047225",
+      "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+      "summary": "Meta employees knew AI answers might 'drive traffic away from publishers' — 7 points, 2 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "category": "big-tech",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "hot": false,
-      "score": 17,
+      "score": 7,
       "tags": [
         "HN",
         "AI",
         "story",
-        "author_noufalibrahim"
+        "author_thm"
       ]
     },
     {
-      "id": "hn-51034492",
-      "title": "Sam Altman Calls for New U.S. Agency to Oversee Advanced AI",
-      "summary": "Sam Altman Calls for New U.S. Agency to Oversee Advanced AI — 6 points, 3 comments on HN.",
+      "id": "hn-51046999",
+      "title": "How do you run your AI agents?",
+      "summary": "Just out of curiosity:<p>- Are you running the agent as-is, or inside a microVM or a sandbox?\n- What kind of access control are you putting in place for your agent? Be it your local or a deployed one\n- And one final one, — 6 points, 1 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://twitter.com/sama/status/2135841878721589325",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51046999",
       "category": "products",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "hot": false,
       "score": 6,
       "tags": [
         "HN",
         "AI",
         "story",
-        "author_dhruv3006"
+        "author_abhawani"
       ]
     },
     {
-      "id": "hn-51034665",
-      "title": "Martin Fowler's Take on Coding in the Age of AI Agents",
-      "summary": "Martin Fowler's Take on Coding in the Age of AI Agents — 4 points, 0 comments on HN.",
+      "id": "hn-51046810",
+      "title": "AI finds Chinese nuke test in space photo from 1968",
+      "summary": "AI finds Chinese nuke test in space photo from 1968 — 4 points, 0 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://martinfowler.com/fragments/2026-12-21.html",
+      "sourceUrl": "https://fstoppers.com/historical/flash-1968-apollo-8-photo-appears-be-chinese-hydrogen-bomb-test-906175",
       "category": "products",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "hot": false,
       "score": 4,
       "tags": [
         "HN",
         "AI",
         "story",
-        "author_ambre222"
+        "author_01100011"
       ]
     },
     {
-      "id": "hntop-51019938",
-      "title": "Tell HN: Claude is stopping my everything",
-      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#x27;t doing earlier. — 1601 points, 723 comments on HN.",
+      "id": "hn-51046649",
+      "title": "HelloFresh says some customer information accessed in AI cyberattack",
+      "summary": "HelloFresh says some customer information accessed in AI cyberattack — 3 points, 0 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51019938",
+      "sourceUrl": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
       "category": "products",
-      "date": "2026-12-23",
+      "date": "2026-12-25",
+      "hot": false,
+      "score": 3,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_guessmyname"
+      ]
+    },
+    {
+      "id": "hn-51045599",
+      "title": "Could environmental DNA help identify those who were at crime scenes?",
+      "summary": "Could environmental DNA help identify those who were at crime scenes? — 3 points, 1 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://knowablemagazine.org/content/article/technology/2026/dna-in-air-could-help-solve-crimes",
+      "category": "products",
+      "date": "2026-12-25",
+      "hot": false,
+      "score": 3,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_gmays"
+      ]
+    },
+    {
+      "id": "hntop-51036170",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "Jensen Huang says Nvidia will now be a frontier AI model company — 1189 points, 718 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "category": "big-tech",
+      "date": "2026-12-24",
       "hot": true,
-      "score": 1601,
+      "score": 1189,
       "tags": [
         "HN",
         "top"
       ]
     },
     {
-      "id": "ax-2612.39766v1",
-      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference we",
+      "id": "ax-2612.41450v1",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedb",
       "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.39766v1",
+      "sourceUrl": "http://arxiv.org/abs/2612.41450v1",
       "category": "products",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "hot": true,
       "score": 800,
       "tags": [
@@ -171,13 +171,13 @@
       ]
     },
     {
-      "id": "ax-2612.39655v1",
-      "title": "From Artificial Intelligence to Synthesized Intelligence: Toward Honest, Capable, and Deterministic Cognition",
-      "summary": "Contemporary artificial intelligence systems compress the surface regularities of human-generated data and continue them with remarkable fluency, yet routinely generate plausible but fabricated content. Recent theoretica",
+      "id": "ax-2612.41446v1",
+      "title": "Calabi's Conjectures for Hypersurfaces",
+      "summary": "In 1965, Calabi conjectured that all complete smooth minimal hypersurfaces $Σ^n$ in $\\mathbb{R}^{n+1}$ are unbounded, and if nonflat have unbounded projections on every $(n-1)$-dimensional subspace of $\\mathbb{R}^{n+1}$,",
       "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.39655v1",
-      "category": "big-tech",
-      "date": "2026-12-23",
+      "sourceUrl": "http://arxiv.org/abs/2612.41446v1",
+      "category": "products",
+      "date": "2026-12-24",
       "hot": true,
       "score": 800,
       "tags": [
@@ -187,13 +187,13 @@
       ]
     },
     {
-      "id": "ax-2612.39625v1",
-      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-      "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while s",
+      "id": "ax-2612.41334v1",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across softwar",
       "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.39625v1",
-      "category": "safety",
-      "date": "2026-12-23",
+      "sourceUrl": "http://arxiv.org/abs/2612.41334v1",
+      "category": "products",
+      "date": "2026-12-24",
       "hot": true,
       "score": 800,
       "tags": [
@@ -203,31 +203,61 @@
       ]
     },
     {
-      "id": "hnoon-simpleswap-launches-gem-hunter-a-token-research-tool-that-pe",
-      "title": "SimpleSwap Launches Gem Hunter, a Token Research Tool That Penalizes Pump-Style Price Spikes",
-      "summary": "Designed by the company's in-house market analysts, the tool scores newer tokens and labels risk separately, without recommending what to buy. — by BTCWire on HackerNoon.",
+      "id": "hnoon-10000-fake-ai-agent-skills-hijacked-vercels-skillssh-to-push",
+      "title": "10,000 Fake AI Agent Skills Hijacked Vercel's skills.sh to Push Malware",
+      "summary": "About 10,000 fake AI agent skills topped Vercel's skills.sh to spread a Windows stealer. How it worked, what Vercel said, and what to do now. — by Exfiltration on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/simpleswap-launches-gem-hunter-a-token-research-tool-that-penalizes-pump-style-price-spikes",
-      "category": "safety",
-      "date": "2026-12-23",
+      "sourceUrl": "https://hackernoon.com/10000-fake-ai-agent-skills-hijacked-vercels-skillssh-to-push-malware",
+      "category": "products",
+      "date": "2026-12-24",
       "hot": true,
       "score": 100,
       "tags": [
         "HackerNoon",
-        "web3",
+        "ai-agent-skills",
         "AI"
+      ]
+    },
+    {
+      "id": "hntop-51019938",
+      "title": "Tell HN: Claude is stopping my everything",
+      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#x27;t doing earlier. — 1636 points, 737 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51019938",
+      "category": "products",
+      "date": "2026-12-23",
+      "hot": true,
+      "score": 1636,
+      "tags": [
+        "HN",
+        "top"
+      ]
+    },
+    {
+      "id": "hntop-51027595",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "summary": "Open-source AI backers are organizing for a Washington fight — 1470 points, 515 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "category": "products",
+      "date": "2026-12-23",
+      "hot": true,
+      "score": 1470,
+      "tags": [
+        "HN",
+        "top"
       ]
     },
     {
       "id": "hntop-51002442",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "Claude won't finish an XSS audit on my own website without “Defense Access” — 1752 points, 522 comments on HN.",
+      "summary": "Claude won't finish an XSS audit on my own website without “Defense Access” — 1763 points, 524 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "category": "products",
       "date": "2026-12-22",
       "hot": true,
-      "score": 1752,
+      "score": 1763,
       "tags": [
         "HN",
         "top"
@@ -236,13 +266,13 @@
     {
       "id": "hntop-51008586",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "Mistral Discovery: Frontier AI in the hands of scientists — 1574 points, 330 comments on HN.",
+      "summary": "Mistral Discovery: Frontier AI in the hands of scientists — 1584 points, 335 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://mistral.ai/news/mistral-discovery/",
       "category": "products",
       "date": "2026-12-22",
       "hot": true,
-      "score": 1574,
+      "score": 1584,
       "tags": [
         "HN",
         "top"
@@ -251,43 +281,13 @@
     {
       "id": "hntop-51002896",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your  — 1379 points, 550 comments on HN.",
+      "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your  — 1398 points, 558 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com/item?id=51002896",
       "category": "products",
       "date": "2026-12-22",
       "hot": true,
-      "score": 1379,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "hntop-51004044",
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. — 1320 points, 581 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51004044",
-      "category": "products",
-      "date": "2026-12-22",
-      "hot": true,
-      "score": 1320,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "hntop-51002983",
-      "title": "I'm canceling my Anthropic Max subscription",
-      "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. — 1307 points, 358 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51002983",
-      "category": "big-tech",
-      "date": "2026-12-22",
-      "hot": true,
-      "score": 1307,
+      "score": 1398,
       "tags": [
         "HN",
         "top"
@@ -295,12 +295,11 @@
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-24T08:19:16.263Z",
+    "fetchedAt": "2026-12-25T08:35:49.071Z",
     "topic": "AI",
     "total": 15,
-    "hot": 12,
+    "hot": 10,
     "sources": [
-      "DEV.to",
       "Hacker News",
       "arXiv",
       "HackerNoon"
