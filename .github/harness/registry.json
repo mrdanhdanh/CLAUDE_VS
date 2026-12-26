@@ -260,6 +260,15 @@
       "description": "Verify build/test/lint và tự fix loop đến khi pass. Chạy sau implement, trước khi done.",
       "file": "verify/SKILL.md",
       "installedAt": "2026-12-26T18:18:36.464Z"
+    },
+    "translation": {
+      "source": "local",
+      "file": "translation/SKILL.md",
+      "enabled": true,
+      "description": "IT & AI Multilingual Technical Translator v2.0 — dịch/bản địa hóa tài liệu kỹ thuật đa ngôn ngữ sang tiếng Việt (IT, Software Engineering, AI, System Architecture). Use when translating technical docs/README/API docs/research papers to Vietnamese, localizing docs, reviewing translations, extracting terminology, or user says dịch tài liệu/dịch kỹ thuật/bản địa hóa/translation/terminology.",
+      "installedAt": "2026-12-26T18:38:38.738Z",
+      "path": "skills/translation",
+      "ref": "local"
     }
   },
   "instructions": {

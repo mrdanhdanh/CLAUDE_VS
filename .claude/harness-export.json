@@ -139,6 +139,10 @@
     ".claude/skills/verify": {
       "dir": true,
       "digest": "e8a1ab9043995abb9af7ff2d30debb62594c32ce1d61d206e4d67b049c3c32fa"
+    },
+    ".claude/skills/translation": {
+      "dir": true,
+      "digest": "e41eaad8f3a8b2a6359edd10d5b9cf2a3fdd82f1afd5b379095d8848893c3c0b"
     }
   },
   "hookCommands": [

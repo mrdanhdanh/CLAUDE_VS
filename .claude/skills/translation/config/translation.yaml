@@ -1,0 +1,19 @@
+# Cấu hình mặc định cho skill Translation (IT & AI Multilingual Technical Translator)
+version: "2.0"
+target_language: vi-VN
+source_languages: auto
+default_output_mode: A   # A|B|C|D|E|F|G
+preserve:
+  markdown_structure: true
+  code_blocks: true
+  identifiers: true
+  urls: true
+  mermaid: true
+  json_yaml_keys: true
+uncertainty_marker: "[CẦN XÁC MINH]"
+terminology_lookup_order:
+  - terminology/project-terms.json
+  - terminology/{domain}.json
+  - terminology/core.json
+  - SKILL.md#5.1
+severity_levels: [CRITICAL, HIGH, MEDIUM, LOW]

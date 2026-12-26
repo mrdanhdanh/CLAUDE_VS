@@ -1,0 +1,138 @@
+{
+  "version": "1.0",
+  "domain": "Core IT/AI",
+  "terms": [
+    {
+      "term": "Artificial Intelligence",
+      "translation": "Trí tuệ nhân tạo",
+      "definition": "Lĩnh vực xây dựng hệ thống có khả năng thực hiện các tác vụ đòi hỏi trí thông minh.",
+      "alternatives": ["AI"],
+      "avoid": [],
+      "context": ["IT", "AI"],
+      "status": "approved",
+      "source": "Skill v2.0",
+      "version": "1.0"
+    },
+    {
+      "term": "Machine Learning",
+      "translation": "Học máy",
+      "definition": "Nhóm phương pháp cho phép hệ thống học từ dữ liệu để cải thiện hiệu năng theo thời gian.",
+      "alternatives": ["ML"],
+      "avoid": [],
+      "context": ["AI"],
+      "status": "approved",
+      "source": "Skill v2.0",
+      "version": "1.0"
+    },
+    {
+      "term": "Deep Learning",
+      "translation": "Học sâu",
+      "definition": "Học máy dựa trên mạng nơ-ron nhiều lớp.",
+      "alternatives": ["DL"],
+      "avoid": [],
+      "context": ["AI"],
+      "status": "approved",
+      "source": "Skill v2.0",
+      "version": "1.0"
+    },
+    {
+      "term": "Inference",
+      "translation": "Suy luận",
+      "definition": "Quá trình mô hình tạo đầu ra từ dữ liệu đầu vào.",
+      "alternatives": ["Chạy suy luận"],
+      "avoid": ["Suy diễn"],
+      "context": ["LLM", "Machine Learning"],
+      "status": "approved",
+      "source": "Skill v2.0",
+      "version": "1.0"
+    },
+    {
+      "term": "Embedding",
+      "translation": "Embedding / Vector nhúng",
+      "definition": "Biểu diễn vector số học của dữ liệu (văn bản, ảnh, ...) trong không gian nhiều chiều.",
+      "alternatives": ["Vector nhúng", "Embedding"],
+      "avoid": [],
+      "context": ["RAG", "Vector Database", "LLM"],
+      "status": "approved",
+      "source": "Skill v2.0",
+      "version": "1.0"
+    },
+    {
+      "term": "Context Window",
+      "translation": "Cửa sổ ngữ cảnh",
+      "definition": "Lượng token tối đa mà mô hình có thể xử lý trong một lần gọi.",
+      "alternatives": ["Context window"],
+      "avoid": [],
+      "context": ["LLM"],
+      "status": "approved",
+      "source": "Skill v2.0",
+      "version": "1.0"
+    },
+    {
+      "term": "Agent Orchestration",
+      "translation": "Điều phối Agent",
+      "definition": "Việc phân công, phối hợp và giám sát nhiều agent để hoàn thành tác vụ.",
+      "alternatives": ["Orchestration"],
+      "avoid": [],
+      "context": ["AI Agents", "Multi-Agent Systems"],
+      "status": "approved",
+      "source": "Skill v2.0",
+      "version": "1.0"
+    },
+    {
+      "term": "Runtime",
+      "translation": "Môi trường thực thi",
+      "definition": "Môi trường mà chương trình đang chạy trong đó.",
+      "alternatives": ["Runtime"],
+      "avoid": [],
+      "context": ["Systems", "Software Engineering"],
+      "status": "approved",
+      "source": "Skill v2.0",
+      "version": "1.0"
+    },
+    {
+      "term": "Dependency Injection",
+      "translation": "Tiêm phụ thuộc",
+      "definition": "Design pattern truyền phụ thuộc từ bên ngoài vào thay vì khởi tạo bên trong.",
+      "alternatives": ["DI", "Dependency Injection"],
+      "avoid": [],
+      "context": ["Design Patterns", "Software Architecture"],
+      "status": "approved",
+      "source": "Skill v2.0",
+      "version": "1.0"
+    },
+    {
+      "term": "Backward Compatibility",
+      "translation": "Tương thích ngược",
+      "definition": "Khả năng phiên bản mới vẫn làm việc với dữ liệu, API hoặc client của phiên bản cũ.",
+      "alternatives": ["Tương thích về sau"],
+      "avoid": [],
+      "context": ["API", "Software Engineering"],
+      "status": "approved",
+      "source": "Skill v2.0",
+      "version": "1.0"
+    },
+    {
+      "term": "Fault Tolerance",
+      "translation": "Khả năng chịu lỗi",
+      "definition": "Khả năng hệ thống tiếp tục hoạt động đúng khi một số thành phần gặp lỗi.",
+      "alternatives": [],
+      "avoid": [],
+      "context": ["Distributed Systems", "Reliability"],
+      "status": "approved",
+      "source": "Skill v2.0",
+      "version": "1.0"
+    },
+    {
+      "term": "Observability",
+      "translation": "Khả năng quan sát hệ thống",
+      "definition": "Khả năng hiểu trạng thái bên trong của hệ thống thông qua log, metric và trace.",
+      "alternatives": ["Observability"],
+      "avoid": [],
+      "context": ["DevOps", "Reliability"],
+      "status": "approved",
+      "source": "Skill v2.0",
+      "version": "1.0"
+    }
+  ]
+}
