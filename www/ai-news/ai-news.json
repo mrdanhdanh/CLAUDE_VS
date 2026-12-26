@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T08:35:49.071Z",
+  "generatedAt": "2026-12-26T08:11:13.536Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-25",
+    "since": "2026-11-26",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,100 +55,180 @@
   ],
   "articles": [
     {
-      "id": "hn-51047225",
-      "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
-      "summary": "Meta employees knew AI answers might 'drive traffic away from publishers' — 7 points, 2 comments on HN.",
+      "id": "hn-51058579",
+      "title": "Can you tell human code from AI code?",
+      "summary": "Can you tell human code from AI code? — 3 points, 2 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "category": "big-tech",
-      "date": "2026-12-25",
-      "hot": false,
-      "score": 7,
-      "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_thm"
-      ]
-    },
-    {
-      "id": "hn-51046999",
-      "title": "How do you run your AI agents?",
-      "summary": "Just out of curiosity:<p>- Are you running the agent as-is, or inside a microVM or a sandbox?\n- What kind of access control are you putting in place for your agent? Be it your local or a deployed one\n- And one final one, — 6 points, 1 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51046999",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51058579",
       "category": "products",
-      "date": "2026-12-25",
-      "hot": false,
-      "score": 6,
-      "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_abhawani"
-      ]
-    },
-    {
-      "id": "hn-51046810",
-      "title": "AI finds Chinese nuke test in space photo from 1968",
-      "summary": "AI finds Chinese nuke test in space photo from 1968 — 4 points, 0 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://fstoppers.com/historical/flash-1968-apollo-8-photo-appears-be-chinese-hydrogen-bomb-test-906175",
-      "category": "products",
-      "date": "2026-12-25",
-      "hot": false,
-      "score": 4,
-      "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_01100011"
-      ]
-    },
-    {
-      "id": "hn-51046649",
-      "title": "HelloFresh says some customer information accessed in AI cyberattack",
-      "summary": "HelloFresh says some customer information accessed in AI cyberattack — 3 points, 0 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
-      "category": "products",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "hot": false,
       "score": 3,
       "tags": [
         "HN",
         "AI",
         "story",
-        "author_guessmyname"
+        "author_crazyeye"
       ]
     },
     {
-      "id": "hn-51045599",
-      "title": "Could environmental DNA help identify those who were at crime scenes?",
-      "summary": "Could environmental DNA help identify those who were at crime scenes? — 3 points, 1 comments on HN.",
+      "id": "hn-51058025",
+      "title": "Show HN: Airgap – Let your agent run anything, just not on your machine",
+      "summary": "Show HN: Airgap – Let your agent run anything, just not on your machine — 3 points, 0 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://knowablemagazine.org/content/article/technology/2026/dna-in-air-could-help-solve-crimes",
+      "sourceUrl": "https://github.com/dhruvil-codes/airgap",
       "category": "products",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "hot": false,
       "score": 3,
       "tags": [
         "HN",
         "AI",
         "story",
-        "author_gmays"
+        "author_bydhruvil"
+      ]
+    },
+    {
+      "id": "hn-51057847",
+      "title": "What are the disadvantages of LLMs or AI? Why so few people are talking them?",
+      "summary": "What are the disadvantages of LLMs or AI? Why so few people are talking them? — 3 points, 2 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51057847",
+      "category": "products",
+      "date": "2026-12-26",
+      "hot": false,
+      "score": 3,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_lilerjee"
+      ]
+    },
+    {
+      "id": "hn-51057738",
+      "title": "Ling-3.3-Flash",
+      "summary": "Ling-3.3-Flash — 3 points, 0 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://artificialanalysis.ai/models/ling-3-3-flash",
+      "category": "products",
+      "date": "2026-12-26",
+      "hot": false,
+      "score": 3,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_fang2hou"
+      ]
+    },
+    {
+      "id": "hn-51057625",
+      "title": "OpenPOL: An open project to build an AI that belongs to everyone",
+      "summary": "OpenPOL: An open project to build an AI that belongs to everyone — 3 points, 0 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://github.com/openpol-world/openpol",
+      "category": "products",
+      "date": "2026-12-26",
+      "hot": false,
+      "score": 3,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_lume-opeonpol"
+      ]
+    },
+    {
+      "id": "hnoon-so-your-playwright-tests-are-failing-for-all-the-wrong-reaso",
+      "title": "So Your Playwright Tests Are Failing for All the Wrong Reasons",
+      "summary": "Retries hide why Playwright tests fail. Keep traces, network errors, isolated test data and agent decisions so each failure reaches the right fix. — by Saqib Jan on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/so-your-playwright-tests-are-failing-for-all-the-wrong-reasons",
+      "category": "products",
+      "date": "2026-12-25",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "playwright",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-ai-coding-tip-043-stop-speeding-up-the-wrong-step",
+      "title": "AI Coding Tip 043 - Stop Speeding Up the Wrong Step",
+      "summary": "Find the step where work waits, and aim the AI there before you speed up anything else. — by Maxi Contieri on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/ai-coding-tip-043-stop-speeding-up-the-wrong-step",
+      "category": "safety",
+      "date": "2026-12-25",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "artificial-intelligence",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-the-two-row-test-that-fooled-me",
+      "title": "The Two-Row Test That Fooled Me",
+      "summary": "A maintainer's account of a data-quality check that passed its test and failed on real table sizes, how the bug hid, and the rule that replaced it. — by Akshay Sharma on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/the-two-row-test-that-fooled-me",
+      "category": "products",
+      "date": "2026-12-25",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "data-quality",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-12-25-2026-newsletter",
+      "title": "The HackerNoon Newsletter: Your API Knows Your App: Does It Know Your AI Agents? (12/25/2026)",
+      "summary": "12/25/2026: Top 5 stories on the HackerNoon homepage! — by Noonification on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/12-25-2026-newsletter",
+      "category": "products",
+      "date": "2026-12-25",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "hackernoon-newsletter",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-your-api-knows-your-app-does-it-know-your-ai-agents",
+      "title": "Your API Knows Your App: Does It Know Your AI Agents?",
+      "summary": "Workload Authorization Grant helps a server recognize individual agents. A local demo shows permission checks and token expiry. — by Sachin Gupta on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/your-api-knows-your-app-does-it-know-your-ai-agents",
+      "category": "products",
+      "date": "2026-12-25",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "ai-agents",
+        "AI"
       ]
     },
     {
       "id": "hntop-51036170",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "Jensen Huang says Nvidia will now be a frontier AI model company — 1189 points, 718 comments on HN.",
+      "summary": "Jensen Huang says Nvidia will now be a frontier AI model company — 1273 points, 749 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "category": "big-tech",
       "date": "2026-12-24",
       "hot": true,
-      "score": 1189,
+      "score": 1273,
       "tags": [
         "HN",
         "top"
@@ -203,106 +283,33 @@
       ]
     },
     {
-      "id": "hnoon-10000-fake-ai-agent-skills-hijacked-vercels-skillssh-to-push",
-      "title": "10,000 Fake AI Agent Skills Hijacked Vercel's skills.sh to Push Malware",
-      "summary": "About 10,000 fake AI agent skills topped Vercel's skills.sh to spread a Windows stealer. How it worked, what Vercel said, and what to do now. — by Exfiltration on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/10000-fake-ai-agent-skills-hijacked-vercels-skillssh-to-push-malware",
+      "id": "dev-5356216",
+      "title": "My account got suspended, because of my own tool 😢",
+      "summary": "I wasn't serious yesterday. But it happened again today. 🤯  I had built a small VS Code extension... — 91 reactions, 143 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
       "category": "products",
       "date": "2026-12-24",
       "hot": true,
-      "score": 100,
+      "score": 91,
       "tags": [
-        "HackerNoon",
-        "ai-agent-skills",
-        "AI"
-      ]
-    },
-    {
-      "id": "hntop-51019938",
-      "title": "Tell HN: Claude is stopping my everything",
-      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#x27;t doing earlier. — 1636 points, 737 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51019938",
-      "category": "products",
-      "date": "2026-12-23",
-      "hot": true,
-      "score": 1636,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "hntop-51027595",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "summary": "Open-source AI backers are organizing for a Washington fight — 1470 points, 515 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "category": "products",
-      "date": "2026-12-23",
-      "hot": true,
-      "score": 1470,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "hntop-51002442",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "Claude won't finish an XSS audit on my own website without “Defense Access” — 1763 points, 524 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "category": "products",
-      "date": "2026-12-22",
-      "hot": true,
-      "score": 1763,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "hntop-51008586",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "Mistral Discovery: Frontier AI in the hands of scientists — 1584 points, 335 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://mistral.ai/news/mistral-discovery/",
-      "category": "products",
-      "date": "2026-12-22",
-      "hot": true,
-      "score": 1584,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "hntop-51002896",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your  — 1398 points, 558 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51002896",
-      "category": "products",
-      "date": "2026-12-22",
-      "hot": true,
-      "score": 1398,
-      "tags": [
-        "HN",
-        "top"
+        "DEV.to",
+        "ai",
+        "productivity",
+        "tools"
       ]
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-25T08:35:49.071Z",
+    "fetchedAt": "2026-12-26T08:11:13.536Z",
     "topic": "AI",
     "total": 15,
     "hot": 10,
     "sources": [
       "Hacker News",
+      "HackerNoon",
       "arXiv",
-      "HackerNoon"
+      "DEV.to"
     ]
   }
 }
