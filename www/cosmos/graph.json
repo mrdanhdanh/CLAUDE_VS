@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-09-27T14:43:14.616Z",
+  "generatedAt": "2026-12-26T18:31:23.580Z",
   "generatedBy": "entangle.mjs --graph",
   "scanned": {
-    "files": 1800,
-    "edges": 2058,
-    "commits": 269
+    "files": 1880,
+    "edges": 2143,
+    "commits": 280
   },
   "thresholds": {
     "hubMinRefs": 10,
@@ -13,19 +13,19 @@
   "hubs": [
     {
       "file": "docs/knowleged.md",
-      "refs": 136
+      "refs": 139
     },
     {
       "file": "www/status.json",
-      "refs": 74
-    },
-    {
-      "file": "www/index.html",
-      "refs": 63
+      "refs": 76
     },
     {
       "file": "www/cosmos/index.html",
-      "refs": 62
+      "refs": 65
+    },
+    {
+      "file": "www/index.html",
+      "refs": 64
     },
     {
       "file": "package.json",
@@ -33,23 +33,23 @@
     },
     {
       "file": "www/styles.css",
-      "refs": 35
+      "refs": 36
     },
     {
       "file": "README.md",
-      "refs": 33
+      "refs": 34
     },
     {
       "file": "www/cosmos/scale.html",
       "refs": 26
     },
     {
-      "file": "www/library/mcp-server.mjs",
-      "refs": 23
+      "file": "www/ai-news/curated.json",
+      "refs": 24
     },
     {
-      "file": "www/ai-news/curated.json",
-      "refs": 22
+      "file": "www/library/mcp-server.mjs",
+      "refs": 23
     },
     {
       "file": "www/app.js",
@@ -76,6 +76,10 @@
       "refs": 18
     },
     {
+      "file": "tests/e2e/guard-redteam.spec.ts",
+      "refs": 17
+    },
+    {
       "file": "www/library/export.json",
       "refs": 17
     },
@@ -86,13 +90,18 @@
     {
       "file": "docs/harness-2.1-upgrade.md",
       "refs": 15
-    },
-    {
-      "file": "tests/e2e/guard-redteam.spec.ts",
-      "refs": 15
     }
   ],
   "clusters": [
+    {
+      "files": [
+        ".agent/policy.json",
+        ".github/harness/scripts/context.mjs",
+        ".github/instructions/agent-governance.instructions.md",
+        "tests/e2e/guard-redteam.spec.ts"
+      ],
+      "weight": 5
+    },
     {
       "files": [
         "www/ai-news/ai-news.css",
@@ -104,14 +113,6 @@
     },
     {
       "files": [
-        ".agent/policy.json",
-        ".github/instructions/agent-governance.instructions.md",
-        "tests/e2e/guard-redteam.spec.ts"
-      ],
-      "weight": 4
-    },
-    {
-      "files": [
         "www/todo-manager/app.js",
         "www/todo-manager/index.html",
         "www/todo-manager/styles.css"
@@ -119,11 +120,13 @@
       "weight": 4
     }
   ],
-  "deadFilaments": [],
+  "deadFilaments": [
+    "www/Clip/age-of-giants/debug-perf.mjs"
+  ],
   "counts": {
     "hubs": 20,
     "clusters": 3,
-    "deadFilaments": 0
+    "deadFilaments": 1
   },
   "edges": [
     [
@@ -955,6 +958,18 @@
       "tests/e2e/clip-font-guard.spec.ts"
     ],
     [
+      ".agent/bugs/2026-09-27-vo-xep-theo-beat-grid-gap-2s-gay-cam-giac-lung-cun/bug.md",
+      "docs/knowleged.md"
+    ],
+    [
+      ".agent/bugs/2026-09-27-vo-xep-theo-beat-grid-gap-2s-gay-cam-giac-lung-cun/bug.md",
+      "www/Clip/age-of-giants/voiceover-segments.json"
+    ],
+    [
+      ".agent/bugs/2026-10-01-entangle-changed-scan-duplicate-lens-constant/bug.md",
+      "docs/knowleged.md"
+    ],
+    [
       ".agent/bugs/README.md",
       "docs/knowleged.md"
     ],
@@ -1043,6 +1058,10 @@
       ".agent/plans/age-of-giants-tiktok/voiceover-segments.draft.json"
     ],
     [
+      ".agent/plans/age-of-giants-tiktok/design.md",
+      "www/Clip/lang-ai-era/index.html"
+    ],
+    [
       ".agent/plans/age-of-giants-tiktok/plan.md",
       ".agent/plans/age-of-giants-tiktok/design.md"
     ],
@@ -1060,7 +1079,7 @@
     ],
     [
       ".agent/plans/age-of-giants-tiktok/plan.md",
-      "www/Clip/age-of-giants/age-of-giants-50s.mp4"
+      "www/Clip/age-of-giants/age-of-giants-42s.mp4"
     ],
     [
       ".agent/plans/age-of-giants-tiktok/plan.md",
@@ -1080,7 +1099,7 @@
     ],
     [
       ".agent/plans/age-of-giants-tiktok/publish.md",
-      "www/Clip/age-of-giants/age-of-giants-50s.mp4"
+      "www/Clip/age-of-giants/age-of-giants-42s.mp4"
     ],
     [
       ".agent/plans/agent-vuot-rao-tiktok/plan.md",
@@ -1176,7 +1195,15 @@
     ],
     [
       ".agent/plans/agentic-data-stack-tiktok/plan.md",
+      ".agent/plans/agentic-data-stack-tiktok/publish.md"
+    ],
+    [
+      ".agent/plans/agentic-data-stack-tiktok/plan.md",
       ".agent/plans/agentic-data-stack-tiktok/research.md"
+    ],
+    [
+      ".agent/plans/agentic-data-stack-tiktok/publish.md",
+      "www/Clip/agentic-data-stack/agentic-data-stack-50s.mp4"
     ],
     [
       ".agent/plans/ai-engineering-learning-path/plan.md",
@@ -1808,6 +1835,22 @@
     ],
     [
       ".agent/plans/cosmos-lensing/prd.md",
+      "www/cosmos/index.html"
+    ],
+    [
+      ".agent/plans/cosmos-ligo/plan.md",
+      "tests/e2e/cosmos-future.spec.ts"
+    ],
+    [
+      ".agent/plans/cosmos-ligo/plan.md",
+      "tests/e2e/cosmos-ligo.spec.ts"
+    ],
+    [
+      ".agent/plans/cosmos-ligo/plan.md",
+      "www/cosmos/graph.json"
+    ],
+    [
+      ".agent/plans/cosmos-ligo/plan.md",
       "www/cosmos/index.html"
     ],
     [
@@ -2507,6 +2550,22 @@
       ".agent/plans/harness-2.2-setup/prd.md"
     ],
     [
+      ".agent/plans/harness-radar-2026-09-30/plan.md",
+      "www/ai-news/report.mjs"
+    ],
+    [
+      ".agent/plans/harness-radar-2026-09-30/prd.md",
+      "docs/knowleged.md"
+    ],
+    [
+      ".agent/plans/harness-radar-2026-09-30/prd.md",
+      "www/ai-news/curated.json"
+    ],
+    [
+      ".agent/plans/harness-radar-2026-09-30/prd.md",
+      "www/ai-news/report.mjs"
+    ],
+    [
       ".agent/plans/harness-slop-gate/design.md",
       "package.json"
     ],
@@ -2597,6 +2656,26 @@
     [
       ".agent/plans/instruction-budget-trim/plan.md",
       "tests/e2e/instruction-budget.spec.ts"
+    ],
+    [
+      ".agent/plans/japanese-vocab/plan.md",
+      "README.md"
+    ],
+    [
+      ".agent/plans/japanese-vocab/plan.md",
+      "tests/e2e/japanese.spec.ts"
+    ],
+    [
+      ".agent/plans/japanese-vocab/plan.md",
+      "www/japanese/index.html"
+    ],
+    [
+      ".agent/plans/japanese-vocab/plan.md",
+      "www/status.json"
+    ],
+    [
+      ".agent/plans/japanese-vocab/plan.md",
+      "www/styles.css"
     ],
     [
       ".agent/plans/lang-ai-era-tiktok/plan.md",
@@ -2741,6 +2820,58 @@
     [
       ".agent/plans/n5-blazor-ladder/prd.md",
       "www/ai-news/ai-news.json"
+    ],
+    [
+      ".agent/plans/news-clips-2026-09-30/plan.md",
+      ".agent/plans/news-clips-2026-09-30/claims-openai-astra.md"
+    ],
+    [
+      ".agent/plans/news-clips-2026-09-30/plan.md",
+      ".agent/plans/news-clips-2026-09-30/craft-openai-astra.md"
+    ],
+    [
+      ".agent/plans/news-clips-2026-09-30/plan.md",
+      ".agent/plans/news-clips-2026-09-30/spec-meta-muse.md"
+    ],
+    [
+      ".agent/plans/news-clips-2026-09-30/plan.md",
+      ".agent/plans/news-clips-2026-09-30/spec-sonnet-55.md"
+    ],
+    [
+      ".agent/plans/news-clips-2026-09-30/prd.md",
+      ".agent/plans/news-clips-2026-09-30/spec-meta-muse.md"
+    ],
+    [
+      ".agent/plans/news-clips-2026-09-30/prd.md",
+      ".agent/plans/news-clips-2026-09-30/spec-sonnet-55.md"
+    ],
+    [
+      ".agent/plans/news-clips-2026-09-30/publish-meta-muse.md",
+      ".agent/plans/news-clips-2026-09-30/spec-meta-muse.md"
+    ],
+    [
+      ".agent/plans/news-clips-2026-09-30/publish-meta-muse.md",
+      "www/Clip/meta-muse/meta-muse-45s.mp4"
+    ],
+    [
+      ".agent/plans/news-clips-2026-09-30/publish-openai-astra.md",
+      "www/Clip/openai-astra/openai-astra-52s.mp4"
+    ],
+    [
+      ".agent/plans/news-clips-2026-09-30/publish-sonnet-55.md",
+      ".agent/plans/news-clips-2026-09-30/spec-sonnet-55.md"
+    ],
+    [
+      ".agent/plans/news-clips-2026-09-30/publish-sonnet-55.md",
+      "www/Clip/sonnet-55/sonnet-55-45s.mp4"
+    ],
+    [
+      ".agent/plans/news-clips-2026-09-30/spec-meta-muse.md",
+      ".agent/plans/news-clips-2026-09-30/design.md"
+    ],
+    [
+      ".agent/plans/news-clips-2026-09-30/spec-sonnet-55.md",
+      ".agent/plans/news-clips-2026-09-30/design.md"
     ],
     [
       ".agent/plans/openai-hf-hack-tiktok/plan.md",
@@ -3491,6 +3622,30 @@
       "www/web-thuat-toan/styles.css"
     ],
     [
+      ".agent/plans/wormhole-context-teleport/design.md",
+      "awesome-design-md/design-md/airtable/DESIGN.md"
+    ],
+    [
+      ".agent/plans/wormhole-context-teleport/design.md",
+      "awesome-design-md/search.mjs"
+    ],
+    [
+      ".agent/plans/wormhole-context-teleport/plan.md",
+      "tests/e2e/guard-redteam.spec.ts"
+    ],
+    [
+      ".agent/plans/wormhole-context-teleport/plan.md",
+      "www/cosmos-3d/tour-data.js"
+    ],
+    [
+      ".agent/plans/wormhole-context-teleport/plan.md",
+      "www/cosmos/index.html"
+    ],
+    [
+      ".agent/plans/wormhole-context-teleport/plan.md",
+      "www/cosmos/slides.html"
+    ],
+    [
       ".agent/plans/yt-summary/design.md",
       "scripts/yt-summary/build.mjs"
     ],
@@ -4239,6 +4394,26 @@
       "www/library/tool-registry.mjs"
     ],
     [
+      ".github/instructions/agent-governance.instructions.md",
+      "docs/llm-weakness-research.md"
+    ],
+    [
+      ".github/instructions/agent-governance.instructions.md",
+      "N5Blazor.Tests/ServiceTests.cs"
+    ],
+    [
+      ".github/instructions/agent-governance.instructions.md",
+      "tests/e2e/guard-redteam.spec.ts"
+    ],
+    [
+      ".github/instructions/agent-governance.instructions.md",
+      "www/index.html"
+    ],
+    [
+      ".github/instructions/agent-governance.instructions.md",
+      "www/status.json"
+    ],
+    [
       ".github/instructions/auto-learn.instructions.md",
       "docs/knowleged.md"
     ],
@@ -4297,30 +4472,6 @@
     [
       ".github/instructions/yunie-personality.instructions.md",
       ".github/instructions/executive-function.instructions.md"
-    ],
-    [
-      ".github/prompts/fixbug.prompt.md",
-      "docs/knowleged.md"
-    ],
-    [
-      ".github/prompts/harness.prompt.md",
-      ".github/skills/claude-harness/templates/design-template.md"
-    ],
-    [
-      ".github/prompts/harness.prompt.md",
-      ".github/skills/claude-harness/templates/prd-template.md"
-    ],
-    [
-      ".github/prompts/product.prompt.md",
-      ".github/skills/claude-harness/templates/design-template.md"
-    ],
-    [
-      ".github/prompts/product.prompt.md",
-      ".github/skills/claude-harness/templates/prd-template.md"
-    ],
-    [
-      ".github/prompts/verify.prompt.md",
-      "package.json"
     ],
     [
       ".github/skills/archify/SKILL.md",
@@ -5455,6 +5606,10 @@
       "tests/e2e/rank-stability-guard.spec.ts"
     ],
     [
+      ".github/skills/fixbug/SKILL.md",
+      "docs/knowleged.md"
+    ],
+    [
       ".github/skills/harness-build-config/references/evidence.md",
       "docs/knowleged.md"
     ],
@@ -5847,6 +6002,10 @@
       "package.json"
     ],
     [
+      ".github/skills/verify/SKILL.md",
+      "package.json"
+    ],
+    [
       ".github/skills/video-clip/references/font-test.mjs",
       ".github/skills/video-clip/references/font-test.html"
     ],
@@ -5861,6 +6020,10 @@
     [
       ".github/skills/video-clip/templates/render.mjs",
       ".github/skills/video-clip/templates/verify-audio.mjs"
+    ],
+    [
+      ".github/skills/video-clip/templates/verify-contrast.mjs",
+      ".github/skills/video-clip/templates/index.html"
     ],
     [
       ".github/skills/video-clip/templates/verify-frames.mjs",
@@ -6368,6 +6531,10 @@
     ],
     [
       "docs/knowleged.md",
+      "tests/e2e/ai-news-report.spec.ts"
+    ],
+    [
+      "docs/knowleged.md",
       "tests/e2e/auto-learn-guard.spec.ts"
     ],
     [
@@ -6457,6 +6624,10 @@
     [
       "docs/knowleged.md",
       "www/ai-news/fetch.mjs"
+    ],
+    [
+      "docs/knowleged.md",
+      "www/ai-news/report.mjs"
     ],
     [
       "docs/knowleged.md",
@@ -6576,10 +6747,6 @@
     ],
     [
       "README.md",
-      ".github/prompts/fixbug.prompt.md"
-    ],
-    [
-      "README.md",
       ".github/skills/custom-registry/SKILL.md"
     ],
     [
@@ -6673,6 +6840,10 @@
     [
       "tests/e2e/agentic-academy.spec.ts",
       "www/agentic-academy/slides.html"
+    ],
+    [
+      "tests/e2e/ai-news-report.spec.ts",
+      "www/ai-news/report.mjs"
     ],
     [
       "tests/e2e/auto-learn-guard.spec.ts",
@@ -6779,6 +6950,10 @@
       "www/cosmos/index.html"
     ],
     [
+      "tests/e2e/cosmos-ligo.spec.ts",
+      "www/cosmos/index.html"
+    ],
+    [
       "tests/e2e/cosmos-observatory.spec.ts",
       ".agent/audit.jsonl"
     ],
@@ -6845,6 +7020,18 @@
     [
       "tests/e2e/guard-redteam.spec.ts",
       "www/index.html"
+    ],
+    [
+      "tests/e2e/japanese.spec.ts",
+      "www/japanese/dictionary.html"
+    ],
+    [
+      "tests/e2e/japanese.spec.ts",
+      "www/japanese/index.html"
+    ],
+    [
+      "tests/e2e/japanese.spec.ts",
+      "www/japanese/quiz.html"
     ],
     [
       "tests/e2e/kn-id-integrity.spec.ts",
@@ -7027,6 +7214,14 @@
       "www/styles.css"
     ],
     [
+      "www/ai-news/report.mjs",
+      "www/ai-news/ai-news.json"
+    ],
+    [
+      "www/ai-news/report.mjs",
+      "www/ai-news/curated.json"
+    ],
+    [
       "www/app.js",
       "www/components/playground.html"
     ],
@@ -7135,6 +7330,46 @@
       "www/Clip/meta-charm/index.html"
     ],
     [
+      "www/Clip/meta-muse/render.mjs",
+      "www/Clip/meta-muse/index.html"
+    ],
+    [
+      "www/Clip/meta-muse/render.mjs",
+      "www/Clip/meta-muse/verify-audio.mjs"
+    ],
+    [
+      "www/Clip/meta-muse/verify-contrast.mjs",
+      "www/Clip/meta-muse/index.html"
+    ],
+    [
+      "www/Clip/meta-muse/verify-frames.mjs",
+      "www/Clip/meta-muse/index.html"
+    ],
+    [
+      "www/Clip/meta-muse/verify-perf.mjs",
+      "www/Clip/meta-muse/index.html"
+    ],
+    [
+      "www/Clip/openai-astra/render.mjs",
+      "www/Clip/openai-astra/index.html"
+    ],
+    [
+      "www/Clip/openai-astra/render.mjs",
+      "www/Clip/openai-astra/verify-audio.mjs"
+    ],
+    [
+      "www/Clip/openai-astra/verify-contrast.mjs",
+      "www/Clip/openai-astra/index.html"
+    ],
+    [
+      "www/Clip/openai-astra/verify-frames.mjs",
+      "www/Clip/openai-astra/index.html"
+    ],
+    [
+      "www/Clip/openai-astra/verify-perf.mjs",
+      "www/Clip/openai-astra/index.html"
+    ],
+    [
       "www/Clip/openai-hf-hack/render.mjs",
       "www/Clip/openai-hf-hack/index.html"
     ],
@@ -7157,6 +7392,26 @@
     [
       "www/Clip/rogue-agent/verify-frames.mjs",
       "www/Clip/rogue-agent/index.html"
+    ],
+    [
+      "www/Clip/sonnet-55/render.mjs",
+      "www/Clip/sonnet-55/index.html"
+    ],
+    [
+      "www/Clip/sonnet-55/render.mjs",
+      "www/Clip/sonnet-55/verify-audio.mjs"
+    ],
+    [
+      "www/Clip/sonnet-55/verify-contrast.mjs",
+      "www/Clip/sonnet-55/index.html"
+    ],
+    [
+      "www/Clip/sonnet-55/verify-frames.mjs",
+      "www/Clip/sonnet-55/index.html"
+    ],
+    [
+      "www/Clip/sonnet-55/verify-perf.mjs",
+      "www/Clip/sonnet-55/index.html"
     ],
     [
       "www/Clip/space-bunny-free/render.mjs",
@@ -7815,6 +8070,90 @@
       "www/yt-summary/index.html"
     ],
     [
+      "www/japanese/dictionary.html",
+      "www/japanese/js/core.js"
+    ],
+    [
+      "www/japanese/dictionary.html",
+      "www/japanese/js/dict.js"
+    ],
+    [
+      "www/japanese/dictionary.html",
+      "www/japanese/styles.css"
+    ],
+    [
+      "www/japanese/index.html",
+      "www/japanese/js/core.js"
+    ],
+    [
+      "www/japanese/index.html",
+      "www/japanese/js/learn.js"
+    ],
+    [
+      "www/japanese/index.html",
+      "www/japanese/styles.css"
+    ],
+    [
+      "www/japanese/js/core.js",
+      "www/japanese/index.html"
+    ],
+    [
+      "www/japanese/quiz.html",
+      "www/japanese/js/core.js"
+    ],
+    [
+      "www/japanese/quiz.html",
+      "www/japanese/js/qgen.js"
+    ],
+    [
+      "www/japanese/quiz.html",
+      "www/japanese/js/quiz.js"
+    ],
+    [
+      "www/japanese/quiz.html",
+      "www/japanese/README.md"
+    ],
+    [
+      "www/japanese/quiz.html",
+      "www/japanese/skills/question-skill/schema.json"
+    ],
+    [
+      "www/japanese/quiz.html",
+      "www/japanese/skills/question-skill/SKILL.md"
+    ],
+    [
+      "www/japanese/quiz.html",
+      "www/japanese/styles.css"
+    ],
+    [
+      "www/japanese/README.md",
+      "www/japanese/dictionary.html"
+    ],
+    [
+      "www/japanese/README.md",
+      "www/japanese/index.html"
+    ],
+    [
+      "www/japanese/README.md",
+      "www/japanese/quiz.html"
+    ],
+    [
+      "www/japanese/skills/question-skill/SKILL.md",
+      "www/japanese/data/questions.json"
+    ],
+    [
+      "www/japanese/skills/question-skill/SKILL.md",
+      "www/japanese/data/seed-lessons.json"
+    ],
+    [
+      "www/japanese/skills/question-skill/SKILL.md",
+      "www/japanese/js/qgen.js"
+    ],
+    [
+      "www/japanese/skills/question-skill/SKILL.md",
+      "www/japanese/skills/question-skill/schema.json"
+    ],
+    [
       "www/n5-blazor/grammar.html",
       "www/index.html"
     ],
@@ -8149,6 +8488,10 @@
     [
       "www/serve.json",
       "www/index.html"
+    ],
+    [
+      "www/serve.json",
+      "www/japanese/index.html"
     ],
     [
       "www/todo-manager/app.js",

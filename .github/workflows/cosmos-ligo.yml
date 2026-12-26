@@ -1,0 +1,37 @@
+name: LIGO refactor ripple advisory
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cosmos-ligo-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  ripple:
+    name: Static reference hub advisory
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout PR source without persisting credentials
+        uses: actions/checkout@v4
+        with:
+          ref: refs/pull/${{ github.event.pull_request.number }}/merge
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Remove checkout credential helper
+        run: git config --local --unset-all http.https://github.com/.extraheader || true
+
+      - name: Check refactor ripple (warning-only)
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          GITHUB_OUTPUT: ${{ runner.temp }}/ligo-ripple-output.txt
+        run: |
+          git config --local --unset-all http.https://github.com/.extraheader || true
+          node .github/harness/scripts/entangle.mjs --changed --base "$BASE_SHA" --head "$HEAD_SHA" --github-actions

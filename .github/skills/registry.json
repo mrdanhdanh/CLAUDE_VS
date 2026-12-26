@@ -197,6 +197,69 @@
       "description": "Craft làm clip dọc chuyên nghiệp (TikTok/Reels/Shorts) — safe zone 2026, lưới bố cục, type scale đọc trên mobile, hệ màu semantic, hook 3 giây, cấu trúc beat, retention, script math tiếng Việt, CTA/caption/hashtag. Use when làm clip, viết hook, storyboard, bố cục clip, màu sắc clip, nâng cấp clip, r",
       "file": "clip-craft/SKILL.md",
       "installedAt": "2026-09-26T06:20:54.949Z"
+    },
+    "fixbug": {
+      "source": "local",
+      "path": "skills/fixbug",
+      "ref": "local",
+      "enabled": true,
+      "description": "Fix bug gọn nhẹ: Reproduce → Root Cause → Fix → Verify → Learn. Lưu .agent/bugs/<slug>/bug.md và cập nhật docs/knowleged.md (bắt buộc đọc). Use when fixing bug, sửa lỗi, regression, hotfix — thay cho /harness full pipeline.",
+      "file": "fixbug/SKILL.md",
+      "installedAt": "2026-12-26T18:18:36.421Z"
+    },
+    "harness": {
+      "source": "local",
+      "path": "skills/harness",
+      "ref": "local",
+      "enabled": true,
+      "description": "harness",
+      "file": "harness/SKILL.md",
+      "installedAt": "2026-12-26T18:18:36.425Z"
+    },
+    "implement": {
+      "source": "local",
+      "path": "skills/implement",
+      "ref": "local",
+      "enabled": true,
+      "description": "implement",
+      "file": "implement/SKILL.md",
+      "installedAt": "2026-12-26T18:18:36.439Z"
+    },
+    "plan": {
+      "source": "local",
+      "path": "skills/plan",
+      "ref": "local",
+      "enabled": true,
+      "description": "plan",
+      "file": "plan/SKILL.md",
+      "installedAt": "2026-12-26T18:18:36.448Z"
+    },
+    "polish": {
+      "source": "local",
+      "path": "skills/polish",
+      "ref": "local",
+      "enabled": true,
+      "description": "polish",
+      "file": "polish/SKILL.md",
+      "installedAt": "2026-12-26T18:18:36.450Z"
+    },
+    "product": {
+      "source": "local",
+      "path": "skills/product",
+      "ref": "local",
+      "enabled": true,
+      "description": "product",
+      "file": "product/SKILL.md",
+      "installedAt": "2026-12-26T18:18:36.452Z"
+    },
+    "verify": {
+      "source": "local",
+      "path": "skills/verify",
+      "ref": "local",
+      "enabled": true,
+      "description": "Verify build/test/lint và tự fix loop đến khi pass. Chạy sau implement, trước khi done.",
+      "file": "verify/SKILL.md",
+      "installedAt": "2026-12-26T18:18:36.464Z"
     }
   }
 }

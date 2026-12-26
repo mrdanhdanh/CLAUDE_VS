@@ -19,6 +19,7 @@
  */
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -88,13 +89,17 @@ function runCheck(check, runner) {
   return { id: check.id, ref: check.ref, pass, ms, detail };
 }
 
+// prompts: 7 prompt đã được chuyển thành skills (commit 383abd4) → total 0 hợp lệ; 4 type còn lại vẫn bắt buộc non-empty.
+const REQUIRED_NONEMPTY = ['skills', 'instructions', 'agents', 'hooks'];
+
 function mirrorProblems(status) {
   const problems = [];
   if (status.generatedBy !== 'YUNIE') problems.push('generatedBy≠YUNIE');
   if (!status.health || status.health.status !== 'ok') problems.push(`health=${status.health && status.health.status}`);
   for (const type of ['skills', 'instructions', 'agents', 'prompts', 'hooks']) {
     const count = status.counts && status.counts[type];
-    if (!count || !(count.total > 0)) problems.push(`counts.${type} rỗng`);
+    if (!count || !Number.isFinite(count.total) || count.total < 0) problems.push(`counts.${type} thiếu/sai`);
+    else if (REQUIRED_NONEMPTY.includes(type) && !(count.total > 0)) problems.push(`counts.${type} rỗng`);
   }
   const generatedAt = Date.parse(status.generatedAt || '');
   if (!Number.isFinite(generatedAt)) problems.push('generatedAt không parse được');
@@ -159,11 +164,32 @@ function selfTest() {
   if (scaleProbe.pass) failed.push({ name: 'scale-missing-file-must-fail' });
   const staleProbe = checkCosmosFreshness(SCALE_PATH, Date.parse('2099-01-01T00:00:00Z'));
   if (staleProbe.pass || !staleProbe.detail.includes('cosmos:refresh')) failed.push({ name: 'scale-stale-must-fail' });
+  // mirror semantics: prompts=0 hợp lệ (đã chuyển thành skills) nhưng core type rỗng vẫn phải fail
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'power-check-'));
+  try {
+    const regFixture = path.join(tmpDir, 'registry.json');
+    fs.writeFileSync(regFixture, '{}');
+    const baseStatus = {
+      generatedBy: 'YUNIE', health: { status: 'ok' }, generatedAt: new Date(Date.now() + 1000).toISOString(),
+      counts: {
+        skills: { enabled: 1, total: 1 }, instructions: { enabled: 1, total: 1 }, agents: { enabled: 1, total: 1 },
+        prompts: { enabled: 0, total: 0 }, hooks: { enabled: 1, total: 1 },
+      },
+    };
+    const okPath = path.join(tmpDir, 'status-ok.json');
+    fs.writeFileSync(okPath, JSON.stringify(baseStatus));
+    if (!checkStatusMirror(okPath, regFixture).pass) failed.push({ name: 'mirror-prompts-zero-must-pass' });
+    const badPath = path.join(tmpDir, 'status-bad.json');
+    fs.writeFileSync(badPath, JSON.stringify({ ...baseStatus, counts: { ...baseStatus.counts, skills: { enabled: 0, total: 0 } } }));
+    if (checkStatusMirror(badPath, regFixture).pass) failed.push({ name: 'mirror-empty-core-type-must-fail' });
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
   if (failed.length) {
     console.error(`power-check self-test failed: ${failed.map(c => c.name).join(', ')}`);
     process.exit(1);
   }
-  console.log('power-check self-test: 7 cases passed');
+  console.log('power-check self-test: 9 cases passed');
 }
 
 function parseArgs(argv) {

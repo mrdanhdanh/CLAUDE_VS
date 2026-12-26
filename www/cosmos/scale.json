@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-09-27T14:43:14.819Z",
+  "generatedAt": "2026-12-26T18:31:24.156Z",
   "generatedBy": "cosmic-scale.mjs",
   "entropy": {
-    "S": 8,
-    "level": "low",
-    "advice": "Vũ trụ ổn định — giữ nhịp audit + generate-status đều.",
+    "S": 14,
+    "level": "medium",
+    "advice": "Entropy trung bình — bơm năng lượng: fix mismatch/draft, chạy generate-status, polish dead-code.",
     "parts": {
       "mismatch": 0,
       "drafts": 0,
-      "refused": 0,
+      "refused": 3,
       "disabled": 8,
       "failed": 0,
-      "refusedProbes": 31
+      "refusedProbes": 33
     }
   },
   "darkEnergy": {
     "D": 1,
-    "dissentRatio": 0.92,
-    "plansTotal": 50,
-    "plansWithDissent": 46,
+    "dissentRatio": 0.93,
+    "plansTotal": 55,
+    "plansWithDissent": 51,
     "plansLegacy": 49,
     "advice": "Dark energy vừa phải — các plan mới thêm Dissent Review gate (KN-018) để chống decollaboration."
   },
@@ -26,8 +26,8 @@
     "G": 8,
     "level": "high",
     "cutRatio": 0.8,
-    "plansTotal": 50,
-    "plansWithCut": 40,
+    "plansTotal": 55,
+    "plansWithCut": 44,
     "plansLegacy": 49,
     "advice": "Gravity mạnh — đa số PRD có dòng CẮT/YAGNI: scope được kiểm soát tốt."
   },
@@ -40,15 +40,15 @@
     "disabledGalaxies": 8
   },
   "counts": {
-    "knTotal": 82,
-    "bugsTotal": 69,
-    "auditTotal": 370
+    "knTotal": 89,
+    "bugsTotal": 71,
+    "auditTotal": 481
   },
   "capability": {
-    "kn": 82,
-    "skills": 22,
-    "e2eSpecs": 52,
-    "e2eTests": 300,
+    "kn": 89,
+    "skills": 29,
+    "e2eSpecs": 55,
+    "e2eTests": 335,
     "guards": 15
   },
   "mismatches": [],
@@ -71,22 +71,6 @@
     "ok": true
   },
   "history": [
-    {
-      "t": "2026-09-12T10:54:26.852Z",
-      "S": 5,
-      "level": "low",
-      "M": 0,
-      "D": 8,
-      "G": 4
-    },
-    {
-      "t": "2026-09-12T11:03:17.729Z",
-      "S": 7,
-      "level": "low",
-      "M": 0,
-      "D": 8,
-      "G": 4
-    },
     {
       "t": "2026-09-12T11:55:18.791Z",
       "S": 7,
@@ -471,6 +455,36 @@
         "e2eTests": 300,
         "guards": 15
       }
+    },
+    {
+      "t": "2026-12-26T18:25:38.304Z",
+      "S": 14,
+      "level": "medium",
+      "M": 8,
+      "D": 1,
+      "G": 8,
+      "C": {
+        "kn": 89,
+        "skills": 29,
+        "e2eSpecs": 55,
+        "e2eTests": 335,
+        "guards": 15
+      }
+    },
+    {
+      "t": "2026-12-26T18:31:24.156Z",
+      "S": 14,
+      "level": "medium",
+      "M": 8,
+      "D": 1,
+      "G": 8,
+      "C": {
+        "kn": 89,
+        "skills": 29,
+        "e2eSpecs": 55,
+        "e2eTests": 335,
+        "guards": 15
+      }
     }
   ],
   "capabilityDelta": null,
@@ -480,20 +494,20 @@
     "gate": false,
     "window": [
       {
-        "t": "2026-09-27T13:22:18.011Z",
-        "S": 8
-      },
-      {
-        "t": "2026-09-27T14:26:57.780Z",
-        "S": 8
-      },
-      {
         "t": "2026-09-27T14:33:32.069Z",
         "S": 8
       },
       {
         "t": "2026-09-27T14:43:14.819Z",
         "S": 8
+      },
+      {
+        "t": "2026-12-26T18:25:38.304Z",
+        "S": 14
+      },
+      {
+        "t": "2026-12-26T18:31:24.156Z",
+        "S": 14
       }
     ]
   }

@@ -5,9 +5,10 @@ import { test, expect } from '@playwright/test';
  * - 15 slide, aria-label "N trên 15" (hết stale "trên 12" từ thời 12 slide)
  * - Lab slide #11 eyebrow hiển thị đúng số "11 ·" (hết số cũ "08 ·")
  * - Tổng thời lượng 15 × 6s = 01:30 (hết placeholder "01:12")
- * - Slide 15 "Tương lai": dòng "Đã ship & gỡ khỏi backlog" + 6 đề tài mới
- *   (đồng bộ index.html#future-title sau commit 125ffc5; 2026-09-12: QEC → Light Echo; Cosmic Web → Gravitational Lensing; Hawking → Escape Velocity; Escape Velocity shipped (--trend gate); CMB Anisotropy shipped (stats --heatmap) → còn 4; bổ sung Supernova + Event Horizon Lock → 6)
- * - 2026-09-15: Lensing shipped (entangle --lens) → Cosmic Ray (flaky) → shipped-line +1, list vẫn 6 đề tài
+ * - Slide 15 "Tương lai": dòng "Đã ship & gỡ khỏi backlog" + 5 đề tài còn lại
+ *   (đồng bộ index.html#future-title; QEC → Light Echo; Cosmic Web → Gravitational Lensing; Hawking → Escape Velocity; Escape Velocity gate; CMB heatmap → còn 4; bổ sung Supernova + Event Horizon Lock → 6)
+ * - 2026-09-15: Lensing shipped → Cosmic Ray, vẫn sáu đề tài.
+ * - 2026-10-02: Wormhole context capsule shipped → list shrinks to five remaining topics.
  * Evidence → .agent/plans/cosmos-slides-refresh/verify/
  */
 
@@ -48,8 +49,9 @@ test('slide 15 — "Đã ship" + 6 đề tài mới, hết Multiverse picker', a
   const slide = page.locator('#s12');
 
   await expect(slide).toContainText('Đã ship');
-  await expect(slide).toContainText('6 đề tài mới');
-  for (const topic of ['Cosmic Ray', 'LIGO', 'Light Echo', 'Wormhole', 'Supernova', 'Event Horizon Lock']) {
+  await expect(slide).toContainText('5 đề tài mới');
+  await expect(slide.locator('.shipped-line')).toContainText('Wormhole');
+  for (const topic of ['Cosmic Ray', 'LIGO', 'Light Echo', 'Supernova', 'Event Horizon Lock']) {
     await expect(slide).toContainText(topic);
   }
   // QEC + Cosmic Web + Hawking + Escape Velocity + CMB + Lensing đã ship → nằm trong dòng "Đã ship", không trong danh sách chờ
@@ -58,7 +60,7 @@ test('slide 15 — "Đã ship" + 6 đề tài mới, hết Multiverse picker', a
   await expect(slide.locator('.shipped-line')).toContainText('Escape Velocity');
   await expect(slide.locator('.shipped-line')).toContainText('CMB Anisotropy');
   await expect(slide.locator('.shipped-line')).toContainText('Gravitational Lensing');
-  await expect(slide.locator('.eta-chip')).toHaveCount(6);
+  await expect(slide.locator('.eta-chip')).toHaveCount(5);
   await expect(slide).not.toContainText('Multiverse picker');
 
   expect(errors).toEqual([]);

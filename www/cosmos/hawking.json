@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-09-27T14:43:14.904Z",
+  "generatedAt": "2026-12-26T18:31:24.299Z",
   "generatedBy": "auto-learn.mjs watchdog",
   "policy": {
     "escalateDays": 30,
     "evaporateDays": 90
   },
   "counts": {
-    "bugsTotal": 69,
+    "bugsTotal": 71,
     "open": 0,
     "fresh": 0,
     "escalate": 0,
     "evaporate": 0,
-    "closed": 69
+    "closed": 71
   },
   "bugs": []
 }

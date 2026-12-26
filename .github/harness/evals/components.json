@@ -79,9 +79,9 @@
       "id": "power-check-self-test",
       "name": "power-check — aggregator fail-closed (no silent pass)",
       "ref": "KN-074",
-      "claim": "missing marker / drift / exit lệch / arg rác / mirror + scale stale đều phải ĐỎ",
+      "claim": "missing marker / drift / exit lệch / arg rác / mirror + scale stale đều phải ĐỎ; prompts=0 hợp lệ, core type rỗng vẫn ĐỎ",
       "cmd": "node .github/harness/scripts/power-check.mjs --self-test",
-      "expect": { "exit": 0, "stdout": "power-check self-test: 7 cases passed" }
+      "expect": { "exit": 0, "stdout": "power-check self-test: 9 cases passed" }
     },
     {
       "id": "rank-stability-selftest",

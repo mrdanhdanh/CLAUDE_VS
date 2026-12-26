@@ -178,6 +178,34 @@ function policyDigestSync() {
   } catch { return null; }
 }
 
+// Exclusive lock file (O_EXCL 'wx', 0 deps) — serialize read-tail → hash → append.
+// Without it two concurrent `audit.mjs log` calls read the same tail and fork the hash chain (incident 2026-10-02, line 474/475).
+async function withAuditLock(fn, { timeoutMs = 10000, staleMs = 30000 } = {}) {
+  const lockPath = AUDIT_PATH + '.lock';
+  await fs.mkdir(path.dirname(lockPath), { recursive: true });
+  const started = Date.now();
+  for (;;) {
+    try {
+      const fh = await fs.open(lockPath, 'wx');
+      try { await fh.writeFile(`${process.pid} ${Date.now()}\n`, 'utf8'); } finally { await fh.close(); }
+      break;
+    } catch (e) {
+      if (e.code !== 'EEXIST') throw e;
+      try {
+        const st = await fs.stat(lockPath);
+        if (Date.now() - st.mtimeMs > staleMs) { await fs.rm(lockPath, { force: true }); continue; } // holder crashed
+      } catch {}
+      if (Date.now() - started > timeoutMs) throw new Error(`audit lock timeout (${lockPath})`);
+      await new Promise(r => setTimeout(r, 20));
+    }
+  }
+  try {
+    return await fn();
+  } finally {
+    await fs.rm(lockPath, { force: true }).catch(() => {});
+  }
+}
+
 async function cmdLog(args) {
   const tool = args.tool || args.t;
   const target = args.target || args.tgt || '';
@@ -203,57 +231,59 @@ async function cmdLog(args) {
   }
 
   // hash-chain (KN-012, BTP notary-lite): prevHash + sha256 → tamper-evident
-  let prevHash = 'GENESIS';
-  try {
-    if (existsSync(AUDIT_PATH)) {
-      const prev = (await fs.readFile(AUDIT_PATH, 'utf8')).trim().split('\n').filter(Boolean).pop();
-      if (prev) {
-        const last = JSON.parse(prev);
-        if (last.hash) prevHash = last.hash;
+  await withAuditLock(async () => {
+    let prevHash = 'GENESIS';
+    try {
+      if (existsSync(AUDIT_PATH)) {
+        const prev = (await fs.readFile(AUDIT_PATH, 'utf8')).trim().split('\n').filter(Boolean).pop();
+        if (prev) {
+          const last = JSON.parse(prev);
+          if (last.hash) prevHash = last.hash;
+        }
       }
-    }
-  } catch {}
-  const event = {
-    ts: new Date().toISOString(),
-    actor,
-    tool,
-    target: redactTarget(target),
-    decision,
-    rule,
-    durationMs: durationMs ?? null,
-    error: error ? String(error).slice(0, 500) : null,
-    intent: intent || null,
-    requestId: crypto.randomBytes(3).toString('hex'),
-    prevHash,
-    ...(policyDigest ? { policyDigest } : {}),
-    ...(tokens !== null ? { tokens } : {}),
-    ...(traceId ? { traceId: String(traceId).slice(0, 64) } : {}),
-    ...(spanId ? { spanId: String(spanId).slice(0, 64) } : {}),
-    ...(parentSpan ? { parentSpan: String(parentSpan).slice(0, 64) } : {}),
-  };
-  event.hash = canonicalHash(prevHash, event);
+    } catch {}
+    const event = {
+      ts: new Date().toISOString(),
+      actor,
+      tool,
+      target: redactTarget(target),
+      decision,
+      rule,
+      durationMs: durationMs ?? null,
+      error: error ? String(error).slice(0, 500) : null,
+      intent: intent || null,
+      requestId: crypto.randomBytes(3).toString('hex'),
+      prevHash,
+      ...(policyDigest ? { policyDigest } : {}),
+      ...(tokens !== null ? { tokens } : {}),
+      ...(traceId ? { traceId: String(traceId).slice(0, 64) } : {}),
+      ...(spanId ? { spanId: String(spanId).slice(0, 64) } : {}),
+      ...(parentSpan ? { parentSpan: String(parentSpan).slice(0, 64) } : {}),
+    };
+    event.hash = canonicalHash(prevHash, event);
 
-  // P0-4 Receipt: JCS canonical + Ed25519 sign (0 deps, node:crypto)
-  let sigInfo = '';
-  try {
-    const kp = await getOrCreateKeypair();
-    if (kp.unsupported) {
-      console.error(`⚠️ ed25519 unsupported: ${kp.error} — logging without signature`);
-    } else {
-      if (kp._created) console.error(`⚠️ created new audit keypair at .agent/audit.key (keep private, never commit)`);
-      const payload = receiptPayload(event);
-      const canon = canonicalize(payload);
-      event.sig = signPayload(canon, kp.priv);
-      event.pub = kp.pub;
-      sigInfo = ` sig=${String(event.sig).slice(0, 12)}…`;
+    // P0-4 Receipt: JCS canonical + Ed25519 sign (0 deps, node:crypto)
+    let sigInfo = '';
+    try {
+      const kp = await getOrCreateKeypair();
+      if (kp.unsupported) {
+        console.error(`⚠️ ed25519 unsupported: ${kp.error} — logging without signature`);
+      } else {
+        if (kp._created) console.error(`⚠️ created new audit keypair at .agent/audit.key (keep private, never commit)`);
+        const payload = receiptPayload(event);
+        const canon = canonicalize(payload);
+        event.sig = signPayload(canon, kp.priv);
+        event.pub = kp.pub;
+        sigInfo = ` sig=${String(event.sig).slice(0, 12)}…`;
+      }
+    } catch (e) {
+      console.error(`⚠️ sign failed: ${e.message} — logging without signature`);
     }
-  } catch (e) {
-    console.error(`⚠️ sign failed: ${e.message} — logging without signature`);
-  }
 
-  await fs.mkdir(path.dirname(AUDIT_PATH), { recursive: true });
-  await fs.appendFile(AUDIT_PATH, JSON.stringify(event) + '\n', 'utf8');
-  console.log(`✅ audit logged: ${event.decision} ${event.tool} ${event.target} ${event.rule ? '(' + event.rule + ')' : ''} [${event.requestId}] hash=${event.hash}${sigInfo}`);
+    await fs.mkdir(path.dirname(AUDIT_PATH), { recursive: true });
+    await fs.appendFile(AUDIT_PATH, JSON.stringify(event) + '\n', 'utf8');
+    console.log(`✅ audit logged: ${event.decision} ${event.tool} ${event.target} ${event.rule ? '(' + event.rule + ')' : ''} [${event.requestId}] hash=${event.hash}${sigInfo}`);
+  });
 }
 
 async function cmdKeygen() {

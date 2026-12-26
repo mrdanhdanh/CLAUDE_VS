@@ -10,7 +10,9 @@
  *   --lens  : Gravitational Lensing v3 — blast radius 2-hop (pre-flight trước refactor):
  *             hop1 = ai ref X trực tiếp · hop2 = ai ref người đó · testSet = test trong blast
  *             text-refs reachability (edges như --graph) — KHÔNG phải runtime impact
+ *   --changed --base <SHA> --head <SHA> : PR refactor-ripple alerts + advisory lens from exact Git diff
  * 0 deps, Node 18+, chỉ đọc (trừ file --out).
+ * SECURITY: --changed requires a trusted PR checkout; do not run on fork code under pull_request_target.
  *
  * Usage:
  *   node .github/harness/scripts/entangle.mjs --file www/cosmos/index.html
@@ -18,7 +20,8 @@
  *   node .github/harness/scripts/entangle.mjs --file www/cosmos/index.html --max 30
  *   node .github/harness/scripts/entangle.mjs --graph [--json] [--out www/cosmos/graph.json] [--max N]
  *   node .github/harness/scripts/entangle.mjs --lens --file <path> [--hops 2] [--json] [--max N] [--out file]
- * Exit: 0 OK · 1 file không tồn tại / thiếu --file.
+ *   node .github/harness/scripts/entangle.mjs --changed --base <SHA> --head <SHA> [--json] [--github-actions]
+ * Exit: 0 OK · 1 legacy --file error · 2 changed-mode validation/git error.
  */
 import fs from 'node:fs/promises';
 import { existsSync, statSync } from 'node:fs';
@@ -28,6 +31,9 @@ import { fileURLToPath } from 'node:url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+const MAX_CHANGED_PATHS = 5000;
+const MAX_LENS_RESULTS = 200;
+const FULL_COMMIT_SHA = /^[a-f\d]{40}$/i;
 const GITHUB_DIR = path.resolve(__dirname, '..', '..'); // .github/harness/scripts → .github
 const ROOT = path.resolve(GITHUB_DIR, '..');            // → repo root
 
@@ -39,6 +45,175 @@ const GENERIC_BASENAMES = new Set(['index.html', 'index.js', 'index.mjs', 'index
 const MAX_FILE_BYTES = 512 * 1024;
 
 const rel = (p) => path.relative(ROOT, p).replace(/\\/g, '/');
+
+function validateRelativePath(input) {
+  if (typeof input !== 'string' || !input || /[\u0000-\u001f\u007f]/.test(input) || input.includes('\\')) return false;
+  if (input.startsWith('/') || /^[A-Za-z]:/.test(input)) return false;
+  const segments = input.split('/');
+  return !segments.some((segment) => !segment || segment === '.' || segment === '..');
+}
+
+function validateCommitSha(sha) {
+  if (!FULL_COMMIT_SHA.test(sha)) throw new Error(`Invalid commit SHA "${sha}"; expected a 40-character commit SHA`);
+  const resolved = execFileSync('git', ['rev-parse', '--verify', `${sha}^{commit}`], { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+  if (resolved.toLowerCase() !== sha.toLowerCase()) throw new Error(`Commit SHA did not resolve exactly: ${sha}`);
+  return resolved;
+}
+
+function changedArgs(args) {
+  const values = new Map();
+  const flags = new Set(['--changed', '--json', '--github-actions']);
+  for (let index = 0; index < args.length; index++) {
+    const arg = args[index];
+    if (flags.has(arg)) continue;
+    if (arg === '--base' || arg === '--head') {
+      if (values.has(arg) || !args[index + 1] || args[index + 1].startsWith('--')) {
+        throw new Error('Usage: --changed --base <SHA> --head <SHA> [--json] [--github-actions]');
+      }
+      values.set(arg, args[++index]);
+      continue;
+    }
+    throw new Error('Usage: --changed --base <SHA> --head <SHA> [--json] [--github-actions]');
+  }
+  if (!flags.has('--changed') || !values.has('--base') || !values.has('--head')) {
+    throw new Error('Usage: --changed --base <SHA> --head <SHA> [--json] [--github-actions]');
+  }
+  return {
+    base: values.get('--base'),
+    head: values.get('--head'),
+    githubActions: args.includes('--github-actions'),
+  };
+}
+
+function githubEscape(value) {
+  return String(value).replace(/%/g, '%25').replace(/\r/g, '%0D').replace(/\n/g, '%0A').replace(/:/g, '%3A').replace(/,/g, '%2C');
+}
+
+function uniqueSorted(values) {
+  return [...new Set(values)].sort((a, b) => a.localeCompare(b));
+}
+
+function distanceData(edges) {
+  const reverse = new Map();
+  for (const edge of edges) {
+    if (!reverse.has(edge.to)) reverse.set(edge.to, new Set());
+    reverse.get(edge.to).add(edge.from);
+  }
+  return reverse;
+}
+
+function calculateChangedLens(reverse, target, maxResults = MAX_LENS_RESULTS) {
+  const depths = new Map([[target, 0]]);
+  let frontier = [target];
+  const blastRadius = [];
+  const countsByHop = {};
+  for (let hop = 1; hop <= 2; hop++) {
+    const next = new Set();
+    for (const item of frontier) for (const source of reverse.get(item) || []) {
+      if (!depths.has(source)) { depths.set(source, hop); next.add(source); }
+    }
+    countsByHop[String(hop)] = next.size;
+    for (const file of [...next].sort()) {
+      const parentNodes = uniqueSorted([...(reverse.get(file) || [])].filter((item) => depths.get(item) === hop - 1));
+      blastRadius.push({ file, hop, via: parentNodes.slice(0, 20), referrers: parentNodes.length });
+    }
+    frontier = [...next];
+  }
+  const sorted = blastRadius.sort((a, b) => a.hop - b.hop || a.file.localeCompare(b.file));
+  const testSet = sorted.filter(({ file }) => isTestPath(file));
+  return {
+    countsByHop,
+    blastRadius: sorted.slice(0, maxResults),
+    testSet: testSet.slice(0, maxResults),
+    truncated: sorted.length > maxResults || testSet.length > maxResults,
+  };
+}
+
+async function changedReport(config) {
+  const base = validateCommitSha(config.base);
+  const head = validateCommitSha(config.head);
+  const mergeBase = execFileSync('git', ['merge-base', base, head], { cwd: ROOT, encoding: 'utf8' }).trim();
+  const rawChanges = execFileSync('git', ['diff', '--name-only', '-z', `${mergeBase}...${head}`], {
+    cwd: ROOT, encoding: 'buffer', maxBuffer: 16 * 1024 * 1024,
+  });
+  const changedPaths = uniqueSorted(rawChanges.toString('utf8').split('\0').filter(Boolean));
+  if (changedPaths.length > MAX_CHANGED_PATHS) throw new Error(`Changed path count exceeds limit ${MAX_CHANGED_PATHS}`);
+  const invalidPaths = changedPaths.filter((file) => !validateRelativePath(file));
+  if (invalidPaths.length) throw new Error(`Unsafe repository-relative changed paths: ${invalidPaths.map((file) => JSON.stringify(file)).join(', ')}`);
+
+  const { allFiles, edges } = await scanGraph();
+  const reverse = distanceData(edges);
+  const hubThreshold = HUB_MIN;
+  const hubs = [];
+  const unscannedPaths = [];
+  const deletedPaths = [];
+  const normalRoot = path.resolve(ROOT) + path.sep;
+  for (const file of changedPaths) {
+    const target = path.resolve(ROOT, ...file.split('/'));
+    if (!target.startsWith(normalRoot) || !allFiles.includes(file)) {
+      unscannedPaths.push(file);
+      if (!existsSync(target)) deletedPaths.push(file);
+      continue;
+    }
+    const referrers = uniqueSorted([...(reverse.get(file) || [])]);
+    if (referrers.length >= hubThreshold) hubs.push({
+      file,
+      refs: referrers.length,
+      referrers: referrers.slice(0, 100),
+      referrersTruncated: referrers.length > 100,
+    });
+  }
+  const alerts = hubs.map((hub) => ({ ...hub, ...calculateChangedLens(reverse, hub.file) }));
+  const noHubMatched = changedPaths.length > 0 && alerts.length === 0 && unscannedPaths.length === 0;
+  const report = {
+    generatedAt: new Date().toISOString(),
+    generatedBy: 'entangle.mjs --changed',
+    base,
+    head,
+    changedPaths,
+    scanned: { files: allFiles.length, edges: edges.length },
+    hubThreshold,
+    alerts,
+    unscannedPaths: uniqueSorted(unscannedPaths),
+    deletedPaths: uniqueSorted(deletedPaths),
+    noHubMatched,
+    verification: { required: alerts.length > 0 || unscannedPaths.length > 0, testsExecuted: false, testSetIsAdvisory: true },
+    method: LENS_METHOD,
+    disclaimer: noHubMatched
+      ? 'No hub was found by this static text-reference scan; this does not prove the change is safe.'
+      : 'Text-reference reachability only; not a runtime impact graph. Suggested preflight paths are not complete coverage and were not executed.',
+  };
+  return report;
+}
+
+function emitChangedActions(report) {
+  for (const alert of report.alerts) {
+    console.log(`::warning file=${githubEscape(alert.file)},title=Refactor ripple::${alert.refs} incoming text references; review two-hop blast radius and advisory testSet; tests not executed.`);
+  }
+  for (const file of report.unscannedPaths) {
+    console.log(`::warning title=Changed path needs manual review::${githubEscape(file)} was deleted or unavailable in the scanned base; no hub analysis was possible.`);
+  }
+  if (report.noHubMatched) console.log(`::notice title=No referrer hub found::${report.disclaimer}`);
+  console.log('');
+}
+
+async function runChanged(args) {
+  let config;
+  try {
+    config = changedArgs(args);
+    const report = await changedReport(config);
+    if (config.githubActions) emitChangedActions(report);
+    console.log(JSON.stringify(report, null, 2));
+    if (process.env.GITHUB_OUTPUT) {
+      const warningCount = report.alerts.length + report.unscannedPaths.length;
+      await fs.appendFile(process.env.GITHUB_OUTPUT, `alerts=${warningCount}\nno_hub_matched=${report.noHubMatched}\n`, 'utf8');
+    }
+    return;
+  } catch (error) {
+    console.error(String(error?.message || error));
+    process.exitCode = 2;
+  }
+}
 
 async function* walk(dir, depth = 0) {
   if (depth > 14) return;
@@ -117,6 +292,7 @@ async function reverseRefs(targetAbs, needles) {
 
 async function main() {
   const args = process.argv.slice(2);
+  if (args.includes('--changed')) return runChanged(args);
   if (args.includes('--lens')) return runLens(args);
   if (args.includes('--graph')) return runGraph(args);
   const fi = args.indexOf('--file');

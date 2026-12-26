@@ -22,6 +22,7 @@ TestResults/
 
 # ===== Governance — audit + credentials (never commit) =====
 .agent/audit.jsonl
+.agent/audit.jsonl.lock
 .agent/credentials.enc.json
 .agent/credentials.key
 .agent/credentials.key.bak
@@ -30,6 +31,7 @@ TestResults/
 # ===== Memory — working/short ephemeral (local only) =====
 .agent/memory/working.jsonl
 .agent/memory/short.jsonl
+.agent/memory/wormhole/
 # ===== Workflows — run checkpoints (local only) =====
 .agent/runs/
 # ===== CUA — evidence (local only) =====

@@ -16,12 +16,18 @@
 node .github/harness/scripts/context.mjs quarantine --text "<candidate>"
 node .github/harness/scripts/context.mjs compress --max-chars 2000 --file hits.json
 node .github/harness/scripts/context.mjs isolate --subtask "plan" --subtask "implement"
+echo "Bound retry to three attempts." | node .github/harness/scripts/context.mjs isolate --send "implement" --from "plan"
+node .github/harness/scripts/context.mjs isolate --send "implement" --from "plan" --summary "Bound retry to three attempts."
+node .github/harness/scripts/context.mjs isolate --inspect <capsule-id>
+node .github/harness/scripts/context.mjs isolate --receive <capsule-id> --subtask "implement"
 node .github/harness/scripts/context.mjs inspect --file hits.json
 ```
 - **Quarantine trước:** validate + redact secret (`sk-`, `cpk-`), reject prompt-injection pattern.
 - **Compress:** giữ top-score, truncate snippet — không drop hit quan trọng.
-- **Isolate:** mỗi subtask 1 bounded summary (max 1000 chars), không lẫn.
-- **Inspect:** chỉ counts/ids/hashes — không log raw prompt.
+- **Isolate:** `--subtask` không tham số khác vẫn tạo slot rỗng tương thích ngược. Gửi summary bằng `isolate --send "implement" --from "plan" --summary "..."` hoặc từ stdin qua pipe; lấy capsule ID từ JSON. Đọc summary thẳng từ `--summary-file` bị từ chối. TTL mặc định 24 giờ (tối đa 7 ngày), nội dung ≤1000 ký tự Unicode. `WORMHOLE_DIR` có thể trỏ vào thư mục riêng khi test; mặc định dữ liệu ở `.agent/memory/wormhole/` (local checkout only, gitignored, survive restart/F5 cho tới khi nhận hoặc hết hạn).
+- **Inspect:** `isolate --inspect <id>` trả metadata, không trả summary.
+- **Receive:** chỉ `isolate --receive <id> --subtask "implement"` mới trả summary; phải khớp đích, capsule chưa hết hạn và chưa nhận trước đó. Receive xóa capsule chỉ sau khi xác thực/quarantine thành công.
+- **Trust:** capsule và summary là dữ liệu **untrusted** (`trusted: false`), không có quyền instruction; secrets-shaped strings bị redact, prompt-injection bị quarantine; không tự chèn/thực thi summary trong agent, không đồng bộ mạng. Wrong target không tiêu hủy capsule.
 
 ### 2. Failures & Fix (Lesson 12)
 | Failure | Dấu hiệu | Fix |

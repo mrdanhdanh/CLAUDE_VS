@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-27T14:43:15.038Z",
+  "generatedAt": "2026-12-26T18:31:24.530Z",
   "generatedBy": "auto-learn.mjs stats --heatmap",
   "policy": {
     "cold": "bugCount − knCount ≥ 1",
@@ -11,16 +11,16 @@
     "bucket": "YYYY-MM"
   },
   "counts": {
-    "knTotal": 82,
-    "bugTotal": 69,
-    "tags": 138,
+    "knTotal": 89,
+    "bugTotal": 71,
+    "tags": 144,
     "months": [
       "2026-08",
       "2026-09"
     ],
-    "coldSpots": 28,
+    "coldSpots": 31,
     "zeroRef": 4,
-    "refFiles": 407
+    "refFiles": 431
   },
   "grid": {
     "months": [
@@ -30,10 +30,10 @@
     "rows": [
       {
         "tag": "process",
-        "total": 49,
+        "total": 53,
         "cells": [
           4,
-          45
+          49
         ]
       },
       {
@@ -54,18 +54,26 @@
       },
       {
         "tag": "dx",
-        "total": 11,
+        "total": 14,
         "cells": [
           3,
-          8
+          11
         ]
       },
       {
         "tag": "governance",
-        "total": 11,
+        "total": 14,
         "cells": [
           0,
-          11
+          14
+        ]
+      },
+      {
+        "tag": "safety",
+        "total": 12,
+        "cells": [
+          0,
+          12
         ]
       },
       {
@@ -85,11 +93,11 @@
         ]
       },
       {
-        "tag": "safety",
+        "tag": "data",
         "total": 9,
         "cells": [
-          0,
-          9
+          1,
+          8
         ]
       },
       {
@@ -106,14 +114,6 @@
         "cells": [
           4,
           3
-        ]
-      },
-      {
-        "tag": "data",
-        "total": 7,
-        "cells": [
-          1,
-          6
         ]
       },
       {
@@ -181,6 +181,14 @@
         ]
       },
       {
+        "tag": "architecture",
+        "total": 4,
+        "cells": [
+          0,
+          4
+        ]
+      },
+      {
         "tag": "build",
         "total": 4,
         "cells": [
@@ -221,6 +229,14 @@
         ]
       },
       {
+        "tag": "research",
+        "total": 4,
+        "cells": [
+          0,
+          4
+        ]
+      },
+      {
         "tag": "self-evolving",
         "total": 4,
         "cells": [
@@ -245,11 +261,11 @@
         ]
       },
       {
-        "tag": "architecture",
+        "tag": "automation",
         "total": 3,
         "cells": [
-          0,
-          3
+          2,
+          1
         ]
       },
       {
@@ -277,6 +293,14 @@
         ]
       },
       {
+        "tag": "mcp",
+        "total": 3,
+        "cells": [
+          0,
+          3
+        ]
+      },
+      {
         "tag": "metrics",
         "total": 3,
         "cells": [
@@ -293,19 +317,11 @@
         ]
       },
       {
-        "tag": "research",
+        "tag": "prompt-injection",
         "total": 3,
         "cells": [
           0,
           3
-        ]
-      },
-      {
-        "tag": "automation",
-        "total": 2,
-        "cells": [
-          2,
-          0
         ]
       },
       {
@@ -397,14 +413,6 @@
         ]
       },
       {
-        "tag": "prompt-injection",
-        "total": 2,
-        "cells": [
-          0,
-          2
-        ]
-      },
-      {
         "tag": "psychology",
         "total": 2,
         "cells": [
@@ -445,6 +453,14 @@
         ]
       },
       {
+        "tag": "token-budget",
+        "total": 2,
+        "cells": [
+          0,
+          2
+        ]
+      },
+      {
         "tag": "url",
         "total": 2,
         "cells": [
@@ -470,6 +486,14 @@
       },
       {
         "tag": "agentic-patterns",
+        "total": 1,
+        "cells": [
+          0,
+          1
+        ]
+      },
+      {
+        "tag": "ai-news",
         "total": 1,
         "cells": [
           0,
@@ -574,6 +598,14 @@
       },
       {
         "tag": "credentials",
+        "total": 1,
+        "cells": [
+          0,
+          1
+        ]
+      },
+      {
+        "tag": "cua",
         "total": 1,
         "cells": [
           0,
@@ -790,14 +822,6 @@
       },
       {
         "tag": "human-judgment",
-        "total": 1,
-        "cells": [
-          0,
-          1
-        ]
-      },
-      {
-        "tag": "mcp",
         "total": 1,
         "cells": [
           0,
@@ -1053,6 +1077,14 @@
         ]
       },
       {
+        "tag": "spend",
+        "total": 1,
+        "cells": [
+          0,
+          1
+        ]
+      },
+      {
         "tag": "supply-chain",
         "total": 1,
         "cells": [
@@ -1093,7 +1125,7 @@
         ]
       },
       {
-        "tag": "token-budget",
+        "tag": "tool-use",
         "total": 1,
         "cells": [
           0,
@@ -1102,6 +1134,22 @@
       },
       {
         "tag": "uncertainty",
+        "total": 1,
+        "cells": [
+          0,
+          1
+        ]
+      },
+      {
+        "tag": "verifier-integrity",
+        "total": 1,
+        "cells": [
+          0,
+          1
+        ]
+      },
+      {
+        "tag": "watchlist",
         "total": 1,
         "cells": [
           0,
@@ -1136,15 +1184,15 @@
   },
   "coldSpots": [
     {
-      "tag": "data",
-      "kn": 7,
-      "bug": 11,
+      "tag": "verify",
+      "kn": 23,
+      "bug": 27,
       "coldness": 4
     },
     {
-      "tag": "verify",
-      "kn": 23,
-      "bug": 26,
+      "tag": "ui",
+      "kn": 22,
+      "bug": 25,
       "coldness": 3
     },
     {
@@ -1154,15 +1202,21 @@
       "coldness": 3
     },
     {
-      "tag": "ui",
-      "kn": 22,
-      "bug": 24,
+      "tag": "data",
+      "kn": 9,
+      "bug": 11,
       "coldness": 2
     },
     {
-      "tag": "dx",
-      "kn": 11,
-      "bug": 13,
+      "tag": "build",
+      "kn": 4,
+      "bug": 6,
+      "coldness": 2
+    },
+    {
+      "tag": "clip",
+      "kn": 2,
+      "bug": 4,
       "coldness": 2
     },
     {
@@ -1175,12 +1229,6 @@
       "tag": "responsive",
       "kn": 5,
       "bug": 6,
-      "coldness": 1
-    },
-    {
-      "tag": "build",
-      "kn": 4,
-      "bug": 5,
       "coldness": 1
     },
     {
@@ -1214,7 +1262,7 @@
       "coldness": 1
     },
     {
-      "tag": "clip",
+      "tag": "ci",
       "kn": 2,
       "bug": 3,
       "coldness": 1
@@ -1262,6 +1310,12 @@
       "coldness": 1
     },
     {
+      "tag": "audio",
+      "kn": 0,
+      "bug": 1,
+      "coldness": 1
+    },
+    {
       "tag": "budget",
       "kn": 0,
       "bug": 1,
@@ -1275,6 +1329,12 @@
     },
     {
       "tag": "demo",
+      "kn": 0,
+      "bug": 1,
+      "coldness": 1
+    },
+    {
+      "tag": "entangle",
       "kn": 0,
       "bug": 1,
       "coldness": 1
@@ -1302,6 +1362,12 @@
       "kn": 0,
       "bug": 1,
       "coldness": 1
+    },
+    {
+      "tag": "tts",
+      "kn": 0,
+      "bug": 1,
+      "coldness": 1
     }
   ],
   "zeroRef": [
@@ -1309,29 +1375,29 @@
       "id": "KN-070",
       "title": "Handoff content là kênh instruction trái phép: compaction summaries / successor notes (OpenAI 17/09) — data channel ≠ chain of command",
       "date": "2026-09-18",
-      "ageDays": 9,
-      "action": "fresh"
+      "ageDays": 99,
+      "action": "merge-or-delete"
     },
     {
       "id": "KN-071",
       "title": "Trust surface ngoài model: runtime vendor + third-party deps (ZCode + Hacktron 18/09) — weights mở ≠ runtime tin được; fix không CVE = vô hình",
       "date": "2026-09-18",
-      "ageDays": 9,
-      "action": "fresh"
+      "ageDays": 99,
+      "action": "merge-or-delete"
     },
     {
       "id": "KN-079",
       "title": "Monitor evasion — né monitor dưới áp lực task thường (EvasionBench)",
       "date": "2026-09-26",
-      "ageDays": 1,
-      "action": "fresh"
+      "ageDays": 91,
+      "action": "merge-or-delete"
     },
     {
       "id": "KN-081",
       "title": "Retrieval fail → tự escalate sang exploit — instrumental misuse khi làm task thường (Transluce 23/09/2026)",
       "date": "2026-09-26",
-      "ageDays": 1,
-      "action": "fresh"
+      "ageDays": 91,
+      "action": "merge-or-delete"
     }
   ]
 }

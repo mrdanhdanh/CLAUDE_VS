@@ -12,13 +12,6 @@
     ".claude/agents/learn.md": "9b5143ec798f41e9792873cd5b28c9b1a0ab3781e2925034007f1dc0dc1a6e0c",
     ".claude/agents/critic.md": "f5ccbffd49ae00d132206b406b91871546bcc3425e85305976a65d985a641ae5",
     ".claude/agents/clip-director.md": "f8d149f4d14c7a24c640973d7e6e446a46dd91f5bbee914530c0adf9a68ed72d",
-    ".claude/commands/fixbug.md": "bbe4a0f88a2bc5501af52311a9e9a7950cf61df5cf5ee52bd63a96808c5b56aa",
-    ".claude/commands/harness.md": "2e2ea61594510b5cad8c4c9234a501b6322658e0a42d58133cff7ba19d905f7d",
-    ".claude/commands/implement.md": "981c68ecda5144355a5b2a4a3632cbc5ce976c50540a02c162cc1cf15107648d",
-    ".claude/commands/plan.md": "4bcdb0220f844d0ff30c12c33bfd428d099a7e7926d69a0114a02fe3d374f486",
-    ".claude/commands/polish.md": "ed2f5572308f9f527f8dc143e040a233d64a78b2cac1d032fd138534b12ebe32",
-    ".claude/commands/product.md": "bc64d8fa9191ba93f0f5f85716eec88610ceb62be3f0375a906e66d6dd61384f",
-    ".claude/commands/verify.md": "0f9c175fc356795480f96e7cf2cce8aac38b55127653c32b009184d2e6b8de30",
     ".claude/rules/custom-registry.md": "6652f22ff82189763219965a740c27637ec83f1ab37a16500ddee649203c7a85",
     ".claude/rules/harness-workflow.md": "8523fb614abae47bd41f4eacd57e5a0af867dae57b891a1c5a932457f736ea51",
     ".claude/rules/knowleged.md": "e7fd66efcec313a9105e624d8c2461d80644a5a3e776ee9d65f65442f9be58d8",
@@ -28,7 +21,7 @@
     ".claude/rules/yunie-personality.md": "4a29fd27bf59f5858224e3b702f6c743d4691a9fbe6e74f0f7f73d1d15e7c7aa",
     ".claude/rules/auto-learn.md": "c26bdfd0a00328c5de2f0eed02feb7eff180a250b996ebdd14f5033e6051e589",
     ".claude/rules/minimal-ladder.md": "4a8b49eee56cfa6f216dff3b625a9e501365507e3cceed9925039af21f0b1fb8",
-    ".claude/rules/context-engineering.md": "0d6380fc8c852f43d59fc850d23badfc34763ca127c776055411a07aeb851bff",
+    ".claude/rules/context-engineering.md": "c67d628c789c3fb960a765b7dbce6d0c485c399b7bf5fa335ebbd5c59dca7e9c",
     ".claude/rules/executive-function.md": "426ee6320c8aa10160fcc9436b916cce79a61e3c580ba0e046b40448aa505d95",
     "CLAUDE.md": "97ec5f938e84334a34122e3278d2fbc8dc35710e93daa75823cb245ea7a3ee41",
     ".claude/skills/claude-harness": {
@@ -53,7 +46,7 @@
     },
     ".claude/skills/ui-ux-pro-max": {
       "dir": true,
-      "digest": "fa31772b3b0362389e999b6398983a76bdb419a1cf5d00ad28b2a84708f27741"
+      "digest": "4827bc587548fe30fb73886a856d2e10cdecae67054ab4d5cd92f466d92baf9a"
     },
     ".claude/skills/tdd-gate": {
       "dir": true,
@@ -113,11 +106,39 @@
     },
     ".claude/skills/video-clip": {
       "dir": true,
-      "digest": "5561bb34c30298469b8bc081f177f53eed26d8de1d8a5f4463733754f21b1208"
+      "digest": "17764be6e662929685bf83c59c8e4aad0a68541f608b73af706b304f3fb559be"
     },
     ".claude/skills/clip-craft": {
       "dir": true,
       "digest": "102954623baa7768cfe12f1f31175ab44edee9b8b1a7152a9c7f4989ef2053e3"
+    },
+    ".claude/skills/fixbug": {
+      "dir": true,
+      "digest": "69de20476a7e0b5648d4e40f6bbeebbbe006bc9bd758187362a6bb4fa8b24c39"
+    },
+    ".claude/skills/harness": {
+      "dir": true,
+      "digest": "6a5f134b5b5e971e1081a835a710b106a4ca877e7bbac8c37251787b60275647"
+    },
+    ".claude/skills/implement": {
+      "dir": true,
+      "digest": "fd84df68c7b8cb13d9c9cf55eacbce4c95d862cc16c7402215fee77b194b5b58"
+    },
+    ".claude/skills/plan": {
+      "dir": true,
+      "digest": "24ef8f2e46ea6a26d88c51a56c885e688fdc1d7a81ad4f88f6dd3303ad4861b0"
+    },
+    ".claude/skills/polish": {
+      "dir": true,
+      "digest": "9011ed7aeeca394b21c1dd29b7efb8cb60139b935dc43f6976a09552d0bf3884"
+    },
+    ".claude/skills/product": {
+      "dir": true,
+      "digest": "5261823879812328d8c32e1d979d8526bdb45a1284c17de75dfd1d85c1e64907"
+    },
+    ".claude/skills/verify": {
+      "dir": true,
+      "digest": "e8a1ab9043995abb9af7ff2d30debb62594c32ce1d61d206e4d67b049c3c32fa"
     }
   },
   "hookCommands": [
