@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T08:11:13.536Z",
+  "generatedAt": "2026-12-27T08:13:36.906Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-26",
+    "since": "2026-11-27",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,146 +55,129 @@
   ],
   "articles": [
     {
-      "id": "hn-51058579",
-      "title": "Can you tell human code from AI code?",
-      "summary": "Can you tell human code from AI code? — 3 points, 2 comments on HN.",
+      "id": "hn-51070459",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "summary": "Intel GPU D270: Software Ready for Evolving AI Models — 24 points, 6 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51058579",
+      "sourceUrl": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "category": "products",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "hot": false,
-      "score": 3,
+      "score": 24,
       "tags": [
         "HN",
         "AI",
         "story",
-        "author_crazyeye"
+        "author_peter_d_sherman"
       ]
     },
     {
-      "id": "hn-51058025",
-      "title": "Show HN: Airgap – Let your agent run anything, just not on your machine",
-      "summary": "Show HN: Airgap – Let your agent run anything, just not on your machine — 3 points, 0 comments on HN.",
+      "id": "hn-51069941",
+      "title": "Hater's Guide to the AI Bubble",
+      "summary": "Hater's Guide to the AI Bubble — 18 points, 4 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://github.com/dhruvil-codes/airgap",
+      "sourceUrl": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
       "category": "products",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "hot": false,
-      "score": 3,
+      "score": 18,
       "tags": [
         "HN",
         "AI",
         "story",
-        "author_bydhruvil"
+        "author_Refreeze5224"
       ]
     },
     {
-      "id": "hn-51057847",
-      "title": "What are the disadvantages of LLMs or AI? Why so few people are talking them?",
-      "summary": "What are the disadvantages of LLMs or AI? Why so few people are talking them? — 3 points, 2 comments on HN.",
+      "id": "hn-51070001",
+      "title": "China eliminates thousands of degrees, primarily in the arts and humanities",
+      "summary": "China eliminates thousands of degrees, primarily in the arts and humanities — 15 points, 2 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51057847",
+      "sourceUrl": "https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk",
       "category": "products",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "hot": false,
-      "score": 3,
+      "score": 15,
       "tags": [
         "HN",
         "AI",
         "story",
-        "author_lilerjee"
+        "author_zdw"
       ]
     },
     {
-      "id": "hn-51057738",
-      "title": "Ling-3.3-Flash",
-      "summary": "Ling-3.3-Flash — 3 points, 0 comments on HN.",
+      "id": "hn-51069851",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "summary": "Jensen Huang and the dark side of the founder myth — 15 points, 8 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://artificialanalysis.ai/models/ling-3-3-flash",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "category": "products",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "hot": false,
-      "score": 3,
+      "score": 15,
       "tags": [
         "HN",
         "AI",
         "story",
-        "author_fang2hou"
+        "author_liamwhittaker"
       ]
     },
     {
-      "id": "hn-51057625",
-      "title": "OpenPOL: An open project to build an AI that belongs to everyone",
-      "summary": "OpenPOL: An open project to build an AI that belongs to everyone — 3 points, 0 comments on HN.",
+      "id": "hn-51070265",
+      "title": "Ask HN: How would we know if AI agents are posting on HN disguised as humans?",
+      "summary": "Ask HN: How would we know if AI agents are posting on HN disguised as humans? — 6 points, 9 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://github.com/openpol-world/openpol",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51070265",
       "category": "products",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "hot": false,
-      "score": 3,
+      "score": 6,
       "tags": [
         "HN",
         "AI",
         "story",
-        "author_lume-opeonpol"
+        "author_drchiu"
       ]
     },
     {
-      "id": "hnoon-so-your-playwright-tests-are-failing-for-all-the-wrong-reaso",
-      "title": "So Your Playwright Tests Are Failing for All the Wrong Reasons",
-      "summary": "Retries hide why Playwright tests fail. Keep traces, network errors, isolated test data and agent decisions so each failure reaches the right fix. — by Saqib Jan on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/so-your-playwright-tests-are-failing-for-all-the-wrong-reasons",
-      "category": "products",
-      "date": "2026-12-25",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "playwright",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-ai-coding-tip-043-stop-speeding-up-the-wrong-step",
-      "title": "AI Coding Tip 043 - Stop Speeding Up the Wrong Step",
-      "summary": "Find the step where work waits, and aim the AI there before you speed up anything else. — by Maxi Contieri on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/ai-coding-tip-043-stop-speeding-up-the-wrong-step",
+      "id": "hntop-51061881",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using  — 1630 points, 1161 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51061881",
       "category": "safety",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
+      "hot": true,
+      "score": 1630,
+      "tags": [
+        "HN",
+        "top"
+      ]
+    },
+    {
+      "id": "hnoon-react-compiler-flagged-hundreds-of-problems-in-our-nextjs-ap",
+      "title": "React Compiler Flagged Hundreds of Problems in Our Next.js App: Here's How We're Cutting Them Down",
+      "summary": "React Compiler flagged hundreds of diagnostics in our Next.js app — by Philip Ellis on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/react-compiler-flagged-hundreds-of-problems-in-our-nextjs-app-heres-how-were-cutting-them-down",
+      "category": "products",
+      "date": "2026-12-26",
       "hot": true,
       "score": 100,
       "tags": [
         "HackerNoon",
-        "artificial-intelligence",
+        "react",
         "AI"
       ]
     },
     {
-      "id": "hnoon-the-two-row-test-that-fooled-me",
-      "title": "The Two-Row Test That Fooled Me",
-      "summary": "A maintainer's account of a data-quality check that passed its test and failed on real table sizes, how the bug hid, and the rule that replaced it. — by Akshay Sharma on HackerNoon.",
+      "id": "hnoon-12-26-2026-newsletter",
+      "title": "The HackerNoon Newsletter: Why Detectors Trained on GANs Miss Sora and Veo Videos (12/26/2026)",
+      "summary": "12/26/2026: Top 5 stories on the HackerNoon homepage! — by Noonification on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/the-two-row-test-that-fooled-me",
+      "sourceUrl": "https://hackernoon.com/12-26-2026-newsletter",
       "category": "products",
-      "date": "2026-12-25",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "data-quality",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-12-25-2026-newsletter",
-      "title": "The HackerNoon Newsletter: Your API Knows Your App: Does It Know Your AI Agents? (12/25/2026)",
-      "summary": "12/25/2026: Top 5 stories on the HackerNoon homepage! — by Noonification on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/12-25-2026-newsletter",
-      "category": "products",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "hot": true,
       "score": 100,
       "tags": [
@@ -204,111 +187,129 @@
       ]
     },
     {
-      "id": "hnoon-your-api-knows-your-app-does-it-know-your-ai-agents",
-      "title": "Your API Knows Your App: Does It Know Your AI Agents?",
-      "summary": "Workload Authorization Grant helps a server recognize individual agents. A local demo shows permission checks and token expiry. — by Sachin Gupta on HackerNoon.",
+      "id": "hnoon-if-ai-saves-you-72-minutes-a-week-will-your-boss-let-you-kee",
+      "title": "If AI Saves You 72 Minutes a Week, Will Your Boss Let You Keep Them?",
+      "summary": "Danish workers said AI saved them time. Their payslips barely moved. Who gets to decide what happens to the minutes a chatbot frees up? — by Michał Piszczek on HackerNoon.",
       "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/your-api-knows-your-app-does-it-know-your-ai-agents",
-      "category": "products",
-      "date": "2026-12-25",
+      "sourceUrl": "https://hackernoon.com/if-ai-saves-you-72-minutes-a-week-will-your-boss-let-you-keep-them",
+      "category": "safety",
+      "date": "2026-12-26",
       "hot": true,
       "score": 100,
       "tags": [
         "HackerNoon",
-        "ai-agents",
+        "future-of-work",
         "AI"
+      ]
+    },
+    {
+      "id": "hnoon-12-26-2026-techbeat",
+      "title": "The TechBeat: How I Got Qwen3.8-27B Running at 105 Tokens per Second on an RTX 5070 Ti (12/26/2026)",
+      "summary": "12/26/2026: Trending stories on Hackernoon today! — by Techbeat on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/12-26-2026-techbeat",
+      "category": "products",
+      "date": "2026-12-26",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "tech-beat",
+        "AI"
+      ]
+    },
+    {
+      "id": "dev-5363632",
+      "title": "Replying to a comment is much harder now 😖",
+      "summary": "Previously, replying to a comment was just:   Read the comment Write the reply Press... — 69 reactions, 27 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe",
+      "category": "products",
+      "date": "2026-12-25",
+      "hot": true,
+      "score": 69,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "discuss",
+        "ai"
+      ]
+    },
+    {
+      "id": "dev-5357033",
+      "title": "Free Coffee for Anyone Who Doesn't Ask",
+      "summary": "At 9 PM on Christmas Eve, Dennis had a window seat, total confidence and no coffee. The confidence... — 59 reactions, 28 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/thethirdcup/free-coffee-for-anyone-who-doesnt-ask-2d1e",
+      "category": "products",
+      "date": "2026-12-25",
+      "hot": true,
+      "score": 59,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "discuss",
+        "watercooler"
+      ]
+    },
+    {
+      "id": "dev-5367613",
+      "title": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
+      "summary": "Wishing you all a blessed Christmas! 🎄  I went to the trouble of over-explaining Singularity News... — 51 reactions, 18 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff",
+      "category": "products",
+      "date": "2026-12-25",
+      "hot": true,
+      "score": 51,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "opensource",
+        "discuss"
+      ]
+    },
+    {
+      "id": "dev-5362533",
+      "title": "We're Using StoreString on the Wire Here",
+      "summary": "Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-safe agent checkpoints and wire logs. — 14 reactions, 26 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051",
+      "category": "products",
+      "date": "2026-12-25",
+      "hot": false,
+      "score": 14,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "smalltalk",
+        "ai"
       ]
     },
     {
       "id": "hntop-51036170",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "Jensen Huang says Nvidia will now be a frontier AI model company — 1273 points, 749 comments on HN.",
+      "summary": "Jensen Huang says Nvidia will now be a frontier AI model company — 1281 points, 756 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "category": "big-tech",
       "date": "2026-12-24",
       "hot": true,
-      "score": 1273,
+      "score": 1281,
       "tags": [
         "HN",
         "top"
       ]
-    },
-    {
-      "id": "ax-2612.41450v1",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedb",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.41450v1",
-      "category": "products",
-      "date": "2026-12-24",
-      "hot": true,
-      "score": 800,
-      "tags": [
-        "arXiv",
-        "paper",
-        "AI"
-      ]
-    },
-    {
-      "id": "ax-2612.41446v1",
-      "title": "Calabi's Conjectures for Hypersurfaces",
-      "summary": "In 1965, Calabi conjectured that all complete smooth minimal hypersurfaces $Σ^n$ in $\\mathbb{R}^{n+1}$ are unbounded, and if nonflat have unbounded projections on every $(n-1)$-dimensional subspace of $\\mathbb{R}^{n+1}$,",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.41446v1",
-      "category": "products",
-      "date": "2026-12-24",
-      "hot": true,
-      "score": 800,
-      "tags": [
-        "arXiv",
-        "paper",
-        "AI"
-      ]
-    },
-    {
-      "id": "ax-2612.41334v1",
-      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
-      "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across softwar",
-      "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.41334v1",
-      "category": "products",
-      "date": "2026-12-24",
-      "hot": true,
-      "score": 800,
-      "tags": [
-        "arXiv",
-        "paper",
-        "AI"
-      ]
-    },
-    {
-      "id": "dev-5356216",
-      "title": "My account got suspended, because of my own tool 😢",
-      "summary": "I wasn't serious yesterday. But it happened again today. 🤯  I had built a small VS Code extension... — 91 reactions, 143 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
-      "category": "products",
-      "date": "2026-12-24",
-      "hot": true,
-      "score": 91,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "productivity",
-        "tools"
-      ]
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-26T08:11:13.536Z",
+    "fetchedAt": "2026-12-27T08:13:36.906Z",
     "topic": "AI",
     "total": 15,
-    "hot": 10,
+    "hot": 9,
     "sources": [
       "Hacker News",
       "HackerNoon",
-      "arXiv",
       "DEV.to"
     ]
   }
