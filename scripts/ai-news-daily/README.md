@@ -57,6 +57,7 @@ www/ai-news-daily/assets/originals/<id>/...
 
 - 5 theme đổi bố cục + màu + phông: `broadsheet` (Nhật báo, mặc định), `midnight` (Đèn đêm), `magazine` (Tạp chí), `terminal` (Kỹ thuật), `cosmos` (Huyền bí · Vũ trụ — nền sao tinh vân, Cormorant Garamond + Manrope, lead căn giữa, thẻ kính). Chọn bằng combobox `#theme-select` ở cuối thanh chuyên mục sticky (`.topicbar-tools`, label "Giao diện"), lưu `localStorage['ai-news-daily:theme']`, script inline trong `<head>` apply trước khi vẽ (không nháy màu); font theme chỉ tải khi theme đó được dùng (`#theme-fonts`).
 - Trang bài có **Tóm tắt nhanh** (`.quick-brief`): mặc định ẩn, nút `#quick-brief-toggle` (`aria-expanded`/`aria-controls`) hiện/ẩn bằng chuột hoặc bàn phím.
+- **Premium UI refresh** (nạp từ `www/ai-news-daily/ai-thoi-dai-premium/styles.css`): block "AI THỜI ĐẠI — PREMIUM UI REFRESH" ở cuối `styles.css` (container 1320px, masthead/topicbar kính mờ, thẻ/panel bo chuẩn, typography lớn hơn) + section "Premium layer — integration fixes" ngay sau để giữ label "Giao diện" hiển thị và utility bar 2 dòng gọn ở mobile. Không đổi id/route/JS; chuẩn hoá bo góc: magazine 18px, terminal 8px, cosmos 18px.
 
 ## GitHub Actions
 

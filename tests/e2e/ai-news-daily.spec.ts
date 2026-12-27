@@ -250,7 +250,8 @@ test.describe('AI Thời Đại — theme combobox', () => {
     expect(mag!.leadGrid!['grid-template-columns'].split(' ')).toHaveLength(1);
     expect(mag!.sideList!['display']).toBe('grid');
     expect(mag!.sideList!['grid-template-columns'].split(' ')).toHaveLength(2);
-    expect(mag!.card!['border-radius']).toBe('16px');
+    // Premium layer normalizes card geometry to 18px while keeping the 3px topic-coloured top border
+    expect(mag!.card!['border-radius']).toBe('18px');
     expect(parseFloat(mag!.card!['border-top-width'])).toBe(3);
     expect(mag!.card!['background-color']).not.toBe(midnight!.card!['background-color']);
     expect(mag!.tab!['border-radius']).toBe('999px');
@@ -268,8 +269,9 @@ test.describe('AI Thời Đại — theme combobox', () => {
     expect(term!.homeSide!['position']).toBe('sticky');
     expect(term!.cardMedia!['display']).toBe('none');
     expect(term!.rowMedia!['display']).toBe('none');
-    expect(term!.card!['border-radius']).toBe('0px');
-    expect(term!.panel!['border-radius']).toBe('0px');
+    // Premium layer gives terminal components a crisp 8px corner (still flat, no shadow)
+    expect(term!.card!['border-radius']).toBe('8px');
+    expect(term!.panel!['border-radius']).toBe('8px');
     // sidebar is visually on the left of the main column
     const boxes = await page.evaluate(() => {
       const side = document.querySelector('.home-side')!.getBoundingClientRect();
@@ -306,10 +308,11 @@ test.describe('AI Thời Đại — theme combobox', () => {
     expect(cosmos!.homeBody!['grid-template-columns'].split(' ')).toHaveLength(1);
     expect(cosmos!.homeSide!['display']).toBe('grid');
     expect(cosmos!.homeSide!['grid-template-columns'].split(' ')).toHaveLength(3);
-    expect(cosmos!.card!['border-radius']).toBe('20px');
+    // Premium layer normalizes cosmos glass geometry to 18px while keeping the gradient surface
+    expect(cosmos!.card!['border-radius']).toBe('18px');
     expect(cosmos!.card!['background-image']).toContain('linear-gradient');
     expect(cosmos!.card!['background-color']).not.toBe(midnight!.card!['background-color']);
-    expect(cosmos!.panel!['border-radius']).toBe('22px');
+    expect(cosmos!.panel!['border-radius']).toBe('18px');
     expect(cosmos!.panel!['background-image']).toContain('linear-gradient');
 
     // 6. Persistence after reload: cosmos stays, single fonts link, select in sync
