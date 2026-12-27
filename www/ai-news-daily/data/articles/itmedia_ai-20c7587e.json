@@ -1,0 +1,58 @@
+{
+  "id": "itmedia_ai-20c7587e",
+  "title": "Sự “phê duyệt tuần tự” của con người có phải là điểm nghẽn? Tại sao các công ty kiểm tra công việc của các đại lý AI mỗi lần không tăng ROI",
+  "dek": "Hai phần ba các phòng ban hiện nay sử dụng tác nhân AI, nhưng chỉ có 17% ​​hoàn thành nhiệm vụ mà không được phê duyệt. Một nghiên cứu của Trường Wharton và những người khác phát hiện ra rằng sự đánh giá quá mức của con người sẽ…",
+  "category": "policy",
+  "source": {
+    "id": "itmedia_ai",
+    "name": "ITmedia AI+",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://www.itmedia.co.jp/aiplus/",
+    "tier": 1,
+    "feed": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"
+  },
+  "originalTitle": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+  "originalUrl": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+  "author": "[ITmedia]",
+  "publishedAt": "2026-12-25T23:00:00.000Z",
+  "ingestedAt": "2026-12-26T19:43:02.838Z",
+  "readingMinutes": 5,
+  "wordCount": 948,
+  "sourceWordCount": 90,
+  "image": {
+    "src": "assets/illustrations/itmedia_ai-20c7587e.svg",
+    "alt": "Minh họa cho bài: Sự “phê duyệt tuần tự” của con người có phải là điểm nghẽn? Tại sao các công ty kiểm tra công việc của các đại lý AI mỗi lần không tăng ROI",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề xã hội & con người."
+  },
+  "bodyHtml": "<div><div>\n<div>\n\n \n\n<div><p>Hai phần ba các phòng ban hiện nay sử dụng tác nhân AI, nhưng chỉ có 17% ​​hoàn thành nhiệm vụ mà không được phê duyệt. Một nghiên cứu của Trường Wharton và những người khác phát hiện ra rằng sự đánh giá quá mức của con người sẽ làm giảm lợi nhuận. Chúng tôi đã tóm tắt năm sáng kiến ​​phổ biến đối với các tổ chức tạo ra ROI mạnh.</p></div>\n\n<div><p><span></span> <span>Xuất bản ngày 26 tháng 12 năm 2026 08:00</span></p></div>\n\n<div>\n\n \n\n \n \n \n\n \n\n \n\n<p>Đối với các bộ phận CNTT chịu trách nhiệm triển khai, việc xác định mức độ ủy quyền cho các tác nhân AI và nơi nào cần có sự phê duyệt của con người là một vấn đề thiết kế liên quan đến lợi tức đầu tư.</p>\n<p>Vào ngày 13 tháng 10 năm 2026 (giờ địa phương), Wharton Human-AI Research, một viện nghiên cứu tại Trường Wharton thuộc Đại học Pennsylvania, và GBK Collective, một công ty nghiên cứu và tư vấn, đã phát hành ``Báo cáo áp dụng AI năm 2026'' (Lưu ý 1), một báo cáo nghiên cứu hàng năm về việc áp dụng AI của công ty và lợi tức đầu tư (ROI). Cuộc khảo sát được thực hiện trực tuyến từ ngày 9 đến ngày 29 tháng 7 năm 2026, nhắm mục tiêu vào khoảng 1.400 người làm việc tại các công ty Hoa Kỳ có 1.000 nhân viên trở lên.</p>\n<h2>Các hoạt động trong đó tất cả các hành động đều được con người xem xét có lợi nhuận thấp nhất.</h2>\n<p>Khoảng 2/3 số người được hỏi ở các vị trí quản lý trở lên cho biết bộ phận của họ sử dụng các tác nhân AI. Tuy nhiên, chỉ có 17% ​​phòng ban cho phép các tác nhân AI hoàn thành nhiệm vụ mà không cần con người phê duyệt từng bước. 17% này bao gồm các bộ phận nơi đầu ra được con người kiểm tra sau khi thực hiện, cũng như các bộ phận được quản lý bằng hệ thống giám sát và rào chắn theo thời gian thực.</p>\n<p>Brian Smith, phó chủ tịch điều hành AI, đám mây và công nghệ doanh nghiệp tại GBK Collective cho biết: “Hầu hết các công ty đều bị mắc kẹt với các hoạt động trung gian do con người giám sát, trả tiền cho các đại lý AI tự trị để xem xét mọi hành động và đó là nơi lợi nhuận thu được là thấp nhất”.</p>\n<h2>5 sáng kiến ​​được thấy ở các tổ chức thành công</h2>\n<p>Báo cáo liệt kê 5 sáng kiến ​​được thấy ở các tổ chức đang đạt được kết quả nhờ sử dụng AI. “ROI dương mạnh mẽ” dưới đây đề cập đến lợi nhuận tài chính rõ ràng và đáng kể.</p>\n<div>\n<ol>\n<li><strong>Trao quyền thực sự cho các tác nhân AI</strong>: Giao các nhiệm vụ có tác động cao chứ không chỉ các nhiệm vụ có rủi ro thấp và sử dụng tính năng giám sát tự động thay vì phê duyệt tuần tự của con người. 29% bộ phận nơi các đại lý AI có thể thực hiện các hành động tài chính hoặc pháp lý không thể đảo ngược đã thay đổi quy trình làm việc của họ, so với 13% các bộ phận nơi các đại lý AI bị giới hạn phạm vi. Tỷ lệ các bộ phận đã chuyển đổi quy trình làm việc của mình là 24% ở những bộ phận tự động giám sát nhân viên AI và 9% ở những bộ phận không tự động giám sát.</li>\n<li><strong>Hoàn thành thiết kế lại quy trình làm việc</strong>: Xây dựng AI thành quy trình làm việc cốt lõi thay vì thêm nó vào một số bộ phận của doanh nghiệp và chuyển hơn một nửa số thử nghiệm sang sản xuất. 67% lãnh đạo các phòng ban đã tích hợp hoàn toàn AI vào các hoạt động cốt lõi, sử dụng tác nhân AI và thay đổi đáng kể quy trình làm việc bằng AI đã báo cáo ROI dương mạnh mẽ, so với 19% những người không làm như vậy.</li>\n<li><strong>Xem lại cách quản lý doanh nghiệp thay vì cắt giảm nhân sự</strong>: Thay đổi hệ thống quản lý, theo dõi tình trạng sử dụng AI, phản ánh nó trong đánh giá nhân sự và triển khai đào tạo nhân viên. 64% bộ phận báo cáo ROI tích cực mạnh mẽ đã thay đổi cơ cấu quản lý, so với 47% của các bộ phận khác.</li>\n<li><strong>Bổ nhiệm người đứng đầu AI và chuẩn hóa cơ sở hạ tầng</strong>: Bổ nhiệm giám đốc AI (CAIO) và áp dụng chính sách chính thức về việc sử dụng một cơ sở hạ tầng duy nhất hoặc nhiều công cụ. 58% tổ chức có CAIO mới được bổ nhiệm đã báo cáo ROI tích cực mạnh mẽ, so với 8% tổ chức không có CAIO.</li>\n<li><strong>Đo lường nhiều hơn hiệu quả</strong>: Theo dõi kết quả liên quan đến tăng trưởng kinh doanh bên cạnh thời gian tiết kiệm được. 35% các nhà lãnh đạo theo dõi một hoặc nhiều chỉ số tăng trưởng báo cáo ROI tích cực mạnh mẽ, so với 13% các nhà lãnh đạo chỉ theo dõi hiệu quả.</li>\n</ol>\n</div>\n<p>Giáo sư Sonny Tambe của Wharton cho biết: “Các công ty đạt được lợi nhuận cao hơn đang thiết kế lại quy trình làm việc, làm rõ trách nhiệm giải trình và quản trị, đồng thời đánh giá AI dựa trên kết quả thúc đẩy tăng trưởng”.</p>\n<div>\n<p>(注1)<a href=\"https://know.wharton.upenn.edu/special-report/2026-ai-adoption-report/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Báo cáo áp dụng AI năm 2026</a>(Kiến thức tại Wharton, ngày 13 tháng 10 năm 2026)</p>\n</div>\n\n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \n\n</div> \n\n \n \n \n \n \n \n\n \n\n \n\n</div>\n\n \n \n \n\n</div></div>",
+  "tags": [
+    "policy",
+    "jp",
+    "ja"
+  ],
+  "translation": {
+    "engine": "Google Translate (miễn phí)",
+    "mode": "google",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "translatedBlocks": 38,
+    "totalBlocks": 38,
+    "failedBlocks": 0,
+    "disclaimer": "Bản dịch tự động từ nguồn gốc. Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "usedFeedContent": false,
+    "localImages": 2,
+    "totalImages": 2
+  },
+  "illustration": {
+    "scene": "society",
+    "label": "Xã hội & con người",
+    "keywords": [
+      "XÃ HỘI",
+      "CON NGƯỜI"
+    ]
+  }
+}

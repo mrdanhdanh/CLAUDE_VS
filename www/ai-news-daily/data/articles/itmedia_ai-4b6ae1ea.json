@@ -1,0 +1,58 @@
+{
+  "id": "itmedia_ai-4b6ae1ea",
+  "title": "1 trong 100 hồ sơ có “văn bản mà chỉ AI mới có thể đọc được” - 200.000 kỹ thuật hack săn việc được tìm thấy trong một cuộc khảo sát - Nghiên cứu của Mỹ",
+  "dek": "Bài báo “Đo lường các cuộc tấn công tiêm nhiễm nhanh chóng trong thế giới thực trong sàng lọc sơ yếu lý lịch dựa trên LLM” được trình bày tại hội nghị bảo mật quốc tế “Hội nghị chuyên đề bảo mật USENIX 2026” của các nhà nghiên cứu…",
+  "category": "models",
+  "source": {
+    "id": "itmedia_ai",
+    "name": "ITmedia AI+",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://www.itmedia.co.jp/aiplus/",
+    "tier": 1,
+    "feed": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"
+  },
+  "originalTitle": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
+  "originalUrl": "https://www.itmedia.co.jp/news/article/2612/27/2000004423",
+  "author": "山下（Seamless）",
+  "publishedAt": "2026-12-27T03:00:00.000Z",
+  "ingestedAt": "2026-12-27T04:41:18.042Z",
+  "readingMinutes": 4,
+  "wordCount": 706,
+  "sourceWordCount": 81,
+  "image": {
+    "src": "assets/illustrations/itmedia_ai-4b6ae1ea.svg",
+    "alt": "Minh họa cho bài: 1 trong 100 hồ sơ có “văn bản mà chỉ AI mới có thể đọc được” - 200.000 kỹ thuật hack săn việc được tìm thấy trong một cuộc khảo sát - Nghiên cứu của Mỹ",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề an ninh mạng & quyền riêng tư."
+  },
+  "illustration": {
+    "scene": "security",
+    "label": "An ninh mạng & quyền riêng tư",
+    "keywords": [
+      "AN NINH MẠNG",
+      "BẢO MẬT"
+    ]
+  },
+  "bodyHtml": "<div><div>\n\n \n <p>Công nghệ đổi mới</p>\n\n \n \n\n <div>\n <div>\n <p><span>Công khai</span>\n Ngày 27 tháng 12 năm 2026 12:00</p>\n </div>\n <div>\n <p><span>Tác giả</span></p><p><span>[ITmedia]</span></p>\n </div>\n \n\n \n </div>\n\n \n\n \n\n \n \n\n <div>\n<h2>Công nghệ đổi mới:</h2>\n<div>\n<p><img alt=\"\" title=\"\" src=\"assets/originals/itmedia_ai-4b6ae1ea/img-01.jpg\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\">\n</p>\n</div>\n<p>Chuỗi bài \"Công nghệ đổi mới\" này, bắt đầu vào năm 2019, đã lựa chọn và giải thích cẩn thận các tài liệu nghiên cứu tiên tiến từ nhiều lĩnh vực trên khắp thế giới từ một góc nhìn độc đáo. Bài báo được viết bởi ông Yamashita, người điều hành cơ quan truyền thông nghiên cứu ``<a href=\"https://shiropen.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Liền mạch</a>'' (Liền mạch) và đọc nhiều bài báo như một phần thói quen hàng ngày của mình. Các hình minh họa và manga được tạo ra bởi <a href=\"https://shiropen.com/one/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">one</a>, một nghệ sĩ liên kết với cùng một phương tiện truyền thông. X: <a href=\"https://x.com/shiropen2\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">＠shiropen2</a></p>\n</div>\n\n <p>[Bài viết này là bản in lại của một bài báo đã nhận được phản hồi đặc biệt mạnh mẽ vào năm 2026. Nó được xuất bản lần đầu vào ngày 9 tháng 10 năm 2026 và nội dung không thay đổi kể từ khi xuất bản. ]</p>\n\n <p>Các nhà nghiên cứu liên kết với Đại học Bắc Carolina tại Đồi Chapel, Đại học Duke, UC Berkeley và những người khác đã trình bày một bài báo tại Hội nghị chuyên đề bảo mật USENIX 2026, một hội nghị quốc tế trong lĩnh vực bảo mật, có tựa đề \"Đo lường các cuộc tấn công tiêm nhiễm nhanh trong thế giới thực trong sàng lọc sơ yếu lý lịch dựa trên LLM' là một báo cáo nghiên cứu điều tra mức độ phổ biến của các sơ yếu lý lịch có văn bản ẩn đánh lừa AI trong quá trình tìm việc làm ngoài đời thực.</p>\n\n <p>Trong những năm gần đây, các công ty ngày càng sử dụng AI để tự động sàng lọc hồ sơ trong hoạt động tuyển dụng của mình. Tuy nhiên, đã có những lo ngại về một cuộc tấn công mạng có tên là “tiêm nhắc nhở”, khai thác cơ chế này và chèn văn bản đặc biệt vào dữ liệu sơ yếu lý lịch để thao túng các quyết định của AI.</p>\n\n <p>Do đó, để điều tra xem liệu điều này có thực sự xảy ra hay không, chúng tôi đã tiến hành một cuộc điều tra quy mô lớn về tình trạng thực tế của các cuộc tấn công tại các trang web tuyển dụng. Nhóm nghiên cứu đã phân tích tổng cộng 196.682 dữ liệu sơ yếu lý lịch được cung cấp bởi các nền tảng hỗ trợ tuyển dụng (dữ liệu từ tháng 7 năm 2019 đến tháng 12 năm 2025 và dữ liệu từ tháng 7 năm 2024 đến tháng 11 năm 2025). Chúng tôi đã phát triển một hệ thống phát hiện để tìm ra các cuộc tấn công ẩn trong sơ yếu lý lịch và tiến hành điều tra.</p>\n\n \n<div>\n<p><a href=\"https://www.itmedia.co.jp/news/article/limage/2612/27/2000004423/10008741\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n\n</a>\n<small>Cơ chế phát hiện văn bản độc hại</small></p>\n</div>\n\n <p>Kết quả là, văn bản gian lận được giấu khéo léo đã được phát hiện trong 2.030 hồ sơ, tương đương khoảng 1% tổng số. Nói cách khác, cứ 100 hồ sơ thì có khoảng 1 hồ sơ được gửi đi bởi AI đánh lừa đó.</p>\n\n \n\n <p>Bí quyết là làm cho văn bản có màu trắng giống như nền hoặc sử dụng phông chữ cực nhỏ để chỉ có hệ thống AI mới có thể đọc được thông tin mà nhà tuyển dụng không nhận ra.</p>\n\n \n<div>\n<p><a href=\"https://www.itmedia.co.jp/news/article/limage/2612/27/2000004423/10008739\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n\n</a>\n<small>Sơ đồ sử dụng phông chữ nhỏ (trái), văn bản ẩn cùng màu với nền (phải)</small></p>\n</div>\n\n \n<div>\n<p><a href=\"https://www.itmedia.co.jp/news/article/limage/2612/27/2000004423/10008742\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n\n</a>\n<small>手口の一例</small></p>\n</div>\n\n <p>Hành vi giả mạo phổ biến nhất là liệt kê các từ khóa kỹ năng bằng các chữ cái vô hình, sau đó là lịch sử và thành tích làm việc sai lệch, thậm chí có trường hợp tin tuyển dụng được sao chép chính xác từ yêu cầu ứng tuyển.</p>\n\n \n<div>\n<p><a href=\"https://www.itmedia.co.jp/news/article/limage/2612/27/2000004423/10008740\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n\n</a>\n<small>Từ khóa đặc biệt</small></p>\n</div>\n\n <p><span>Nguồn và ghi công hình ảnh: Zhang, M., Jia, Y., Tan, Z., Jiang, S., Gong, N. Z., Chen, T., &amp; Song, D. (2026). Đo lường các cuộc tấn công tiêm nhiễm nhanh chóng trong thế giới thực trong sàng lọc sơ yếu lý lịch dựa trên LLM. Trong Kỷ yếu của Hội nghị chuyên đề an ninh USENIX lần thứ 35. Hiệp hội USENIX. https://www.usenix.org/conference/usenixsecurity26/trình bày/zhang-mohan</span></p>\n\n \n\n \n \n\n \n\n \n\n \n\n \n\n \n\n \n \n \n \n\n \n \n\n \n\n \n\n \n </div></div>",
+  "tags": [
+    "models",
+    "jp",
+    "ja"
+  ],
+  "translation": {
+    "engine": "Google Translate (miễn phí)",
+    "mode": "google",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "translatedBlocks": 18,
+    "totalBlocks": 18,
+    "failedBlocks": 0,
+    "disclaimer": "Bản dịch tự động từ nguồn gốc. Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "usedFeedContent": false,
+    "localImages": 5,
+    "totalImages": 5
+  }
+}

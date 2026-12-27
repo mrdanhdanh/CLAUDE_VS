@@ -1,0 +1,105 @@
+# YUNIE — AI Thời Đại (www/ai-news-daily) manual newsroom run
+# Chỉ chạy thủ công (workflow_dispatch). KHÔNG tự deploy Pages:
+# pages.yml là workflow DUY NHẤT được deploy (KN-015); push vào www/ sẽ do pages.yml lo.
+name: AI Thời Đại — Manual Newsroom
+
+on:
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "Số bài mới tối đa publish trong lần chạy này"
+        required: false
+        default: "8"
+      max_age_days:
+        description: "Bỏ qua bài cũ hơn N ngày (lần quét đầu)"
+        required: false
+        default: "21"
+      dry_run:
+        description: "Dry run — chỉ quét feed + in kế hoạch, không ghi file"
+        required: false
+        type: boolean
+        default: false
+      refresh_illustrations:
+        description: "Chỉ vẽ lại minh họa SVG cho bài đã đăng theo nội dung bài"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-news-daily-newsroom
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run pipeline
+        env:
+          AI_NEWS_LLM_API_KEY: ${{ secrets.AI_NEWS_LLM_API_KEY }}
+          AI_NEWS_LLM_BASE_URL: ${{ vars.AI_NEWS_LLM_BASE_URL }}
+          AI_NEWS_LLM_MODEL: ${{ vars.AI_NEWS_LLM_MODEL }}
+          INPUT_MAX: ${{ inputs.max }}
+          INPUT_MAX_AGE_DAYS: ${{ inputs.max_age_days }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+          INPUT_REFRESH: ${{ inputs.refresh_illustrations }}
+        run: |
+          set -euo pipefail
+          ARGS=()
+          if [ "${INPUT_REFRESH}" = "true" ]; then
+            ARGS+=(--refresh-illustrations)
+          else
+            ARGS+=(--max "${INPUT_MAX:-8}" --max-age-days "${INPUT_MAX_AGE_DAYS:-21}")
+            if [ "${INPUT_DRY_RUN}" = "true" ]; then
+              ARGS+=(--dry-run)
+            fi
+          fi
+          echo "node scripts/ai-news-daily/pipeline.mjs ${ARGS[*]}"
+          node scripts/ai-news-daily/pipeline.mjs "${ARGS[@]}"
+
+      - name: Validate generated JSON
+        run: |
+          node -e "
+            const fs = require('fs');
+            const path = require('path');
+            const root = 'www/ai-news-daily/data';
+            const manifest = JSON.parse(fs.readFileSync(path.join(root, 'manifest.json'), 'utf8'));
+            const state = JSON.parse(fs.readFileSync(path.join(root, 'state.json'), 'utf8'));
+            if (!Array.isArray(manifest.articles)) throw new Error('manifest.articles missing');
+            if (!manifest.lastScanAt) throw new Error('manifest.lastScanAt missing');
+            for (const a of manifest.articles) {
+              const art = JSON.parse(fs.readFileSync(path.join(root, 'articles', a.id + '.json'), 'utf8'));
+              if (!art.bodyHtml || !art.title) throw new Error('incomplete article ' + a.id);
+              if (!fs.existsSync(path.join('www/ai-news-daily/assets/illustrations', a.id + '.svg'))) throw new Error('missing illustration ' + a.id);
+            }
+            console.log('✅ JSON valid — articles:', manifest.articles.length, '· sources:', manifest.stats.totalSources, '· edition:', manifest.edition && manifest.edition.number, '· seen:', Object.keys(state.seen || {}).length);
+          "
+
+      - name: Commit & push if changed
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          set -euo pipefail
+          git config user.name "YUNIE Bot"
+          git config user.email "yunie@harness.local"
+          if git diff --quiet -- www/ai-news-daily/ && [ -z "$(git ls-files --others --exclude-standard -- www/ai-news-daily/)" ]; then
+            echo "No changes — skip commit"
+            exit 0
+          fi
+          git add www/ai-news-daily/
+          git commit -m "chore(ai-news-daily): newsroom run $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
+          echo "✅ Pushed — pages.yml will deploy www/ (workflow này không deploy)"

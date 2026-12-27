@@ -16,12 +16,19 @@
     "cosmos:gate": "node .github/harness/scripts/cosmic-scale.mjs --trend 3 --budget 10",
     "entangle": "node .github/harness/scripts/entangle.mjs",
     "dream": "node .github/harness/scripts/dream.mjs",
-    "news:report": "node www/ai-news/report.mjs"
+    "news:report": "node www/ai-news/report.mjs",
+    "news:daily": "node scripts/ai-news-daily/pipeline.mjs",
+    "news:daily:dry": "node scripts/ai-news-daily/pipeline.mjs --dry-run"
   },
   "devDependencies": {
     "@playwright/test": "^1.62.1",
     "@types/node": "^26.4.1",
     "playwright": "^1.62.1",
     "typescript": "^5.6.3"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "cheerio": "^1.2.0",
+    "jsdom": "^26.1.0"
   }
 }

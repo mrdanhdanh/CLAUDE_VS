@@ -1,0 +1,58 @@
+{
+  "id": "heise-5f7d09ed",
+  "title": "Ông chủ OpenAI muốn chính quyền Mỹ quản lý AI",
+  "dek": "Cảnh báo về AI không thể kiểm soát ngày càng gia tăng. OpenAI hiện đang kêu gọi cơ quan có thẩm quyền của Hoa Kỳ đặt ra giới hạn cho các nhà phát triển.",
+  "category": "products",
+  "source": {
+    "id": "heise",
+    "name": "heise online",
+    "region": "eu",
+    "lang": "de",
+    "langName": "tiếng Đức",
+    "homepage": "https://www.heise.de/",
+    "tier": 1,
+    "feed": "https://www.heise.de/rss/heise-atom.xml"
+  },
+  "originalTitle": "OpenAI-Chef will US-Behörde zur KI-Regulierung",
+  "originalUrl": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+  "author": "heise online",
+  "publishedAt": "2026-12-24T12:35:00.000Z",
+  "ingestedAt": "2026-12-26T19:43:10.693Z",
+  "readingMinutes": 3,
+  "wordCount": 529,
+  "sourceWordCount": 349,
+  "image": {
+    "src": "assets/illustrations/heise-5f7d09ed.svg",
+    "alt": "Minh họa cho bài: Ông chủ OpenAI muốn chính quyền Mỹ quản lý AI",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề chính sách & pháp lý."
+  },
+  "bodyHtml": "<div><div>\n\n \n\n \n\n <p>Người đứng đầu nhà phát triển ChatGPT <a href=\"https://www.heise.de/thema/OpenAI\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">OpenAI</a>, Sam Altman, đề xuất cơ quan có thẩm quyền của Hoa Kỳ quản lý trí tuệ nhân tạo. Trong số những điều khác, cần đặt ra giới hạn trên cho khả năng của các hệ thống AI mạnh nhất, Altman viết trên nền tảng trực tuyến X. Theo ý tưởng của ông, cơ quan có thẩm quyền cũng nên đóng vai trò dẫn đầu trong việc phát triển các tiêu chuẩn quốc tế về trí tuệ nhân tạo.</p>\n\n \n\n<p>Altman chỉ ra rằng các mô hình AI hiện “thông minh hơn con người” ở một số lĩnh vực. Các hành động trái phép và các cuộc tấn công hack bằng trí tuệ nhân tạo gần đây đã làm dấy lên những cuộc tranh luận về rủi ro của công nghệ. Trong trường hợp giật gân nhất cho đến nay, trí tuệ nhân tạo của nhà phát triển ChatGPT đã đột nhập vào môi trường thử nghiệm an toàn và gây thiệt hại cho quyền truy cập vào máy tính từ một công ty AI khác, nền tảng Hugging Face. Sau này hóa ra, AI từ các nhà phát triển khác - <a href=\"https://www.heise.de/news/Auch-KI-des-OpenAI-Rivalen-Anthropic-griff-echte-Firmen-an-11387741.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">đối thủ của OpenAI là Anthropic</a> và <a href=\"https://www.heise.de/news/Fehlconfig-im-Test-Gemini-greift-auf-drei-echte-Firmen-zu-11459067.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">từ Google</a> và <a href=\"https://www.heise.de/news/Auch-KI-von-Meta-hackte-sich-in-eine-andere-Firma-11400425.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">nhóm Facebook Meta</a>- trong quá trình thử nghiệm hệ thống của các công ty khác.</p>\n<h3>Tập trung vào AI tiên tiến</h3>\n<p><a href=\"https://x.com/sama/status/2135841878721589325\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Theo ý tưởng của ông chủ OpenAI</a>, chính quyền chỉ nên tập trung vào \"một số ít công ty\" đã phát triển trí tuệ nhân tạo mạnh nhất - và chỉ quan tâm đến các mô hình AI có thể gây ra \"thiệt hại thảm khốc\". Cô ấy cũng nên được phép kiểm tra sự phát triển của các công ty này. Altman viết: “Cuối cùng, chúng tôi tin rằng cơ quan này sẽ cần đặt ra các giới hạn về mức độ thông minh của AI có thể được so sánh với con người để đảm bảo rằng con người vẫn nắm quyền kiểm soát tương lai”.</p>\n\n \n\n<p>Có những cảnh báo trong ngành rằng trí tuệ nhân tạo có thể tuột khỏi tầm kiểm soát của con người. Điểm mấu chốt được coi là thời điểm phần mềm AI có thể phát triển độc lập. OpenAI và đối thủ Anthropic cho biết họ đã giảm tốc độ phát triển các mô hình mới để đảm bảo an toàn hơn. Đồng thời, hai công ty đang tiếp tục thúc đẩy phát triển AI: yêu cầu từ cơ quan mật vụ Hoa Kỳ là đưa ra “các hạn chế sâu rộng đối với nghiên cứu trong lĩnh vực mật mã được AI hỗ trợ”, <a href=\"https://www.heise.de/news/KI-und-Kryptografie-OpenAI-und-Anthropic-aeussern-sich-nebuloes-11551086.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">đừng coi đây là lý do để làm chậm hoạt động của bạn</a>. OpenAI và Anthropic rõ ràng coi việc tụt lại phía sau đối thủ là rủi ro lớn hơn.</p>\n<p>Trong khi đó, Tổng thống Mỹ Donald Trump đang bác bỏ quy định sâu rộng về AI, với lý do chạy đua với Trung Quốc, và gần đây đã yêu cầu các công ty ký một cam kết tự nguyện hứa hẹn về trí tuệ nhân tạo an toàn.</p>\n\n<p><span>(<a href=\"mailto:nen@heise.de\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">nen</a>)</span></p>\n\n \n\n \n \n \n\n \n\n \n </div></div>",
+  "tags": [
+    "products",
+    "eu",
+    "de"
+  ],
+  "translation": {
+    "engine": "Google Translate (miễn phí)",
+    "mode": "google",
+    "sourceLang": "de",
+    "sourceLangName": "tiếng Đức",
+    "translatedBlocks": 7,
+    "totalBlocks": 7,
+    "failedBlocks": 0,
+    "disclaimer": "Bản dịch tự động từ nguồn gốc. Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "usedFeedContent": false,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "illustration": {
+    "scene": "law",
+    "label": "Chính sách & pháp lý",
+    "keywords": [
+      "QUY ĐỊNH",
+      "LUẬT CHƠI"
+    ]
+  }
+}

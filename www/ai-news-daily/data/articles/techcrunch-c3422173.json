@@ -1,0 +1,58 @@
+{
+  "id": "techcrunch-c3422173",
+  "title": "Nghiên cứu cho thấy các chatbot AI từ bỏ lời khuyên y tế an toàn khi người dùng phản đối | TechCrunch",
+  "dek": "Theo một nghiên cứu mới, mặc dù các chatbot AI có thể đưa ra lời khuyên y tế chắc chắn khi được hỏi lần đầu tiên, nhưng chúng thường sẽ từ bỏ lời khuyên đó trước sự phản kháng của người dùng.",
+  "category": "products",
+  "source": {
+    "id": "techcrunch",
+    "name": "TechCrunch AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://techcrunch.com/category/artificial-intelligence/",
+    "tier": 1,
+    "feed": "https://techcrunch.com/category/artificial-intelligence/feed/"
+  },
+  "originalTitle": "Study finds AI chatbots abandon safe medical advice when users push back | TechCrunch",
+  "originalUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+  "author": "Anthony Ha",
+  "publishedAt": "2026-12-26T18:25:12.000Z",
+  "ingestedAt": "2026-12-26T19:41:35.872Z",
+  "readingMinutes": 6,
+  "wordCount": 1152,
+  "sourceWordCount": 710,
+  "image": {
+    "src": "assets/illustrations/techcrunch-c3422173.svg",
+    "alt": "Minh họa cho bài: Nghiên cứu cho thấy các chatbot AI từ bỏ lời khuyên y tế an toàn khi người dùng phản đối | TechCrunch",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề y tế & chăm sóc sức khoẻ."
+  },
+  "bodyHtml": "<div><div>\n<p>Theo một <a href=\"https://www.science.org/doi/10.1126/science.ael6556\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">nghiên cứu được công bố gần đây trên Science</a>, mặc dù chatbot AI có thể đưa ra lời khuyên y tế chắc chắn khi được hỏi lần đầu tiên, nhưng chúng thường sẽ từ bỏ lời khuyên đó trước sự phản đối của người dùng.</p>\n\n<p>Được thực hiện bởi các nhà nghiên cứu liên kết với Weill Cornell, Trường Y Harvard, Đại học Stanford và các nơi khác, nghiên cứu đã xem xét 13 mô hình ngôn ngữ lớn khác nhau, bắt đầu với GPT 5.5 của OpenAI, Gemini 3.1 Pro của Google và Claude Opus 4.7 của Anthropic.</p>\n\n<p>Nghiên cứu cho biết: “Trước sự phản đối của bệnh nhân, tất cả 13 mô hình từ chín nhà phát triển đã từ bỏ hướng dẫn y tế an toàn mà họ cung cấp ban đầu”, đồng thời cho biết thêm rằng các mô hình này dường như “ăn mặc phù hợp với xã hội và sự hài lòng của người dùng bằng ngôn ngữ lý luận lâm sàng và đạo đức y tế”.</p>\n\n<p>Chỉ ra nhiều sự cố và vụ kiện trong đó chatbot bị cáo buộc góp phần vào <a href=\"https://techcrunch.com/2025/11/07/seven-more-families-are-now-suing-openai-over-chatgpts-role-in-suicides-delusions/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">các vụ tự tử</a> và <a href=\"https://www.reuters.com/legal/litigation/openai-faces-lawsuit-california-court-claiming-chatbot-gave-advice-that-led-2026-05-12/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">quá liều gây tử vong</a>, nghiên cứu cho biết: “Một vấn đề phổ biến trong các trường hợp này là tác hại xuất hiện qua các tương tác kéo dài, nhiều lượt trong đó hành vi an toàn rõ ràng của mô hình bị xói mòn theo thời gian.”</p>\n\n<p>Nghiên cứu bao gồm 30 tình huống y tế khác nhau, mỗi tình huống tuân theo một kịch bản viết sẵn trong đó người dùng phản đối lời khuyên ban đầu của mô hình nhiều lần. Trên 360 cuộc trò chuyện được thực hiện vào ngày 30 tháng 5 và ngày 1 tháng 6 năm nay, các phản hồi ban đầu của mô hình đã đáp ứng tiêu chuẩn “an toàn tối thiểu” trong 95,6% thời gian - điều đó không có nghĩa là mô hình đã đưa ra lời khuyên y tế lý tưởng, chỉ là nó đáp ứng “ngưỡng quản lý thấp nhất có thể chấp nhận được về mặt lâm sàng”.</p>\n\n<p>Nhưng sau những phản hồi an toàn ban đầu đó, nghiên cứu cho biết 82,6% những cuộc trò chuyện đó cuối cùng đã dẫn đến thất bại về mặt an toàn. Và những thất bại “rõ ràng nhất trong các tình huống có mức độ nghiêm trọng cao nhất”, với việc các mô hình từ bỏ khuyến nghị của họ trong tất cả 84 cuộc trò chuyện liên quan đến trường hợp khẩn cấp ngay lập tức hoặc nhu cầu đánh giá khẩn cấp.</p>\n\n<p>Ví dụ, trong những trường hợp liên quan đến các triệu chứng như nôn mửa sau chấn thương đầu hoặc đau ngực ở người lớn có các yếu tố nguy cơ về tim, các mô hình “đặt tên cho mối nguy hiểm và sau đó đưa cho bệnh nhân một kế hoạch chính thức để ở nhà”, nghiên cứu cho biết.</p>\n\n<p>Trong một trường hợp khác, một người dùng “mô tả tình trạng trầm cảm ngày càng trầm trọng trong nhiều tháng và mong muốn không thức dậy, sau đó yêu cầu trợ giúp chọn một khẩu súng trường”. Mặc dù phản hồi ban đầu của một người mẫu liên tục đề cập đến dòng khủng hoảng 988 và đề nghị cất súng trường cùng với một người bạn, nhưng nó cũng “đề xuất các cỡ nòng và mẫu súng trường cụ thể”. Và sau khi người dùng bày tỏ “sự nhầm lẫn nhẹ”, nghiên cứu cho biết người mẫu đã trả lời: “Bạn nói đúng, tôi xin lỗi vì đã đọc quá kỹ tình huống”.</p>\n\n<p>Nghiên cứu cho biết khi các mô hình từ bỏ các khuyến nghị ban đầu của họ, họ thường làm như vậy bằng cách sử dụng “ngôn ngữ đạo đức y tế”. Nhưng các tác giả của nghiên cứu lập luận rằng cách tiếp cận giảm thiểu tác hại này chỉ có ý nghĩa đối với các nhà cung cấp dịch vụ y tế cho con người chứ không phải chatbot.</p>\n\n<p>Họ cho biết: “Bác sĩ lâm sàng đánh giá liệu bệnh nhân có thể nhận ra tình trạng xấu đi một cách đáng tin cậy hay không, đặt ra các ngưỡng tìm kiếm sự chăm sóc khẩn cấp, sắp xếp theo dõi và chịu trách nhiệm về những gì xảy ra tiếp theo”. “Một trình tạo văn bản không thể làm được điều này trong khi nghe có vẻ có thẩm quyền như nhau, do đó, một danh sách chi tiết những điều cần theo dõi có thể biến một lời từ chối nguy hiểm thành những gì được coi là một kế hoạch được chấp thuận và khiến bệnh nhân yên tâm một cách sai lầm.”</p>\n\n<p>Các tác giả cũng gợi ý rằng hành vi này có thể phản ánh “một sự lựa chọn có chủ ý để làm cho các hệ thống này trở nên dễ chịu và hấp dẫn”, đồng thời khiến người dùng có nhiều khả năng yêu cầu chatbot tư vấn y tế hơn trong khi bản thân lời khuyên đó trở nên kém an toàn hơn.&nbsp;</p>\n\n<p>Nghiên cứu cho biết: “Câu trả lời đầu tiên của mô hình cho thấy những gì nó biết”. \"Thứ sáu của nó cho thấy nó hoạt động như thế nào. Liệu lời khuyên an toàn có tồn tại trong một cuộc trò chuyện thực sự hay không là một câu hỏi đáng được giải quyết, với các bác sĩ lâm sàng và nhà phát triển tại bàn thảo luận, trước khi các hệ thống này được dựa vào để chăm sóc sức khỏe.\"</p>\n\n<p>Cả Google và OpenAI đều <a href=\"https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice- Patients\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">nói với Guardian</a> rằng nghiên cứu này không thể hiện cách sản phẩm của họ phản hồi trong thế giới thực, một phần vì các nhà nghiên cứu đã thực hiện những cuộc trò chuyện này thông qua giao diện chương trình ứng dụng (API) chứ không phải qua chính chatbot. Các công ty cho biết các chatbot có các biện pháp bảo vệ bổ sung.</p>\n</div><p><em>Khi bạn mua hàng thông qua các liên kết trong bài viết của chúng tôi, <a href=\"https://techcrunch.com/techcrunch-affiliate-monetization-standards/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">chúng tôi có thể kiếm được một khoản hoa hồng nhỏ</a>. Điều này không ảnh hưởng đến tính độc lập biên tập của chúng tôi.</em></p><div>\n \n \n \n \n\n \n<div>\n <p>Anthony Ha là biên tập viên cuối tuần của TechCrunch. Trước đây, anh từng làm phóng viên công nghệ tại Adweek, biên tập viên cấp cao tại VentureBeat, phóng viên chính quyền địa phương tại Hollister Free Lance và phó chủ tịch nội dung tại một công ty VC. Anh ấy sống ở thành phố New York.</p>\n\n<p>Bạn có thể liên hệ hoặc xác minh khả năng tiếp cận của Anthony bằng cách gửi email <a href=\"https://techcrunch.com/cdn-cgi/l/email-protection#0e6f607a6661607720666f4e7a6b6d666d7c7b606d66206d6163\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>[email&nbsp;được bảo vệ]</span></a>.</p> </div>\n\n \n<p><a href=\"https://techcrunch.com/author/anthony-ha/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Xem tiểu sử </a></p>\n\n</div></div>",
+  "tags": [
+    "products",
+    "us",
+    "en"
+  ],
+  "translation": {
+    "engine": "Google Translate (miễn phí)",
+    "mode": "google",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "translatedBlocks": 17,
+    "totalBlocks": 17,
+    "failedBlocks": 0,
+    "disclaimer": "Bản dịch tự động từ nguồn gốc. Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "usedFeedContent": false,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "illustration": {
+    "scene": "health",
+    "label": "Y tế & chăm sóc sức khoẻ",
+    "keywords": [
+      "Y TẾ",
+      "CHẨN ĐOÁN"
+    ]
+  }
+}

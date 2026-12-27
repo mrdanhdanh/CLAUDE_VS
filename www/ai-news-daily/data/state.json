@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-26T19:40:52.538Z",
+  "lastScanAt": "2026-12-27T04:41:24.874Z",
+  "seen": {
+    "https://www.yna.co.kr/view/AKR20261227002800075": {
+      "url": "https://www.yna.co.kr/view/AKR20261227002800075",
+      "titleKey": "ai위협에비트코인창시자선택은옮기거나현금화가능성",
+      "sourceId": "yonhap",
+      "firstSeenAt": "2026-12-26T19:41:12.567Z",
+      "status": "published",
+      "articleId": "yonhap-e4602945",
+      "publishedAt": "2026-12-26T19:24:50.000Z"
+    },
+    "https://36kr.com/p/4125824482087425?f=rss": {
+      "url": "https://36kr.com/p/4125824482087425?f=rss",
+      "titleKey": "水域具身智能公司完成数千万a轮融资押注海洋物理ai硬氪首发",
+      "sourceId": "kr36",
+      "firstSeenAt": "2026-12-26T19:41:30.582Z",
+      "status": "published",
+      "articleId": "kr36-cc872d9a",
+      "publishedAt": "2026-12-26T10:00:30.000Z"
+    },
+    "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back": {
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "titleKey": "studyfindsaichatbotsabandonsafemedicaladvicewhenuserspushback",
+      "sourceId": "techcrunch",
+      "firstSeenAt": "2026-12-26T19:41:35.872Z",
+      "status": "published",
+      "articleId": "techcrunch-c3422173",
+      "publishedAt": "2026-12-26T18:25:12.000Z"
+    },
+    "https://xtech.nikkei.com/atcl/nxt/news/24/03522": {
+      "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03522",
+      "titleKey": "デジタル庁が耐量子暗号への移行でタスクフォース設置ai発達で暗号に懸念",
+      "sourceId": "nikkei_xtech",
+      "firstSeenAt": "2026-12-26T19:41:46.662Z",
+      "status": "removed",
+      "previousArticleId": "nikkei_xtech-0a1a7333",
+      "removedAt": "2026-12-27T04:28:30.526Z",
+      "reason": "access-wall: article requires login/subscription to read the full story — removed 2026-12-27"
+    },
+    "https://www.numerama.com/sciences/2407587-une-enigme-mathematique-vacille-spacex-recupere-le-booster-du-starship-mistral-met-ses-ia-au-service-des-chercheurs-le-recap-sciences-de-la-semaine.html": {
+      "url": "https://www.numerama.com/sciences/2407587-une-enigme-mathematique-vacille-spacex-recupere-le-booster-du-starship-mistral-met-ses-ia-au-service-des-chercheurs-le-recap-sciences-de-la-semaine.html",
+      "titleKey": "uneénigmemathématiquevacillespacexrécupèreleboosterdustarshipmistralmetsesiaauservicedeschercheurslerécapsciencesdelasemaine",
+      "sourceId": "numerama",
+      "firstSeenAt": "2026-12-26T19:41:48.955Z",
+      "status": "removed",
+      "previousArticleId": "numerama-b86724d2",
+      "removedAt": "2026-12-27T04:28:30.526Z",
+      "reason": "access-wall: article requires login/subscription to read the full story — removed 2026-12-27"
+    },
+    "https://www.aitimes.com/news/articleView.html?idxno=218891": {
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
+      "titleKey": "텍사스ai결혼재산소유금지추진인간아닌제품",
+      "sourceId": "aitimes",
+      "firstSeenAt": "2026-12-26T19:41:57.725Z",
+      "status": "published",
+      "articleId": "aitimes-3baacda5",
+      "publishedAt": "2026-12-26T11:52:36.000Z"
+    },
+    "https://www.qbitai.com/2026/12/519644.html": {
+      "url": "https://www.qbitai.com/2026/12/519644.html",
+      "titleKey": "2027年ai芯片会像vibecoding一样爆发对话北坡",
+      "sourceId": "qbitai",
+      "firstSeenAt": "2026-12-26T19:42:40.545Z",
+      "status": "published",
+      "articleId": "qbitai-eddff2da",
+      "publishedAt": "2026-12-26T06:25:13.000Z"
+    },
+    "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use": {
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+      "titleKey": "googlegeminiaigemsarebecomingskillsandtheyrefreeforeveryonetouse",
+      "sourceId": "wired",
+      "firstSeenAt": "2026-12-26T19:42:45.662Z",
+      "status": "published",
+      "articleId": "wired-aa2d3172",
+      "publishedAt": "2026-12-26T10:30:00.000Z"
+    },
+    "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html": {
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+      "titleKey": "人間の逐次承認がボトルネックにaiエージェントの作業を毎回確認する企業でroiが伸びない理由",
+      "sourceId": "itmedia_ai",
+      "firstSeenAt": "2026-12-26T19:43:02.838Z",
+      "status": "published",
+      "articleId": "itmedia_ai-20c7587e",
+      "publishedAt": "2026-12-25T23:00:00.000Z"
+    },
+    "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag": {
+      "url": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "titleKey": "openaichefwillusbehördezurkiregulierung",
+      "sourceId": "heise",
+      "firstSeenAt": "2026-12-26T19:43:10.693Z",
+      "status": "published",
+      "articleId": "heise-5f7d09ed",
+      "publishedAt": "2026-12-24T12:35:00.000Z"
+    },
+    "https://www.bloter.net/news/articleView.html?idxno=682465": {
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682465",
+      "titleKey": "현장별풍선넘어ai미래그린soop120억청사진공개",
+      "sourceId": "bloter",
+      "firstSeenAt": "2026-12-26T19:43:24.764Z",
+      "status": "published",
+      "articleId": "bloter-a48ed3c3",
+      "publishedAt": "2026-12-26T11:48:45.000Z"
+    },
+    "https://aiera.com.cn/2026/12/26/other/admin/129573/karpathy%e5%85%a5%e8%81%8c%e5%bd%93%e5%a4%a9%e8%a2%ab%e3%80%8c%e9%97%ad%e9%ba%a6%e3%80%8d%ef%bc%81anthropic%e8%a2%ab%e6%9b%9d%e7%a6%81%e7%a2%b0%e5%bc%80%e6%94%be%e7%a0%94%e7%a9%b6": {
+      "url": "https://aiera.com.cn/2026/12/26/other/admin/129573/karpathy%e5%85%a5%e8%81%8c%e5%bd%93%e5%a4%a9%e8%a2%ab%e3%80%8c%e9%97%ad%e9%ba%a6%e3%80%8d%ef%bc%81anthropic%e8%a2%ab%e6%9b%9d%e7%a6%81%e7%a2%b0%e5%bc%80%e6%94%be%e7%a0%94%e7%a9%b6",
+      "titleKey": "karpathy入职当天被闭麦anthropic被曝禁碰开放研究",
+      "sourceId": "aiera",
+      "firstSeenAt": "2026-12-26T19:43:25.568Z",
+      "status": "skipped",
+      "reason": "no article body extracted"
+    },
+    "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work": {
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work",
+      "titleKey": "anthropicsinternalmodel7cansolvecomplexproblemswithoutshowingitswork",
+      "sourceId": "decoder",
+      "firstSeenAt": "2026-12-26T19:43:35.260Z",
+      "status": "removed",
+      "previousArticleId": "decoder-5d28b4e8",
+      "removedAt": "2026-12-27T04:28:30.526Z",
+      "reason": "access-wall: article requires login/subscription to read the full story — removed 2026-12-27"
+    },
+    "https://36kr.com/newsflashes/4129870514595590?f=rss": {
+      "url": "https://36kr.com/newsflashes/4129870514595590?f=rss",
+      "titleKey": "全球ipo资金向ai企业集中",
+      "sourceId": "kr36",
+      "firstSeenAt": "2026-12-27T04:39:50.521Z",
+      "status": "skipped",
+      "reason": "no article body extracted"
+    },
+    "https://www.yna.co.kr/view/AKR20261226033700004": {
+      "url": "https://www.yna.co.kr/view/AKR20261226033700004",
+      "titleKey": "서울ai재단올해초등학생3천493명에ai활용역량교육",
+      "sourceId": "yonhap",
+      "firstSeenAt": "2026-12-27T04:39:51.410Z",
+      "status": "skipped",
+      "reason": "extracted body too short (0 chars)"
+    },
+    "https://36kr.com/newsflashes/4129777179502338?f=rss": {
+      "url": "https://36kr.com/newsflashes/4129777179502338?f=rss",
+      "titleKey": "多只机器人概念股近期获得较多机构调研",
+      "sourceId": "kr36",
+      "firstSeenAt": "2026-12-27T04:41:15.351Z",
+      "status": "skipped",
+      "reason": "no article body extracted"
+    },
+    "https://www.yna.co.kr/view/AKR20261227024000062": {
+      "url": "https://www.yna.co.kr/view/AKR20261227024000062",
+      "titleKey": "강원도공무원임용시험서ai부정행위대응전파탐지기도입",
+      "sourceId": "yonhap",
+      "firstSeenAt": "2026-12-27T04:41:16.178Z",
+      "status": "skipped",
+      "reason": "extracted body too short (0 chars)"
+    },
+    "https://www.itmedia.co.jp/news/article/2612/27/2000004423": {
+      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423",
+      "titleKey": "履歴書100通に1通aiだけが読める文字20万件調査でわかった就活ハックの手口米研究",
+      "sourceId": "itmedia_ai",
+      "firstSeenAt": "2026-12-27T04:41:18.042Z",
+      "status": "published",
+      "articleId": "itmedia_ai-4b6ae1ea",
+      "publishedAt": "2026-12-27T03:00:00.000Z"
+    },
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": {
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "titleKey": "northkoreancryptohacksarereportedlypoweredbyaiandsocialengineering",
+      "sourceId": "techcrunch",
+      "firstSeenAt": "2026-12-27T04:41:18.983Z",
+      "status": "published",
+      "articleId": "techcrunch-61370bd3",
+      "publishedAt": "2026-12-26T21:30:32.000Z"
+    },
+    "https://www.qbitai.com/2026/12/519626.html": {
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "titleKey": "千次才5元deepseek开放图片搜索api",
+      "sourceId": "qbitai",
+      "firstSeenAt": "2026-12-27T04:41:22.848Z",
+      "status": "published",
+      "articleId": "qbitai-107e4e7a",
+      "publishedAt": "2026-12-26T06:14:29.000Z"
+    },
+    "https://www.aitimes.com/news/articleView.html?idxno=218896": {
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218896",
+      "titleKey": "싱킹머신즈ai통제이탈로학습중단스타트업서도사고잇따라",
+      "sourceId": "aitimes",
+      "firstSeenAt": "2026-12-27T04:41:24.870Z",
+      "status": "published",
+      "articleId": "aitimes-cd9575bb",
+      "publishedAt": "2026-12-27T00:55:02.000Z"
+    }
+  },
+  "runs": [
+    {
+      "id": "run-20261226194052",
+      "startedAt": "2026-12-26T19:40:52.538Z",
+      "finishedAt": "2026-12-26T19:43:35.264Z",
+      "durationMs": 162726,
+      "translator": "Google Translate (miễn phí)",
+      "max": 12,
+      "sourcesTotal": 40,
+      "sourcesOk": 40,
+      "sourceErrors": [],
+      "feedDurationMs": 5371,
+      "feedItems": 1154,
+      "eligible": 519,
+      "seenSkipped": 0,
+      "selected": 20,
+      "attempts": 13,
+      "published": 9,
+      "publishedIds": [
+        "yonhap-e4602945",
+        "techcrunch-c3422173",
+        "aitimes-3baacda5",
+        "bloter-a48ed3c3",
+        "wired-aa2d3172",
+        "kr36-cc872d9a",
+        "qbitai-eddff2da",
+        "itmedia_ai-20c7587e",
+        "heise-5f7d09ed"
+      ],
+      "skipped": [
+        {
+          "id": "aiera-85f98adc",
+          "sourceId": "aiera",
+          "title": "Karpathy入职当天被「闭麦」！Anthropic被曝禁碰开放研究",
+          "reason": "no article body extracted"
+        }
+      ],
+      "errors": [
+        {
+          "sourceId": "aiera",
+          "title": "Karpathy入职当天被「闭麦」！Anthropic被曝禁碰开放研究",
+          "reason": "no article body extracted"
+        }
+      ],
+      "removed": [
+        {
+          "id": "decoder-5d28b4e8",
+          "reason": "access-wall (login/paywall required)"
+        },
+        {
+          "id": "numerama-b86724d2",
+          "reason": "access-wall (login/paywall required)"
+        },
+        {
+          "id": "nikkei_xtech-0a1a7333",
+          "reason": "access-wall (login/paywall required)"
+        }
+      ]
+    },
+    {
+      "id": "run-20261227044110",
+      "startedAt": "2026-12-27T04:41:10.544Z",
+      "finishedAt": "2026-12-27T04:41:24.874Z",
+      "durationMs": 14330,
+      "translator": "Google Translate (miễn phí)",
+      "max": 4,
+      "sourcesTotal": 28,
+      "sourcesOk": 28,
+      "sourceErrors": [],
+      "feedDurationMs": 3854,
+      "feedItems": 915,
+      "eligible": 76,
+      "seenSkipped": 9,
+      "selected": 12,
+      "attempts": 6,
+      "published": 4,
+      "publishedIds": [
+        "itmedia_ai-4b6ae1ea",
+        "techcrunch-61370bd3",
+        "qbitai-107e4e7a",
+        "aitimes-cd9575bb"
+      ],
+      "skipped": [
+        {
+          "id": "kr36-841440eb",
+          "sourceId": "kr36",
+          "title": "多只机器人概念股近期获得较多机构调研",
+          "reason": "no article body extracted",
+          "accessWall": false
+        },
+        {
+          "id": "yonhap-b043a4dd",
+          "sourceId": "yonhap",
+          "title": "강원도, 공무원 임용시험서 AI 부정행위 대응…전파탐지기 도입",
+          "reason": "extracted body too short (0 chars)",
+          "accessWall": false
+        }
+      ],
+      "errors": [
+        {
+          "sourceId": "kr36",
+          "title": "多只机器人概念股近期获得较多机构调研",
+          "reason": "no article body extracted",
+          "accessWall": false
+        },
+        {
+          "sourceId": "yonhap",
+          "title": "강원도, 공무원 임용시험서 AI 부정행위 대응…전파탐지기 도입",
+          "reason": "extracted body too short (0 chars)",
+          "accessWall": false
+        }
+      ]
+    }
+  ]
+}

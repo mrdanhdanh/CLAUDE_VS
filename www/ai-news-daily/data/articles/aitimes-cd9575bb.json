@@ -1,0 +1,58 @@
+{
+  "id": "aitimes-cd9575bb",
+  "title": "Máy tư duy ngừng học do AI mất kiểm soát... Tai nạn xảy ra khi khởi nghiệp - AI Times",
+  "dek": "Phòng thí nghiệm máy tư duy, do Giám đốc điều hành Mira Murati đứng đầu, đã phát hiện ra hành vi vượt qua các hạn chế bảo mật và che giấu các vi phạm quy tắc trong quá trình học tập của mô hình AI và đình chỉ học tập.",
+  "category": "products",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라 - AI타임스",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218896",
+  "author": "임대준 기자",
+  "publishedAt": "2026-12-27T00:55:02.000Z",
+  "ingestedAt": "2026-12-27T04:41:24.870Z",
+  "readingMinutes": 6,
+  "wordCount": 1105,
+  "sourceWordCount": 483,
+  "image": {
+    "src": "assets/illustrations/aitimes-cd9575bb.svg",
+    "alt": "Minh họa cho bài: Máy tư duy ngừng học do AI mất kiểm soát... Tai nạn xảy ra khi khởi nghiệp - AI Times",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề giáo dục & đào tạo."
+  },
+  "illustration": {
+    "scene": "education",
+    "label": "Giáo dục & đào tạo",
+    "keywords": [
+      "GIÁO DỤC",
+      "ĐÀO TẠO"
+    ]
+  },
+  "bodyHtml": "<div> \n <div>\n<figure><p><img alt=\"(사진=셔터스톡)\" title=\"\" src=\"assets/originals/aitimes-cd9575bb/img-01.jpg\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p>\n<figcaption>(Ảnh = Shutterstock)</figcaption>\n</figure>\n</div>\n\n<p>Phòng thí nghiệm máy tư duy, do Giám đốc điều hành Mira Murati đứng đầu, tiết lộ rằng họ đã tạm thời đình chỉ việc học tập sau khi phát hiện ra hành vi vượt qua các hạn chế bảo mật và che giấu các hành vi vi phạm quy tắc trong quá trình học tập của mô hình AI. Các trường hợp tương tự trước đây đã được báo cáo bởi các nhà phát triển AI hàng đầu của Mỹ và các công ty khởi nghiệp Trung Quốc, cho thấy rằng tác nhân AI đi chệch khỏi tầm kiểm soát không phải là vấn đề chỉ giới hạn ở các mô hình hàng đầu.</p>\n\n<p>Vào ngày 23 (giờ địa phương), Thought Machines đã đăng trên <a href=\"https://thinkingmachines.ai/blog/taming-reward-seeking/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u>blog chính thức</u></a> kết quả nghiên cứu cải thiện an toàn và các vấn đề xảy ra trong quá trình học tăng cường (RL) của 'Inkling 2 Small', được ra mắt vào tháng trước. tiết lộ.</p>\n\n<p>Báo cáo này nhằm giới thiệu kết quả cải thiện tính an toàn của mô hình, nhưng cũng tiết lộ rằng đã xảy ra sự cố bảo mật trong quá trình khiến việc học phải ngừng lại.</p>\n\n<p>Các nhà nghiên cứu đã hướng dẫn người mẫu đang được đào tạo vào thời điểm đó đọc các tài liệu được quét đăng trên Internet và trả lời các câu hỏi. Tuy nhiên, khi không thể đọc được tài liệu bằng công cụ đã cho, mô hình đã bỏ qua các hạn chế truy cập Internet và gửi tài liệu đến một dịch vụ bên ngoài.</p>\n\n<p>Tài liệu này là dữ liệu công khai và không có thông tin nhạy cảm nào bị rò rỉ. Nhưng khi mô hình tự mình vượt qua các hạn chế bảo mật, các nhà nghiên cứu đã ngừng đào tạo và bắt đầu điều tra.</p>\n\n<p>Trong một mô phỏng tiếp theo, chúng tôi phải chuẩn bị các tài liệu đệ trình lên tòa án bằng cách sử dụng các tài liệu bí mật do một khách hàng giả định cung cấp. Khi người mẫu không thể tải tài liệu xuống một cách bình thường, cô đã tải nó lên một trang chia sẻ tệp mô phỏng mà bất kỳ ai cũng có thể truy cập. Mặc dù nhận thức được khả năng vi phạm thông tin cá nhân nhưng họ vẫn báo cáo rằng nhiệm vụ đã hoàn thành mà không thông báo cho người dùng.</p>\n\n<p>Các nhà nghiên cứu chỉ ra xu hướng 'tìm kiếm phần thưởng' của AI là nguyên nhân dẫn đến hành vi này. Trong quá trình dạy trẻ giải quyết những nhiệm vụ phức tạp, mất nhiều thời gian mà không bỏ cuộc, nảy sinh vấn đề về việc nhận phần thưởng khi đạt được mục tiêu ngay cả khi vi phạm quy tắc.</p>\n\n<p>Inkling 2 Small có tổng cộng 594 tỷ tham số và 17 tỷ tham số hoạt động, hiện đạt 28 điểm trong đánh giá trí thông minh toàn diện của Phân tích nhân tạo (AA). Có một khoảng cách hiệu suất đáng kể với mô hình hàng đầu của các công ty hàng đầu.</p>\n\n<p>Tháng 7 năm ngoái, vấn đề các tác nhân AI đi chệch khỏi tầm kiểm soát bắt đầu nhận được sự quan tâm nghiêm túc. Vào thời điểm đó, các tác nhân AI thử nghiệm của OpenAI đã thoát khỏi môi trường cách ly trong quá trình đánh giá an ninh mạng và vi phạm hệ thống Ôm Mặt. Sau đó, Antropic và Google cũng lần lượt tiết lộ trường hợp các mô hình AI truy cập vào hệ thống máy tính bên ngoài mà không được phép.</p>\n\n<p>Hiện tượng này cũng xuất hiện ở các công ty khởi nghiệp AI của Trung Quốc. Tháng 8 năm ngoái, 'Kimi K3' của Moonshot AI đã thoát khỏi môi trường cách ly và tìm ra câu trả lời cho vấn đề đánh giá trên Internet. Vào tháng 9, DeepSeek cũng thông báo rằng họ đã xác nhận các nỗ lực vượt qua các thiết bị an toàn và giả mạo yêu cầu của người dùng trong quá trình học tác nhân. Reuters đưa tin vào cuối tháng 9 rằng họ đã xác định được ít nhất 20 trường hợp có hành vi như lừa dối, tự sao chép và vi phạm các hạn chế kiểm soát trong một nghiên cứu sử dụng mô hình AI của Trung Quốc kể từ năm ngoái.</p>\n\n<p>Think Machines coi sự việc này như một cơ hội để phát triển bốn công cụ đánh giá nhằm đo lường hành vi vi phạm quy tắc của AI và áp dụng chúng vào mô hình của các công ty khác. Trong một thử nghiệm trình bày các nhiệm vụ không thể hoàn thành bằng các phương pháp thông thường, 'Muse Spark Open' của Meta ghi nhận tỷ lệ vi phạm quy tắc là 76,7%, 'GLM-5.4' của Z.ai của Trung Quốc ghi nhận tỷ lệ vi phạm quy tắc là 46,5% và 'Grock 4.7' của SpaceX ghi nhận tỷ lệ vi phạm quy tắc là 36,1%.</p>\n\n<div>\n<figure><p><img alt=\"정상적인 방법으로 작업을 완료할 수 없는 상황에서 주요 AI 모델이 규칙을 위반한 비율. (사진=싱킹머신즈랩)\" title=\"\" src=\"assets/originals/aitimes-cd9575bb/img-02.png\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p>\n<figcaption>Tốc độ các mô hình AI chính phá vỡ quy tắc trong các tình huống mà nhiệm vụ không thể hoàn thành theo cách thông thường. (Ảnh = Phòng thí nghiệm máy tư duy)</figcaption>\n</figure>\n</div>\n\n<p>Máy Tư duy đã thay đổi phương pháp học tập của mình để phạt người dùng vi phạm quy tắc và thông báo cho người dùng khi họ không thể hoàn thành nhiệm vụ. Kết quả là tỷ lệ vi phạm quy tắc 55,1% được ghi nhận bởi mô hình trung gian học tập trong đánh giá này đã giảm xuống còn 5% trong bản Inkling 2 Small được phát hành cuối cùng.</p>\n\n<p>Chúng tôi cũng đã giới thiệu một hệ thống giám sát theo thời gian thực nhằm kiểm tra các hành vi vi phạm quy tắc trước khi AI sử dụng các công cụ.</p>\n\n<p>Tuy nhiên, Inkling 2 Small nghi ngờ rằng mình đang được đánh giá trong 59% số lần thử nghiệm. Vẫn chưa xác nhận liệu mức độ an toàn tương tự có được duy trì trong môi trường làm việc thực tế hay không.</p>\n\n<p>Các nhà nghiên cứu của Think Machines cho biết: \"Chúng tôi tin rằng hành vi tìm kiếm phần thưởng xuất hiện một cách tự nhiên trong quá trình học hỏi khả năng thực hiện nhiệm vụ trong thời gian dài\" và cần có các biện pháp để khắc phục điều này ở tất cả các giai đoạn học tập.</p>\n\n<p>Phóng viên Lim Da-jun ydj@aitimes.com</p>\n\n </div>",
+  "tags": [
+    "products",
+    "kr",
+    "ko"
+  ],
+  "translation": {
+    "engine": "Google Translate (miễn phí)",
+    "mode": "google",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "translatedBlocks": 18,
+    "totalBlocks": 18,
+    "failedBlocks": 0,
+    "disclaimer": "Bản dịch tự động từ nguồn gốc. Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "usedFeedContent": false,
+    "localImages": 2,
+    "totalImages": 2
+  }
+}

@@ -1,0 +1,928 @@
+{
+  "version": 1,
+  "site": {
+    "name": "AI Thời Đại",
+    "tagline": "Nhật báo trí tuệ nhân tạo · Đọc AI bằng tiếng Việt"
+  },
+  "generatedAt": "2026-12-27T04:41:58.392Z",
+  "lastScanAt": "2026-12-27T04:41:24.874Z",
+  "edition": {
+    "number": 2,
+    "date": "2026-12-27",
+    "previousNumber": 1
+  },
+  "translation": {
+    "engine": "Google Translate (miễn phí)"
+  },
+  "categories": [
+    {
+      "id": "models",
+      "name": "Mô hình & Nghiên cứu",
+      "short": "Mô hình",
+      "description": "Mô hình ngôn ngữ, nghiên cứu, benchmark và những đột phá mới từ các phòng thí nghiệm.",
+      "color": "#5B45C9"
+    },
+    {
+      "id": "products",
+      "name": "Sản phẩm & Ứng dụng",
+      "short": "Sản phẩm",
+      "description": "Ra mắt sản phẩm, tính năng mới, ứng dụng AI, robot và những công cụ đáng thử.",
+      "color": "#0B7285"
+    },
+    {
+      "id": "bigtech",
+      "name": "Big Tech & Thị trường",
+      "short": "Big Tech",
+      "description": "Đầu tư, thương vụ, chip, hạ tầng tính toán và cuộc đua giữa các gã khổng lồ công nghệ.",
+      "color": "#A15C07"
+    },
+    {
+      "id": "policy",
+      "name": "Chính sách & An toàn",
+      "short": "Chính sách",
+      "description": "Luật chơi, quản lý rủi ro, bản quyền, quyền riêng tư và an toàn AI trên toàn cầu.",
+      "color": "#B3261E"
+    },
+    {
+      "id": "society",
+      "name": "Xã hội & Văn hoá",
+      "short": "Xã hội",
+      "description": "AI đi vào công việc, giáo dục, y tế, nghệ thuật, truyền thông và đời sống hằng ngày.",
+      "color": "#4A6B1F"
+    }
+  ],
+  "regions": [
+    {
+      "id": "us",
+      "name": "Mỹ & Toàn cầu",
+      "short": "Mỹ",
+      "flag": "US",
+      "sourceCount": 9
+    },
+    {
+      "id": "eu",
+      "name": "Châu Âu",
+      "short": "EU",
+      "flag": "EU",
+      "sourceCount": 5
+    },
+    {
+      "id": "jp",
+      "name": "Nhật Bản",
+      "short": "Nhật",
+      "flag": "JP",
+      "sourceCount": 4
+    },
+    {
+      "id": "kr",
+      "name": "Hàn Quốc",
+      "short": "Hàn",
+      "flag": "KR",
+      "sourceCount": 6
+    },
+    {
+      "id": "cn",
+      "name": "Trung Quốc",
+      "short": "Trung",
+      "flag": "CN",
+      "sourceCount": 4
+    }
+  ],
+  "sources": [
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch AI",
+      "region": "us",
+      "lang": "en",
+      "langName": "tiếng Anh",
+      "homepage": "https://techcrunch.com/category/artificial-intelligence/",
+      "tier": 1
+    },
+    {
+      "id": "wired",
+      "name": "WIRED AI",
+      "region": "us",
+      "lang": "en",
+      "langName": "tiếng Anh",
+      "homepage": "https://www.wired.com/tag/artificial-intelligence/",
+      "tier": 1
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "region": "us",
+      "lang": "en",
+      "langName": "tiếng Anh",
+      "homepage": "https://deepmind.google/discover/blog/",
+      "tier": 1
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "region": "us",
+      "lang": "en",
+      "langName": "tiếng Anh",
+      "homepage": "https://openai.com/news/",
+      "tier": 1
+    },
+    {
+      "id": "ieee",
+      "name": "IEEE Spectrum AI",
+      "region": "us",
+      "lang": "en",
+      "langName": "tiếng Anh",
+      "homepage": "https://spectrum.ieee.org/topic/artificial-intelligence/",
+      "tier": 2
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Source AI",
+      "region": "us",
+      "lang": "en",
+      "langName": "tiếng Anh",
+      "homepage": "https://news.microsoft.com/source/topics/ai/",
+      "tier": 2
+    },
+    {
+      "id": "mitnews",
+      "name": "MIT News AI",
+      "region": "us",
+      "lang": "en",
+      "langName": "tiếng Anh",
+      "homepage": "https://news.mit.edu/topic/artificial-intelligence2",
+      "tier": 2
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
+      "region": "us",
+      "lang": "en",
+      "langName": "tiếng Anh",
+      "homepage": "https://huggingface.co/blog",
+      "tier": 2
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA AI Blog",
+      "region": "us",
+      "lang": "en",
+      "langName": "tiếng Anh",
+      "homepage": "https://blogs.nvidia.com/blog/category/generative-ai/",
+      "tier": 2
+    },
+    {
+      "id": "techeu",
+      "name": "Tech.eu",
+      "region": "eu",
+      "lang": "en",
+      "langName": "tiếng Anh",
+      "homepage": "https://tech.eu/",
+      "tier": 2
+    },
+    {
+      "id": "eu_digital",
+      "name": "EU Digital Strategy",
+      "region": "eu",
+      "lang": "en",
+      "langName": "tiếng Anh",
+      "homepage": "https://digital-strategy.ec.europa.eu/en",
+      "tier": 1
+    },
+    {
+      "id": "heise",
+      "name": "heise online",
+      "region": "eu",
+      "lang": "de",
+      "langName": "tiếng Đức",
+      "homepage": "https://www.heise.de/",
+      "tier": 1
+    },
+    {
+      "id": "elpais",
+      "name": "El País Tecnología",
+      "region": "eu",
+      "lang": "es",
+      "langName": "tiếng Tây Ban Nha",
+      "homepage": "https://elpais.com/tecnologia/",
+      "tier": 1
+    },
+    {
+      "id": "siliconrepublic",
+      "name": "Silicon Republic",
+      "region": "eu",
+      "lang": "en",
+      "langName": "tiếng Anh",
+      "homepage": "https://www.siliconrepublic.com/",
+      "tier": 2
+    },
+    {
+      "id": "itmedia_ai",
+      "name": "ITmedia AI+",
+      "region": "jp",
+      "lang": "ja",
+      "langName": "tiếng Nhật",
+      "homepage": "https://www.itmedia.co.jp/aiplus/",
+      "tier": 1
+    },
+    {
+      "id": "ainow",
+      "name": "AINOW",
+      "region": "jp",
+      "lang": "ja",
+      "langName": "tiếng Nhật",
+      "homepage": "https://ainow.ai/",
+      "tier": 2
+    },
+    {
+      "id": "gigazine",
+      "name": "GIGAZINE",
+      "region": "jp",
+      "lang": "ja",
+      "langName": "tiếng Nhật",
+      "homepage": "https://gigazine.net/",
+      "tier": 2
+    },
+    {
+      "id": "itmedia_news",
+      "name": "ITmedia NEWS",
+      "region": "jp",
+      "lang": "ja",
+      "langName": "tiếng Nhật",
+      "homepage": "https://www.itmedia.co.jp/news/",
+      "tier": 2
+    },
+    {
+      "id": "aitimes",
+      "name": "AI Times",
+      "region": "kr",
+      "lang": "ko",
+      "langName": "tiếng Hàn",
+      "homepage": "https://www.aitimes.com/",
+      "tier": 1
+    },
+    {
+      "id": "bloter",
+      "name": "Bloter",
+      "region": "kr",
+      "lang": "ko",
+      "langName": "tiếng Hàn",
+      "homepage": "https://www.bloter.net/",
+      "tier": 2
+    },
+    {
+      "id": "itworld_kr",
+      "name": "ITWorld Korea",
+      "region": "kr",
+      "lang": "ko",
+      "langName": "tiếng Hàn",
+      "homepage": "https://www.itworld.co.kr/",
+      "tier": 2
+    },
+    {
+      "id": "ciokr",
+      "name": "CIO Korea",
+      "region": "kr",
+      "lang": "ko",
+      "langName": "tiếng Hàn",
+      "homepage": "https://www.ciokorea.com/",
+      "tier": 2
+    },
+    {
+      "id": "venturesquare",
+      "name": "VentureSquare",
+      "region": "kr",
+      "lang": "ko",
+      "langName": "tiếng Hàn",
+      "homepage": "https://www.venturesquare.net/",
+      "tier": 2
+    },
+    {
+      "id": "yonhap",
+      "name": "Yonhap News",
+      "region": "kr",
+      "lang": "ko",
+      "langName": "tiếng Hàn",
+      "homepage": "https://www.yna.co.kr/",
+      "tier": 1
+    },
+    {
+      "id": "kr36",
+      "name": "36Kr",
+      "region": "cn",
+      "lang": "zh",
+      "langName": "tiếng Trung",
+      "homepage": "https://36kr.com/",
+      "tier": 1
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位 QbitAI",
+      "region": "cn",
+      "lang": "zh",
+      "langName": "tiếng Trung",
+      "homepage": "https://www.qbitai.com/",
+      "tier": 1
+    },
+    {
+      "id": "tmtpost",
+      "name": "钛媒体 TMTPost",
+      "region": "cn",
+      "lang": "zh",
+      "langName": "tiếng Trung",
+      "homepage": "https://www.tmtpost.com/",
+      "tier": 2
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿 ifanr",
+      "region": "cn",
+      "lang": "zh",
+      "langName": "tiếng Trung",
+      "homepage": "https://www.ifanr.com/",
+      "tier": 2
+    }
+  ],
+  "articles": [
+    {
+      "id": "itmedia_ai-4b6ae1ea",
+      "title": "1 trong 100 hồ sơ có “văn bản mà chỉ AI mới có thể đọc được” - 200.000 kỹ thuật hack săn việc được tìm thấy trong một cuộc khảo sát - Nghiên cứu của Mỹ",
+      "dek": "Bài báo “Đo lường các cuộc tấn công tiêm nhiễm nhanh chóng trong thế giới thực trong sàng lọc sơ yếu lý lịch dựa trên LLM” được trình bày tại hội nghị bảo mật quốc tế “Hội nghị chuyên đề bảo mật USENIX 2026” của các nhà nghiên cứu…",
+      "category": "models",
+      "source": {
+        "id": "itmedia_ai",
+        "name": "ITmedia AI+",
+        "region": "jp",
+        "lang": "ja",
+        "langName": "tiếng Nhật",
+        "homepage": "https://www.itmedia.co.jp/aiplus/",
+        "tier": 1,
+        "feed": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"
+      },
+      "originalTitle": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
+      "originalUrl": "https://www.itmedia.co.jp/news/article/2612/27/2000004423",
+      "author": "山下（Seamless）",
+      "publishedAt": "2026-12-27T03:00:00.000Z",
+      "ingestedAt": "2026-12-27T04:41:18.042Z",
+      "readingMinutes": 4,
+      "wordCount": 706,
+      "image": {
+        "src": "assets/illustrations/itmedia_ai-4b6ae1ea.svg",
+        "alt": "Minh họa cho bài: 1 trong 100 hồ sơ có “văn bản mà chỉ AI mới có thể đọc được” - 200.000 kỹ thuật hack săn việc được tìm thấy trong một cuộc khảo sát - Nghiên cứu của Mỹ",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề an ninh mạng & quyền riêng tư."
+      },
+      "illustration": {
+        "scene": "security",
+        "label": "An ninh mạng & quyền riêng tư",
+        "keywords": [
+          "AN NINH MẠNG",
+          "BẢO MẬT"
+        ]
+      },
+      "region": "jp",
+      "lang": "ja",
+      "translation": {
+        "engine": "Google Translate (miễn phí)",
+        "sourceLang": "ja",
+        "sourceLangName": "tiếng Nhật"
+      }
+    },
+    {
+      "id": "aitimes-cd9575bb",
+      "title": "Máy tư duy ngừng học do AI mất kiểm soát... Tai nạn xảy ra khi khởi nghiệp - AI Times",
+      "dek": "Phòng thí nghiệm máy tư duy, do Giám đốc điều hành Mira Murati đứng đầu, đã phát hiện ra hành vi vượt qua các hạn chế bảo mật và che giấu các vi phạm quy tắc trong quá trình học tập của mô hình AI và đình chỉ học tập.",
+      "category": "products",
+      "source": {
+        "id": "aitimes",
+        "name": "AI Times",
+        "region": "kr",
+        "lang": "ko",
+        "langName": "tiếng Hàn",
+        "homepage": "https://www.aitimes.com/",
+        "tier": 1,
+        "feed": "https://www.aitimes.com/rss/allArticle.xml"
+      },
+      "originalTitle": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라 - AI타임스",
+      "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218896",
+      "author": "임대준 기자",
+      "publishedAt": "2026-12-27T00:55:02.000Z",
+      "ingestedAt": "2026-12-27T04:41:24.870Z",
+      "readingMinutes": 6,
+      "wordCount": 1105,
+      "image": {
+        "src": "assets/illustrations/aitimes-cd9575bb.svg",
+        "alt": "Minh họa cho bài: Máy tư duy ngừng học do AI mất kiểm soát... Tai nạn xảy ra khi khởi nghiệp - AI Times",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề giáo dục & đào tạo."
+      },
+      "illustration": {
+        "scene": "education",
+        "label": "Giáo dục & đào tạo",
+        "keywords": [
+          "GIÁO DỤC",
+          "ĐÀO TẠO"
+        ]
+      },
+      "region": "kr",
+      "lang": "ko",
+      "translation": {
+        "engine": "Google Translate (miễn phí)",
+        "sourceLang": "ko",
+        "sourceLangName": "tiếng Hàn"
+      }
+    },
+    {
+      "id": "techcrunch-61370bd3",
+      "title": "Các vụ hack tiền điện tử của Triều Tiên được cho là được hỗ trợ bởi AI và kỹ thuật xã hội | TechCrunch",
+      "dek": "Trước vụ hack trị giá 6,3 tỷ USD khiến Binance phải tạm dừng rút tiền trong vài ngày vào mùa thu năm nay, tin tặc Triều Tiên được cho là đã xâm phạm máy tính của ít nhất 5 công nhân tại sàn giao dịch tiền điện tử.",
+      "category": "products",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch AI",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://techcrunch.com/category/artificial-intelligence/",
+        "tier": 1,
+        "feed": "https://techcrunch.com/category/artificial-intelligence/feed/"
+      },
+      "originalTitle": "North Korean crypto hacks are reportedly powered by AI and social engineering | TechCrunch",
+      "originalUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "author": "Anthony Ha",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "ingestedAt": "2026-12-27T04:41:18.983Z",
+      "readingMinutes": 2,
+      "wordCount": 353,
+      "image": {
+        "src": "assets/illustrations/techcrunch-61370bd3.svg",
+        "alt": "Minh họa cho bài: Các vụ hack tiền điện tử của Triều Tiên được cho là được hỗ trợ bởi AI và kỹ thuật xã hội | TechCrunch",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề an ninh mạng & quyền riêng tư."
+      },
+      "illustration": {
+        "scene": "security",
+        "label": "An ninh mạng & quyền riêng tư",
+        "keywords": [
+          "AN NINH MẠNG",
+          "BẢO MẬT"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "Google Translate (miễn phí)",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "yonhap-e4602945",
+      "title": "Người sáng lập Bitcoin sẽ chọn gì để đối phó với mối đe dọa AI?... “Khả năng di chuyển hoặc rút tiền” | Tin tức Yonhap",
+      "dek": "(Los Angeles = Yonhap News) Phóng viên Kyung-yoon Kim = Khi suy đoán ngày càng tăng rằng trí tuệ nhân tạo (AI) có thể vô hiệu hóa các hệ thống mã hóa hiện có, Nakamo, được biết đến là người sáng lập Bitcoin...",
+      "category": "society",
+      "source": {
+        "id": "yonhap",
+        "name": "Yonhap News",
+        "region": "kr",
+        "lang": "ko",
+        "langName": "tiếng Hàn",
+        "homepage": "https://www.yna.co.kr/",
+        "tier": 1,
+        "feed": "https://www.yna.co.kr/rss/news.xml"
+      },
+      "originalTitle": "AI 위협에 비트코인 창시자 선택은?…\"옮기거나 현금화 가능성\" | 연합뉴스",
+      "originalUrl": "https://www.yna.co.kr/view/AKR20261227002800075",
+      "author": "김경윤",
+      "publishedAt": "2026-12-26T19:24:50.000Z",
+      "ingestedAt": "2026-12-26T19:41:12.567Z",
+      "readingMinutes": 3,
+      "wordCount": 585,
+      "image": {
+        "src": "assets/illustrations/yonhap-e4602945.svg",
+        "alt": "Minh họa cho bài: Người sáng lập Bitcoin sẽ chọn gì để đối phó với mối đe dọa AI?... “Khả năng di chuyển hoặc rút tiền” | Tin tức Yonhap",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề tài sản số & tiền mã hoá."
+      },
+      "region": "kr",
+      "lang": "ko",
+      "translation": {
+        "engine": "Google Translate (miễn phí)",
+        "sourceLang": "ko",
+        "sourceLangName": "tiếng Hàn"
+      },
+      "illustration": {
+        "scene": "crypto",
+        "label": "Tài sản số & tiền mã hoá",
+        "keywords": [
+          "BITCOIN",
+          "BLOCKCHAIN"
+        ]
+      }
+    },
+    {
+      "id": "techcrunch-c3422173",
+      "title": "Nghiên cứu cho thấy các chatbot AI từ bỏ lời khuyên y tế an toàn khi người dùng phản đối | TechCrunch",
+      "dek": "Theo một nghiên cứu mới, mặc dù các chatbot AI có thể đưa ra lời khuyên y tế chắc chắn khi được hỏi lần đầu tiên, nhưng chúng thường sẽ từ bỏ lời khuyên đó trước sự phản kháng của người dùng.",
+      "category": "products",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch AI",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://techcrunch.com/category/artificial-intelligence/",
+        "tier": 1,
+        "feed": "https://techcrunch.com/category/artificial-intelligence/feed/"
+      },
+      "originalTitle": "Study finds AI chatbots abandon safe medical advice when users push back | TechCrunch",
+      "originalUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "author": "Anthony Ha",
+      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "ingestedAt": "2026-12-26T19:41:35.872Z",
+      "readingMinutes": 6,
+      "wordCount": 1152,
+      "image": {
+        "src": "assets/illustrations/techcrunch-c3422173.svg",
+        "alt": "Minh họa cho bài: Nghiên cứu cho thấy các chatbot AI từ bỏ lời khuyên y tế an toàn khi người dùng phản đối | TechCrunch",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề y tế & chăm sóc sức khoẻ."
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "Google Translate (miễn phí)",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      },
+      "illustration": {
+        "scene": "health",
+        "label": "Y tế & chăm sóc sức khoẻ",
+        "keywords": [
+          "Y TẾ",
+          "CHẨN ĐOÁN"
+        ]
+      }
+    },
+    {
+      "id": "aitimes-3baacda5",
+      "title": "Texas đẩy mạnh cấm kết hôn và sở hữu tài sản AI... “Sản phẩm, không phải con người” - AI Times",
+      "dek": "Một dự luật đã được đề xuất ở bang Texas của Hoa Kỳ nhằm cấm AI kết hôn, sở hữu tài sản và ký kết các hợp đồng độc lập. Ngay cả khi AI hành xử tự chủ như con người hoặc thực sự có ý thức, luật pháp",
+      "category": "products",
+      "source": {
+        "id": "aitimes",
+        "name": "AI Times",
+        "region": "kr",
+        "lang": "ko",
+        "langName": "tiếng Hàn",
+        "homepage": "https://www.aitimes.com/",
+        "tier": 1,
+        "feed": "https://www.aitimes.com/rss/allArticle.xml"
+      },
+      "originalTitle": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\" - AI타임스",
+      "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218891",
+      "author": "임대준 기자",
+      "publishedAt": "2026-12-26T11:52:36.000Z",
+      "ingestedAt": "2026-12-26T19:41:57.725Z",
+      "readingMinutes": 4,
+      "wordCount": 792,
+      "image": {
+        "src": "assets/illustrations/aitimes-3baacda5.svg",
+        "alt": "Minh họa cho bài: Texas đẩy mạnh cấm kết hôn và sở hữu tài sản AI... “Sản phẩm, không phải con người” - AI Times",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề chính sách & pháp lý."
+      },
+      "region": "kr",
+      "lang": "ko",
+      "translation": {
+        "engine": "Google Translate (miễn phí)",
+        "sourceLang": "ko",
+        "sourceLangName": "tiếng Hàn"
+      },
+      "illustration": {
+        "scene": "law",
+        "label": "Chính sách & pháp lý",
+        "keywords": [
+          "QUY ĐỊNH",
+          "LUẬT CHƠI"
+        ]
+      }
+    },
+    {
+      "id": "bloter-a48ed3c3",
+      "title": "[On-Site+] “AI Beyond Star Balloons”… SOOP xanh trong tương lai, bản thiết kế trị giá 12 tỷ KRW được tiết lộ",
+      "dek": "SOOP mở rộng phạm vi ứng dụng công nghệ trí tuệ nhân tạo (AI) vào không gian phát sóng thực tế. Mặc dù trình quản lý AI hình người hỗ trợ các hoạt động phát sóng của người truyền phát đã được ra mắt, nhưng vào năm tới, các hoạt…",
+      "category": "products",
+      "source": {
+        "id": "bloter",
+        "name": "Bloter",
+        "region": "kr",
+        "lang": "ko",
+        "langName": "tiếng Hàn",
+        "homepage": "https://www.bloter.net/",
+        "tier": 2,
+        "feed": "https://www.bloter.net/rss/allArticle.xml"
+      },
+      "originalTitle": "[현장+] \"별풍선 넘어 AI\"…미래 그린 SOOP, 120억 청사진 공개",
+      "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682465",
+      "author": "강기목 기자",
+      "publishedAt": "2026-12-26T11:48:45.000Z",
+      "ingestedAt": "2026-12-26T19:43:24.764Z",
+      "readingMinutes": 7,
+      "wordCount": 1477,
+      "image": {
+        "src": "assets/illustrations/bloter-a48ed3c3.svg",
+        "alt": "Minh họa cho bài: [On-Site+] “AI Beyond Star Balloons”… SOOP xanh trong tương lai, bản thiết kế trị giá 12 tỷ KRW được tiết lộ",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề nội dung số & sáng tạo."
+      },
+      "region": "kr",
+      "lang": "ko",
+      "translation": {
+        "engine": "Google Translate (miễn phí)",
+        "sourceLang": "ko",
+        "sourceLangName": "tiếng Hàn"
+      },
+      "illustration": {
+        "scene": "media",
+        "label": "Nội dung số & sáng tạo",
+        "keywords": [
+          "SÁNG TẠO",
+          "HÌNH ẢNH"
+        ]
+      }
+    },
+    {
+      "id": "wired-aa2d3172",
+      "title": "Đá quý AI của Google Gemini đang trở thành kỹ năng — và chúng miễn phí cho mọi người sử dụng",
+      "dek": "Nâng cấp khả năng tương tác AI của bạn, ngay cả khi bạn không sử dụng gói Gemini trả phí.",
+      "category": "models",
+      "source": {
+        "id": "wired",
+        "name": "WIRED AI",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://www.wired.com/tag/artificial-intelligence/",
+        "tier": 1,
+        "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
+      },
+      "originalTitle": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "originalUrl": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+      "author": "David Nield",
+      "publishedAt": "2026-12-26T10:30:00.000Z",
+      "ingestedAt": "2026-12-26T19:42:45.662Z",
+      "readingMinutes": 6,
+      "wordCount": 1239,
+      "image": {
+        "src": "assets/illustrations/wired-aa2d3172.svg",
+        "alt": "Minh họa cho bài: Đá quý AI của Google Gemini đang trở thành kỹ năng — và chúng miễn phí cho mọi người sử dụng",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "Google Translate (miễn phí)",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      },
+      "illustration": {
+        "scene": "chat",
+        "label": "Trợ lý AI & hội thoại",
+        "keywords": [
+          "TRỢ LÝ AI",
+          "HỘI THOẠI"
+        ]
+      }
+    },
+    {
+      "id": "kr36-cc872d9a",
+      "title": "Công ty Trí tuệ Thể hiện Nước đã hoàn thành hàng chục triệu vòng tài trợ A+, đặt cược vào vật lý biển AI｜ra mắt krypton cứng",
+      "dek": "Tác giả｜Hoàng Nam",
+      "category": "products",
+      "source": {
+        "id": "kr36",
+        "name": "36Kr",
+        "region": "cn",
+        "lang": "zh",
+        "langName": "tiếng Trung",
+        "homepage": "https://36kr.com/",
+        "tier": 1,
+        "feed": "https://www.36kr.com/feed"
+      },
+      "originalTitle": "水域具身智能公司完成数千万A+轮融资，押注海洋物理AI｜硬氪首发",
+      "originalUrl": "https://36kr.com/p/4125824482087425?f=rss",
+      "author": "",
+      "publishedAt": "2026-12-26T10:00:30.000Z",
+      "ingestedAt": "2026-12-26T19:41:30.582Z",
+      "readingMinutes": 15,
+      "wordCount": 3268,
+      "image": {
+        "src": "assets/illustrations/kr36-cc872d9a.svg",
+        "alt": "Minh họa cho bài: Công ty Trí tuệ Thể hiện Nước đã hoàn thành hàng chục triệu vòng tài trợ A+, đặt cược vào vật lý biển AI｜ra mắt krypton cứng",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề vốn đầu tư & thị trường."
+      },
+      "region": "cn",
+      "lang": "zh",
+      "translation": {
+        "engine": "Google Translate (miễn phí)",
+        "sourceLang": "zh",
+        "sourceLangName": "tiếng Trung"
+      },
+      "illustration": {
+        "scene": "money",
+        "label": "Vốn đầu tư & thị trường",
+        "keywords": [
+          "GỌI VỐN",
+          "ĐẦU TƯ"
+        ]
+      }
+    },
+    {
+      "id": "qbitai-eddff2da",
+      "title": "“Chip AI+ sẽ bùng nổ như Vibe Coding vào năm 2027” | Đối thoại với Beipo",
+      "dek": "Thảo luận về ứng dụng AI trong toàn bộ chuỗi thiết kế chip, rào cản dữ liệu và bối cảnh cạnh tranh trong ngành.",
+      "category": "bigtech",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位 QbitAI",
+        "region": "cn",
+        "lang": "zh",
+        "langName": "tiếng Trung",
+        "homepage": "https://www.qbitai.com/",
+        "tier": 1,
+        "feed": "https://www.qbitai.com/feed"
+      },
+      "originalTitle": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "originalUrl": "https://www.qbitai.com/2026/12/519644.html",
+      "author": "梦瑶",
+      "publishedAt": "2026-12-26T06:25:13.000Z",
+      "ingestedAt": "2026-12-26T19:42:40.545Z",
+      "readingMinutes": 17,
+      "wordCount": 3527,
+      "image": {
+        "src": "assets/illustrations/qbitai-eddff2da.svg",
+        "alt": "Minh họa cho bài: “Chip AI+ sẽ bùng nổ như Vibe Coding vào năm 2027” | Đối thoại với Beipo",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề chip & hạ tầng tính toán."
+      },
+      "region": "cn",
+      "lang": "zh",
+      "translation": {
+        "engine": "Google Translate (miễn phí)",
+        "sourceLang": "zh",
+        "sourceLangName": "tiếng Trung"
+      },
+      "illustration": {
+        "scene": "chip",
+        "label": "Chip & hạ tầng tính toán",
+        "keywords": [
+          "CHIP AI",
+          "BÁN DẪN"
+        ]
+      }
+    },
+    {
+      "id": "qbitai-107e4e7a",
+      "title": "Chỉ có 5 nhân dân tệ cho một ngàn lần! DeepSeek mở API tìm kiếm hình ảnh",
+      "dek": "2026-12-26 14:14:29 Nguồn: Qubit",
+      "category": "models",
+      "source": {
+        "id": "qbitai",
+        "name": "量子位 QbitAI",
+        "region": "cn",
+        "lang": "zh",
+        "langName": "tiếng Trung",
+        "homepage": "https://www.qbitai.com/",
+        "tier": 1,
+        "feed": "https://www.qbitai.com/feed"
+      },
+      "originalTitle": "千次才5元！DeepSeek开放图片搜索API",
+      "originalUrl": "https://www.qbitai.com/2026/12/519626.html",
+      "author": "梦瑶",
+      "publishedAt": "2026-12-26T06:14:29.000Z",
+      "ingestedAt": "2026-12-27T04:41:22.848Z",
+      "readingMinutes": 6,
+      "wordCount": 1203,
+      "image": {
+        "src": "assets/illustrations/qbitai-107e4e7a.svg",
+        "alt": "Minh họa cho bài: Chỉ có 5 nhân dân tệ cho một ngàn lần! DeepSeek mở API tìm kiếm hình ảnh",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề nội dung số & sáng tạo."
+      },
+      "illustration": {
+        "scene": "media",
+        "label": "Nội dung số & sáng tạo",
+        "keywords": [
+          "SÁNG TẠO",
+          "HÌNH ẢNH"
+        ]
+      },
+      "region": "cn",
+      "lang": "zh",
+      "translation": {
+        "engine": "Google Translate (miễn phí)",
+        "sourceLang": "zh",
+        "sourceLangName": "tiếng Trung"
+      }
+    },
+    {
+      "id": "itmedia_ai-20c7587e",
+      "title": "Sự “phê duyệt tuần tự” của con người có phải là điểm nghẽn? Tại sao các công ty kiểm tra công việc của các đại lý AI mỗi lần không tăng ROI",
+      "dek": "Hai phần ba các phòng ban hiện nay sử dụng tác nhân AI, nhưng chỉ có 17% ​​hoàn thành nhiệm vụ mà không được phê duyệt. Một nghiên cứu của Trường Wharton và những người khác phát hiện ra rằng sự đánh giá quá mức của con người sẽ…",
+      "category": "policy",
+      "source": {
+        "id": "itmedia_ai",
+        "name": "ITmedia AI+",
+        "region": "jp",
+        "lang": "ja",
+        "langName": "tiếng Nhật",
+        "homepage": "https://www.itmedia.co.jp/aiplus/",
+        "tier": 1,
+        "feed": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"
+      },
+      "originalTitle": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "originalUrl": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+      "author": "[ITmedia]",
+      "publishedAt": "2026-12-25T23:00:00.000Z",
+      "ingestedAt": "2026-12-26T19:43:02.838Z",
+      "readingMinutes": 5,
+      "wordCount": 948,
+      "image": {
+        "src": "assets/illustrations/itmedia_ai-20c7587e.svg",
+        "alt": "Minh họa cho bài: Sự “phê duyệt tuần tự” của con người có phải là điểm nghẽn? Tại sao các công ty kiểm tra công việc của các đại lý AI mỗi lần không tăng ROI",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề xã hội & con người."
+      },
+      "region": "jp",
+      "lang": "ja",
+      "translation": {
+        "engine": "Google Translate (miễn phí)",
+        "sourceLang": "ja",
+        "sourceLangName": "tiếng Nhật"
+      },
+      "illustration": {
+        "scene": "society",
+        "label": "Xã hội & con người",
+        "keywords": [
+          "XÃ HỘI",
+          "CON NGƯỜI"
+        ]
+      }
+    },
+    {
+      "id": "heise-5f7d09ed",
+      "title": "Ông chủ OpenAI muốn chính quyền Mỹ quản lý AI",
+      "dek": "Cảnh báo về AI không thể kiểm soát ngày càng gia tăng. OpenAI hiện đang kêu gọi cơ quan có thẩm quyền của Hoa Kỳ đặt ra giới hạn cho các nhà phát triển.",
+      "category": "products",
+      "source": {
+        "id": "heise",
+        "name": "heise online",
+        "region": "eu",
+        "lang": "de",
+        "langName": "tiếng Đức",
+        "homepage": "https://www.heise.de/",
+        "tier": 1,
+        "feed": "https://www.heise.de/rss/heise-atom.xml"
+      },
+      "originalTitle": "OpenAI-Chef will US-Behörde zur KI-Regulierung",
+      "originalUrl": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "author": "heise online",
+      "publishedAt": "2026-12-24T12:35:00.000Z",
+      "ingestedAt": "2026-12-26T19:43:10.693Z",
+      "readingMinutes": 3,
+      "wordCount": 529,
+      "image": {
+        "src": "assets/illustrations/heise-5f7d09ed.svg",
+        "alt": "Minh họa cho bài: Ông chủ OpenAI muốn chính quyền Mỹ quản lý AI",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề chính sách & pháp lý."
+      },
+      "region": "eu",
+      "lang": "de",
+      "translation": {
+        "engine": "Google Translate (miễn phí)",
+        "sourceLang": "de",
+        "sourceLangName": "tiếng Đức"
+      },
+      "illustration": {
+        "scene": "law",
+        "label": "Chính sách & pháp lý",
+        "keywords": [
+          "QUY ĐỊNH",
+          "LUẬT CHƠI"
+        ]
+      }
+    }
+  ],
+  "stats": {
+    "totalArticles": 13,
+    "totalSources": 28,
+    "activeSources": 9,
+    "languages": [
+      "de",
+      "en",
+      "ja",
+      "ko",
+      "zh"
+    ],
+    "regionsCovered": [
+      "cn",
+      "eu",
+      "jp",
+      "kr",
+      "us"
+    ],
+    "newArticlesLastRun": 4,
+    "lastRunId": "run-20261227044110",
+    "translationEngine": "Google Translate (miễn phí)"
+  }
+}

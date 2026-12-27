@@ -1,0 +1,106 @@
+# Plan — AI Thời Đại
+
+## Todos
+- [x] 1. Docs PRD/Design/Plan (folder `.agent/plans/ai-news-daily/`)
+- [x] 2. Pipeline libs: sources, feed parser, extractor (Readability/cheerio), image localization
+- [x] 3. Translator: LLM provider + Google fallback, block HTML preserving
+- [x] 4. SVG illustration generator (motif chủ đề, deterministic seed) → nâng cấp subject-aware ở Phase 14
+- [x] 5. Orchestrator: state/dedupe/lastScanAt, selection đa vùng, manifest + article JSON, CLI flags
+- [x] 6. Workflow `workflow_dispatch` (`.github/workflows/ai-news-daily.yml`, không deploy Pages) + npm scripts `news:daily`/`news:daily:dry` + `scripts/ai-news-daily/README.md`
+- [x] 7. Chạy pipeline thật lần 1 (9 bài seed, 5 vùng, edition 1) + lần 2 (`--max 4`: 4 bài mới → 13 bài, edition 2, lastScanAt tăng, không trùng)
+- [x] 8. Frontend: `index.html`, `styles.css`, `app.js` (home/topic/article, hash router, states)
+- [x] 9. Tích hợp: card trang chính (14 demos, copy "28 nguồn"), `serve.json` rewrite, giữ nguyên trang `ai-news` cũ
+- [x] 10. E2E tests `tests/e2e/ai-news-daily.spec.ts` (7 tests: home/topic/article, 4 themes, quick brief, responsive 4×3, data guarantees)
+- [x] 11. Visual verify Playwright screenshots 4 giao diện × 3 viewport (home/topic/article) + fix
+- [x] 12. Loại bỏ nguồn/bài cần đăng nhập/trả phí (audit 40 nguồn → 28 nguồn; gate detection trong extractor; dọn bài đã đăng)
+- [x] 13. Combobox chọn giao diện + 3 giao diện mới (midnight, magazine, terminal; bố cục, màu, phông chữ khác biệt; lưu localStorage)
+- [x] 14. Minh họa phù hợp nội dung bài (analyzeSubject + refresh toàn bộ bài cũ)
+- [x] 15. Nút ẩn/hiện Tóm tắt nhanh trong bài viết (mặc định ẩn, aria-expanded/aria-controls, bàn phím, style theo theme)
+- [x] 16. Verify lại toàn bộ (pipeline lần 2, Playwright 4 giao diện × 3 viewport, e2e mới, regression `ai-news`/`status`/`responsive`/`workflows-guard`/`hooks-integrity`/`slop-check`)
+- [x] 17. Sắp xếp lại combobox giao diện: chuyển từ utility bar sang cuối thanh chuyên mục sticky (`.topicbar-tools`), utility bar còn metadata gọn 2 dòng ở 375px (Phase 15)
+- [x] 18. Theme thứ 5 `cosmos` — "Huyền bí · Vũ trụ" + cập nhật e2e/probe/docs, verify 5 giao diện × 375/768/1280 + regression + audit (Phase 15)
+
+## Phase 12 — Access-wall cleanup (theo yêu cầu người dùng)
+- **Nguồn bị loại khỏi registry** (bằng chứng probe live 27/12/2026):
+  - `lemonde` — HTTP 402 Payment Required, bài trả phí.
+  - `nikkei_xtech` — `modalPayWall`, 有料会員限定, chỉ teaser.
+  - `toyokeizai` — 有料会員登録, teaser ~700 ký tự.
+  - `ilsole` — `payWall.docRulesView = PayView`, subscription active.
+  - `numerama` — Numerama+ premium (`o-premium-content`, teaser 327 ký tự, "Déjà abonné ?").
+  - `decoder` — `isAccessibleForFree:false`, `.paywall-hidden-content`, preview + bảng giá/đăng nhập.
+  - `theverge` — JSON-LD `isAccessibleForFree:false`, category `paywall-hard`, `isPaywallEligible:true`.
+  - `mittr` — `hasPart.isAccessibleForFree:false` cho `.content-area` (Piano paywall).
+  - `corriere` — Corriere Premium (không có bài free nào trong feed để xác minh).
+  - `sifted` — HTTP 403 chặn đọc bài, feed rỗng.
+  - `arstechnica` — HTTP 405 chặn trang, feed chỉ teaser "Read full article".
+  - `aiera` — trang không có thân bài (0 đoạn > 30 ký tự), feed teaser.
+- **Nguồn trộn free + trả phí → giữ nguồn, lọc từng bài** trong `access.mjs`:
+  - `wired` (`article:content_tier` ≠ free / `isAccessibleForFree:false` → skip)
+  - `elpais` (`isPremiumArticle:true`, `isAccessibleForFree:false` → skip; 403 khi không xác minh được → skip)
+  - `heise` (`article:content_tier` ≠ free → skip)
+  - `itmedia_ai`, `itmedia_news` (gate text 会員限定 / 続きを読むには…登録が必要 → skip)
+- **Gate detection** (`scripts/ai-news-daily/access.mjs`): meta content_tier, JSON-LD isAccessibleForFree/hasPart/isPremiumArticle, DOM gate markers (`paywall-hidden-content`, `o-premium-content`, `modalPayWall`), teaser endings trong feed, gate text ở cuối bài, heuristic độ dài so với `wordCount` khai báo.
+- **Dọn dữ liệu đã đăng**: xoá `decoder-5d28b4e8`, `numerama-b86724d2`, `nikkei_xtech-0a1a7333` (JSON, SVG, originals); đánh dấu `removed` trong `state.seen` (reason `access-wall: …`).
+- Sau khi loại: 28 nguồn, 5 khu vực (Mỹ 9, EU 5, Nhật 4, Hàn 6, Trung 4), 6 ngôn ngữ (en, de, es, ja, ko, zh).
+- Pipeline: lỗi gate → `state.seen[url].status='skipped'`, `accessWall:true`, `reason` prefix `access-wall`; xoá sạch JSON/SVG/originals của bài bị bỏ.
+
+## Phase 13 — Giao diện (theme combobox, theo yêu cầu B)
+- Combobox `<select id="theme-select">` trong utility bar (label "Giao diện"), lưu `localStorage['ai-news-daily:theme']`, script inline trong `<head>` apply `data-theme` trước khi vẽ để không nháy màu; font theme chỉ tải khi dùng (`#theme-fonts`).
+- 4 giao diện (chi tiết bảng trong `design.md` §7):
+  1. `broadsheet` — **Nhật báo** (mặc định): giấy ấm, Newsreader + Be Vietnam Pro, đỏ báo chí; lead 7/5 + danh sách đánh số, ticker, sidebar phải sticky.
+  2. `midnight` — **Đèn đêm**: nền xanh đen `#0d1424`, chữ kem, accent vàng đồng `#e2b65f`; Playfair Display + Inter; lead 1 cột full-width, side list thành lưới 3 cột thẻ `surface`, ticker viền vàng, panel/card tối bo 12–14.
+  3. `magazine` — **Tạp chí**: nền trắng ngà `#faf7f2`, accent indigo `#4f46e5` + teal `#0f766e`, bo tròn lớn 12–22; Fraunces + Plus Jakarta Sans; hero tràn viền trong card, mosaic 2 cột cho "Nổi bật khác", card "Mới nhất" viền trên 3px màu chuyên mục, tabs dạng pill.
+  4. `terminal` — **Kỹ thuật**: nền xám xanh nhạt `#eef1f5` + lưới blueprint, accent xanh dương `#1d4ed8`, vuông góc 0px; Space Grotesk + IBM Plex Mono; sidebar chuyển sang **trái** (`grid-template-areas: "side main"`, 300px, sticky), ẩn ảnh card/story-row (text-first), số mono xanh.
+- Mỗi theme đổi đồng thời **bố cục** (grid/order/typography) + **màu** (token override) + **phông chữ**; áp cho mọi view; `meta[name=theme-color]` đổi theo; live region thông báo khi đổi.
+- Pipeline hardening: `writeJsonAtomic` retry 10 lần khi Windows khoá file tạm thời (EPERM/EBUSY/EACCES — `serve www`/antivirus), fallback ghi in-place; `tidyTranslatedText` chuẩn hoá dấu ngoặc kép Google Translate (``…'' → “…”, "" → ").
+
+## Phase 14 — Minh họa theo nội dung + Tóm tắt nhanh (theo yêu cầu C)
+- **Minh họa phù hợp nội dung chính** (`scripts/ai-news-daily/illustrate.mjs`):
+  - `analyzeSubject` chấm điểm scene theo regex từ khóa trên `title + dek + text` (+ category tie-break); 14 scene: `crypto, health, law, media, chat, money, chip, society, robot, security, model, policy, cloud, generic`.
+  - `buildIllustration` vẽ motif theo scene + badge ngôn ngữ + chip nhãn chủ đề + 2 keyword chip + dòng `TRỌNG TÂM · <nhãn>`.
+  - Pipeline lưu `illustration: {scene, label, keywords}` vào article JSON + manifest summary; caption ghi chủ đề; `--refresh-illustrations` vẽ lại toàn bộ bài cũ (không đổi edition/lastScanAt).
+  - Kết quả 13 bài hiện tại: security 2, law 2, media 2, education 1, crypto 1, health 1, chat 1, money 1, chip 1, society 1 (10 scene khác nhau).
+- **Nút ẩn/hiện Tóm tắt nhanh** (`.quick-brief`, `app.js` + `styles.css`):
+  - `buildQuickBrief(full)`: lead = dek (fallback đoạn đầu); tối đa 4 bullet = câu đầu các đoạn `<p>` ≥ 50 ký tự (bỏ figure/table/aside), dedupe chuẩn hoá với dek + nhau, cắt ~190 ký tự.
+  - Markup giữa `.article-head` và `.article-hero`: tiêu đề `Tóm tắt nhanh` + `#quick-brief-toggle` (`aria-expanded="false"`, `aria-controls="quick-brief-panel"`) + `#quick-brief-panel hidden`.
+  - `bindQuickBrief()`: click/Enter/Space đảo trạng thái, nhãn "Hiện tóm tắt" ↔ "Ẩn tóm tắt", chevron xoay, class `.is-open`, `announce()`; **mặc định ẩn** mỗi lần mở bài.
+  - CSS base `.quick-brief*` + override cho từng theme (midnight/magazine/terminal) — xem `design.md` §8.
+
+## Phase 15 — Sắp xếp lại vị trí chọn giao diện + theme "Huyền bí · Vũ trụ" (theo yêu cầu D)
+- **Vấn đề (ảnh người dùng gửi):** combobox "Giao diện" nằm chen giữa ngày xuất bản và "Cập nhật …" trên utility bar; ở 375px thanh này xuống 4 dòng, cụm công cụ bị lẫn với metadata.
+- **Quyết định vị trí:** chuyển `.theme-picker` (+ `#theme-select` giữ nguyên id/label "Giao diện") sang **cuối thanh chuyên mục sticky** (`.topicbar-inner > .topicbar-tools`, có vạch ngăn dọc). Utility bar chỉ còn metadata: ngày (trái) — cập nhật + chip ngôn ngữ (phải); ở ≤680px chip xuống dòng 2 gọn còn 2 dòng. Thanh chuyên mục sticky nên đổi giao diện luôn với tới được khi cuộn đọc bài; label + select vẫn hiển thị đủ ở 375/768/1280 (≤680: label nhỏ phía trên select).
+- **Theme thứ 5 `cosmos` — "Huyền bí · Vũ trụ":** nền vũ trụ `#070b1a` + tinh vân tím/xanh + sao lấp lánh (CSS gradients), accent tím tinh vân `#c9a6ff` + vàng sao `#f2d68a`; font **Cormorant Garamond** (display) + **Manrope** (UI) + IBM Plex Mono — cả hai đều có subset `vietnamese` trên Google Fonts (đã loại `Outfit`/`Sora`/`Jost`/`DM Sans` vì thiếu subset tiếng Việt; đã kiểm tra glyph tiếng Việt render hoàn toàn bằng Cormorant Garamond qua CDP `CSS.getPlatformFontsForNode`, không fallback); lead 1 cột **căn giữa** kiểu "đài quan sát" với ảnh **16:9 bo 26** (giữ đủ nhãn minh họa, không crop), "Nổi bật khác" 3 thẻ chỉ chữ với số serif nghiêng vàng, home body 1 cột + `.home-side` 3 panel kính, `latest-grid` **4 cột** (đủ 4 thẻ PAGE_SIZE thành 1 hàng; ≤1180: 2 cột, ≤680: 1 cột), tabs gạch chân sao băng phát sáng, bài viết 1 cột căn giữa + side 2 cột tĩnh, quick-brief kính bo 20. Font chỉ tải khi chọn theme (`#theme-fonts`), lưu `localStorage['ai-news-daily:theme']`. Select/option của picker được style lại theo nền từng theme (kể cả midnight/magazine/terminal/cosmos).
+
+## Files
+- Mới: `scripts/ai-news-daily/*.mjs` (gồm `access.mjs`), `scripts/ai-news-daily/README.md`, `www/ai-news-daily/{index.html,styles.css,app.js,data/**,assets/**}`, `.github/workflows/ai-news-daily.yml`, `tests/e2e/ai-news-daily.spec.ts`
+- Sửa nhẹ: `package.json`, `package-lock.json`, `www/index.html` (card + copy 28 nguồn), `www/serve.json` (rewrite)
+
+## Rủi ro & giảm thiểu
+- Feed chặn CI/datacenter → 28 nguồn free đã kiểm chứng, timeout + retry, lỗi nguồn không làm fail run.
+- Google Translate rate-limit → concurrency 4 + retry backoff + cache; có LLM key thì ưu tiên LLM.
+- Nguồn trộn free/paywall → `access.mjs` gate detection + ghi `skipped` + `accessWall:true` vào state; không đăng lại.
+- Bài bị cắt preview → heuristic textLength vs JSON-LD wordCount (ngôn ngữ Latin) + gate text cuối bài.
+- Ảnh gốc hotlink/hỏng → tải local, giới hạn 10 ảnh/bài, 6MB/ảnh; ảnh lỗi frontend có fallback.
+- Nội dung độc hại từ nguồn (XSS) → sanitize allowlist trước và sau dịch; chỉ render HTML đã sanitize.
+- Trùng bài giữa các nguồn → URL canonical + titleKey + `seen`.
+- Tràn ngang mobile → test 375px cho cả 5 giao diện (đo `scrollWidth - innerWidth` ≤ 2), overflow-x auto cho nav/bảng; tab chuyên mục cuộn trong `.topicbar` để `.topicbar-tools` (picker) luôn nằm gọn trong viewport.
+- Theme gây nháy màu/nháy font → inline script apply `data-theme` trước CSS; font mới chỉ tải khi dùng.
+- Theme làm vỡ mobile → override bố cục bọc trong `@media` riêng, test 375/768/1280.
+- Windows khoá file khi ghi JSON (serve/antivirus) → `writeJsonAtomic` retry + fallback in-place.
+
+## Verify checklist (đã chạy 27/12/2026)
+- [x] `node --check` toàn bộ `scripts/ai-news-daily/*.mjs` + `www/ai-news-daily/app.js` → OK
+- [x] `--dry-run --max 4`: 28/28 feed OK, 4 ứng viên / 4 vùng, không ghi file
+- [x] Chạy thật lần 2 `--max 4`: 4 bài mới (itmedia_ai, techcrunch, qbitai, aitimes) → **edition 2** (prev 1), `lastScanAt` 26/12 19:43Z → **27/12 04:41Z**, 13 bài, `seen` 21 (published 13, removed 3, skipped 5), 0 bài trùng; kr36/yonhap bị bỏ do không trích xuất được thân bài (`skipped` ghi state)
+- [x] `--refresh-illustrations`: 13/13 SVG dựng lại theo subject, 10 scene khác nhau
+- [x] `npx playwright test tests/e2e/ai-news-daily.spec.ts` → **7/7 pass** (home/topic/article, deep link + back/forward, 4 theme layout/màu/font + persistence + font on-demand, quick brief ẩn mặc định + click + Enter, responsive 4 theme × 375/768/1280, data guarantees)
+- [x] Probe Playwright riêng (4 theme × 3 viewport): overflow home/topic/article = **0px**, console errors = 0, theme persist sau reload, `#theme-fonts` chỉ có ở midnight/magazine/terminal
+- [x] Screenshots 4 giao diện × 375/768/1280 (home, mid, footer, topic, article closed/open/body/bottom): `C:\Users\nguye\AppData\Local\Temp\opencode\theme-shots\`
+- [x] Regression: `ai-news.spec.ts` (4), `status.spec.ts` (5), `responsive.spec.ts` (11), `workflows-guard.spec.ts` (1), `hooks-integrity.spec.ts` (2), `slop-check.spec.ts` (5) → **28/28 pass**
+- [x] Audit dữ liệu: JSON hợp lệ, không orphan/tmp, SVG + originals HTTP 200, không còn nguồn/bài paywall trong manifest/state; copy "40 nguồn" đã đổi thành "28 nguồn"
+- [ ] (tuỳ chọn) `eval-gate` / `slop-check` toàn repo — không bắt buộc cho phần mới
+- [x] Phase 15 — `node --check` `app.js` + `scripts/ai-news-daily/*.mjs` → OK
+- [x] Phase 15 — `npx playwright test tests/e2e/ai-news-daily.spec.ts` → **7/7 pass** (thêm: `#theme-select` + label nằm trong `.topicbar-tools` ở cuối thanh sticky, không còn trong `.utility-bar`; cosmos theme/màu/meta/fonts/lead căn giữa/lead-grid 1 cột/ảnh 16:9 bo 26/side-list 3 cột ẩn thumb/latest-grid 4 cột/home-side 3 panel kính; cosmos trên trang bài 1 cột căn giữa + side 2 cột tĩnh + quick-brief kính bo 20; mọi theme × 375/768/1280 picker + label hiển thị trong viewport, utility bar ≤ 42px desktop / ≤ 62px mobile)
+- [x] Phase 15 — Probe Playwright 5 theme × 3 viewport (15 tổ hợp): overflow home/topic/article = **0px**, console errors = 0, persist sau reload, `#theme-fonts` đúng 1 link cho 4 theme phụ / không có ở broadsheet, picker `inTools:true, inUtility:false, labelVisible:true`, right ≤ 1256/744/359 (trong viewport), utility bar 1 dòng ở 768/1280 và 2 dòng ở 375
+- [x] Phase 15 — Screenshots 5 giao diện × 375/768/1280 (home, mid, footer, topic, article closed/open/body/bottom) + `report.json`: `C:\Users\nguye\AppData\Local\Temp\opencode\theme-shots\`
+- [x] Phase 15 — Regression 28/28 pass (`ai-news` 4, `status` 5, `responsive` 11, `workflows-guard` 1, `hooks-integrity` 2, `slop-check` 5) + `final-audit.mjs` → **AUDIT OK** (edition 2, 13 bài, 28 nguồn, HTTP 200)
