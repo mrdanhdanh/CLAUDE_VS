@@ -581,7 +581,9 @@ test.describe('AI Thời Đại — data guarantees', () => {
       const jsonPath = path.join(process.cwd(), SITE, 'data', 'articles', `${article.id}.json`);
       expect(fs.existsSync(jsonPath), `${article.id}.json`).toBe(true);
       const full = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
-      expect(full.bodyHtml.length).toBeGreaterThan(400);
+      // Legacy page-extracted stories are long; in-chat promotions can come from
+      // short RSS bodies (teasers), so they only need a real translated paragraph.
+      expect(full.bodyHtml.length, `${article.id} body size`).toBeGreaterThan(full.translation?.mode === 'chat' ? 40 : 400);
       expect(full.illustration?.label, `${article.id} illustration label`).toBeTruthy();
       expect(Array.isArray(full.illustration?.keywords)).toBe(true);
       const svgPath = path.join(process.cwd(), SITE, 'assets', 'illustrations', `${article.id}.svg`);
@@ -600,13 +602,30 @@ test.describe('AI Thời Đại — data guarantees', () => {
     // by the translated pipeline.
     const rawArticles = (manifest as any).rawArticles as any[];
     expect(Array.isArray(rawArticles), 'manifest.rawArticles array').toBe(true);
-    expect(rawArticles.length, 'raw archive covers the 3-month backfill (700+)').toBeGreaterThanOrEqual(700);
+    // The 3-month archive started at 756 raw stories (28 sources, 6 languages).
+    // Translating in chat promotes stories from rawArticles into articles (they
+    // leave the waiting list) and later get runs append new stories (addedCount),
+    // so the stable invariant is:
+    //   rawArticles.length + raw.translatedCount === raw.originalCount + raw.addedCount
     expect(manifest.raw?.untranslated).toBe(true);
     expect(manifest.raw?.windowDays).toBe(90);
+    expect(manifest.raw?.originalCount, 'archive original size').toBe(756);
+    expect(manifest.raw?.originalSources, 'archive original source count').toBe(28);
+    expect(Number.isFinite(manifest.raw?.addedCount), 'stories appended by later get runs').toBe(true);
+    expect(manifest.raw.addedCount).toBeGreaterThanOrEqual(0);
+    expect(Number.isFinite(manifest.raw?.translatedCount), 'stories translated & removed from waiting list').toBe(true);
+    const archiveTotal = manifest.raw.originalCount + manifest.raw.addedCount;
+    expect(Array.isArray(manifest.raw?.originalSourceIds), 'archive original source ids').toBe(true);
+    expect(manifest.raw.originalSourceIds.length).toBe(28);
+    for (const s of manifest.sources) expect(manifest.raw.originalSourceIds, `archive covered ${s.id}`).toContain(s.id);
+    for (const lang of ['en', 'de', 'es', 'ja', 'ko', 'zh']) expect(manifest.raw?.originalLanguages, `archive original language ${lang}`).toContain(lang);
+    expect(manifest.raw?.translatedCount, 'raw stories promoted by in-chat translation').toBe(archiveTotal - rawArticles.length);
+    expect(rawArticles.length, 'waiting list still has untranslated stories').toBeGreaterThan(0);
     expect(manifest.raw?.count).toBe(rawArticles.length);
-    expect(manifest.raw?.sources).toBe(28);
     expect(manifest.stats.rawArticles).toBe(rawArticles.length);
     expect(manifest.stats.totalArticles).toBe(manifest.articles.length);
+    expect(manifest.stats.totalItems).toBe(manifest.articles.length + rawArticles.length);
+    expect(manifest.stats.totalItems).toBe(archiveTotal + 13);
     expect(Object.keys(state.seen).length).toBeGreaterThanOrEqual(manifest.articles.length + rawArticles.length);
 
     const backfilledMs = new Date(manifest.raw?.backfilledAt).getTime();
@@ -653,13 +672,43 @@ test.describe('AI Thời Đại — data guarantees', () => {
         expect(full.bodyHtml, `${article.id} no content`).toBe('');
       }
     }
-    expect(rawSourceIds.size, 'raw archive covers all 28 free sources').toBe(28);
-    for (const lang of ['en', 'de', 'es', 'ja', 'ko', 'zh']) expect(rawLangs.has(lang), `raw archive language ${lang}`).toBe(true);
+    expect(manifest.raw?.sources, 'raw.sources mirrors remaining raw list').toBe(rawSourceIds.size);
+    expect(manifest.raw?.languages).toEqual([...rawLangs].sort());
+    expect(manifest.raw?.regions).toEqual([...new Set(rawArticles.map((a: any) => a.region))].sort());
     expect(rawIds.size).toBe(rawArticles.length);
     for (const a of manifest.articles) expect(rawIds.has(a.id), 'translated and raw ids are disjoint').toBe(false);
     const rawSeen = Object.values(state.seen).filter((v: any) => v.status === 'raw') as any[];
-    expect(rawSeen.length, 'state.seen marks raw stories with status raw').toBeGreaterThanOrEqual(rawArticles.length);
+    expect(rawSeen.length, 'state.seen marks raw stories with status raw').toBe(rawArticles.length);
     for (const entry of rawSeen) expect(entry.untranslated, `${entry.articleId} seen untranslated`).toBe(true);
+
+    // In-chat translation batches: a promoted raw story keeps its id, becomes a
+    // normal translated article (subject SVG, engine/batch recorded), leaves the
+    // raw archive and flips its state.seen entry raw → published.
+    const chatTranslated = manifest.articles.filter((a: any) => a.translation?.mode === 'chat');
+    const legacyTranslated = manifest.articles.filter((a: any) => a.translation?.mode !== 'chat');
+    expect(legacyTranslated.length, '13 legacy Google-translated stories untouched').toBe(13);
+    expect(chatTranslated.length, 'in-chat translated stories present').toBe(manifest.raw?.translatedCount);
+    expect(chatTranslated.length).toBeGreaterThanOrEqual(1);
+    const promotedSeen = Object.values(state.seen).filter((v: any) => v.promotedBatch || v.promotedAt) as any[];
+    expect(promotedSeen.length).toBe(chatTranslated.length);
+    for (const entry of promotedSeen) {
+      expect(entry.status).toBe('published');
+      expect(entry.untranslated).toBeUndefined();
+      expect(chatTranslated.some((a: any) => a.id === entry.articleId)).toBe(true);
+      expect(rawIds.has(entry.articleId)).toBe(false);
+    }
+    for (const summary of chatTranslated) {
+      const full = JSON.parse(fs.readFileSync(path.join(process.cwd(), SITE, 'data', 'articles', `${summary.id}.json`), 'utf8'));
+      expect(full.untranslated, `${summary.id} promoted JSON no longer raw`).toBeUndefined();
+      expect(full.translation?.mode).toBe('chat');
+      expect(full.translation?.engine, `${summary.id} engine recorded`).toBeTruthy();
+      expect(full.translation?.batch, `${summary.id} batch recorded`).toBeTruthy();
+      expect(full.translation?.sourceLang).toBe(full.source.lang);
+      expect(full.originalUrl, `${summary.id} original link kept`).toMatch(/^https?:\/\//);
+      expect(full.region || full.source.region).toBeTruthy();
+      expect(full.lang || full.source.lang).toBeTruthy();
+      expect(full.illustration?.scene, `${summary.id} illustration subject`).toBeTruthy();
+    }
 
     // removed paywalled articles never listed or published
     for (const removedId of ['decoder-5d28b4e8', 'numerama-b86724d2', 'nikkei_xtech-0a1a7333']) {

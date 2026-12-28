@@ -4,7 +4,7 @@
     "name": "AI Thời Đại",
     "tagline": "Nhật báo trí tuệ nhân tạo · Đọc AI bằng tiếng Việt"
   },
-  "generatedAt": "2026-12-28T14:18:25.555Z",
+  "generatedAt": "2026-12-28T15:16:23.545Z",
   "lastScanAt": "2026-12-27T04:41:24.874Z",
   "edition": {
     "number": 2,
@@ -343,6 +343,182 @@
     }
   ],
   "articles": [
+    {
+      "id": "kr36-c2cbc0ac",
+      "title": "KUKA bắt tay Heyi Precision ra mắt trạm công tác thông minh di động đa năng, nhắm vào điểm đau hậu xử lý chi tiết đúc | Tiền tuyến",
+      "dek": "KUKA và Heyi Precision ra mắt trạm công tác thông minh di động đa năng thế hệ mới, kết hợp robot tải nặng với hệ thống AI vật lý AARS, hướng tới hậu xử lý chi tiết đúc bằng giải pháp một trạm, triển khai nhanh và mô-đun.",
+      "category": "products",
+      "source": {
+        "id": "kr36",
+        "name": "36Kr",
+        "region": "cn",
+        "lang": "zh",
+        "langName": "tiếng Trung",
+        "homepage": "https://36kr.com/",
+        "tier": 1,
+        "feed": "https://www.36kr.com/feed"
+      },
+      "originalTitle": "库卡联合和意精工发布移动式多功能智能工作站，瞄准铸件后处理痛点｜最前线",
+      "originalUrl": "https://36kr.com/p/4131904196486665?f=rss",
+      "author": "",
+      "publishedAt": "2026-12-28T13:18:56.000Z",
+      "ingestedAt": "2026-12-28T14:58:58.997Z",
+      "readingMinutes": 4,
+      "wordCount": 840,
+      "image": {
+        "src": "assets/illustrations/kr36-c2cbc0ac.svg",
+        "alt": "Minh họa cho bài: KUKA bắt tay Heyi Precision ra mắt trạm công tác thông minh di động đa năng, nhắm vào điểm đau hậu xử lý chi tiết đúc | Tiền tuyến",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề robot & máy móc tự hành."
+      },
+      "illustration": {
+        "scene": "robot",
+        "label": "Robot & máy móc tự hành",
+        "keywords": [
+          "ROBOT",
+          "TỰ HÀNH"
+        ]
+      },
+      "region": "cn",
+      "lang": "zh",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "zh",
+        "sourceLangName": "tiếng Trung"
+      }
+    },
+    {
+      "id": "ifanr-bda5f1e8",
+      "title": "Thử nghiệm thực tế Claude Opus 5.6: tôi để nó quay một video ‘đậm mùi AI’ nhất lịch sử",
+      "dek": "Chúng tôi để Opus 5.6 quay một video đậm mùi AI nhất trên mạng, và nó chọn một chiếc ghế nhựa đỏ giá mười hai tệ.",
+      "category": "models",
+      "source": {
+        "id": "ifanr",
+        "name": "爱范儿 ifanr",
+        "region": "cn",
+        "lang": "zh",
+        "langName": "tiếng Trung",
+        "homepage": "https://www.ifanr.com/",
+        "tier": 2,
+        "feed": "https://www.ifanr.com/feed"
+      },
+      "originalTitle": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
+      "originalUrl": "https://www.ifanr.com/1704965",
+      "author": "单玉喆",
+      "publishedAt": "2026-12-28T11:50:33.000Z",
+      "ingestedAt": "2026-12-28T14:58:58.997Z",
+      "readingMinutes": 13,
+      "wordCount": 2838,
+      "image": {
+        "src": "assets/illustrations/ifanr-bda5f1e8.svg",
+        "alt": "Minh họa cho bài: Thử nghiệm thực tế Claude Opus 5.6: tôi để nó quay một video ‘đậm mùi AI’ nhất lịch sử",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề nội dung số & sáng tạo."
+      },
+      "illustration": {
+        "scene": "media",
+        "label": "Nội dung số & sáng tạo",
+        "keywords": [
+          "SÁNG TẠO",
+          "HÌNH ẢNH"
+        ]
+      },
+      "region": "cn",
+      "lang": "zh",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "zh",
+        "sourceLangName": "tiếng Trung"
+      }
+    },
+    {
+      "id": "tmtpost-cbe0a5b6",
+      "title": "DDR5 giao ngay giảm 16%, HBM cháy hàng: chu kỳ bộ nhớ đổi chiều?",
+      "dek": "Nguồn wafer được phân bổ lại: bộ nhớ cho AI và RAM tiêu dùng rẽ thành hai đường cong khác biệt.",
+      "category": "bigtech",
+      "source": {
+        "id": "tmtpost",
+        "name": "钛媒体 TMTPost",
+        "region": "cn",
+        "lang": "zh",
+        "langName": "tiếng Trung",
+        "homepage": "https://www.tmtpost.com/",
+        "tier": 2,
+        "feed": "https://www.tmtpost.com/rss"
+      },
+      "originalTitle": "DDR5现货跌16%、HBM产能售罄，存储周期变天？",
+      "originalUrl": "https://www.tmtpost.com/8255344.html",
+      "author": "不慌实验室",
+      "publishedAt": "2026-12-28T11:40:28.000Z",
+      "ingestedAt": "2026-12-28T14:58:58.997Z",
+      "readingMinutes": 7,
+      "wordCount": 1519,
+      "image": {
+        "src": "assets/illustrations/tmtpost-cbe0a5b6.svg",
+        "alt": "Minh họa cho bài: DDR5 giao ngay giảm 16%, HBM cháy hàng: chu kỳ bộ nhớ đổi chiều?",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề chip & hạ tầng tính toán."
+      },
+      "illustration": {
+        "scene": "chip",
+        "label": "Chip & hạ tầng tính toán",
+        "keywords": [
+          "CHIP AI",
+          "BÁN DẪN"
+        ]
+      },
+      "region": "cn",
+      "lang": "zh",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "zh",
+        "sourceLangName": "tiếng Trung"
+      }
+    },
+    {
+      "id": "venturesquare-5aa9ebbc",
+      "title": "SGA Solutions nhận Bằng khen Tổng thống nhờ nội địa hóa công nghệ Zero Trust và tăng cường an ninh mạng quốc gia",
+      "dek": "SGA Solutions nhận Bằng khen Tổng thống vì đóng góp phát triển công nghệ bảo mật thông tin nội địa và tăng cường năng lực an ninh mạng quốc gia. Công ty chủ trì dự án thực chứng – thí điểm Zero Trust của chính phủ 3 năm liên tiếp và tham gia dự án hỗ trợ triển…",
+      "category": "products",
+      "source": {
+        "id": "venturesquare",
+        "name": "VentureSquare",
+        "region": "kr",
+        "lang": "ko",
+        "langName": "tiếng Hàn",
+        "homepage": "https://www.venturesquare.net/",
+        "tier": 2,
+        "feed": "https://www.venturesquare.net/feed"
+      },
+      "originalTitle": "SGA솔루션즈, 제로트러스트 기술 국산화·국가 사이버안보 강화 공로로 대통령표창",
+      "originalUrl": "https://www.venturesquare.net/1140503",
+      "author": "한 혜선",
+      "publishedAt": "2026-12-28T08:19:37.000Z",
+      "ingestedAt": "2026-12-28T14:58:58.997Z",
+      "readingMinutes": 4,
+      "wordCount": 804,
+      "image": {
+        "src": "assets/illustrations/venturesquare-5aa9ebbc.svg",
+        "alt": "Minh họa cho bài: SGA Solutions nhận Bằng khen Tổng thống nhờ nội địa hóa công nghệ Zero Trust và tăng cường an ninh mạng quốc gia",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề an ninh mạng & quyền riêng tư."
+      },
+      "illustration": {
+        "scene": "security",
+        "label": "An ninh mạng & quyền riêng tư",
+        "keywords": [
+          "AN NINH MẠNG",
+          "BẢO MẬT"
+        ]
+      },
+      "region": "kr",
+      "lang": "ko",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "ko",
+        "sourceLangName": "tiếng Hàn"
+      }
+    },
     {
       "id": "itmedia_ai-4b6ae1ea",
       "title": "1 trong 100 hồ sơ có “văn bản mà chỉ AI mới có thể đọc được” - 200.000 kỹ thuật hack săn việc được tìm thấy trong một cuộc khảo sát - Nghiên cứu của Mỹ",
@@ -904,7 +1080,7 @@
     }
   ],
   "stats": {
-    "totalArticles": 13,
+    "totalArticles": 17,
     "totalSources": 28,
     "activeSources": 28,
     "languages": [
@@ -924,8 +1100,8 @@
     "newArticlesLastRun": 4,
     "lastRunId": "run-20261227044110",
     "translationEngine": "Google Translate (miễn phí)",
-    "rawArticles": 756,
-    "totalItems": 769,
+    "rawArticles": 754,
+    "totalItems": 771,
     "rawLanguages": [
       "de",
       "en",
@@ -943,6 +1119,68 @@
     ]
   },
   "rawArticles": [
+    {
+      "id": "ieee-2d95b016",
+      "untranslated": true,
+      "status": "raw",
+      "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+      "dek": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications.",
+      "category": "bigtech",
+      "source": {
+        "id": "ieee",
+        "name": "IEEE Spectrum AI",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh"
+      },
+      "originalUrl": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "publishedAt": "2026-12-28T15:00:03.000Z",
+      "ingestedAt": "2026-12-28T15:16:23.531Z",
+      "readingMinutes": 5,
+      "wordCount": 944,
+      "region": "us",
+      "lang": "en",
+      "contentSource": "feed",
+      "hasBody": true,
+      "hasSummary": true,
+      "translation": {
+        "status": "pending",
+        "engine": null,
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "yonhap-bf38e227",
+      "untranslated": true,
+      "status": "raw",
+      "title": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발",
+      "dek": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발",
+      "category": "policy",
+      "source": {
+        "id": "yonhap",
+        "name": "Yonhap News",
+        "region": "kr",
+        "lang": "ko",
+        "langName": "tiếng Hàn"
+      },
+      "originalUrl": "https://www.yna.co.kr/view/AKR20261228174500009",
+      "publishedAt": "2026-12-28T14:55:31.000Z",
+      "ingestedAt": "2026-12-28T15:16:23.542Z",
+      "readingMinutes": 1,
+      "wordCount": 0,
+      "region": "kr",
+      "lang": "ko",
+      "contentSource": "none",
+      "hasBody": false,
+      "hasSummary": false,
+      "translation": {
+        "status": "pending",
+        "engine": null,
+        "sourceLang": "ko",
+        "sourceLangName": "tiếng Hàn"
+      }
+    },
     {
       "id": "ciokr-749d1821",
       "untranslated": true,
@@ -1003,37 +1241,6 @@
         "engine": null,
         "sourceLang": "ja",
         "sourceLangName": "tiếng Nhật"
-      }
-    },
-    {
-      "id": "kr36-c2cbc0ac",
-      "untranslated": true,
-      "status": "raw",
-      "title": "库卡联合和意精工发布移动式多功能智能工作站，瞄准铸件后处理痛点｜最前线",
-      "dek": "作者｜黄楠 \n 编辑｜袁斯来 \n 近日，库卡联合和意精工推出新一代移动式多功能智能工作站。产品依托库卡重载机器人硬件底座，融合和意精工AARS物理信息AI系统，面向铸件后处理，提供快速部署、模块化、可持续迭代升级的一站式解决方案。 \n 多品种、小批量、高混合正在成为离散制造的主流生产模式，传统自动化方案随之暴露明显的结构性矛盾：工件规格多变、产线频繁换型，机器人需要反复示教、离线编程，集成调试成本居高不下，不少工厂的自动化改造难以落地。",
-      "category": "products",
-      "source": {
-        "id": "kr36",
-        "name": "36Kr",
-        "region": "cn",
-        "lang": "zh",
-        "langName": "tiếng Trung"
-      },
-      "originalUrl": "https://36kr.com/p/4131904196486665?f=rss",
-      "publishedAt": "2026-12-28T13:18:56.000Z",
-      "ingestedAt": "2026-12-28T14:12:14.007Z",
-      "readingMinutes": 3,
-      "wordCount": 16,
-      "region": "cn",
-      "lang": "zh",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "zh",
-        "sourceLangName": "tiếng Trung"
       }
     },
     {
@@ -1223,37 +1430,6 @@
       }
     },
     {
-      "id": "ifanr-bda5f1e8",
-      "untranslated": true,
-      "status": "raw",
-      "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
-      "dek": "我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "category": "models",
-      "source": {
-        "id": "ifanr",
-        "name": "爱范儿 ifanr",
-        "region": "cn",
-        "lang": "zh",
-        "langName": "tiếng Trung"
-      },
-      "originalUrl": "https://www.ifanr.com/1704965",
-      "publishedAt": "2026-12-28T11:50:33.000Z",
-      "ingestedAt": "2026-12-28T14:12:14.063Z",
-      "readingMinutes": 11,
-      "wordCount": 325,
-      "region": "cn",
-      "lang": "zh",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "zh",
-        "sourceLangName": "tiếng Trung"
-      }
-    },
-    {
       "id": "qbitai-edd26436",
       "untranslated": true,
       "status": "raw",
@@ -1427,37 +1603,6 @@
       "ingestedAt": "2026-12-28T14:12:14.149Z",
       "readingMinutes": 7,
       "wordCount": 67,
-      "region": "cn",
-      "lang": "zh",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "zh",
-        "sourceLangName": "tiếng Trung"
-      }
-    },
-    {
-      "id": "tmtpost-cbe0a5b6",
-      "untranslated": true,
-      "status": "raw",
-      "title": "DDR5现货跌16%、HBM产能售罄，存储周期变天？",
-      "dek": "晶圆产能重新分配，AI存储与消费内存走向两条曲线",
-      "category": "bigtech",
-      "source": {
-        "id": "tmtpost",
-        "name": "钛媒体 TMTPost",
-        "region": "cn",
-        "lang": "zh",
-        "langName": "tiếng Trung"
-      },
-      "originalUrl": "https://www.tmtpost.com/8255344.html",
-      "publishedAt": "2026-12-28T11:40:28.000Z",
-      "ingestedAt": "2026-12-28T14:12:14.158Z",
-      "readingMinutes": 5,
-      "wordCount": 55,
       "region": "cn",
       "lang": "zh",
       "contentSource": "feed",
@@ -2295,37 +2440,6 @@
       "ingestedAt": "2026-12-28T14:12:14.294Z",
       "readingMinutes": 1,
       "wordCount": 57,
-      "region": "kr",
-      "lang": "ko",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "ko",
-        "sourceLangName": "tiếng Hàn"
-      }
-    },
-    {
-      "id": "venturesquare-5aa9ebbc",
-      "untranslated": true,
-      "status": "raw",
-      "title": "SGA솔루션즈, 제로트러스트 기술 국산화·국가 사이버안보 강화 공로로 대통령표창",
-      "dek": "SGA솔루션즈가 국산 정보보호 기술 개발과 국가 사이버안보 강화에 기여한 공로로 대통령표창을 받았다. 정부 제로트러스트 실증·시범사업을 3년 연속 주관하고 국가 망 보안체계(N2SF) 도입 지원사업에 참여해 공공 부문의 보안 환경 전환을 지원했다. 올해는 AI 기반 한...",
-      "category": "products",
-      "source": {
-        "id": "venturesquare",
-        "name": "VentureSquare",
-        "region": "kr",
-        "lang": "ko",
-        "langName": "tiếng Hàn"
-      },
-      "originalUrl": "https://www.venturesquare.net/1140503",
-      "publishedAt": "2026-12-28T08:19:37.000Z",
-      "ingestedAt": "2026-12-28T14:12:14.298Z",
-      "readingMinutes": 4,
-      "wordCount": 341,
       "region": "kr",
       "lang": "ko",
       "contentSource": "feed",
@@ -24384,8 +24498,8 @@
     "windowDays": 90,
     "cutoff": "2026-09-27T17:00:00.000Z",
     "from": "2026-09-28T00:00:00.000Z",
-    "to": "2026-12-28T14:12:16.000Z",
-    "count": 756,
+    "to": "2026-12-28T15:00:03.000Z",
+    "count": 754,
     "languages": [
       "de",
       "en",
@@ -24402,11 +24516,61 @@
       "us"
     ],
     "sources": 28,
-    "withBody": 628,
+    "withBody": 625,
     "summaryOnly": 19,
-    "noContent": 109,
+    "noContent": 110,
     "untranslated": true,
     "disclaimer": "Toàn bộ bài trong kho gốc được lưu nguyên văn, chưa qua dịch máy.",
-    "backfilledAt": "2026-12-28T14:18:25.557Z"
+    "backfilledAt": "2026-12-28T15:16:23.547Z",
+    "originalCount": 756,
+    "addedCount": 2,
+    "originalSources": 28,
+    "originalSourceIds": [
+      "ainow",
+      "aitimes",
+      "bloter",
+      "ciokr",
+      "deepmind",
+      "elpais",
+      "eu_digital",
+      "gigazine",
+      "heise",
+      "huggingface",
+      "ieee",
+      "ifanr",
+      "itmedia_ai",
+      "itmedia_news",
+      "itworld_kr",
+      "kr36",
+      "microsoft",
+      "mitnews",
+      "nvidia",
+      "openai",
+      "qbitai",
+      "siliconrepublic",
+      "techcrunch",
+      "techeu",
+      "tmtpost",
+      "venturesquare",
+      "wired",
+      "yonhap"
+    ],
+    "originalLanguages": [
+      "de",
+      "en",
+      "es",
+      "ja",
+      "ko",
+      "zh"
+    ],
+    "originalRegions": [
+      "cn",
+      "eu",
+      "jp",
+      "kr",
+      "us"
+    ],
+    "translatedCount": 4,
+    "lastTranslatedAt": "2026-12-28T14:58:58.997Z"
   }
 }

@@ -798,7 +798,9 @@ a.kicker:hover {
 
 .article-body .img-fallback {
   position: static;
-  min-height: 220px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   aspect-ratio: 16 / 9;
 }
 

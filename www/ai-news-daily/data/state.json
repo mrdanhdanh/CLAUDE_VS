@@ -205,10 +205,11 @@
       "titleKey": "库卡联合和意精工发布移动式多功能智能工作站瞄准铸件后处理痛点最前线",
       "sourceId": "kr36",
       "firstSeenAt": "2026-12-28T14:12:14.007Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "kr36-c2cbc0ac",
       "publishedAt": "2026-12-28T13:18:56.000Z",
-      "untranslated": true
+      "promotedAt": "2026-12-28T14:58:58.997Z",
+      "promotedBatch": "batch-001"
     },
     "https://www.heise.de/news/iX-Workshop-Microsoft-365-Copilot-fuer-IT-Administratoren-11550479.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag": {
       "url": "https://www.heise.de/news/iX-Workshop-Microsoft-365-Copilot-fuer-IT-Administratoren-11550479.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -275,10 +276,11 @@
       "titleKey": "一手实测claudeopus56我让它拍了一条史上ai味最冲的视频",
       "sourceId": "ifanr",
       "firstSeenAt": "2026-12-28T14:12:14.063Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "ifanr-bda5f1e8",
       "publishedAt": "2026-12-28T11:50:33.000Z",
-      "untranslated": true
+      "promotedAt": "2026-12-28T14:58:58.997Z",
+      "promotedBatch": "batch-001"
     },
     "https://www.heise.de/news/macOS-ChatGPT-App-verliert-Intel-Unterstuetzung-11572275.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag": {
       "url": "https://www.heise.de/news/macOS-ChatGPT-App-verliert-Intel-Unterstuetzung-11572275.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -335,10 +337,11 @@
       "titleKey": "ddr5现货跌16hbm产能售罄存储周期变天",
       "sourceId": "tmtpost",
       "firstSeenAt": "2026-12-28T14:12:14.158Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "tmtpost-cbe0a5b6",
       "publishedAt": "2026-12-28T11:40:28.000Z",
-      "untranslated": true
+      "promotedAt": "2026-12-28T14:58:58.997Z",
+      "promotedBatch": "batch-001"
     },
     "https://www.tmtpost.com/8255411.html": {
       "url": "https://www.tmtpost.com/8255411.html",
@@ -595,10 +598,11 @@
       "titleKey": "sga솔루션즈제로트러스트기술국산화국가사이버안보강화공로로대통령표창",
       "sourceId": "venturesquare",
       "firstSeenAt": "2026-12-28T14:12:14.298Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "venturesquare-5aa9ebbc",
       "publishedAt": "2026-12-28T08:19:37.000Z",
-      "untranslated": true
+      "promotedAt": "2026-12-28T14:58:58.997Z",
+      "promotedBatch": "batch-001"
     },
     "https://www.ifanr.com/1704900": {
       "url": "https://www.ifanr.com/1704900",
@@ -7749,6 +7753,26 @@
       "articleId": "openai-eb674100",
       "publishedAt": "2026-09-28T00:00:00.000Z",
       "untranslated": true
+    },
+    "https://spectrum.ieee.org/neuromorphic-gadgets": {
+      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "titleKey": "brainlikecomputingiscomingtoconsumersin2027",
+      "sourceId": "ieee",
+      "firstSeenAt": "2026-12-28T15:16:23.531Z",
+      "status": "raw",
+      "articleId": "ieee-2d95b016",
+      "publishedAt": "2026-12-28T15:00:03.000Z",
+      "untranslated": true
+    },
+    "https://www.yna.co.kr/view/AKR20261228174500009": {
+      "url": "https://www.yna.co.kr/view/AKR20261228174500009",
+      "titleKey": "뉴욕증시美쿠바공격대중반도체규제에하락출발",
+      "sourceId": "yonhap",
+      "firstSeenAt": "2026-12-28T15:16:23.542Z",
+      "status": "raw",
+      "articleId": "yonhap-bf38e227",
+      "publishedAt": "2026-12-28T14:55:31.000Z",
+      "untranslated": true
     }
   },
   "runs": [
@@ -8681,7 +8705,40 @@
         "summary": 19,
         "none": 109
       }
+    },
+    {
+      "id": "raw-20261228151612",
+      "mode": "raw-backfill",
+      "startedAt": "2026-12-28T15:16:12.441Z",
+      "finishedAt": "2026-12-28T15:16:23.544Z",
+      "durationMs": 11103,
+      "translator": null,
+      "windowDays": 90,
+      "cutoff": "2026-09-29T15:16:12.441Z",
+      "maxItemsPerFeed": 350,
+      "sourcesTotal": 28,
+      "sourcesOk": 28,
+      "sourceErrors": [],
+      "feedDurationMs": 10949,
+      "feedItems": 1389,
+      "oldSkipped": 210,
+      "notAI": 427,
+      "seenSkipped": 750,
+      "duplicate": 0,
+      "eligible": 2,
+      "saved": 2,
+      "savedIds": [
+        "ieee-2d95b016",
+        "yonhap-bf38e227"
+      ],
+      "failed": [],
+      "rawTotal": 754,
+      "byContentSource": {
+        "feed": 625,
+        "summary": 20,
+        "none": 109
+      }
     }
   ],
-  "rawBackfillAt": "2026-12-28T14:18:25.553Z"
+  "rawBackfillAt": "2026-12-28T15:16:23.544Z"
 }

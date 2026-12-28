@@ -72,3 +72,4 @@ Tạo một trang tin AI **mới** dạng nhật báo số tại `www/ai-news-da
 - Ảnh minh họa + giao diện đạt kiểm tra 375/768/1280, không tràn ngang (≤ 2px) cho cả 5 giao diện, a11y keyboard, prefers-reduced-motion, loading/empty/error states.
 - Combobox đổi giao diện: ≥ 3 giao diện mới khác biệt về sắp xếp + màu + font; lưu lựa chọn, F5 giữ nguyên; font mới chỉ tải khi dùng.
 - Bài viết có nút ẩn/hiện Tóm tắt nhanh; mặc định ẩn; `aria-expanded`/`aria-controls` đúng; dùng được bằng bàn phím; hiển thị đẹp trên cả 5 giao diện.
+- **Dịch dần trong chat (yêu cầu G):** mỗi lô dịch tay trong chat được áp bằng `apply-translations.mjs`; bài promote giữ `id`, có minh họa + `translation.mode: 'chat'`/`engine`/`batch`, rời kho gốc sang bài dịch; mốc gốc bất biến `raw.originalCount = 756`, `rawArticles.length + raw.translatedCount = 756`, `totalItems = 769`; 13 bài legacy không bị ghi đè; `state.seen` chuyển `raw` → `published`.

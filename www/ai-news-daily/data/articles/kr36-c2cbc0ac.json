@@ -1,9 +1,7 @@
 {
   "id": "kr36-c2cbc0ac",
-  "untranslated": true,
-  "status": "raw",
-  "title": "库卡联合和意精工发布移动式多功能智能工作站，瞄准铸件后处理痛点｜最前线",
-  "dek": "作者｜黄楠 \n 编辑｜袁斯来 \n 近日，库卡联合和意精工推出新一代移动式多功能智能工作站。产品依托库卡重载机器人硬件底座，融合和意精工AARS物理信息AI系统，面向铸件后处理，提供快速部署、模块化、可持续迭代升级的一站式解决方案。 \n 多品种、小批量、高混合正在成为离散制造的主流生产模式，传统自动化方案随之暴露明显的结构性矛盾：工件规格多变、产线频繁换型，机器人需要反复示教、离线编程，集成调试成本居高不下，不少工厂的自动化改造难以落地。",
+  "title": "KUKA bắt tay Heyi Precision ra mắt trạm công tác thông minh di động đa năng, nhắm vào điểm đau hậu xử lý chi tiết đúc | Tiền tuyến",
+  "dek": "KUKA và Heyi Precision ra mắt trạm công tác thông minh di động đa năng thế hệ mới, kết hợp robot tải nặng với hệ thống AI vật lý AARS, hướng tới hậu xử lý chi tiết đúc bằng giải pháp một trạm, triển khai nhanh và mô-đun.",
   "category": "products",
   "source": {
     "id": "kr36",
@@ -19,33 +17,48 @@
   "originalUrl": "https://36kr.com/p/4131904196486665?f=rss",
   "author": "",
   "publishedAt": "2026-12-28T13:18:56.000Z",
-  "ingestedAt": "2026-12-28T14:12:14.007Z",
-  "readingMinutes": 3,
-  "wordCount": 16,
+  "ingestedAt": "2026-12-28T14:58:58.997Z",
+  "originalIngestedAt": "2026-12-28T14:12:14.007Z",
+  "readingMinutes": 4,
+  "wordCount": 840,
   "sourceWordCount": 16,
-  "bodyHtml": "<p>作者｜黄楠</p>\n <p>编辑｜袁斯来</p>\n <p>近日，库卡联合和意精工推出新一代移动式多功能智能工作站。产品依托库卡重载机器人硬件底座，融合和意精工AARS物理信息AI系统，面向铸件后处理，提供快速部署、模块化、可持续迭代升级的一站式解决方案。</p>\n <p>多品种、小批量、高混合正在成为离散制造的主流生产模式，传统自动化方案随之暴露明显的结构性矛盾：工件规格多变、产线频繁换型，机器人需要反复示教、离线编程，集成调试成本居高不下，不少工厂的自动化改造难以落地。</p>\n <p>库卡中国工业自动化总经理高云对此解释，汽车等标准化赛道自动化成熟度高，但多品种小批量场景完全不同，“每个工件都要人拿着示教器编程，效率低，自动化投入的经济效益算不过来。”叠加风电轮毂、船舶构件这类大型铸件吊装转运难度大、成本高的痛点，进一步抬高了后处理自动化的落地门槛。</p>\n <p><img alt=\"\" title=\"\" src=\"https://img.36krcdn.com/hsossms/20261228/v2_05b3db0a664b470885d1520f77d97bf7@6022551_oswg518043oswg1265oswg843_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\"></p>\n <p>库卡中国工业自动化总经理高云（图源/企业）</p>\n <p>基于这一现状，整套工作站依托移动平台，可以打破固定工位的空间约束，集成了重载机械臂、3D视觉模块、AARS物理信息AI系统、恒力打磨执行工具、移动承载平台及线缆支撑结构。</p>\n <p>硬件层面搭载库卡KR210R2700‑2工业机器人，负载210公斤，工作半径2700毫米，重复定位精度±0.05毫米，可按需更换各类末端执行器。</p>\n <p>软件端依托AARS物理信息AI系统实现即扫即加工，通过3D视觉实时采集工件信息，AI快速生成加工轨迹，无需提前准备CAD模型、逆向建模和离线编程。</p>\n <p><img alt=\"\" title=\"\" src=\"https://img.36krcdn.com/hsossms/20261228/v2_2a9cc4830bfa49a4a53daab9b2d24a53@6022551_oswg839996oswg1265oswg843_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\"></p>\n <p>覆盖多项铸件后处理工序（图源/企业）</p>\n <p>工作站覆盖打磨、气刨、气割、精抛、喷涂等十余项铸件后处理工序，轨迹算法与工艺包支持持续迭代，后续可远程拓展新工艺能力。</p>\n <p>目前，该款产品已在风电铸件、水电叶片、船舶构件、矿山装备、汽轮机叶片等场景完成验证，未来将面向欧洲、美国同步拓展海外市场。</p>\n <p><img alt=\"\" title=\"\" src=\"https://img.36krcdn.com/hsossms/20261228/v2_78d40ac80c524ff784ae84b62264e836@6022551_oswg884708oswg1265oswg843_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\"></p>\n <p>依托移动平台（图源/企业）</p>\n <p>和意精工何晓佳表示，首台样机推出后市场反馈超出预期，团队已对接企业客户数十家。他提到，市面上多数同类设备按专机思路开发，功能单一、工艺拓展空间有限；而这款产品采用平台化架构，配套多款打磨工具，同时集成大功率气刨等非接触加工能力，一台设备即可承接多种差异化加工任务。</p>\n <p>当前，制造业正从自动化向智能化范式迁移。高云认为，这场转型的核心不是单纯提升设备速度，而是让机器学会思考。本次联合产品落地，也印证了智能制造是多层能力协同的结果。</p>\n <p>库卡输出重载机器人硬件与调度能力，和意精工基于物理信息AI的快速轨迹自主规划能力，移动平台破解物理空间约束。三层能力叠加，将多品种小批量铸件后处理自动化，变成具备可行性的方案。</p>",
-  "summary": "作者｜黄楠 \n 编辑｜袁斯来 \n 近日，库卡联合和意精工推出新一代移动式多功能智能工作站。产品依托库卡重载机器人硬件底座，融合和意精工AARS物理信息AI系统，面向铸件后处理，提供快速部署、模块化、可持续迭代升级的一站式解决方案。 \n 多品种、小批量、高混合正在成为离散制造的主流生产模式，传统自动化方案随之暴露明显的结构性矛盾：工件规格多变、产线频繁换型，机器人需要反复示教、离线编程，集成调试成本居高不下，不少工厂的自动化改造难以落地。 \n 库卡中国工业自动化总经理高云对此解释，汽车等标准化赛道自动化成熟度高，但多品种小批量场景完全不同，“每个工件都要人拿着示教器编程，效率低，自动化投入的经济效益算不过来。”叠加风电轮毂、船舶构件这类大型铸件吊装转运难度大、成本高的痛点，进一步抬高了后处理自动化的落地门槛。 \n \n 库卡中国工业自动化总经理高云（图源/企业） \n 基于这一现状，整套工作站依托移动平台，可以打破固定工位的空间约束，集成了重载机械臂、3D视觉模块、AARS物理信息AI系统、恒力打磨执行工具、移动承载平台及线缆支撑结构。 \n 硬件层面搭载库卡KR210R2700‑2工业机器人，负载210公斤，工作半径2700毫米，重复定位精度±0.05毫米，可按需更换各类末端执行器。 \n 软件端依托AARS物理信息AI系统实现即扫即加工，通过3D视觉实时采集工件信息，AI快速生成加工轨迹",
-  "contentSource": "feed",
+  "image": {
+    "src": "assets/illustrations/kr36-c2cbc0ac.svg",
+    "alt": "Minh họa cho bài: KUKA bắt tay Heyi Precision ra mắt trạm công tác thông minh di động đa năng, nhắm vào điểm đau hậu xử lý chi tiết đúc | Tiền tuyến",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề robot & máy móc tự hành."
+  },
+  "illustration": {
+    "scene": "robot",
+    "label": "Robot & máy móc tự hành",
+    "keywords": [
+      "ROBOT",
+      "TỰ HÀNH"
+    ]
+  },
+  "bodyHtml": "<p>Tác giả | Hoàng Nam</p><p>Biên tập | Viên Tư Lai</p><p>Gần đây, KUKA bắt tay Heyi Precision ra mắt trạm công tác thông minh di động đa năng thế hệ mới. Sản phẩm dựa trên nền tảng phần cứng robot tải nặng của KUKA, tích hợp hệ thống AI thông tin vật lý AARS của Heyi Precision, hướng tới hậu xử lý chi tiết đúc, cung cấp giải pháp một trạm triển khai nhanh, mô-đun hóa và có thể lặp cập nhật liên tục.</p><p>Đa chủng loại, lô nhỏ, độ pha trộn cao đang trở thành mô hình sản xuất chủ lưu của sản xuất rời rạc; các giải pháp tự động hóa truyền thống theo đó bộc lộ mâu thuẫn cấu trúc rõ rệt: thông số phôi thay đổi, dây chuyền đổi khuôn thường xuyên, robot phải dạy lại thủ công và lập trình ngoại tuyến nhiều lần, chi phí tích hợp và chạy thử cao ngất, khiến không ít nhà máy khó triển khai cải tạo tự động hóa.</p><p>Tổng giám đốc tự động hóa công nghiệp KUKA Trung Quốc Cao Vân giải thích: các đường đua tiêu chuẩn hóa như ô tô có mức độ tự động hóa chín muồi, nhưng kịch bản đa chủng loại lô nhỏ hoàn toàn khác, ‘mỗi phôi đều phải có người cầm bảng dạy học lập trình, hiệu suất thấp, hiệu quả kinh tế của đầu tư tự động hóa không tính ra được’. Cộng thêm điểm đau của các chi tiết đúc lớn như moay-ơ tuabin gió, cấu kiện tàu biển khó cẩu chuyển và chi phí cao, ngưỡng triển khai tự động hóa hậu xử lý càng bị đẩy lên.</p><p><img src=\"https://img.36krcdn.com/hsossms/20261228/v2_05b3db0a664b470885d1520f77d97bf7@6022551_oswg518043oswg1265oswg843_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p><p>Tổng giám đốc tự động hóa công nghiệp KUKA Trung Quốc Cao Vân (nguồn ảnh: doanh nghiệp)</p><p>Dựa trên hiện trạng này, toàn bộ trạm công tác dựa vào nền tảng di động, có thể phá vỡ ràng buộc không gian của vị trí cố định, tích hợp tay máy tải nặng, mô-đun thị giác 3D, hệ thống AI thông tin vật lý AARS, công cụ mài lực hằng, nền tảng chịu tải di động và kết cấu đỡ cáp.</p><p>Về phần cứng, trạm trang bị robot công nghiệp KUKA KR210R2700‑2, tải trọng 210 kg, bán kính làm việc 2.700 mm, độ chính xác lặp lại định vị ±0,05 mm, có thể thay các loại bộ công tác cuối theo nhu cầu.</p><p>Về phần mềm, nhờ hệ thống AI thông tin vật lý AARS, trạm đạt khả năng ‘quét là gia công’, thu thập thông tin phôi theo thời gian thực bằng thị giác 3D, AI nhanh chóng sinh quỹ đạo gia công, không cần chuẩn bị trước mô hình CAD, dựng mô hình ngược hay lập trình ngoại tuyến.</p><p><img src=\"https://img.36krcdn.com/hsossms/20261228/v2_2a9cc4830bfa49a4a53daab9b2d24a53@6022551_oswg839996oswg1265oswg843_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p><p>Bao phủ nhiều công đoạn hậu xử lý chi tiết đúc (nguồn ảnh: doanh nghiệp)</p><p>Trạm công tác bao phủ hơn mười công đoạn hậu xử lý chi tiết đúc như mài, khí đục (gouging), cắt khí, đánh bóng tinh, phun sơn; thuật toán quỹ đạo và gói quy trình hỗ trợ lặp cập nhật liên tục, về sau có thể mở rộng từ xa năng lực công nghệ mới.</p><p>Hiện sản phẩm đã hoàn tất xác minh tại các kịch bản chi tiết đúc tuabin gió, cánh thủy điện, cấu kiện tàu biển, thiết bị khai mỏ, cánh tuabin hơi; tương lai sẽ đồng thời mở rộng thị trường nước ngoài tại châu Âu và Mỹ.</p><p><img src=\"https://img.36krcdn.com/hsossms/20261228/v2_78d40ac80c524ff784ae84b62264e836@6022551_oswg884708oswg1265oswg843_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p><p>Dựa trên nền tảng di động (nguồn ảnh: doanh nghiệp)</p><p>Hà Hiểu Giai của Heyi Precision cho biết, sau khi nguyên mẫu đầu tiên ra mắt, phản hồi thị trường vượt kỳ vọng, đội ngũ đã tiếp xúc hàng chục khách hàng doanh nghiệp. Ông nói phần lớn thiết bị cùng loại trên thị trường phát triển theo hướng máy chuyên dùng, chức năng đơn nhất, dư địa mở rộng công nghệ hạn chế; còn sản phẩm này dùng kiến trúc nền tảng, kèm nhiều công cụ mài, đồng thời tích hợp năng lực gia công không tiếp xúc như khí đục công suất lớn, một thiết bị có thể đảm nhận nhiều nhiệm vụ gia công khác biệt.</p><p>Hiện nay, ngành sản xuất đang chuyển từ tự động hóa sang mô thức thông minh hóa. Cao Vân cho rằng cốt lõi của chuyển đổi này không phải đơn thuần nâng tốc độ thiết bị, mà là để máy móc học cách tư duy. Việc sản phẩm hợp tác lần này ra mắt cũng chứng minh sản xuất thông minh là kết quả phối hợp của nhiều tầng năng lực.</p><p>KUKA cung cấp phần cứng robot tải nặng và năng lực điều phối; Heyi Precision cung cấp năng lực tự chủ hoạch định quỹ đạo nhanh dựa trên AI thông tin vật lý; nền tảng di động hóa giải ràng buộc không gian vật lý. Ba tầng năng lực cộng hưởng, biến tự động hóa hậu xử lý chi tiết đúc đa chủng loại lô nhỏ thành giải pháp khả thi.</p>",
   "tags": [
     "products",
     "cn",
-    "zh",
-    "raw"
+    "zh"
   ],
+  "region": "cn",
+  "lang": "zh",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-001",
     "sourceLang": "zh",
     "sourceLangName": "tiếng Trung",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 19,
+    "totalBlocks": 19,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-28T14:58:58.997Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
+    "source": "raw-feed",
     "usedFeedContent": true,
     "localImages": 0,
     "totalImages": 3
-  },
-  "region": "cn",
-  "lang": "zh"
+  }
 }

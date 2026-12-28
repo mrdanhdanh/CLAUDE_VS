@@ -1,0 +1,51 @@
+{
+  "id": "yonhap-bf38e227",
+  "untranslated": true,
+  "status": "raw",
+  "title": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발",
+  "dek": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발",
+  "category": "policy",
+  "source": {
+    "id": "yonhap",
+    "name": "Yonhap News",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.yna.co.kr/",
+    "tier": 1,
+    "feed": "https://www.yna.co.kr/rss/news.xml"
+  },
+  "originalTitle": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발",
+  "originalUrl": "https://www.yna.co.kr/view/AKR20261228174500009",
+  "author": "국제뉴스공용1",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-28T14:55:31.000Z",
+  "ingestedAt": "2026-12-28T15:16:23.542Z",
+  "readingMinutes": 1,
+  "wordCount": 0,
+  "sourceWordCount": 1,
+  "bodyHtml": "",
+  "summary": "",
+  "contentSource": "none",
+  "tags": [
+    "policy",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

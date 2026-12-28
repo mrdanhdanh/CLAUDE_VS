@@ -20,7 +20,9 @@
     "news:daily": "node scripts/ai-news-daily/pipeline.mjs",
     "news:daily:dry": "node scripts/ai-news-daily/pipeline.mjs --dry-run",
     "news:raw": "node scripts/ai-news-daily/ingest-raw.mjs",
-    "news:raw:dry": "node scripts/ai-news-daily/ingest-raw.mjs --dry-run"
+    "news:raw:dry": "node scripts/ai-news-daily/ingest-raw.mjs --dry-run",
+    "news:apply-translations": "node scripts/ai-news-daily/apply-translations.mjs",
+    "news:apply-translations:status": "node scripts/ai-news-daily/apply-translations.mjs --status"
   },
   "devDependencies": {
     "@playwright/test": "^1.62.1",

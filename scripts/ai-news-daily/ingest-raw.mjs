@@ -223,7 +223,7 @@ function rawSummaryFromArticle(article) {
   };
 }
 
-function buildRawMeta(list, existingMeta, { windowDays, cutoff, daySpan } = {}) {
+function buildRawMeta(list, existingMeta, { windowDays, cutoff, daySpan, addedCount } = {}) {
   const sorted = [...list].sort((a, b) => (new Date(b.publishedAt) - new Date(a.publishedAt)) || (new Date(b.ingestedAt) - new Date(a.ingestedAt)));
   const oldCutoff = existingMeta && existingMeta.cutoff ? new Date(existingMeta.cutoff).getTime() : NaN;
   const newCutoff = cutoff ? new Date(cutoff).getTime() : NaN;
@@ -232,21 +232,47 @@ function buildRawMeta(list, existingMeta, { windowDays, cutoff, daySpan } = {}) 
   const oldest = sorted.length ? sorted[sorted.length - 1].publishedAt : null;
   const newest = sorted.length ? sorted[0].publishedAt : null;
   const countBy = (source) => sorted.filter((a) => a.contentSource === source).length;
+  const prev = existingMeta || {};
+  const languages = [...new Set(sorted.map((a) => a.lang).filter(Boolean))].sort();
+  const regions = [...new Set(sorted.map((a) => a.region).filter(Boolean))].sort();
+  const sourceIds = [...new Set(sorted.map((a) => a.source && a.source.id).filter(Boolean))].sort();
+  const count = sorted.length;
+  // Translated stories are promoted out of rawArticles (apply-translations.mjs),
+  // so the waiting list shrinks while new stories are appended by each get run.
+  // Keep the archive totals fixed from the first backfill so tests/UI can show
+  // "N/756 translated · M remaining" even after many get+translate cycles.
+  const hasOriginalCount = Number.isFinite(prev.originalCount);
+  const originalCount = hasOriginalCount
+    ? prev.originalCount
+    : Math.max(Number.isFinite(prev.count) ? prev.count : 0, count + (Number.isFinite(prev.translatedCount) ? prev.translatedCount : 0), count);
+  // addedCount = stories appended after the initial backfill; translatedCount =
+  // stories promoted out of the waiting list by apply-translations.mjs.
+  // Invariant: count + translatedCount === originalCount + addedCount.
+  const resolvedAdded = Number.isFinite(addedCount) ? addedCount : (Number.isFinite(prev.addedCount) ? prev.addedCount : 0);
+  const translatedCount = Number.isFinite(prev.translatedCount) ? prev.translatedCount : 0;
   return {
     windowDays: effectiveWindow || (daySpan || 90),
     cutoff: cutoffs.length ? new Date(Math.min(...cutoffs)).toISOString() : null,
     from: oldest,
     to: newest,
-    count: sorted.length,
-    languages: [...new Set(sorted.map((a) => a.lang))].sort(),
-    regions: [...new Set(sorted.map((a) => a.region))].sort(),
-    sources: new Set(sorted.map((a) => a.source && a.source.id).filter(Boolean)).size,
+    count,
+    languages,
+    regions,
+    sources: sourceIds.length,
     withBody: countBy('feed'),
     summaryOnly: countBy('summary'),
     noContent: countBy('none'),
     untranslated: true,
-    disclaimer: 'Toàn bộ bài trong kho gốc được lưu nguyên văn, chưa qua dịch máy.',
+    disclaimer: prev.disclaimer || 'Toàn bộ bài trong kho gốc được lưu nguyên văn, chưa qua dịch máy.',
     backfilledAt: new Date().toISOString(),
+    originalCount,
+    addedCount: resolvedAdded,
+    originalSources: Number.isFinite(prev.originalSources) ? prev.originalSources : sourceIds.length,
+    originalSourceIds: Array.isArray(prev.originalSourceIds) ? prev.originalSourceIds : sourceIds,
+    originalLanguages: Array.isArray(prev.originalLanguages) ? prev.originalLanguages : languages,
+    originalRegions: Array.isArray(prev.originalRegions) ? prev.originalRegions : regions,
+    translatedCount,
+    ...(prev.lastTranslatedAt ? { lastTranslatedAt: prev.lastTranslatedAt } : {}),
   };
 }
 
@@ -333,13 +359,24 @@ function selectCandidates({ feedResults, state, now, cutoff, verbose, log }) {
 }
 
 /**
+ * Some feeds emit placeholder summaries ("·", "-", "...") that carry no text.
+ * Treat those as "no summary" so the story is stored as headline-only ("none")
+ * instead of a summary body that fails the raw-archive content contract.
+ */
+function isMeaningfulSummary(text) {
+  const letters = stripHtml(String(text || '')).replace(/[\s\p{P}\p{S}]+/gu, '');
+  return letters.length >= 10;
+}
+
+/**
  * Turn feed HTML into a sanitized, self-contained body in the source language.
  * Never loses the story: when the feed carries only a headline + summary, the
  * summary itself becomes the body (flagged "summary").
  */
 function buildRawBody(item) {
   const raw = String(item.contentHtml || '').trim();
-  const summary = cleanEditorialText(item.summary || '') || normalizeWhitespace(item.summary || '');
+  const candidateSummary = cleanEditorialText(item.summary || '') || normalizeWhitespace(item.summary || '');
+  const summary = isMeaningfulSummary(candidateSummary) ? candidateSummary : '';
   if (raw) {
     let sourceHtml = raw;
     if (!/<[a-z][\s\S]*?>/i.test(raw)) {
@@ -467,6 +504,8 @@ async function run() {
   log('\n▸ 3/3 Saving raw articles (no translation, no illustration)...');
   const rawById = new Map(manifest.rawArticles.map((entry) => [entry.id, entry]));
   const existingSaved = rawById.size;
+  const initialAddedCount = Number.isFinite(manifest.raw?.addedCount) ? manifest.raw.addedCount : 0;
+  let addedThisRun = 0;
   const savedNow = [];
   const savedAtDefault = new Date().toISOString();
   const saveErrors = [];
@@ -498,7 +537,7 @@ async function run() {
       version: 1,
       generatedAt: new Date().toISOString(),
       rawArticles: rawList,
-      raw: buildRawMeta(rawList, manifest.raw, { windowDays: options.days, cutoff }),
+      raw: buildRawMeta(rawList, manifest.raw, { windowDays: options.days, cutoff, addedCount: initialAddedCount + addedThisRun }),
       stats: computeStats(rawList),
     };
     await writeJsonAtomic(MANIFEST_PATH, manifest);
@@ -517,8 +556,9 @@ async function run() {
       const title = normalizeWhitespace(candidate.title);
       const { bodyHtml, contentSource } = buildRawBody(candidate);
       const bodyText = stripHtml(bodyHtml);
-      const summaryText = cleanEditorialText(candidate.summary || '') || normalizeWhitespace(candidate.summary || '');
-      const dek = truncateText(summaryText || bodyText, 230);
+      const rawSummaryText = cleanEditorialText(candidate.summary || '') || normalizeWhitespace(candidate.summary || '');
+      const summaryText = isMeaningfulSummary(rawSummaryText) ? rawSummaryText : '';
+      const dek = truncateText(summaryText || bodyText || title, 230);
       const category = categorize(title, `${summaryText} ${bodyText.slice(0, 700)}`);
       const wordCount = bodyText.split(/\s+/).filter(Boolean).length;
       const cjk = ['ja', 'ko', 'zh'].includes(source.lang);
@@ -566,6 +606,7 @@ async function run() {
       await writeJsonAtomic(articlePath, article);
       rawById.set(id, rawSummaryFromArticle(article));
       savedNow.push({ id, sourceId: source.id, category, contentSource, lang: source.lang });
+      addedThisRun += 1;
       state.seen[candidate.urlKey] = {
         url: candidate.url,
         titleKey: candidate.titleKey,

@@ -1,9 +1,7 @@
 {
   "id": "venturesquare-5aa9ebbc",
-  "untranslated": true,
-  "status": "raw",
-  "title": "SGA솔루션즈, 제로트러스트 기술 국산화·국가 사이버안보 강화 공로로 대통령표창",
-  "dek": "SGA솔루션즈가 국산 정보보호 기술 개발과 국가 사이버안보 강화에 기여한 공로로 대통령표창을 받았다. 정부 제로트러스트 실증·시범사업을 3년 연속 주관하고 국가 망 보안체계(N2SF) 도입 지원사업에 참여해 공공 부문의 보안 환경 전환을 지원했다. 올해는 AI 기반 한...",
+  "title": "SGA Solutions nhận Bằng khen Tổng thống nhờ nội địa hóa công nghệ Zero Trust và tăng cường an ninh mạng quốc gia",
+  "dek": "SGA Solutions nhận Bằng khen Tổng thống vì đóng góp phát triển công nghệ bảo mật thông tin nội địa và tăng cường năng lực an ninh mạng quốc gia. Công ty chủ trì dự án thực chứng – thí điểm Zero Trust của chính phủ 3 năm liên tiếp và tham gia dự án hỗ trợ triển…",
   "category": "products",
   "source": {
     "id": "venturesquare",
@@ -19,33 +17,48 @@
   "originalUrl": "https://www.venturesquare.net/1140503",
   "author": "한 혜선",
   "publishedAt": "2026-12-28T08:19:37.000Z",
-  "ingestedAt": "2026-12-28T14:12:14.298Z",
+  "ingestedAt": "2026-12-28T14:58:58.997Z",
+  "originalIngestedAt": "2026-12-28T14:12:14.298Z",
   "readingMinutes": 4,
-  "wordCount": 341,
+  "wordCount": 804,
   "sourceWordCount": 341,
-  "bodyHtml": "<p>클라우드와 인공지능(AI) 도입이 확대되면서 사용자와 기기, 시스템의 신뢰도를 지속적으로 검증하는 제로트러스트(Zero Trust) 보안 체계의 중요성이 커지고 있다. 공공 부문에서도 국가 망 보안체계(N2SF) 도입과 함께 새로운 보안 환경에 대응할 수 있는 국산 기술 확보가 주요 과제로 떠올랐다.</p>\n<p>통합 IT 보안 전문기업 SGA솔루션즈(대표 최영철)가 국산 정보보호 원천기술 개발과 국가 사이버안보 역량 강화, 정보보호 산업 발전에 기여한 공로로 대통령표창을 받았다.</p>\n<p>2002년 설립된 SGA솔루션즈는 20여 년간 서버와 엔드포인트, 클라우드 보안을 비롯해 통합 계정·인증·권한 관리(ICAM) 분야에서 자체 기술을 축적해 왔다.</p>\n<p>주요 제품으로는 커널 기반 서버보안 솔루션 ‘레드캐슬(RedCastle)’, 클라우드 워크로드 보안 솔루션 ‘vAegis’, 컨테이너 보안 플랫폼 ‘cAegis’, AI 기반 안티바이러스 솔루션 ‘VirusChaser 10 AI’ 등이 있다. 공공기관과 금융회사, 민간기업을 대상으로 정보자산 보호와 핵심 시스템 보안을 지원하고 있다.</p>\n<figure><img alt=\"\" title=\"\" src=\"https://www.venturesquare.net/wp-content/uploads/2026/12/image-65-789x429.png\"><figcaption>SGA솔루션즈가 국산 정보보호 기술 개발과 국가 사이버안보 역량 강화에 기여한 공로로 대통령표창을 수상했다. (사진 제공: SGA솔루션즈)</figcaption></figure>\n<h4><strong>제로트러스트 실증부터 국가 망 보안체계 도입까지</strong></h4>\n<p>SGA솔루션즈는 2021년부터 제로트러스트 관련 국책과제를 수행하며 확보한 기술을 바탕으로 2023년 풀스택 제로트러스트 보안 플랫폼 ‘SGA ZTA’를 출시했다.</p>\n<p>SGA ZTA는 통합 계정·인증·권한 관리 솔루션 ‘SGA ZTA ICAM’을 중심으로 사용자와 기기, 시스템의 접근권한을 일괄 관리한다. 기존 정보기술 인프라의 변경을 최소화하면서 기업과 기관의 보안 환경에 따라 단계적으로 도입할 수 있도록 설계했다.</p>\n<p>2023년부터 2025년까지 정부의 제로트러스트 실증·시범사업을 3년 연속 주관했으며 국가 망 보안체계 시범 실증사업과 도입 지원사업에도 참여했다. 올해 N2SF 도입 지원사업에서는 전체 6개 컨소시엄 가운데 3곳에 참여해 공공 부문의 보안 체계 전환을 지원하고 있다.</p>\n<p>AI를 접목한 차세대 보안 플랫폼 개발에도 나섰다. 올해는 ‘글로벌 표준 준용 AI 기반 한국형 제로트러스트 오픈 플랫폼 기술개발’ 국책과제의 주관사를 맡았다. 국제 표준을 기반으로 서로 다른 보안 솔루션 간 상호운용성을 확보하고 AI 기반 보안 기술의 완성도를 높이는 것이 목표다.</p>\n<p>국내외 보안기업과의 기술 협력도 확대하고 있다. 클라우드와 양자보안 분야 전문기업들과 업무협약을 체결하고 글로벌 제로트러스트 솔루션 기업과 협력해 침해 사고 발생 시 피해 확산을 최소화할 수 있는 다층 보안 체계를 구축하고 있다.</p>\n<p>이와 함께 대학과의 산학협력을 통해 정보보호 전문인력을 양성하고 국내외 보안 콘퍼런스와 세미나에서 기술 개발 성과를 공유하는 등 산업 생태계 조성에도 참여하고 있다.</p>\n<p>최영철 SGA솔루션즈 대표는 “이번 대통령표창은 20여 년간 국산 정보보호 기술 개발과 국가 사이버안보 강화를 위해 걸어온 길을 인정받았다는 점에서 의미가 크다”며 “앞으로도 연구개발과 기술혁신을 이어가 국가 보안체계 고도화와 국내 정보보호 산업 경쟁력 강화에 기여하겠다”고 말했다.</p>",
-  "summary": "SGA솔루션즈가 국산 정보보호 기술 개발과 국가 사이버안보 강화에 기여한 공로로 대통령표창을 받았다. 정부 제로트러스트 실증·시범사업을 3년 연속 주관하고 국가 망 보안체계(N2SF) 도입 지원사업에 참여해 공공 부문의 보안 환경 전환을 지원했다. 올해는 AI 기반 한... \n The post SGA솔루션즈, 제로트러스트 기술 국산화·국가 사이버안보 강화 공로로 대통령표창 appeared first on 벤처스퀘어 .",
-  "contentSource": "feed",
+  "image": {
+    "src": "assets/illustrations/venturesquare-5aa9ebbc.svg",
+    "alt": "Minh họa cho bài: SGA Solutions nhận Bằng khen Tổng thống nhờ nội địa hóa công nghệ Zero Trust và tăng cường an ninh mạng quốc gia",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề an ninh mạng & quyền riêng tư."
+  },
+  "illustration": {
+    "scene": "security",
+    "label": "An ninh mạng & quyền riêng tư",
+    "keywords": [
+      "AN NINH MẠNG",
+      "BẢO MẬT"
+    ]
+  },
+  "bodyHtml": "<p>Khi việc ứng dụng điện toán đám mây và trí tuệ nhân tạo (AI) mở rộng, tầm quan trọng của hệ thống bảo mật Zero Trust — liên tục xác minh độ tin cậy của người dùng, thiết bị và hệ thống — ngày càng tăng. Trong khu vực công, cùng với việc triển khai Hệ thống bảo mật mạng quốc gia (N2SF), việc bảo đảm công nghệ nội địa đáp ứng môi trường bảo mật mới cũng trở thành nhiệm vụ trọng yếu.</p><p>SGA Solutions (Tổng giám đốc Choi Young-cheol), doanh nghiệp chuyên về bảo mật IT tích hợp, đã nhận Bằng khen Tổng thống vì công lao phát triển công nghệ nguồn bảo mật thông tin nội địa, tăng cường năng lực an ninh mạng quốc gia và phát triển ngành công nghiệp bảo mật thông tin.</p><p>Được thành lập năm 2002, SGA Solutions hơn 20 năm qua đã tích lũy công nghệ tự chủ trong các lĩnh vực bảo mật máy chủ, thiết bị đầu cuối, đám mây và quản lý tài khoản – xác thực – phân quyền tích hợp (ICAM).</p><p>Các sản phẩm chính gồm giải pháp bảo mật máy chủ trên nền tảng nhân (kernel) ‘RedCastle’, giải pháp bảo mật khối lượng công việc đám mây ‘vAegis’, nền tảng bảo mật container ‘cAegis’, giải pháp diệt virus ứng dụng AI ‘VirusChaser 10 AI’… Công ty hỗ trợ bảo vệ tài sản thông tin và bảo mật hệ thống trọng yếu cho cơ quan công, công ty tài chính và doanh nghiệp tư nhân.</p><figure><img src=\"assets/originals/venturesquare-5aa9ebbc/img-01.png\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"><figcaption>SGA Solutions nhận Bằng khen Tổng thống vì đóng góp phát triển công nghệ bảo mật thông tin nội địa và tăng cường năng lực an ninh mạng quốc gia. (Ảnh: SGA Solutions cung cấp)</figcaption></figure><h4><strong>Từ thực chứng Zero Trust đến triển khai hệ thống bảo mật mạng quốc gia</strong></h4><p>SGA Solutions từ năm 2021 đã thực hiện các đề tài quốc gia về Zero Trust; trên cơ sở công nghệ thu được, năm 2023 ra mắt nền tảng bảo mật Zero Trust toàn diện (full-stack) ‘SGA ZTA’.</p><p>SGA ZTA lấy giải pháp quản lý tài khoản – xác thực – phân quyền tích hợp ‘SGA ZTA ICAM’ làm trung tâm, quản lý thống nhất quyền truy cập của người dùng, thiết bị và hệ thống. Sản phẩm được thiết kế để có thể triển khai theo từng giai đoạn tùy môi trường bảo mật của doanh nghiệp và tổ chức, đồng thời giảm thiểu thay đổi hạ tầng IT hiện hữu.</p><p>Từ 2023 đến 2025, công ty chủ trì dự án thực chứng – thí điểm Zero Trust của chính phủ 3 năm liên tiếp, đồng thời tham gia dự án thực chứng thí điểm và dự án hỗ trợ triển khai hệ thống bảo mật mạng quốc gia. Năm nay, trong dự án hỗ trợ triển khai N2SF, công ty tham gia 3 trong tổng số 6 liên danh, hỗ trợ chuyển đổi hệ thống bảo mật khu vực công.</p><p>Công ty cũng bước vào phát triển nền tảng bảo mật thế hệ mới kết hợp AI. Năm nay công ty đảm nhiệm chủ trì đề tài quốc gia ‘Phát triển công nghệ nền tảng Zero Trust mở kiểu Hàn Quốc dựa trên AI tuân thủ tiêu chuẩn toàn cầu’. Mục tiêu là bảo đảm khả năng tương tác giữa các giải pháp bảo mật khác nhau trên nền tảng tiêu chuẩn quốc tế và nâng cao độ hoàn thiện của công nghệ bảo mật dựa trên AI.</p><p>Công ty cũng mở rộng hợp tác công nghệ với doanh nghiệp bảo mật trong và ngoài nước. Công ty ký thỏa thuận hợp tác với các doanh nghiệp chuyên về đám mây và bảo mật lượng tử, hợp tác với doanh nghiệp giải pháp Zero Trust toàn cầu để xây dựng hệ thống bảo mật nhiều lớp nhằm giảm thiểu lây lan thiệt hại khi xảy ra sự cố xâm nhập.</p><p>Đồng thời, thông qua hợp tác nhà trường – doanh nghiệp với các trường đại học, công ty đào tạo nhân lực chuyên môn bảo mật thông tin, chia sẻ thành quả phát triển công nghệ tại các hội nghị và hội thảo bảo mật trong và ngoài nước, góp phần xây dựng hệ sinh thái ngành.</p><p>Tổng giám đốc SGA Solutions Choi Young-cheol nói: ‘Bằng khen Tổng thống lần này có ý nghĩa lớn vì ghi nhận chặng đường hơn 20 năm phát triển công nghệ bảo mật thông tin nội địa và tăng cường an ninh mạng quốc gia. Thời gian tới chúng tôi sẽ tiếp tục nghiên cứu phát triển và đổi mới công nghệ, góp phần nâng cao hệ thống bảo mật quốc gia và tăng cường năng lực cạnh tranh của ngành bảo mật thông tin trong nước.’</p>",
   "tags": [
     "products",
     "kr",
-    "ko",
-    "raw"
+    "ko"
   ],
+  "region": "kr",
+  "lang": "ko",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-001",
     "sourceLang": "ko",
     "sourceLangName": "tiếng Hàn",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 13,
+    "totalBlocks": 13,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-28T14:58:58.997Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
+    "source": "raw-feed",
     "usedFeedContent": true,
-    "localImages": 0,
+    "localImages": 1,
     "totalImages": 1
-  },
-  "region": "kr",
-  "lang": "ko"
+  }
 }

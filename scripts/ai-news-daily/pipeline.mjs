@@ -155,6 +155,7 @@ function summaryFromArticle(article) {
     lang: article.source.lang,
     translation: {
       engine: article.translation.engine,
+      mode: article.translation.mode,
       sourceLang: article.translation.sourceLang,
       sourceLangName: article.translation.sourceLangName,
     },

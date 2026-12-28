@@ -1,9 +1,7 @@
 {
   "id": "tmtpost-cbe0a5b6",
-  "untranslated": true,
-  "status": "raw",
-  "title": "DDR5现货跌16%、HBM产能售罄，存储周期变天？",
-  "dek": "晶圆产能重新分配，AI存储与消费内存走向两条曲线",
+  "title": "DDR5 giao ngay giảm 16%, HBM cháy hàng: chu kỳ bộ nhớ đổi chiều?",
+  "dek": "Nguồn wafer được phân bổ lại: bộ nhớ cho AI và RAM tiêu dùng rẽ thành hai đường cong khác biệt.",
   "category": "bigtech",
   "source": {
     "id": "tmtpost",
@@ -19,33 +17,48 @@
   "originalUrl": "https://www.tmtpost.com/8255344.html",
   "author": "不慌实验室",
   "publishedAt": "2026-12-28T11:40:28.000Z",
-  "ingestedAt": "2026-12-28T14:12:14.158Z",
-  "readingMinutes": 5,
-  "wordCount": 55,
+  "ingestedAt": "2026-12-28T14:58:58.997Z",
+  "originalIngestedAt": "2026-12-28T14:12:14.158Z",
+  "readingMinutes": 7,
+  "wordCount": 1519,
   "sourceWordCount": 55,
-  "bodyHtml": "<p>（本文作者为 不慌实验室，钛媒体经授权发布）</p><div><blockquote><p>文 | 不慌实验室，作者｜章启明，编辑｜杨钰霏</p></blockquote></div><p>存储芯片市场出现了极具反差的一幕。</p><p>12月初至22日，DDR5 2G×8内存颗粒现货价格累计下跌16%，渠道端出货承压；与此同时，三星、SK海力士、美光三大存储巨头相继创下业绩纪录。</p><p>同样是DRAM，为何一边供不应求，一边降价也卖不动？AI存储超级周期或许正在迎来一个结构性拐点。</p><h2>存储市场冰火两重天</h2><p>2026年第三季度，SK海力士实现营收104.62万亿韩元，营业利润83.33万亿韩元，营业利润率高达80%。</p><p>三星电子同期半导体部门实现营收147.1万亿韩元，营业利润106.5万亿韩元；美光2027财年第一季度营收达到636.1亿美元，净利润高达472.1亿美元。</p><p>三大存储巨头的业绩增长，建立在AI算力需求、高端存储产品放量及存储价格上涨的基础之上。</p><p>然而，现货市场已经开始降温。</p><p>除DDR5 2G×8价格月内下跌16%之外，主流DDR4 1G×8 3200MT/s芯片现货均价由12月16日39.80美元下降至12月22日38.56美元，单周跌幅3.12%。即便卖家主动降价，市场成交依然低迷。</p><p>这背后首先是渠道库存周期的变化。</p><p>存储价格此前持续上涨，刺激部分渠道商提前备货。但当终端需求无法消化高价库存，渠道商就面临资金占用和库存贬值压力。</p><p>临近年底，清库存与回笼资金的需求进一步放大了价格波动。</p><p>不过，现货价格并不代表存储厂商的整体销售价格。大型服务器厂商、云计算企业和消费电子制造商，通常通过合约采购锁定供应。</p><p>目前，2027年第一季度DRAM合约价格仍有上涨预期，但涨幅明显放缓。</p><p>现货降价、合约价格保持韧性、HBM产能紧缺，三个信号同时出现，意味着存储市场已经很难再用一个统一的供需周期来解释。</p><h2>HBM正在吞噬产能</h2><p>HBM与普通DDR5，本质上都属于DRAM，却存在完全不同的制造成本和应用价值。</p><p>普通DDR5主要承担计算机系统内存功能，HBM则将多层DRAM芯片垂直堆叠，通过硅通孔和先进封装，与GPU建立高带宽数据连接。</p><p>随着大模型参数规模扩大、推理上下文拉长，数据传输逐渐成为制约AI计算效率的重要因素。</p><p>算力再强，如果数据无法及时送到计算单元，昂贵的GPU也只能等待。</p><p>HBM解决的正是这个问题，但它对晶圆产能的消耗远超普通DRAM。</p><p>按照相同存储容量计算，美光测算，HBM3E所需晶圆约为标准DRAM的3倍，HBM4E预计接近4倍，未来HBM5可能超过5倍。</p><p>换句话说，在同等晶圆资源约束下，存储厂商每增加一单位HBM容量，就可能牺牲数倍的普通DRAM潜在产出。</p><p>更重要的是，HBM制造还涉及多层芯片堆叠、硅通孔、先进封装、散热及良率控制。即使晶圆制造能力充足，后端封装产能不足，也会限制最终出货。</p><p>在高附加值产品和长期订单的驱动下，存储巨头自然更愿意将先进制程、设备和资本开支向HBM倾斜。</p><p>SK海力士已为2027年至2028年超过一半的产能签订长期供应协议。</p><p>传统存储产业依靠库存周期和价格波动赚钱，而HBM正在形成围绕AI计算平台、技术路线和长期订单配置产能的新商业模式。</p><p>但这里也存在一个反常现象：既然普通DRAM产能受到挤压，为什么DDR5现货价格还会下跌？</p><p>答案在需求端。</p><h2>超级周期的结构性拐点</h2><p>AI服务器需求旺盛，并不意味着个人电脑、智能手机等消费电子产品同步繁荣。</p><p>存储芯片持续涨价，已经抬高消费电子厂商的物料成本。当终端售价难以继续传导，厂商就可能减少备货、缩减内存配置，甚至推迟产品迭代。</p><p>上游涨价反而抑制下游需求，最终通过渠道去库存传导至现货市场。</p><p>这也是存储产业正在经历的结构性分化：供给向AI存储集中，需求却在不同应用市场之间出现温差。</p><p>即使同为DDR5，面向AI服务器的大容量内存与面向个人电脑的普通内存，在产品规格、认证体系、订单稳定性和盈利能力上也存在明显差异。</p><p>更深层的变化，是AI正在重新定义存储体系的价值。</p><p>HBM承担高速计算的数据交换，服务器DRAM提供更大容量的系统内存，企业级SSD则承担数据存储及部分推理缓存需求。</p><p>不同层级的存储产品，将围绕带宽、容量、延迟、功耗和成本形成新的分工。</p><p><img alt=\"\" title=\"\" src=\"https://images.tmtpost.com/uploads/images/2023/tkrss/2t43y546hjyhtg3.png\"></p><p>过去，存储厂商主要比拼制程升级和单位存储容量成本。现在，竞争正在延伸至先进封装、系统架构、客户协同以及单位算力的数据供给效率。</p><p>因此，DDR5现货价格下跌16%，还不足以宣告AI存储超级周期结束。真正值得警惕的是，传统存储需求正在降温，而高端AI存储的盈利能力越来越依赖少数大型算力客户及其资本开支。</p><p>一旦AI基础设施投资放缓，当前紧张的产能格局也可能发生逆转。</p><p>存储超级周期可能并未结束，但支撑不同存储产品的增长逻辑已经开始分离。</p><p>接下来，存储产业或将同时运行着两个周期：一个由消费电子需求和渠道库存驱动，另一个由AI计算架构、技术迭代和数据中心资本开支驱动。</p><p>两者之间的温差，将重新决定存储产业的利润分配格局。</p><p>【敬告读者：本文基于公开资料信息或受访者提供的相关内容撰写，《不慌实验室》及文章作者不保证相关信息资料的完整性和准确性。无论何种情况下，本文内容均不构成投资建议。市场有风险，投资需谨慎！未经许可不得转载、抄袭！】</p><p><strong>更多精彩内容，关注钛媒体微信号（ID：taimeiti），或者下载钛媒体App</strong></p>",
-  "summary": "晶圆产能重新分配，AI存储与消费内存走向两条曲线",
-  "contentSource": "feed",
+  "image": {
+    "src": "assets/illustrations/tmtpost-cbe0a5b6.svg",
+    "alt": "Minh họa cho bài: DDR5 giao ngay giảm 16%, HBM cháy hàng: chu kỳ bộ nhớ đổi chiều?",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề chip & hạ tầng tính toán."
+  },
+  "illustration": {
+    "scene": "chip",
+    "label": "Chip & hạ tầng tính toán",
+    "keywords": [
+      "CHIP AI",
+      "BÁN DẪN"
+    ]
+  },
+  "bodyHtml": "<p>(Tác giả bài viết là Bất Hoảng Lab, TMTPost phát hành có ủy quyền.)</p><div><blockquote><p>Văn | Bất Hoảng Lab · Tác giả: Chương Khởi Minh · Biên tập: Dương Ngọc Phi</p></blockquote></div><p>Thị trường chip bộ nhớ xuất hiện một cảnh tượng tương phản gay gắt.</p><p>Từ đầu tháng 12 đến ngày 22, giá giao ngay của chip nhớ DDR5 2G×8 giảm tích lũy 16%, kênh phân phối chịu áp lực xuất hàng; cùng lúc, ba ông lớn bộ nhớ Samsung, SK Hynix, Micron lần lượt lập kỷ lục doanh thu.</p><p>Cũng là DRAM, tại sao một bên cung không đủ cầu, một bên giảm giá vẫn bán không chạy? Siêu chu kỳ bộ nhớ AI có lẽ đang đón một điểm ngoặt cấu trúc.</p><h2>Thị trường bộ nhớ nóng lạnh hai trời</h2><p>Quý 3 năm 2026, SK Hynix đạt doanh thu 104,62 nghìn tỷ won, lợi nhuận hoạt động 83,33 nghìn tỷ won, biên lợi nhuận hoạt động lên tới 80%.</p><p>Mảng bán dẫn của Samsung Electronics cùng kỳ đạt doanh thu 147,1 nghìn tỷ won, lợi nhuận hoạt động 106,5 nghìn tỷ won; Micron quý 1 tài khóa 2027 đạt doanh thu 63,61 tỷ USD, lợi nhuận ròng 47,21 tỷ USD.</p><p>Tăng trưởng của ba ông lớn bộ nhớ được xây trên nền nhu cầu điện toán AI, sản lượng sản phẩm cao cấp tăng mạnh và giá bộ nhớ đi lên.</p><p>Tuy nhiên, thị trường giao ngay đã bắt đầu hạ nhiệt.</p><p>Ngoài giá DDR5 2G×8 giảm 16% trong tháng, giá trung bình giao ngay chip DDR4 1G×8 3200MT/s chủ lưu giảm từ 39,80 USD ngày 16/12 xuống 38,56 USD ngày 22/12, mức giảm một tuần 3,12%. Dù người bán chủ động giảm giá, giao dịch trên thị trường vẫn ảm đạm.</p><p>Đằng sau đó trước hết là sự thay đổi chu kỳ tồn kho của kênh phân phối.</p><p>Giá bộ nhớ trước đó tăng liên tục, kích thích một số kênh phân phối tích trữ sớm. Nhưng khi nhu cầu cuối không tiêu hóa nổi tồn kho giá cao, kênh phân phối phải đối mặt áp lực chiếm dụng vốn và tồn kho mất giá.</p><p>Gần cuối năm, nhu cầu xả tồn kho và thu hồi vốn càng khuếch đại biến động giá.</p><p>Tuy vậy, giá giao ngay không đại diện cho giá bán tổng thể của các hãng bộ nhớ. Các nhà sản xuất máy chủ lớn, doanh nghiệp điện toán đám mây và nhà sản xuất thiết bị tiêu dùng thường mua theo hợp đồng để khóa nguồn cung.</p><p>Hiện giá hợp đồng DRAM quý 1/2027 vẫn được dự báo tăng, nhưng biên độ đã chậm lại rõ rệt.</p><p>Giá giao ngay giảm, giá hợp đồng giữ sức bền, năng lực HBM khan hiếm — ba tín hiệu xuất hiện cùng lúc cho thấy thị trường bộ nhớ đã rất khó được giải thích bằng một chu kỳ cung cầu thống nhất.</p><h2>HBM đang nuốt chửng năng lực sản xuất</h2><p>HBM và DDR5 thường, về bản chất đều là DRAM, nhưng chi phí sản xuất và giá trị ứng dụng hoàn toàn khác nhau.</p><p>DDR5 thường chủ yếu đảm nhận chức năng bộ nhớ hệ thống máy tính, còn HBM xếp chồng dọc nhiều lớp chip DRAM, qua lỗ thông silicon (TSV) và đóng gói tiên tiến, thiết lập kết nối dữ liệu băng thông cao với GPU.</p><p>Khi quy mô tham số mô hình lớn mở rộng, ngữ cảnh suy luận kéo dài, truyền dữ liệu dần trở thành nhân tố quan trọng hạn chế hiệu suất tính toán AI.</p><p>Năng lực tính toán mạnh đến đâu, nếu dữ liệu không kịp đưa tới đơn vị tính toán, GPU đắt tiền cũng chỉ biết đợi.</p><p>HBM giải quyết đúng bài toán này, nhưng mức tiêu hao năng lực wafer của nó vượt xa DRAM thường.</p><p>Tính theo cùng dung lượng bộ nhớ, Micron ước tính HBM3E cần lượng wafer gấp khoảng 3 lần DRAM tiêu chuẩn, HBM4E dự kiến gần 4 lần, HBM5 tương lai có thể hơn 5 lần.</p><p>Nói cách khác, dưới cùng ràng buộc tài nguyên wafer, mỗi đơn vị dung lượng HBM tăng thêm có thể khiến hãng bộ nhớ hy sinh sản lượng DRAM thường tiềm năng gấp nhiều lần.</p><p>Quan trọng hơn, sản xuất HBM còn liên quan xếp chồng nhiều lớp chip, lỗ thông silicon, đóng gói tiên tiến, tản nhiệt và kiểm soát tỷ lệ đạt. Dù năng lực sản xuất wafer đủ, năng lực đóng gói hậu kỳ thiếu cũng sẽ hạn chế xuất hàng cuối.</p><p>Dưới sức kéo của sản phẩm giá trị gia tăng cao và đơn hàng dài hạn, các ông lớn bộ nhớ đương nhiên sẵn lòng nghiêng quy trình tiên tiến, thiết bị và chi tiêu vốn về phía HBM.</p><p>SK Hynix đã ký thỏa thuận cung ứng dài hạn cho hơn một nửa năng lực sản xuất giai đoạn 2027–2028.</p><p>Ngành bộ nhớ truyền thống kiếm tiền dựa vào chu kỳ tồn kho và biến động giá, còn HBM đang hình thành mô hình kinh doanh mới xoay quanh nền tảng tính toán AI, lộ trình công nghệ và phân bổ năng lực theo đơn hàng dài hạn.</p><p>Nhưng ở đây cũng có một hiện tượng phản trực giác: năng lực DRAM thường đã bị ép, tại sao giá giao ngay DDR5 vẫn giảm?</p><p>Câu trả lời nằm ở phía cầu.</p><h2>Điểm ngoặt cấu trúc của siêu chu kỳ</h2><p>Nhu cầu máy chủ AI mạnh mẽ không có nghĩa là PC, smartphone và các thiết bị điện tử tiêu dùng khác cũng đồng thời hưng thịnh.</p><p>Giá chip bộ nhớ tăng liên tục đã đẩy cao chi phí vật tư của hãng điện tử tiêu dùng. Khi giá bán cuối khó truyền tiếp, hãng có thể giảm tích trữ, thu hẹp cấu hình bộ nhớ, thậm chí hoãn nâng cấp sản phẩm.</p><p>Thượng nguồn tăng giá ngược lại kìm hãm nhu cầu hạ nguồn, cuối cùng qua kênh xả tồn kho truyền tới thị trường giao ngay.</p><p>Đây cũng là sự phân hóa cấu trúc mà ngành bộ nhớ đang trải qua: nguồn cung tập trung về bộ nhớ AI, nhu cầu lại chênh lệch nhiệt độ giữa các thị trường ứng dụng.</p><p>Dù cùng là DDR5, bộ nhớ dung lượng lớn cho máy chủ AI với bộ nhớ thường cho PC vẫn khác biệt rõ rệt về thông số sản phẩm, hệ thống chứng nhận, độ ổn định đơn hàng và khả năng sinh lời.</p><p>Thay đổi sâu xa hơn là AI đang định nghĩa lại giá trị của hệ thống bộ nhớ.</p><p>HBM đảm nhận trao đổi dữ liệu tính toán tốc độ cao, DRAM máy chủ cung cấp bộ nhớ hệ thống dung lượng lớn hơn, SSD doanh nghiệp đảm nhận lưu trữ dữ liệu và một phần nhu cầu bộ đệm suy luận.</p><p>Các sản phẩm bộ nhớ ở tầng khác nhau sẽ hình thành phân công mới xoay quanh băng thông, dung lượng, độ trễ, tiêu thụ điện và chi phí.</p><p><img src=\"assets/originals/tmtpost-cbe0a5b6/img-01.png\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p><p>Trước đây, hãng bộ nhớ chủ yếu thi nhau nâng cấp quy trình và chi phí trên mỗi đơn vị dung lượng. Nay cạnh tranh đang mở rộng sang đóng gói tiên tiến, kiến trúc hệ thống, phối hợp khách hàng và hiệu suất cung cấp dữ liệu trên mỗi đơn vị năng lực tính toán.</p><p>Vì vậy, giá giao ngay DDR5 giảm 16% vẫn chưa đủ để tuyên bố siêu chu kỳ bộ nhớ AI kết thúc. Điều thực sự đáng cảnh giác là nhu cầu bộ nhớ truyền thống đang hạ nhiệt, còn khả năng sinh lời của bộ nhớ AI cao cấp ngày càng phụ thuộc vào một số ít khách hàng tính toán lớn và chi tiêu vốn của họ.</p><p>Một khi đầu tư hạ tầng AI chậm lại, cục diện năng lực căng thẳng hiện nay cũng có thể đảo chiều.</p><p>Siêu chu kỳ bộ nhớ có lẽ chưa kết thúc, nhưng logic tăng trưởng chống đỡ các sản phẩm bộ nhớ khác nhau đã bắt đầu tách rời.</p><p>Tiếp theo, ngành bộ nhớ có thể vận hành song song hai chu kỳ: một chu kỳ do nhu cầu điện tử tiêu dùng và tồn kho kênh phân phối dẫn dắt, một chu kỳ do kiến trúc tính toán AI, lặp công nghệ và chi tiêu vốn trung tâm dữ liệu dẫn dắt.</p><p>Chênh lệch nhiệt độ giữa hai bên sẽ định lại cục diện phân bổ lợi nhuận của ngành bộ nhớ.</p><p>【Lưu ý độc giả: Bài viết dựa trên thông tin công khai hoặc nội dung phía người được phỏng vấn cung cấp; Bất Hoảng Lab và tác giả không bảo đảm tính đầy đủ, chính xác của thông tin. Trong mọi trường hợp, nội dung bài viết không cấu thành lời khuyên đầu tư. Thị trường có rủi ro, đầu tư cần thận trọng! Không được sao chép, đăng lại khi chưa được phép!】</p><p><strong>Để đọc thêm nội dung hấp dẫn, hãy theo dõi WeChat của TMTPost (ID: taimeiti) hoặc tải ứng dụng TMTPost.</strong></p>",
   "tags": [
     "bigtech",
     "cn",
-    "zh",
-    "raw"
+    "zh"
   ],
+  "region": "cn",
+  "lang": "zh",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-001",
     "sourceLang": "zh",
     "sourceLangName": "tiếng Trung",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 50,
+    "totalBlocks": 50,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-28T14:58:58.997Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
+    "source": "raw-feed",
     "usedFeedContent": true,
-    "localImages": 0,
+    "localImages": 1,
     "totalImages": 1
-  },
-  "region": "cn",
-  "lang": "zh"
+  }
 }

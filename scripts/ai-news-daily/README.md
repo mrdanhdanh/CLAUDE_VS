@@ -56,6 +56,24 @@ node scripts/ai-news-daily/ingest-raw.mjs --reindex    # chỉ dựng lại mani
 - Không có key → Google Translate endpoint miễn phí (dịch theo block HTML, giữ bố cục ảnh/heading/list).
 - **Nghiên cứu công cụ dịch chính xác hơn Google Translate (2026)** — benchmark WMT26/Intento/Alconost, so sánh Claude, Gemini, Qwen-MT, DeepL, Hy-MT3 và đề xuất harness (ngữ cảnh bài, glossary, QA 2–3 bước, bộ vàng): `.agent/plans/ai-news-daily/translation-tools-research.md` (chưa tích hợp).
 
+## Dịch dần trong chat (`apply-translations.mjs`)
+
+Phương án đang dùng (chốt 28/12/2026, xem mục 9 báo cáo nghiên cứu): dịch **từng lô thủ công trong phiên chat OpenCode** bằng model miễn phí (hiện tại DeepSeek V4.1 Flash 1214 Free), không gọi translator tự động, không cần API key.
+
+```bash
+node scripts/ai-news-daily/apply-translations.mjs --status                                    # tiến độ + gợi ý bài kế tiếp
+npm run news:apply-translations -- --input <batch.json> --dry-run --verbose                    # kiểm tra trước
+npm run news:apply-translations -- --input <batch.json> --verbose                              # áp vào site
+```
+
+- File batch JSON (để ngoài repo, vd. thư mục tạm): `{ "batch": "batch-001", "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free", "articles": [{ "id", "title", "dek", "category?", "bodyHtml" }] }`.
+- Mỗi bài: phải là bài gốc (`untranslated: true`) hoặc bài đã dịch `mode: 'chat'` (cập nhật lại); **chặn ghi đè** 13 bài legacy của pipeline; thân tối thiểu 40 ký tự và ≥ 35% độ dài bài gốc; phải giữ đủ link `<a href>` gốc; ảnh trong bản dịch phải có trong bài gốc; HTML qua allowlist `sanitizeBodyHtml`.
+- Script tải ảnh gốc về `assets/originals/<id>/` (tối đa 24, lỗi/quá 6MB thì giữ URL gốc), dựng minh họa chủ đề `assets/illustrations/<id>.svg` bằng `illustrate.mjs`, ghi `data/articles/<id>.json` (`translation.mode: 'chat'`, `engine`, `batch`, `translatedBlocks`, `disclaimer`), chuyển bài khỏi `manifest.rawArticles` sang `manifest.articles` (cùng `id`), cập nhật `raw.*` (giữ mốc gốc `originalCount: 756`, `originalSources: 28`, `originalSourceIds`, `originalLanguages`, `originalRegions`; tăng `translatedCount`) và `state.seen[url]` (`raw` → `published`, thêm `promotedAt`, `promotedBatch`, bỏ `untranslated`). `edition.number` và `state.runs` giữ nguyên.
+- Cờ: `--dry-run`, `--no-images`, `--engine <tên>`, `--batch <tên>`, `--status`, `--verbose`.
+- Ba bộ đếm trong `manifest.raw`: `originalCount` (756, đợt backfill đầu — cố định), `addedCount` (bài mới do các lần get sau thêm vào danh sách chờ) và `translatedCount` (bài đã dịch & xóa khỏi chờ). Bất biến: **`rawArticles.length + translatedCount === originalCount + addedCount`**; `stats.totalItems === archiveTotal + 13`.
+- Test kho gốc kiểm tra bất biến này (không còn assert `rawArticles.length ≥ 700` hay `totalItems === 769` cố định).
+- **Quy trình lặp:** (1) get bài mới bằng `npm run news:raw -- --days 90 --max-items 350` (hoặc `news:raw:dry` xem trước) — append bài mới vào danh sách chờ `rawArticles`, tăng `addedCount`, giữ nguyên mốc gốc `originalCount`/`originalSourceIds`/`originalLanguages`; (2) dịch dần từng lô trong chat rồi áp bằng `apply-translations.mjs` — bài đã dịch bị **xóa khỏi danh sách chờ** và chuyển sang `articles`, tăng `translatedCount`; (3) `state.seen` giữ cả bài đã dịch (`published`) nên lần get sau không bao giờ đưa lại bài đã dịch vào danh sách chờ (dedupe theo URL + titleKey). Feed có summary rỗng/placeholder (`·`, `-`…) được xếp `contentSource: 'none'` (chỉ tiêu đề) thay vì tạo thân `<p>·</p>`.
+
 ## Nguồn & paywall (`sources.mjs`, `access.mjs`, `extract.mjs`)
 
 - 28 nguồn free đã kiểm chứng; các nguồn chỉ có bài trả phí/đăng nhập (Le Monde, Nikkei xTECH, Toyo Keizai, Il Sole 24 Ore, Numerama, Decoder, The Verge, MIT Tech Review, Corriere, Sifted, Ars Technica, AI Era) đã bị loại khỏi registry.
