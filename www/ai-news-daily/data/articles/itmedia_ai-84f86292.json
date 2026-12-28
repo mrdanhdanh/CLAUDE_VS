@@ -1,0 +1,51 @@
+{
+  "id": "itmedia_ai-84f86292",
+  "untranslated": true,
+  "status": "raw",
+  "title": "九州電力、1.6万人が使うM365管理を自動化　作業時間を75％削減した手法は？",
+  "dek": "Microsoft 365の利用拡大に伴い、申請や台帳管理の負荷が増していた九州電力。約1万6000人が使う環境の管理を自動化し、利用申請への対応にかかる管理者の作業時間を月80時間から20時間に減らした。どの作業を、どのように自動化したのか。",
+  "category": "policy",
+  "source": {
+    "id": "itmedia_ai",
+    "name": "ITmedia AI+",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://www.itmedia.co.jp/aiplus/",
+    "tier": 1,
+    "feed": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"
+  },
+  "originalTitle": "九州電力、1.6万人が使うM365管理を自動化　作業時間を75％削減した手法は？",
+  "originalUrl": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
+  "author": "",
+  "publishedAt": "2026-12-27T23:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.733Z",
+  "readingMinutes": 1,
+  "wordCount": 2,
+  "sourceWordCount": 2,
+  "bodyHtml": "<p>Microsoft 365の利用拡大に伴い、申請や台帳管理の負荷が増していた九州電力。約1万6000人が使う環境の管理を自動化し、利用申請への対応にかかる管理者の作業時間を月80時間から20時間に減らした。どの作業を、どのように自動化したのか。</p>",
+  "summary": "Microsoft 365の利用拡大に伴い、申請や台帳管理の負荷が増していた九州電力。約1万6000人が使う環境の管理を自動化し、利用申請への対応にかかる管理者の作業時間を月80時間から20時間に減らした。どの作業を、どのように自動化したのか。",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "jp",
+  "lang": "ja"
+}

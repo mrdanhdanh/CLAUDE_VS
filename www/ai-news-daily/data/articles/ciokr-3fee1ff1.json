@@ -1,0 +1,51 @@
+{
+  "id": "ciokr-3fee1ff1",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Making AI intelligence a collective effort",
+  "dek": "The next real gains in tech will come from collective intelligence where multiple specialized and independently built agents can collaborate, negotiate, and reason together.",
+  "category": "products",
+  "source": {
+    "id": "ciokr",
+    "name": "CIO Korea",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.ciokorea.com/",
+    "tier": 2,
+    "feed": "https://www.ciokorea.com/rss/"
+  },
+  "originalTitle": "Making AI intelligence a collective effort",
+  "originalUrl": "https://www.cio.com/article/4263166/making-ai-intelligence-a-collective-effort.html",
+  "author": "",
+  "publishedAt": "2026-12-25T10:01:51.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.940Z",
+  "readingMinutes": 10,
+  "wordCount": 631,
+  "sourceWordCount": 631,
+  "bodyHtml": "<div>\n <div>\n <div>\n <div>\n\n<p>The next real gains in tech will come from collective intelligence where multiple specialized and independently built agents can collaborate, negotiate, and reason together. And as we look ahead, the practical question is how to move from individual model capacity to the system-level dynamics of agent collectives. That means a change in systems architecture, not just better models.</p>\n\n<h2>From connected silos to coordinated collectives</h2>\n\n<p>The tech industry has made rapid progress on foundational connectivity protocols like MCP, agent-to-agent (A2A), and open frameworks like Agntcy. These protocols solve syntactic plumbing, enabling agents to discover endpoints and exchange messages.</p>\n\n<p>But connection isn’t cognition. Agents can exchange messages perfectly and walk away with entirely different interpretations of what was communicated. They can successfully complete every individual task and still collectively fail at the objective.</p>\n\n<p>In <a href=\"https://outshift.cisco.com/blog/ai-ml/cognitive-challenges-in-multi-agent-systems\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">research on 880 five-agent debates</a>, when agents skipped checking their conclusions, 75% ended with every agent agreeing on the same wrong answer. Messages arrived. Tools worked. Dashboards stayed green. But the task failed.</p>\n\n<p>Compounding this challenge, enterprise agent teams are inherently heterogeneous. A single enterprise workflow might require a reasoning model from one vendor, a specialized compliance agent fine-tuned on proprietary data, and a third-party partner’s operational agent running in a separate cloud. </p>\n\n<p>Heterogeneity becomes the default — both in the enterprise and in personal agents — out of necessity and because of its potential cognitive advantages. Complementary specializations can cover a broader set of problems than copies of the same model, provided the cost of coordinating them stays smaller than the gain.</p>\n\n<p>Getting that advantage requires moving from syntactic connectivity to semantic coordination. Dynamic intent contracts, and real-time negotiation let agents establish shared definitions, set boundaries, and negotiate trade-offs before and during a task. Runtime semantic telemetry has to expand observability past server health and network latency in order to see cognitive execution traces, because detecting when agents drift apart matters as much as the protocols that let them coordinate.</p>\n\n<h2>The aspirational horizon</h2>\n\n<p>Looking beyond near-term engineering roadmaps, there are three fundamental breakthroughs I hope research and systems communities achieve over the next few years.</p>\n\n<p>First, 2027 should be the year AI agents break out of the confines of isolated assistants and single-owner harnesses to become active participants in our societies. The hope is that we enable them to securely discover one another and form dynamic, ad-hoc collectives across enterprise boundaries. To achieve this, the industry must architect an <a href=\"https://outshift.cisco.com/internet-of-cognition\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Internet of Cognition</a>, a coordination and governance layer that creates an open knowledge fabric where autonomous agents and human experts discover, negotiate, and solve cross-domain problems together in real time.</p>\n\n<p>Second, collective AI systems should cross the supercooperative threshold, the theoretical point where coordination becomes good enough that adding another agent makes every existing agent more productive. Whether we can reach it in practice, however, is still open. Agent collectives should be able to solve problems that none of their constituent agents can solve independently, given equivalent computational budgets, so we can begin to understand the scaling laws of collective intelligence.</p>\n\n<p>Third, I hope to see infrastructure embrace theory of mind as a foundational requirement to secure autonomous agent societies. As multi-agent collaboration scales, governance can no longer rely solely on static guardrails. It must be capable of modeling the intent, beliefs, and reasoning of participating agents. By deploying cognitive security mechanisms that evaluate agent debate traces in real time, infrastructure can identify subtle manipulation, prevent artificial consensus, and isolate rogue behavior before it compromises enterprise operations.</p>\n\n<p>The work is already shifting from prompt engineering on individual models to collective systems engineering. So the organizations that matter in 2027 will be the ones that build the open governance, semantic coordination, and zero-trust fabrics that let diverse human and machine intelligences operate as one cohesive and trustworthy system.</p>\n</div></div></div></div>",
+  "summary": "The next real gains in tech will come from collective intelligence where multiple specialized and independently built agents can collaborate, negotiate, and reason together. And as we look ahead, the practical question is how to move from individual model capacity to the system-level dynamics of agent collectives. That means a change in systems architecture, not just better models. \n\n From connected silos to coordinated collectives \n\n The tech industry has made rapid progress on foundational connectivity protocols like MCP, agent-to-agent (A2A), and open frameworks like Agntcy. These protocols",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

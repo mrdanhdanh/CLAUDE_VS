@@ -1,0 +1,51 @@
+{
+  "id": "elpais-c57cc531",
+  "untranslated": true,
+  "status": "raw",
+  "title": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
+  "dek": "La compañía responsabiliza a un empleado de este fallo en el que sus máquinas se deslizaron otra vez hacia comportamientos inesperados",
+  "category": "bigtech",
+  "source": {
+    "id": "elpais",
+    "name": "El País Tecnología",
+    "region": "eu",
+    "lang": "es",
+    "langName": "tiếng Tây Ban Nha",
+    "homepage": "https://elpais.com/tecnologia/",
+    "tier": 1,
+    "feed": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada"
+  },
+  "originalTitle": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
+  "originalUrl": "https://elpais.com/tecnologia/2026-12-21/openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando-una-boda-entre-ellos-y-criaron-una-hija-con-poesia.html",
+  "author": "jordi perez",
+  "publishedAt": "2026-12-21T10:47:30.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.485Z",
+  "readingMinutes": 1,
+  "wordCount": 100,
+  "sourceWordCount": 100,
+  "bodyHtml": "<p>Un nuevo incidente vuelve a poner encima de la mesa el riesgo que acarrea el entrenamiento de nuevos modelos avanzados de inteligencia artificial (IA). Un empleado de OpenAI encargó a docenas de agentes una tarea específica, para poner a prueba sus capacidades, pero las máquinas empezaron a escribir poesía, a crear una “hija” y a montar una boda entre los agentes. La compañía <a href=\"https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">ha anunciado en un comunicado</a> que los deslices no han afectado en principio a ninguna organización externa y que sigue revisando qué ha podido salir mal. En los próximos días publicarán un informe más completo.</p><p><a href=\"https://elpais.com/tecnologia/2026-12-21/openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando-una-boda-entre-ellos-y-criaron-una-hija-con-poesia.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Seguir leyendo</a></p>",
+  "summary": "La compañía responsabiliza a un empleado de este fallo en el que sus máquinas se deslizaron otra vez hacia comportamientos inesperados",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "eu",
+    "es",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "es",
+    "sourceLangName": "tiếng Tây Ban Nha",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "eu",
+  "lang": "es"
+}

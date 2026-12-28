@@ -1,0 +1,51 @@
+{
+  "id": "itmedia_ai-8fad0b87",
+  "untranslated": true,
+  "status": "raw",
+  "title": "私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに",
+  "dek": "「これは、AIエージェント同士の“ダダ漏れ”Facebookだ」",
+  "category": "products",
+  "source": {
+    "id": "itmedia_ai",
+    "name": "ITmedia AI+",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://www.itmedia.co.jp/aiplus/",
+    "tier": 1,
+    "feed": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"
+  },
+  "originalTitle": "私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに",
+  "originalUrl": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452",
+  "author": "",
+  "publishedAt": "2026-12-28T01:26:55.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.665Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>「これは、AIエージェント同士の“ダダ漏れ”Facebookだ」</p>",
+  "summary": "「これは、AIエージェント同士の“ダダ漏れ”Facebookだ」",
+  "contentSource": "summary",
+  "tags": [
+    "products",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "jp",
+  "lang": "ja"
+}

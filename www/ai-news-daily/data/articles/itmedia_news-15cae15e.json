@@ -1,0 +1,51 @@
+{
+  "id": "itmedia_news-15cae15e",
+  "untranslated": true,
+  "status": "raw",
+  "title": "「キムチ食べろ」に不満　AIの助言で母親を警察に通報　韓国の小学生、AI依存に懸念",
+  "dek": "韓国の小学生が12月6日、生成AI「ジェミニ」に相談して警察に通報する騒ぎがあった。同国の青少年調査では41％がAIの回答に基づいて実際に行動した経験があると答えた。",
+  "category": "products",
+  "source": {
+    "id": "itmedia_news",
+    "name": "ITmedia NEWS",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://www.itmedia.co.jp/news/",
+    "tier": 2,
+    "feed": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml"
+  },
+  "originalTitle": "「キムチ食べろ」に不満　AIの助言で母親を警察に通報　韓国の小学生、AI依存に懸念",
+  "originalUrl": "https://www.itmedia.co.jp/news/article/2612/24/2000004376",
+  "author": "",
+  "publishedAt": "2026-12-24T05:40:13.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.088Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>韓国の小学生が12月6日、生成AI「ジェミニ」に相談して警察に通報する騒ぎがあった。同国の青少年調査では41％がAIの回答に基づいて実際に行動した経験があると答えた。</p>",
+  "summary": "韓国の小学生が12月6日、生成AI「ジェミニ」に相談して警察に通報する騒ぎがあった。同国の青少年調査では41％がAIの回答に基づいて実際に行動した経験があると答えた。",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "jp",
+  "lang": "ja"
+}

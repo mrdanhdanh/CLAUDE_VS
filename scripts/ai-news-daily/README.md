@@ -23,10 +23,38 @@ node scripts/ai-news-daily/pipeline.mjs --help
 | `--verbose` | — | Log từng item bị loại, nguồn OK/lỗi, từng block dịch |
 | `--refresh-illustrations` | — | Không quét feed; vẽ lại minh họa + cập nhật metadata cho bài đã đăng |
 
+## Kho bài gốc chưa dịch (`ingest-raw.mjs`)
+
+Lưu toàn bộ bài AI đủ điều kiện trong 3 tháng gần nhất (mặc định 90 ngày) từ 28 nguồn ở dạng **nguyên văn, chưa qua dịch máy** — không import translator, không tải trang bài, không tạo minh họa. Dùng khi chưa chọn được công cụ dịch đủ chính xác.
+
+```bash
+npm run news:raw:dry                                   # quét feed + in số lượng, không ghi file
+npm run news:raw -- --days 90 --max-items 350          # lưu kho gốc 90 ngày (bỏ qua lastScanAt)
+node scripts/ai-news-daily/ingest-raw.mjs --since 2026-09-27T17:00:00Z   # cutoff tùy chọn
+node scripts/ai-news-daily/ingest-raw.mjs --reindex    # chỉ dựng lại manifest.rawArticles từ JSON đã lưu
+```
+
+| Cờ | Mặc định | Ý nghĩa |
+|---|---|---|
+| `--days <n>` | 90 | Cửa sổ quét tính từ lúc chạy (bỏ qua `state.lastScanAt`) |
+| `--since <iso>` | — | Cutoff tuyệt đối thay cho `--days` |
+| `--max-items <n>` | 200 | Số item tối đa đọc mỗi feed (tăng lên 350 để lấy đủ 3 tháng của nguồn đăng dày như OpenAI) |
+| `--source <ids>` | tất cả 28 | Chỉ quét một số nguồn |
+| `--dry-run` | — | Chỉ in số lượng, không ghi file |
+| `--reindex` | — | Không quét feed; đọc `data/articles/*.json` có `untranslated: true` để dựng lại `rawArticles`/`raw` |
+
+- Lọc AI (nguồn `aiOnly` giữ nguyên), dedupe URL/titleKey, bỏ mọi thứ đã có trong `state.seen` (kể cả bài đã dịch, bỏ qua vì paywall hay lỗi) → chạy lại không nhân đôi và không bao giờ gọi Google Translate cho bài trong kho gốc.
+- Mỗi bài lưu `data/articles/<id>.json`: `untranslated: true`, `translation.status: 'pending'`, `translation.engine: null`, `region`, `lang`, `originalUrl`, `publishedAt`, `bodyHtml` (HTML feed đã sanitize; nếu thiếu thân thì dùng tóm tắt, ghi `contentSource: 'feed' | 'summary' | 'none'`), **không có `illustration`/ảnh local**.
+- `manifest.rawArticles[]` giữ summary gọn cho trang chủ (id, title, dek, category, source rút gọn, url, publishedAt, region, lang, contentSource, translation status). `manifest.raw` giữ metadata kho (`windowDays`, `cutoff`, `from`, `to`, `count`, `languages`, `regions`, `sources`, `withBody`, `summaryOnly`, `noContent`, `backfilledAt`). `manifest.articles` (bài dịch) và `manifest.edition` không đổi; `manifest.stats` thêm `rawArticles`, `totalItems`, `rawLanguages`, `rawRegions` và tính `activeSources` trên cả hai kho.
+- `state.seen[url]` ghi `status: 'raw'`, `articleId`, `untranslated: true`; `state.rawBackfillAt` + một entry `mode: 'raw-backfill'` trong `state.runs` (giữ 30 run gần nhất). `state.lastScanAt` của ấn phẩm dịch không bị đổi.
+- `pipeline.mjs` (bản dịch) tự "chữa" `state.seen` từ `manifest.rawArticles`, bỏ qua bài `raw`, và giữ nguyên `rawArticles`/`raw` khi ghi manifest — không làm mất kho gốc ở lần chạy sau.
+- Trang chủ: section `#raw-section` "Bản tin gốc" nằm sau `.home-body`, chip lọc ngôn ngữ (`aria-pressed`), lưới thẻ 3/2/1 cột, nút "Xem thêm 12 bài" + tiến độ hiển thị (chỉ render 12 thẻ/lần). Trang bài gốc `#/bai/<id>` hiển thị tiêu đề/tóm tắt/thân bài nguyên ngôn ngữ (`lang`, `dir="auto"`), banner "Bài gốc chưa dịch", không có Tóm tắt nhanh/hero minh họa, about-box "Thông tin bài gốc".
+
 ## Dịch thuật
 
 - Có `AI_NEWS_LLM_API_KEY` / `OPENAI_API_KEY` / `GEMINI_API_KEY` → dùng LLM (OpenAI-compatible). Tuỳ chọn: `AI_NEWS_LLM_BASE_URL`, `AI_NEWS_LLM_MODEL`, `AI_NEWS_TRANSLATE_PROVIDER=llm|google`.
 - Không có key → Google Translate endpoint miễn phí (dịch theo block HTML, giữ bố cục ảnh/heading/list).
+- **Nghiên cứu công cụ dịch chính xác hơn Google Translate (2026)** — benchmark WMT26/Intento/Alconost, so sánh Claude, Gemini, Qwen-MT, DeepL, Hy-MT3 và đề xuất harness (ngữ cảnh bài, glossary, QA 2–3 bước, bộ vàng): `.agent/plans/ai-news-daily/translation-tools-research.md` (chưa tích hợp).
 
 ## Nguồn & paywall (`sources.mjs`, `access.mjs`, `extract.mjs`)
 
@@ -43,11 +71,11 @@ node scripts/ai-news-daily/pipeline.mjs --help
 ## Dữ liệu xuất ra
 
 ```
-www/ai-news-daily/data/manifest.json           # metadata + danh sách bài + stats + edition
-www/ai-news-daily/data/state.json              # lastScanAt + seen (url/titleKey/status/reason) + runs
-www/ai-news-daily/data/articles/<id>.json      # nội dung bài đã dịch + illustration subject
-www/ai-news-daily/assets/illustrations/<id>.svg
-www/ai-news-daily/assets/originals/<id>/...
+www/ai-news-daily/data/manifest.json           # metadata + articles (dịch) + rawArticles (gốc chưa dịch) + raw + stats + edition
+www/ai-news-daily/data/state.json              # lastScanAt + rawBackfillAt + seen (url/titleKey/status/reason) + runs
+www/ai-news-daily/data/articles/<id>.json      # bài dịch (illustration subject) HOẶC bài gốc (untranslated: true)
+www/ai-news-daily/assets/illustrations/<id>.svg  # chỉ cho bài dịch
+www/ai-news-daily/assets/originals/<id>/...      # chỉ cho bài dịch
 ```
 
 - `edition.number` chỉ tăng khi có ≥ 1 bài publish; lần chạy không publish bài nào giữ nguyên edition.
@@ -58,15 +86,16 @@ www/ai-news-daily/assets/originals/<id>/...
 - 5 theme đổi bố cục + màu + phông: `broadsheet` (Nhật báo, mặc định), `midnight` (Đèn đêm), `magazine` (Tạp chí), `terminal` (Kỹ thuật), `cosmos` (Huyền bí · Vũ trụ — nền sao tinh vân, Cormorant Garamond + Manrope, lead căn giữa, thẻ kính). Chọn bằng combobox `#theme-select` ở cuối thanh chuyên mục sticky (`.topicbar-tools`, label "Giao diện"), lưu `localStorage['ai-news-daily:theme']`, script inline trong `<head>` apply trước khi vẽ (không nháy màu); font theme chỉ tải khi theme đó được dùng (`#theme-fonts`).
 - Trang bài có **Tóm tắt nhanh** (`.quick-brief`): mặc định ẩn, nút `#quick-brief-toggle` (`aria-expanded`/`aria-controls`) hiện/ẩn bằng chuột hoặc bàn phím.
 - **Premium UI refresh** (nạp từ `www/ai-news-daily/ai-thoi-dai-premium/styles.css`): block "AI THỜI ĐẠI — PREMIUM UI REFRESH" ở cuối `styles.css` (container 1320px, masthead/topicbar kính mờ, thẻ/panel bo chuẩn, typography lớn hơn) + section "Premium layer — integration fixes" ngay sau để giữ label "Giao diện" hiển thị và utility bar 2 dòng gọn ở mobile. Không đổi id/route/JS; chuẩn hoá bo góc: magazine 18px, terminal 8px, cosmos 18px.
+- **Kho bài gốc** (block "RAW ARCHIVE" ở cuối `styles.css`, sau integration fixes): section `.raw-section` ("Bản tin gốc") dưới `.home-body`, thẻ `.raw-card` (badge ngôn ngữ, pill "Chưa dịch", tiêu đề/tóm tắt `lang` + `dir="auto"`, chuyên mục, thời gian, link "Bài gốc"), chip `.raw-chip` lọc ngôn ngữ, nút `#raw-more` + `#raw-progress`. Trang bài gốc dùng `.raw-notice`, `.raw-body`, `.raw-empty`; không có `#quick-brief-toggle`/`.article-hero`. Header/utility lấy mốc "Cập nhật" mới nhất giữa `lastScanAt` và `raw.backfilledAt`.
 
 ## GitHub Actions
 
-`.github/workflows/ai-news-daily.yml` — chỉ `workflow_dispatch` (inputs: `max`, `max_age_days`, `dry_run`, `refresh_illustrations`). Chạy `npm ci` → pipeline → validate JSON → commit `www/ai-news-daily/`. **Không deploy Pages** (chỉ `pages.yml` deploy — KN-015). Secret tuỳ chọn: `AI_NEWS_LLM_API_KEY`.
+`.github/workflows/ai-news-daily.yml` — chỉ `workflow_dispatch` (inputs: `max`, `max_age_days`, `dry_run`, `refresh_illustrations`, `raw_backfill`, `raw_days`). Bật `raw_backfill` để chạy `ingest-raw.mjs --days <raw_days> --max-items 350` (không dịch) thay cho pipeline dịch; mặc định chạy pipeline dịch. Chạy `npm ci` → pipeline → validate JSON (bài dịch + bài gốc `untranslated/pending`) → commit `www/ai-news-daily/`. **Không deploy Pages** (chỉ `pages.yml` deploy — KN-015). Secret tuỳ chọn: `AI_NEWS_LLM_API_KEY`.
 
 ## Kiểm thử
 
 ```bash
-npx playwright test tests/e2e/ai-news-daily.spec.ts
+npx playwright test tests/e2e/ai-news-daily.spec.ts   # gồm test kho bài gốc: lọc ngôn ngữ, xem thêm, mở bài gốc, data guarantees
 npx playwright test tests/e2e/ai-news.spec.ts tests/e2e/status.spec.ts   # regression
 node --check scripts/ai-news-daily/*.mjs
 ```

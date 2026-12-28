@@ -1,0 +1,51 @@
+{
+  "id": "openai-86dbfdb5",
+  "untranslated": true,
+  "status": "raw",
+  "title": "How Grupo Boticário uses AI to strengthen human connections",
+  "dek": "Almost 50 years after starting in a compounding pharmacy in Paraná, the group operates a proprietary agent platform that autonomously resolves up to 80% of resellers’ operational requests—enabling the sales force to take on an…",
+  "category": "society",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "How Grupo Boticário uses AI to strengthen human connections",
+  "originalUrl": "https://openai.com/index/grupo-boticario",
+  "author": "",
+  "publishedAt": "2026-10-16T00:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.269Z",
+  "readingMinutes": 1,
+  "wordCount": 37,
+  "sourceWordCount": 37,
+  "bodyHtml": "<p>Almost 50 years after starting in a compounding pharmacy in Paraná, the group operates a proprietary agent platform that autonomously resolves up to 80% of resellers’ operational requests—enabling the sales force to take on an advisory role.</p>",
+  "summary": "Almost 50 years after starting in a compounding pharmacy in Paraná, the group operates a proprietary agent platform that autonomously resolves up to 80% of resellers’ operational requests—enabling the sales force to take on an advisory role.",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "openai-95dedf57",
+  "untranslated": true,
+  "status": "raw",
+  "title": "OpenAI models are coming to Google Cloud",
+  "dek": "OpenAI and Google Cloud are bringing frontier models and Codex workflows to Gemini’s Model Garden, available through Google Cloud Marketplace.",
+  "category": "models",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "OpenAI models are coming to Google Cloud",
+  "originalUrl": "https://openai.com/index/openai-models-google-cloud",
+  "author": "",
+  "publishedAt": "2026-10-21T12:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.231Z",
+  "readingMinutes": 1,
+  "wordCount": 20,
+  "sourceWordCount": 20,
+  "bodyHtml": "<p>OpenAI and Google Cloud are bringing frontier models and Codex workflows to Gemini’s Model Garden, available through Google Cloud Marketplace.</p>",
+  "summary": "OpenAI and Google Cloud are bringing frontier models and Codex workflows to Gemini’s Model Garden, available through Google Cloud Marketplace.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

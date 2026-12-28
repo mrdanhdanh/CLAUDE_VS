@@ -1,0 +1,51 @@
+{
+  "id": "techcrunch-7f526381",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+  "dek": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+  "category": "bigtech",
+  "source": {
+    "id": "techcrunch",
+    "name": "TechCrunch AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://techcrunch.com/category/artificial-intelligence/",
+    "tier": 1,
+    "feed": "https://techcrunch.com/category/artificial-intelligence/feed/"
+  },
+  "originalTitle": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+  "originalUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+  "author": "Anthony Ha",
+  "publishedAt": "2026-12-27T22:15:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.754Z",
+  "readingMinutes": 1,
+  "wordCount": 26,
+  "sourceWordCount": 26,
+  "bodyHtml": "<p>A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"</p>",
+  "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

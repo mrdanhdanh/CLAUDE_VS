@@ -1,0 +1,51 @@
+{
+  "id": "openai-90249c2a",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Disrupting a coordinated model-distillation campaign",
+  "dek": "Learn how OpenAI disrupted a campaign to extract protected model reasoning and is strengthening defenses against adversarial distillation.",
+  "category": "models",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Disrupting a coordinated model-distillation campaign",
+  "originalUrl": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
+  "author": "",
+  "region": "us",
+  "lang": "en",
+  "publishedAt": "2026-09-30T10:30:00.000Z",
+  "ingestedAt": "2026-12-28T14:18:25.518Z",
+  "readingMinutes": 1,
+  "wordCount": 18,
+  "sourceWordCount": 18,
+  "bodyHtml": "<p>Learn how OpenAI disrupted a campaign to extract protected model reasoning and is strengthening defenses against adversarial distillation.</p>",
+  "summary": "Learn how OpenAI disrupted a campaign to extract protected model reasoning and is strengthening defenses against adversarial distillation.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

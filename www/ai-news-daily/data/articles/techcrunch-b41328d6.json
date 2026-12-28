@@ -1,0 +1,51 @@
+{
+  "id": "techcrunch-b41328d6",
+  "untranslated": true,
+  "status": "raw",
+  "title": "2026 was the year AI pace-quitting became a thing",
+  "dek": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+  "category": "policy",
+  "source": {
+    "id": "techcrunch",
+    "name": "TechCrunch AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://techcrunch.com/category/artificial-intelligence/",
+    "tier": 1,
+    "feed": "https://techcrunch.com/category/artificial-intelligence/feed/"
+  },
+  "originalTitle": "2026 was the year AI pace-quitting became a thing",
+  "originalUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+  "author": "Rebecca Bellan",
+  "publishedAt": "2026-12-25T23:25:29.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.934Z",
+  "readingMinutes": 1,
+  "wordCount": 31,
+  "sourceWordCount": 31,
+  "bodyHtml": "<p>Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.</p>",
+  "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

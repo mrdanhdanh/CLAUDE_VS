@@ -1,0 +1,51 @@
+{
+  "id": "techcrunch-4916f460",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+  "dek": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+  "category": "models",
+  "source": {
+    "id": "techcrunch",
+    "name": "TechCrunch AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://techcrunch.com/category/artificial-intelligence/",
+    "tier": 1,
+    "feed": "https://techcrunch.com/category/artificial-intelligence/feed/"
+  },
+  "originalTitle": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+  "originalUrl": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+  "author": "Sarah Perez",
+  "publishedAt": "2026-12-22T21:13:30.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.253Z",
+  "readingMinutes": 1,
+  "wordCount": 19,
+  "sourceWordCount": 19,
+  "bodyHtml": "<p>The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.</p>",
+  "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

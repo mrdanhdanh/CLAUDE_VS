@@ -1,0 +1,51 @@
+{
+  "id": "openai-974ad9b2",
+  "untranslated": true,
+  "status": "raw",
+  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+  "dek": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+  "category": "products",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+  "originalUrl": "https://openai.com/index/norad-tracks-santa-2026",
+  "author": "",
+  "publishedAt": "2026-12-14T20:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.808Z",
+  "readingMinutes": 1,
+  "wordCount": 30,
+  "sourceWordCount": 30,
+  "bodyHtml": "<p>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</p>",
+  "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

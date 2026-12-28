@@ -1,0 +1,51 @@
+{
+  "id": "gigazine-cdcea1e6",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Claude Opusが勝手に科学データセットからタンパク質配列を削除していたことが発覚、GPT 6.3 Astraでも同様の事例",
+  "dek": "近年はAIが科学研究にも広く活用されていますが、誰もが手軽にAIにアクセスできる状態が生物兵器開発やサイバー攻撃のリスクを高めているとの懸念もあります。そのためAnthropicなどのAI開発企業は生物学関連の能力を制限していますが、「正当な科学研究に使っていたClaude Opusがデータセットからタンパク質配列を無断で削除した」と指摘する声が上がりました。 続きを読む...",
+  "category": "models",
+  "source": {
+    "id": "gigazine",
+    "name": "GIGAZINE",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://gigazine.net/",
+    "tier": 2,
+    "feed": "https://gigazine.net/news/rss_2.0/"
+  },
+  "originalTitle": "Claude Opusが勝手に科学データセットからタンパク質配列を削除していたことが発覚、GPT 6.3 Astraでも同様の事例",
+  "originalUrl": "https://gigazine.net/news/20261228-claude-opus-silently-removing-scientific-data",
+  "author": "",
+  "publishedAt": "2026-12-28T06:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.431Z",
+  "readingMinutes": 1,
+  "wordCount": 3,
+  "sourceWordCount": 3,
+  "bodyHtml": "近年はAIが科学研究にも広く活用されていますが、誰もが手軽にAIにアクセスできる状態が生物兵器開発やサイバー攻撃のリスクを高めているとの懸念もあります。そのためAnthropicなどのAI開発企業は生物学関連の能力を制限していますが、「正当な科学研究に使っていたClaude Opusがデータセットからタンパク質配列を無断で削除した」と指摘する声が上がりました。<p><b><a href=\"https://gigazine.net/news/20261228-claude-opus-silently-removing-scientific-data/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">続きを読む...</a></b></p>",
+  "summary": "近年はAIが科学研究にも広く活用されていますが、誰もが手軽にAIにアクセスできる状態が生物兵器開発やサイバー攻撃のリスクを高めているとの懸念もあります。そのためAnthropicなどのAI開発企業は生物学関連の能力を制限していますが、「正当な科学研究に使っていたClaude Opusがデータセットからタンパク質配列を無断で削除した」と指摘する声が上がりました。 続きを読む...",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "jp",
+  "lang": "ja"
+}

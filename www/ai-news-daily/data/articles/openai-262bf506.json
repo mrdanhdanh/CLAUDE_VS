@@ -1,0 +1,51 @@
+{
+  "id": "openai-262bf506",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Additional privacy information for Australian users",
+  "dek": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+  "category": "policy",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Additional privacy information for Australian users",
+  "originalUrl": "https://openai.com/policies/au-privacy-information",
+  "author": "",
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.994Z",
+  "readingMinutes": 1,
+  "wordCount": 18,
+  "sourceWordCount": 18,
+  "bodyHtml": "<p>Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.</p>",
+  "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "deepmind-0e9fb0eb",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+  "dek": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+  "category": "bigtech",
+  "source": {
+    "id": "deepmind",
+    "name": "Google DeepMind",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://deepmind.google/discover/blog/",
+    "tier": 1,
+    "feed": "https://deepmind.google/blog/rss.xml"
+  },
+  "originalTitle": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+  "originalUrl": "https://deepmind.google/blog/introducing-alphaproof-code",
+  "author": "",
+  "publishedAt": "2026-11-10T12:02:28.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.860Z",
+  "readingMinutes": 1,
+  "wordCount": 16,
+  "sourceWordCount": 16,
+  "bodyHtml": "<p>AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.</p>",
+  "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "ciokr-fed16c14",
+  "untranslated": true,
+  "status": "raw",
+  "title": "How CIOs can rescue ‘stranded’ agentic ROI",
+  "dek": "Even as many employees are using AI chatbots to make individual tasks more efficient, enterprises often struggle to turn these isolated gains into end-to-end process improvements.",
+  "category": "products",
+  "source": {
+    "id": "ciokr",
+    "name": "CIO Korea",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.ciokorea.com/",
+    "tier": 2,
+    "feed": "https://www.ciokorea.com/rss/"
+  },
+  "originalTitle": "How CIOs can rescue ‘stranded’ agentic ROI",
+  "originalUrl": "https://www.cio.com/article/4263530/how-cios-can-rescue-stranded-agentic-roi.html",
+  "author": "",
+  "publishedAt": "2026-12-20T21:52:20.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.592Z",
+  "readingMinutes": 9,
+  "wordCount": 622,
+  "sourceWordCount": 622,
+  "bodyHtml": "<div>\n <div>\n <div>\n <div>\n\n<p>Even as many employees are using AI chatbots to make individual tasks more efficient, enterprises often struggle to turn these isolated gains into end-to-end process improvements. AI might eliminate friction for one task, only for bottlenecks to reappear later in the process in the form of delayed approvals or manual handoffs.</p>\n\n<p>Shibani Ahuja, senior vice president of data and AI strategy at Salesforce, gives the example of a sales team using an agent to dramatically cut down on contract drafting time. That improvement, she says, might not help the company close deals any faster if contracts still sit in a queue for days in the legal department.</p>\n\n<p>“Was that a failed pilot?” Ahuja says. “No, that’s stranded ROI … and I’d be willing to bet that you have stranded ROI all over the place.”</p>\n\n<p><strong>What is stranded ROI?</strong></p>\n\n<p>Stranded ROI, Ahuja says, occurs when an AI agent creates value within its assigned task, but fails to impact a larger business outcome. “More often than not, the ROI question the business actually cares about isn’t a task question,” she says. “It’s a process question. Did the deal close faster? Did revenue move? Are customers more satisfied?”</p>\n\n<p>Through its work with customers and its own agentic efforts, Salesforce recommends these steps for identifying and remediating stranded ROI.</p>\n\n<p><strong>Measure ROI across entire processes</strong></p>\n\n<p>To identify stranded ROI, Ahuja recommends that CIOs track two metrics for every AI pilot: the performance of the individual task, and the performance of the broader business process that the task contributes to. When only the task performance improves, but the broader business outcome doesn’t, this may indicate stranded ROI, and CIOs can begin hunting down remaining bottlenecks. This process may help leaders prioritize subsequent AI investments in ways that improve larger business processes.</p>\n\n<p><strong>Allow agents to evolve over time</strong></p>\n\n<p>When Salesforce launched the first version of its Help Agent in October 2024, the company had one clear goal of reducing case volume by answering customers before they filed a case. Salesforce initially deployed the agent to a subset of authenticated users, expanding access as the agent met benchmarks for answer quality and resolution rates.</p>\n\n<p>For around a year, Salesforce focused on getting support right and proving the return. Then, the agent’s capabilities were expanded to meet the specific needs of customers, with onboarding, adoption, and renewal subagents added over time.</p>\n\n<p>By allowing agents to evolve, CIOs can ensure they are improving the processes that have a direct impact on their strategic priorities, rather than merely improving isolated parts of those processes.</p>\n\n<p><strong>Connect agents across systems and teams</strong></p>\n\n<p>Existing business systems are generally reliable and secure, and they already contain much of the business context and logic that agents need to be effective. But these systems are also typically siloed, meaning that even when tasks belong to the same process, agents have difficulty accessing data and context across boundaries.</p>\n\n<p>To create ROI across the business, CIOs need to connect and harmonize data, arm agents with composable capabilities that allow them to operate without custom integrations for every new use case, and set up permissions and compliance guardrails that cross system boundaries. They also need to create process-level ownership that spans teams, with individual groups owning their own tasks, but all jointly accountable for the collective outcome.</p>\n\n<p><strong>Upleveling agentic ROI</strong></p>\n\n<p>It doesn’t take an entirely new transformation program to improve agentic ROI. Instead, leaders can simply hunt for stranded ROI and use what they find to decide what to build next.</p>\n\n<p>Turning agentic AI investments into meaningful business outcomes requires a strategy that connects data, systems, people, and processes. Explore Salesforce Executive Insights for more perspectives on <a href=\"https://www.salesforce.com/executive-insights/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">how enterprise leaders can move beyond isolated AI gains and unlock greater business value</a>.</p>\n</div></div></div></div>",
+  "summary": "Even as many employees are using AI chatbots to make individual tasks more efficient, enterprises often struggle to turn these isolated gains into end-to-end process improvements. AI might eliminate friction for one task, only for bottlenecks to reappear later in the process in the form of delayed approvals or manual handoffs. \n\n Shibani Ahuja, senior vice president of data and AI strategy at Salesforce, gives the example of a sales team using an agent to dramatically cut down on contract drafting time. That improvement, she says, might not help the company close deals any faster if contracts",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

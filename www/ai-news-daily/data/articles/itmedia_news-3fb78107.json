@@ -1,0 +1,51 @@
+{
+  "id": "itmedia_news-3fb78107",
+  "untranslated": true,
+  "status": "raw",
+  "title": "AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ　“人が作ったBGM”にこだわる理由を聞いた",
+  "dek": "AIで楽曲を手軽に作れる今も、人が作った音源を扱うフリーBGMサイト「OpenTracks」（旧DOVA-SYNDROME）は動画での利用を伸ばしている。AI生成曲を禁止する理由や今後の方針を、運営会社のTRACKSに聞いた。",
+  "category": "policy",
+  "source": {
+    "id": "itmedia_news",
+    "name": "ITmedia NEWS",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://www.itmedia.co.jp/news/",
+    "tier": 2,
+    "feed": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml"
+  },
+  "originalTitle": "AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ　“人が作ったBGM”にこだわる理由を聞いた",
+  "originalUrl": "https://www.itmedia.co.jp/news/article/2612/28/2000004374",
+  "author": "",
+  "publishedAt": "2026-12-27T22:30:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.747Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>AIで楽曲を手軽に作れる今も、人が作った音源を扱うフリーBGMサイト「OpenTracks」（旧DOVA-SYNDROME）は動画での利用を伸ばしている。AI生成曲を禁止する理由や今後の方針を、運営会社のTRACKSに聞いた。</p>",
+  "summary": "AIで楽曲を手軽に作れる今も、人が作った音源を扱うフリーBGMサイト「OpenTracks」（旧DOVA-SYNDROME）は動画での利用を伸ばしている。AI生成曲を禁止する理由や今後の方針を、運営会社のTRACKSに聞いた。",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "jp",
+  "lang": "ja"
+}

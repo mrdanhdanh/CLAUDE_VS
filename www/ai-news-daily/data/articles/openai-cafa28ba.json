@@ -1,0 +1,51 @@
+{
+  "id": "openai-cafa28ba",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "dek": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+  "category": "models",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "originalUrl": "https://openai.com/business/customer-stories/qodo",
+  "author": "",
+  "publishedAt": "2026-12-18T00:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.685Z",
+  "readingMinutes": 1,
+  "wordCount": 24,
+  "sourceWordCount": 24,
+  "bodyHtml": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+  "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

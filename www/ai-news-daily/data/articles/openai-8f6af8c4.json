@@ -1,0 +1,51 @@
+{
+  "id": "openai-8f6af8c4",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Introducing GPT-6.2 Astra and Sol",
+  "dek": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
+  "category": "models",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Introducing GPT-6.2 Astra and Sol",
+  "originalUrl": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+  "author": "",
+  "publishedAt": "2026-11-17T17:45:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.710Z",
+  "readingMinutes": 1,
+  "wordCount": 24,
+  "sourceWordCount": 24,
+  "bodyHtml": "<p>Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.</p>",
+  "summary": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

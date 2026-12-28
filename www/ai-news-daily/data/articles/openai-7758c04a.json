@@ -1,0 +1,51 @@
+{
+  "id": "openai-7758c04a",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Searching for distant planets with Astra",
+  "dek": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+  "category": "products",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Searching for distant planets with Astra",
+  "originalUrl": "https://openai.com/index/searching-for-distant-planets-with-astra",
+  "author": "",
+  "publishedAt": "2026-11-24T11:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.468Z",
+  "readingMinutes": 1,
+  "wordCount": 23,
+  "sourceWordCount": 23,
+  "bodyHtml": "<p>See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.</p>",
+  "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

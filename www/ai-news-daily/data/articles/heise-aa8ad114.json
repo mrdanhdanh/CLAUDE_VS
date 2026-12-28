@@ -1,0 +1,51 @@
+{
+  "id": "heise-aa8ad114",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
+  "dek": "Die US-IT-Sicherheitsbehörde CISA bestätigt Angriffe auf eine am Montag geschlossene iOS-Lücke und die ServiceNow AI Platform.",
+  "category": "products",
+  "source": {
+    "id": "heise",
+    "name": "heise online",
+    "region": "eu",
+    "lang": "de",
+    "langName": "tiếng Đức",
+    "homepage": "https://www.heise.de/",
+    "tier": 1,
+    "feed": "https://www.heise.de/rss/heise-atom.xml"
+  },
+  "originalTitle": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
+  "originalUrl": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+  "author": "Dirk Knop",
+  "publishedAt": "2026-12-23T07:23:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.198Z",
+  "readingMinutes": 1,
+  "wordCount": 16,
+  "sourceWordCount": 16,
+  "bodyHtml": "<p><a href=\"https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img alt=\"Ein rotes Warndreieck vor einem verpixelten, digitalen Hintergrund.\" title=\"\" src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/4/0/3/shutterstock_2649976727-b846c89e081c9766.jpeg\"></a></p><p>Die US-IT-Sicherheitsbehörde CISA bestätigt Angriffe auf eine am Montag geschlossene iOS-Lücke und die ServiceNow AI Platform.</p>",
+  "summary": "Die US-IT-Sicherheitsbehörde CISA bestätigt Angriffe auf eine am Montag geschlossene iOS-Lücke und die ServiceNow AI Platform.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "eu",
+    "de",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "de",
+    "sourceLangName": "tiếng Đức",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  },
+  "region": "eu",
+  "lang": "de"
+}

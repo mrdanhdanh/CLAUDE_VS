@@ -1,0 +1,51 @@
+{
+  "id": "techcrunch-4c4137f7",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+  "dek": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+  "category": "products",
+  "source": {
+    "id": "techcrunch",
+    "name": "TechCrunch AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://techcrunch.com/category/artificial-intelligence/",
+    "tier": 1,
+    "feed": "https://techcrunch.com/category/artificial-intelligence/feed/"
+  },
+  "originalTitle": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+  "originalUrl": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+  "author": "Julie Bort",
+  "publishedAt": "2026-12-21T21:55:48.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.419Z",
+  "readingMinutes": 1,
+  "wordCount": 32,
+  "sourceWordCount": 32,
+  "bodyHtml": "<p>In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.</p>",
+  "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "wired-1bb7eec5",
+  "untranslated": true,
+  "status": "raw",
+  "title": "You’ll Need to Update Your Phone More Often Now",
+  "dek": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+  "category": "products",
+  "source": {
+    "id": "wired",
+    "name": "WIRED AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://www.wired.com/tag/artificial-intelligence/",
+    "tier": 1,
+    "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
+  },
+  "originalTitle": "You’ll Need to Update Your Phone More Often Now",
+  "originalUrl": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now",
+  "author": "Kate O'Flaherty",
+  "publishedAt": "2026-12-26T10:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.914Z",
+  "readingMinutes": 1,
+  "wordCount": 31,
+  "sourceWordCount": 31,
+  "bodyHtml": "<p>Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.</p>",
+  "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

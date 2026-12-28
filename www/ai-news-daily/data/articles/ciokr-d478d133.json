@@ -1,0 +1,51 @@
+{
+  "id": "ciokr-d478d133",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Why enterprise AI can’t scale without connecting the front and back office",
+  "dek": "Imagine an enterprise customer reaches out to renew their contract, expand their services, and negotiate custom payment terms. A front-office AI agent drafts a renewal quote in seconds using CRM data but misses critical…",
+  "category": "products",
+  "source": {
+    "id": "ciokr",
+    "name": "CIO Korea",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.ciokorea.com/",
+    "tier": 2,
+    "feed": "https://www.ciokorea.com/rss/"
+  },
+  "originalTitle": "Why enterprise AI can’t scale without connecting the front and back office",
+  "originalUrl": "https://www.cio.com/article/4263594/why-enterprise-ai-cant-scale-without-connecting-the-front-and-back-office.html",
+  "author": "",
+  "publishedAt": "2026-12-21T05:05:41.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.552Z",
+  "readingMinutes": 15,
+  "wordCount": 925,
+  "sourceWordCount": 925,
+  "bodyHtml": "<div>\n <div>\n <div>\n <div>\n\n<p>Imagine an enterprise customer reaches out to renew their contract, expand their services, and negotiate custom payment terms. A front-office AI agent drafts a renewal quote in seconds using CRM data but misses critical information in back-office systems: an open billing dispute, a regional credit hold, and custom service-level terms. Without visibility into these constraints, the agent sends a quote that violates company policy and commits the business to terms it can’t honor.</p>\n\n<p>This kind of breakdown captures why so many enterprise AI initiatives stall between pilot and production. In controlled demos, AI agents appear fluent and capable. In live operations, where work routinely crosses between customer engagement tools and back-office systems of record, agents disconnected from operational reality make confident mistakes — creating a hidden cleanup tax for staff and eroding trust.</p>\n\n<p><strong>The cost of the front- and back-office divide</strong></p>\n\n<p>For years, employees have compensated for disconnected systems. They know where to find information, which policies to check, and when a decision requires additional judgment. Deploying agents without access to that same information and business logic can introduce errors into processes employees have learned to manage.</p>\n\n<p>The consequences aren’t hypothetical. At Salesforce, we interviewed dozens of CIOs to understand their implementation challenges, and this is what we heard. One IT leader launched a customer service agent on top of outdated documentation, and the bot denied products the company actually sold and invented answers where records conflicted. In another instance, sales agents were tasked with nurturing leads before duplicates had been accounted for, so one buyer received the same email four separate times across different project records, until IT consolidated those signals into a single account view.</p>\n\n<p>When agents lack unified context across these environments, three failure modes follow:</p>\n\n<p>● <strong>Decisions based on incomplete information:</strong> Agents act without visibility into relevant financial, legal, or operational constraints.</p>\n\n<p>● <strong>Disconnected execution:</strong> Agents automate individual tasks but leave employees to manage handoffs and resolve downstream errors.</p>\n\n<p>● <strong>Unchecked actions:</strong> Even with good data and connected systems, agents without guardrails can’t be double-checked, halted, or reversed when something goes wrong.</p>\n\n<p>Before expanding the use of AI agents, CIOs need to assess whether their architecture can support reliable decision-making and execution across systems.</p>\n\n<p><strong>What it takes to make enterprise AI reliable</strong></p>\n\n<p>Moving AI into production doesn’t require ripping out core ERPs or launching a multiyear data migration to copy decades of records into a single new warehouse. Instead, CIOs can bridge front- and back-office context safely by building an Enterprise AI Harness: everything in your IT estate that surrounds the AI model and makes it work for your business. A model is intelligent, but it doesn’t know your business. The harness supplies trusted context (your business knowledge), trusted action (the ability to act across systems), and trusted governance and security.</p>\n\n<p>Whatever platforms you run on, you still need a control plane that brings everything together. You know you’ve set up your harness appropriately when:</p>\n\n<p><strong>1. Unified, governed context without duplication.</strong> You have clean, governed data across both the front office and the back office, without fracturing your data infrastructure into endless copies. Your agents can see governed views across front-office CRM platforms and back-office ERP, billing, and order systems. Before an agent drafts a quote, processes a refund, or updates an order, it verifies live account history, entitlement rules, and operational constraints in real time, establishing a single source of truth where data already lives.</p>\n\n<p><strong>2. Two-way execution across systems.</strong> Context alone isn’t enough if an agent stops at a recommendation and forces a person to re-key the update into another screen. When you invest in building an AI Harness, you invest in connectivity between your apps and your LLMs, ensuring that agents can pass validated information directly from a front-office customer interaction into back-office fulfillment and billing systems, eliminating manual swivel-chair work while keeping records synchronized.</p>\n\n<p><strong>3. Clear boundaries for human-agent collaboration.</strong> Production readiness depends on knowing where automation stops and human judgment begins. An AI agent shouldn’t automatically inherit every permission a human user holds; it might be cleared to look up account balances and assemble a renewal package yet required to pause for human sign-off before altering contract terms or overriding a credit hold. By enforcing scoped permissions, approval gates, accuracy thresholds, and complete activity logs, the harness gives IT leaders full visibility and control.</p>\n\n<p><strong>Designing work where humans and agents operate as one</strong></p>\n\n<p>With these capabilities in place, imagine how the original renewal scenario plays out. The agent identifies the outstanding billing dispute, checks the customer’s credit standing, and flags contractual constraints before preparing a quote.</p>\n\n<p>The account owner has the information they need to resolve the outstanding issues and negotiate appropriate terms without having to navigate multiple systems. Once approved, the agent can update the relevant records, reducing manual work and the risk of errors.</p>\n\n<p><strong>Building momentum without overhauling your stack</strong></p>\n\n<p>CIOs don’t need to overhaul their existing technology stack to get started. They can identify one high-friction workflow that spans the front and back office, such as contract renewals or billing disputes, and assess what information, system access, and human oversight agents need to execute reliably.</p>\n\n<p>Measuring improvements in accuracy, resolution time, and manual rework can help CIOs demonstrate business value before expanding to other workflows.</p>\n\n<p>By grounding agents in a unified business context and enforcing clear rules for human-agent handoffs from the start, CIOs turn fragmented systems into a coordinated operating foundation — moving AI safely out of the lab and into everyday enterprise execution.</p>\n\n<p><a href=\"https://www.salesforce.com/executive-insights/?d=701ed00000DK8cmAAD&amp;nc=701ed00000DLGIbAAP&amp;utm_source=foundry&amp;utm_medium=display&amp;utm_campaign=amer_xc_cross-cloud_cross-industry&amp;utm_content=cross-segment_pg-mtp_701ed00000DK8cmAAD_english_cio-bau-foundry-article-ciocom-brandpost-grounding-ai-in-reality\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Explore more executive insights and architectural blueprints</a>.</p>\n</div></div></div></div>",
+  "summary": "Imagine an enterprise customer reaches out to renew their contract, expand their services, and negotiate custom payment terms. A front-office AI agent drafts a renewal quote in seconds using CRM data but misses critical information in back-office systems: an open billing dispute, a regional credit hold, and custom service-level terms. Without visibility into these constraints, the agent sends a quote that violates company policy and commits the business to terms it can’t honor. \n\n This kind of breakdown captures why so many enterprise AI initiatives stall between pilot and production. In contr",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

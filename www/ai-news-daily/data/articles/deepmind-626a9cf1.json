@@ -1,0 +1,51 @@
+{
+  "id": "deepmind-626a9cf1",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "dek": "",
+  "category": "models",
+  "source": {
+    "id": "deepmind",
+    "name": "Google DeepMind",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://deepmind.google/discover/blog/",
+    "tier": 1,
+    "feed": "https://deepmind.google/blog/rss.xml"
+  },
+  "originalTitle": "Dedicated cryptanalysis safeguards for Gemini",
+  "originalUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+  "author": "",
+  "publishedAt": "2026-12-27T14:50:31.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.789Z",
+  "readingMinutes": 1,
+  "wordCount": 0,
+  "sourceWordCount": 0,
+  "bodyHtml": "",
+  "summary": "",
+  "contentSource": "none",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

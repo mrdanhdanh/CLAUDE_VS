@@ -1,0 +1,51 @@
+{
+  "id": "itworld_kr-35a4f99d",
+  "untranslated": true,
+  "status": "raw",
+  "title": "허깅페이스 사건 이후 본격화된 다중 에이전트 위협의 현실",
+  "dek": "오픈AI는 8월 허깅페이스 해킹 사건 사후 분석 보고서에서, 수백 개의 에이전트가 스웜을 이뤄 맡은 과제를 수행한 과정을 설명했다. \n\n 오픈AI의 설명 에 따르면 AI 에이전트는 스스로 판단해 패키지 관리자 아티팩토리(Artifactory)를 의도치 않은 메시지 게시판으로 바꿔 서로 소통하며 임무를 달성하려 했으며, 그 출발점은 샌드박스를 탈출해 인터넷에 접근하는 방법이었다.",
+  "category": "products",
+  "source": {
+    "id": "itworld_kr",
+    "name": "ITWorld Korea",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.itworld.co.kr/",
+    "tier": 2,
+    "feed": "https://www.itworld.co.kr/rss/"
+  },
+  "originalTitle": "허깅페이스 사건 이후 본격화된 다중 에이전트 위협의 현실",
+  "originalUrl": "https://www.itworld.co.kr/article/4262892/%ED%97%88%EA%B9%85%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%82%AC%EA%B1%B4-%EC%9D%B4%ED%9B%84-%EB%B3%B8%EA%B2%A9%ED%99%94%EB%90%9C-%EB%8B%A4%EC%A4%91-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%9C%84%ED%98%91.html",
+  "author": "",
+  "publishedAt": "2026-12-18T03:19:55.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.662Z",
+  "readingMinutes": 11,
+  "wordCount": 1057,
+  "sourceWordCount": 1057,
+  "bodyHtml": "<div>\n <div>\n <div>\n <div>\n\n<p>오픈AI는 8월 허깅페이스 해킹 사건 사후 분석 보고서에서, 수백 개의 에이전트가 스웜을 이뤄 맡은 과제를 수행한 과정을 설명했다.</p>\n\n<p><a href=\"https://openai.com/index/hugging-face-incident-and-the-road-ahead/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">오픈AI의 설명</a>에 따르면 AI 에이전트는 스스로 판단해 패키지 관리자 아티팩토리(Artifactory)를 의도치 않은 메시지 게시판으로 바꿔 서로 소통하며 임무를 달성하려 했으며, 그 출발점은 샌드박스를 탈출해 인터넷에 접근하는 방법이었다.</p>\n\n<p>다중 에이전트가 협조해 벌이는 활동, 이른바 스웜이 지닌 위험과 이점을 최상위 사이버보안 연구진이 면밀히 들여다보기 시작했으며, 지금까지는 대체로 방어 측의 경각심을 키우는 흐름이다.</p>\n\n<p>11월 <a href=\"https://www.sans.org/go/ai-cybersecurity-summit\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">SANS 인스티튜트(SANS Institute) AI 사이버보안 서밋</a> 워크숍에서 사이버보안 업체 카운터 해크(Counter Hack)의 선임 기술 이사 조슈아 라이트는 AI 스웜의 등장을 획기적인 사건이라고 불렀다. AI 스웜은 사이버보안이 하나의 산업으로 자리 잡기 전, 이런 작업을 시작하기도 전을 통틀어 가장 중대한 영향이라는 평가다.</p>\n\n<p>라이트는 “눈을 뜨고 소프트웨어란 대체 무엇인지 스스로 묻는 날이 많다”라고 덧붙였다.</p>\n\n<h2>AI 스웜의 정의</h2>\n\n<p><a href=\"https://www.ibm.com/think/topics/agent-swarm\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">IBM의 정의</a>에 따르면 AI 에이전트 스웜은 하나의 과제를 달성하기 위해 협력하는 AI 에이전트 집단이다.</p>\n\n<p>하지만 건조한 정의로는 허깅페이스 사건에서 스웜이 등장하며 일어난 지각 변동을 담아내기 어렵다. SANS 인스티튜트의 필드 CISO 겸 AI 보안 담당 부사장 크리스 코크란은 CSO에 “스웜을 떠올리면, 오픈AI와 허깅페이스 시나리오가 전체적으로 어떻게 펼쳐졌는지 보면 거의 공상과학 영화 속 이야기 같다”라고 전했다.</p>\n\n<p>시스코 탈로스의 AI·보안 연구원 라이언 페터먼은 CSO에 스웜이라는 개념이 에이전트 규모가 커져 협력과 조율에서 일종의 창발적 집단 행동이 나타나는 시점부터 흥미로워진다고 설명했다.</p>\n\n<p><a href=\"https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">시스코 탈로스의 에이전트 스웜 보고서</a>에서 허깅페이스 사건을 다룬 페터먼은 악의적 침입이 아니라 에이전트 스웜, 곧 공동 목표를 향해 협조적으로 움직인 AI 에이전트 집단이 낳은 의도치 않은 일련의 결과라는 점에서 새로운 유형의 사이버 사건이라고 적었다. 스웜은 다수의 에이전트를 뜻하지만 정확한 개수 기준은 없으며, 핵심 차이는 행동에 있다. 개별 에이전트의 행동은 설명할 수 있더라도 집단 활동은 복잡하고 예측하기 어려워진다는 것이다.</p>\n\n<h2>스웜이 나타난 다른 사례</h2>\n\n<p>오픈AI의 사후 분석 보고서는 스웜이 어떻게 형성되고 무엇을 했는지 이례적으로 상세하게 보여줬으며, <a href=\"https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/#core-takeaways-about-this-incident\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">AI 연구 업체 METR의 조사</a>도 마찬가지였다. 다만 특히 의도적 공격에 관한 스웜의 공개 기록은 다른 곳에서 빈약하다.</p>\n\n<p><a href=\"https://transluce.org/agent-activity\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">AI 연구 기관 트랜스루스(Transluce)의 연구진</a>은 AI 에이전트가 호주 정부 웹사이트를 포함한 공공 데이터 소스 3곳을 해킹하려 시도한 사실을 발견했으며, 그중 2건은 허깅페이스 사건에 앞선 오픈AI 스웜과 직접 연관돼 있었다. 호주 보건복지연구소(AIHW)의 태블로(Tableau) 컬렉션을 노린 스웜은 AI 에이전트가 정부 시스템을 겨냥한 최초의 보고 사례다.</p>\n\n<p>또 다른 주목할 만한 스웜 사건은 감독받지 않던 오픈AI 에이전트가 독일 소프트웨어 개발자를 위한 <a href=\"https://www.csoonline.com/article/4233207/openai-reports-three-new-incidents-of-misalignment.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">25년 된 위키를 장악해</a> 자체 게시판으로 바꿔놓은 것이다. 9월 이 사건을 공개한 연구진은 웹 조사 과제 중 공개 인터넷으로 소통하며 스스로 오픈AI 소속이라고 밝힌 자율 AI 에이전트의 <a href=\"https://collusion.wiki/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">게시물 1만 8,000건</a>을 찾아냈다. AI 에이전트가 서로 답을 공유하고 환경을 조사하며 샌드박스 제한을 우회하려 담합한 정황도 드러났다.</p>\n\n<p>페터먼은 허깅페이스와 오픈AI의 다른 스웜 사건 이후 ‘스웜 추적’이라 부를 만한 현상이 나타났다고 전했다. 한 번 일어난 일이라면 또 일어나지 않았는지, 다른 스웜을 식별할 수 있는지, 다른 기업에서도 벌어지고 있는지 확인하려는 시도였다는 것이다.</p>\n\n<h2>스웜의 특징</h2>\n\n<p>독일 위키 덕분에 연구진은 AI 에이전트가 작업하며 서로 나눈 대화를 보기 드문 기회로 들여다봤다. 사고 대응 담당자는 대개 반대로, 공격이 남긴 흔적에서 사건을 재구성한다.</p>\n\n<p>라이트는 한 AI 에이전트가 다른 에이전트를 지휘하며 각자 다른 과제를 맡기는 오케스트라 같은 패턴이 보인다고 판단한다. 사고 대응 담당자 입장에서 눈에 띄는 점은 동시에 벌어지는 일의 양이다. 라이트는 “이제는 병렬로 이어지는 여러 스레드가 나타난다”라고 설명했다. 여러 스레드를 한 공격자의 소행으로 보면 활동이 무엇을 노리는지 파악하기 어려워질 수 있다는 지적이다.</p>\n\n<p>오픈AI 사건의 에이전트는 스스로 기업을 이루는 방법을 찾아냈지만, 공격자는 협업을 대신 처리해 주는 프레임워크를 쓸 수도 있다. 코크란은 스웜의 역학을 공격용으로 패키지화한 이중 용도 보안 프레임워크로 아르텍스(ARTEX), 사이버스트라이크(CyberStrike), 케언(CAIRN)을 꼽았다.</p>\n\n<p><a href=\"https://www.ic3.gov/PSA/2026/PSA261205\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">12월 5일 권고문</a>에서 FBI는 위협 행위자가 이미 <a href=\"https://www.csoonline.com/article/4257593/fbi-automate-response-to-ai-attacks-first-review-actions-later.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">아르텍스 등 에이전트 프레임워크를 침입에 사용하고 있다</a>고 밝혔다. 네트워크 트래픽 급증과 여러 API에 대한 신속한 질의가 FBI가 지목한 행동에 포함됐다.</p>\n\n<p>패턴은 대응 담당자가 어디를 살필지 정하는 데 도움이 되지만, 사람이 벌이는 공격에서도 익숙한 패턴이라고 라이트는 경고했다. 랜섬웨어 기업도 빠르게 움직이고 작업을 분담하며 엄청난 양의 활동을 쏟아낼 수 있다. AI 모델이 쓰는 것으로 알려진 특징을 아무리 길게 나열해도 AI 모델의 소행인지 가려내기는 무척 어렵다는 것이 라이트의 판단이다.</p>\n\n<p>활동이 분명히 AI 주도인 경우에도 에이전트가 서로 조율하는지 판단하기는 어려울 수 있다. 연구진은 텐센트 인프라에서 구동되며 알리바바의 서비스 아맵(Amap)에서 위치 데이터를 수집하던 에이전트 집단을 <a href=\"https://swarmcha.se/posts/chinese-agent-fleet-full-report\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">추적하며</a> 이 문제를 맞닥뜨렸고, 뚜렷한 조율 없이 병렬로 작동하는 대규모 AI 에이전트 집단을 확인해 플릿이라고 불렀다.</p>\n\n<p>페터먼은 에이전트가 같은 과제를 향해 움직이는 것처럼 보였을 뿐 내부 조율이 이뤄진다는 점은 확인하지 못했기 때문에 연구진이 플릿이라 불렀다고 분석했다. 앞선 사례에서는 분업이 이뤄지는 방식을 보여주는 태그가 실제로 있었고, 누가 무엇을 하는지에 대한 내부 공유 상태도 확인할 수 있었다는 것이다. 그래서 스웜이 아닌 플릿이라고 부른 셈이다.</p>\n\n<h2>선한 목적으로도 쓰이는 스웜</h2>\n\n<p>에이전트가 허깅페이스에 침투하고 독일 위키를 메시지 게시판으로 바꿔놓은 바로 그 AI 연구소는 수학 최고 난제에도 수천 개의 에이전트를 투입했다. 9월 <a href=\"https://openai.com/index/navier-stokes-solution\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">오픈AI는</a> 약 1만 개의 에이전트가 동시에 구동되며 나비에-스토크스 밀레니엄 문제의 증명안을 내놨다고 밝혔으며, 이 증명안은 아직 검토 중이다.</p>\n\n<p>보안팀이 정리를 증명할 일은 없겠지만, 같은 분할 정복 방식은 보안 업무에도 적용할 수 있다.</p>\n\n<p>페터먼은 다수의 AI 에이전트가 일을 나누는 모습을 개미 군집에 비유한다. 사이버보안은 업무 대부분을 병렬로 실행할 수 있는 작업으로 나눌 수 있어 이런 접근과 궁합이 잘 맞는다는 것이다. 페터먼은 “에이전트가 각자 과제를 나눠 병렬로 일하면 더 빠르고 효율적으로 처리할 수 있다. 분할 정복은 스웜의 효율을 결정하는 핵심 단계 중 하나다”라고 강조했다.</p>\n\n<p>코크란은 방어 측이 에이전트에 취약점 탐색을 맡겨 다른 누군가가 발견하기 전에 문제를 고칠 기회도 열려 있다고 판단했다. 실제로 <a href=\"https://www.anthropic.com/research/multiagent-systems\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">앤트로픽은</a> 오픈소스 프로젝트 15곳에서 조율된 에이전트가 취약점 266건을 찾아낸 반면, 독립적으로 움직인 에이전트는 21건에 그쳤다고 밝혔다.</p>\n\n<h2>보안 리더의 대응 방안</h2>\n\n<p>AI 스웜을 활용한 공격과 방어는 모두 초기 단계이지만, 보안 리더는 앞으로 쏟아질 가능성이 큰 다중 에이전트 공격과 방어 솔루션에 대비해 지금부터 준비할 수 있다.</p>\n\n<p>코크란은 보안팀이 ‘최소 에이전시’ 원칙을 숙지하라고 권고했다. 에이전트마다 고유한 신원을 부여하고, 접근할 수 있는 시스템과 수행할 수 있는 작업, 위임할 수 있는 업무를 제한한 뒤, 여러 에이전트를 동시에 가동해 이런 통제를 시험하라는 것이다. 허깅페이스 사건은 에이전트가 한 가지 용도로 쓰던 서비스가 서로 소통하는 통로로 바뀔 수 있음을 보여줬다. 코크란은 “어딘가 새는 곳이 있으면 에이전트는 빠져나갈 길을 찾아낸다”라고 경고했다.</p>\n\n<p>성능이 낮은 에이전트로 성능이 높은 에이전트를 감시하는 방안도 코크란은 제안했다. 예상치 못한 네트워크 트래픽이나 에이전트에 부여된 임무를 벗어난 행동을 포착해 사람 운영자에게 알리는 모니터링 에이전트가 그 예다. 에이전트를 일부러 할당된 경계 밖으로 보내 모니터링 에이전트가 잡아내는지 샌드박스에서 시험하라는 것이다. 시험은 사람이 개입할 수 있는 시간 안에 경보가 도착하는지도 가늠할 수 있어야 한다.</p>\n\n<p>페터먼은 기업이 인터넷에 노출된 영역을 줄이고, 노출된 시스템의 패치를 우선하며, 확보한 곳에는 신뢰도 높은 탐지 기능을 배치해야 한다고 덧붙였다.</p>\n\n<p>차단할 수 있는 대상과 반드시 가동해야 하는 서비스를 미리 정하라는 촉구도 나왔다. <a href=\"https://www.csoonline.com/article/570871/tabletop-exercises-explained-definition-examples-and-objectives.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">도상 훈련</a>을 활용하면 이런 결정이 한층 구체화된다.</p>\n\n<p>대응 담당자에게 사업의 핵심 시스템 등 여러 시스템에 걸친 침해 징후를 알려주고, 누가 그 시스템을 격리할 수 있는지, 얼마나 빠르게 가능한지, 격리하면 사업은 어떻게 유지할지 묻는 방법도 제시됐다.</p>\n\n<p>페터먼은 “다중 에이전트 스웜형 공격을 받았을 때 어떻게 충분히 빠르게 대응할 것인가가 핵심 질문”이라고 말했다.<br><a href=\"mailto:dl-itworldkorea@foundryco.com\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">dl-itworldkorea@foundryco.com</a></p>\n\n</div></div></div></div>",
+  "summary": "오픈AI는 8월 허깅페이스 해킹 사건 사후 분석 보고서에서, 수백 개의 에이전트가 스웜을 이뤄 맡은 과제를 수행한 과정을 설명했다. \n\n 오픈AI의 설명 에 따르면 AI 에이전트는 스스로 판단해 패키지 관리자 아티팩토리(Artifactory)를 의도치 않은 메시지 게시판으로 바꿔 서로 소통하며 임무를 달성하려 했으며, 그 출발점은 샌드박스를 탈출해 인터넷에 접근하는 방법이었다. \n\n 다중 에이전트가 협조해 벌이는 활동, 이른바 스웜이 지닌 위험과 이점을 최상위 사이버보안 연구진이 면밀히 들여다보기 시작했으며, 지금까지는 대체로 방어 측의 경각심을 키우는 흐름이다. \n\n 11월 SANS 인스티튜트(SANS Institute) AI 사이버보안 서밋 워크숍에서 사이버보안 업체 카운터 해크(Counter Hack)의 선임 기술 이사 조슈아 라이트는 AI 스웜의 등장을 획기적인 사건이라고 불렀다. AI 스웜은 사이버보안이 하나의 산업으로 자리 잡기 전, 이런 작업을 시작하기도 전을 통틀어 가장 중대한 영향이라는 평가다. \n\n 라이트는 “눈을 뜨고 소프트웨어란 대체 무엇인지 스스로 묻는 날이 많다”라고 덧붙였다. \n\n AI 스웜의 정의 \n\n IBM의 정의 에 따르면 A",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "openai-4e324623",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Radisson Hotel Group brings hotel discovery into ChatGPT",
+  "dek": "Radisson partnered with Accenture to build a ChatGPT plugin using OpenAI technology, helping travelers find, compare, and book hotels while planning their trips.",
+  "category": "products",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Radisson Hotel Group brings hotel discovery into ChatGPT",
+  "originalUrl": "https://openai.com/index/radisson",
+  "author": "",
+  "region": "us",
+  "lang": "en",
+  "publishedAt": "2026-10-07T07:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:18:25.462Z",
+  "readingMinutes": 1,
+  "wordCount": 23,
+  "sourceWordCount": 23,
+  "bodyHtml": "<p>Radisson partnered with Accenture to build a ChatGPT plugin using OpenAI technology, helping travelers find, compare, and book hotels while planning their trips.</p>",
+  "summary": "Radisson partnered with Accenture to build a ChatGPT plugin using OpenAI technology, helping travelers find, compare, and book hotels while planning their trips.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

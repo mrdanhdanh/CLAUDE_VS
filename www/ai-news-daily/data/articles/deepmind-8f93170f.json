@@ -1,0 +1,51 @@
+{
+  "id": "deepmind-8f93170f",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Beyond tree cover: mapping the world’s forest types",
+  "dek": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
+  "category": "products",
+  "source": {
+    "id": "deepmind",
+    "name": "Google DeepMind",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://deepmind.google/discover/blog/",
+    "tier": 1,
+    "feed": "https://deepmind.google/blog/rss.xml"
+  },
+  "originalTitle": "Beyond tree cover: mapping the world’s forest types",
+  "originalUrl": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types",
+  "author": "",
+  "publishedAt": "2026-10-22T14:30:24.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.203Z",
+  "readingMinutes": 1,
+  "wordCount": 15,
+  "sourceWordCount": 15,
+  "bodyHtml": "<p>A global map categorizing every 10-meter patch of land on Earth into distinct forest types.</p>",
+  "summary": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

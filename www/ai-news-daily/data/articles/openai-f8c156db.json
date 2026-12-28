@@ -1,0 +1,51 @@
+{
+  "id": "openai-f8c156db",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Securing our frontier model training environment",
+  "dek": "OpenAI explains how we strengthened containment for frontier model training and evaluation, including offline environments and high-compute red-teaming.",
+  "category": "models",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Securing our frontier model training environment",
+  "originalUrl": "https://openai.com/index/securing-our-frontier-model-training-environment",
+  "author": "",
+  "publishedAt": "2026-10-23T10:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.179Z",
+  "readingMinutes": 1,
+  "wordCount": 18,
+  "sourceWordCount": 18,
+  "bodyHtml": "<p>OpenAI explains how we strengthened containment for frontier model training and evaluation, including offline environments and high-compute red-teaming.</p>",
+  "summary": "OpenAI explains how we strengthened containment for frontier model training and evaluation, including offline environments and high-compute red-teaming.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "heise-3294728c",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma | Mac & i-Podcast",
+  "dek": "Von Neo über Duo bis zum Touch-Mac: Spannende neue Hardware kollidiert mit einer hinterherhechelnden Siri AI. Wir blicken zurück auf das Apple-Jahr.",
+  "category": "products",
+  "source": {
+    "id": "heise",
+    "name": "heise online",
+    "region": "eu",
+    "lang": "de",
+    "langName": "tiếng Đức",
+    "homepage": "https://www.heise.de/",
+    "tier": 1,
+    "feed": "https://www.heise.de/rss/heise-atom.xml"
+  },
+  "originalTitle": "Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma | Mac & i-Podcast",
+  "originalUrl": "https://www.heise.de/news/Apple-im-Jahresrueckblick-Von-Top-Hardware-bis-zum-KI-Dilemma-Mac-i-Podcast-11569895.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+  "author": "Leo Becker",
+  "publishedAt": "2026-12-23T10:22:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.171Z",
+  "readingMinutes": 1,
+  "wordCount": 22,
+  "sourceWordCount": 22,
+  "bodyHtml": "<p><a href=\"https://www.heise.de/news/Apple-im-Jahresrueckblick-Von-Top-Hardware-bis-zum-KI-Dilemma-Mac-i-Podcast-11569895.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img alt=\"Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma Mac &amp; i-Podcast\" title=\"\" src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/5/4/Mac___i_Podcast-80f7a9b32c6ba20b.png\"></a></p><p>Von Neo über Duo bis zum Touch-Mac: Spannende neue Hardware kollidiert mit einer hinterherhechelnden Siri AI. Wir blicken zurück auf das Apple-Jahr.</p>",
+  "summary": "Von Neo über Duo bis zum Touch-Mac: Spannende neue Hardware kollidiert mit einer hinterherhechelnden Siri AI. Wir blicken zurück auf das Apple-Jahr.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "eu",
+    "de",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "de",
+    "sourceLangName": "tiếng Đức",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  },
+  "region": "eu",
+  "lang": "de"
+}

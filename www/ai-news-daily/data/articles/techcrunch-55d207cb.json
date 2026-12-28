@@ -1,0 +1,51 @@
+{
+  "id": "techcrunch-55d207cb",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+  "dek": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+  "category": "policy",
+  "source": {
+    "id": "techcrunch",
+    "name": "TechCrunch AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://techcrunch.com/category/artificial-intelligence/",
+    "tier": 1,
+    "feed": "https://techcrunch.com/category/artificial-intelligence/feed/"
+  },
+  "originalTitle": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+  "originalUrl": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+  "author": "Jagmeet Singh",
+  "publishedAt": "2026-12-22T13:33:18.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.298Z",
+  "readingMinutes": 1,
+  "wordCount": 13,
+  "sourceWordCount": 13,
+  "bodyHtml": "<p>Meta’s Muse faces an antitrust challenge in India just days after its debut.</p>",
+  "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

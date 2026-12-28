@@ -1,0 +1,51 @@
+{
+  "id": "openai-a60f4a70",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Teaching students to think and learn through questions",
+  "dek": "Celebrate Teachers’ Day with AI for Educators in Brazilian Portuguese and see how Study Mode can help teachers support active, step-by-step learning.",
+  "category": "society",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Teaching students to think and learn through questions",
+  "originalUrl": "https://openai.com/index/teaching-students-to-think-and-learn-through-questions",
+  "author": "",
+  "publishedAt": "2026-10-15T13:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.290Z",
+  "readingMinutes": 1,
+  "wordCount": 22,
+  "sourceWordCount": 22,
+  "bodyHtml": "<p>Celebrate Teachers’ Day with AI for Educators in Brazilian Portuguese and see how Study Mode can help teachers support active, step-by-step learning.</p>",
+  "summary": "Celebrate Teachers’ Day with AI for Educators in Brazilian Portuguese and see how Study Mode can help teachers support active, step-by-step learning.",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "heise-4b3f3a44",
+  "untranslated": true,
+  "status": "raw",
+  "title": "OpenAI: GPT-6.2 Cyber findet und schließt Lücken auch ohne Quellcode",
+  "dek": "GPT-6.2 Cyber soll weitgehend selbstständig Sicherheitslücken aufspüren und schließen können, auch ohne Zugriff auf den Quellcode.",
+  "category": "models",
+  "source": {
+    "id": "heise",
+    "name": "heise online",
+    "region": "eu",
+    "lang": "de",
+    "langName": "tiếng Đức",
+    "homepage": "https://www.heise.de/",
+    "tier": 1,
+    "feed": "https://www.heise.de/rss/heise-atom.xml"
+  },
+  "originalTitle": "OpenAI: GPT-6.2 Cyber findet und schließt Lücken auch ohne Quellcode",
+  "originalUrl": "https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+  "author": "Tomislav Bezmalinović",
+  "publishedAt": "2026-12-22T11:45:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.319Z",
+  "readingMinutes": 1,
+  "wordCount": 16,
+  "sourceWordCount": 16,
+  "bodyHtml": "<p><a href=\"https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img alt=\"Schriftzug „GPT-6.2 Cyber“ vor einem schwarz-orangefarbenen Hintergrund mit einem leuchtenden Bogen und verstreuten Programmierzeichen.\" title=\"\" src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/9/6/7/GPT-6-2-Cyber-b826a93616ab3018.png\"></a></p><p>GPT-6.2 Cyber soll weitgehend selbstständig Sicherheitslücken aufspüren und schließen können, auch ohne Zugriff auf den Quellcode.</p>",
+  "summary": "GPT-6.2 Cyber soll weitgehend selbstständig Sicherheitslücken aufspüren und schließen können, auch ohne Zugriff auf den Quellcode.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "eu",
+    "de",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "de",
+    "sourceLangName": "tiếng Đức",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  },
+  "region": "eu",
+  "lang": "de"
+}

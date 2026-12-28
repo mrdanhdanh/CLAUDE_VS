@@ -1,0 +1,51 @@
+{
+  "id": "wired-e63b8773",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Math Drama Is Officially the Sexiest Drama",
+  "dek": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+  "category": "products",
+  "source": {
+    "id": "wired",
+    "name": "WIRED AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://www.wired.com/tag/artificial-intelligence/",
+    "tier": 1,
+    "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
+  },
+  "originalTitle": "Math Drama Is Officially the Sexiest Drama",
+  "originalUrl": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy",
+  "author": "Paresh Dave, Isabella Ward",
+  "publishedAt": "2026-12-28T11:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.207Z",
+  "readingMinutes": 1,
+  "wordCount": 13,
+  "sourceWordCount": 13,
+  "bodyHtml": "<p>In 2026, AI came for the mathematicians, raising the question: Is anyone safe?</p>",
+  "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

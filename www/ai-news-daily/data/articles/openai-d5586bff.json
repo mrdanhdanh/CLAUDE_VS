@@ -1,0 +1,51 @@
+{
+  "id": "openai-d5586bff",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "dek": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+  "category": "society",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Sierra completes 3 months of work in 2 days with Codex",
+  "originalUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "author": "",
+  "publishedAt": "2026-12-04T00:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.179Z",
+  "readingMinutes": 1,
+  "wordCount": 23,
+  "sourceWordCount": 23,
+  "bodyHtml": "<p>Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.</p>",
+  "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "openai-27334100",
+  "untranslated": true,
+  "status": "raw",
+  "title": "ChatGPT’s expanding world of work",
+  "dek": "Explore OpenAI Signals data on 165 work activities across nearly 100 countries, revealing how people use ChatGPT for work and how usage changes over time.",
+  "category": "society",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "ChatGPT’s expanding world of work",
+  "originalUrl": "https://openai.com/index/chatgpt-expanding-world-of-work",
+  "author": "",
+  "publishedAt": "2026-10-26T10:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.163Z",
+  "readingMinutes": 1,
+  "wordCount": 25,
+  "sourceWordCount": 25,
+  "bodyHtml": "<p>Explore OpenAI Signals data on 165 work activities across nearly 100 countries, revealing how people use ChatGPT for work and how usage changes over time.</p>",
+  "summary": "Explore OpenAI Signals data on 165 work activities across nearly 100 countries, revealing how people use ChatGPT for work and how usage changes over time.",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

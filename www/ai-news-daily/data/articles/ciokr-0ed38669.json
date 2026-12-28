@@ -1,0 +1,51 @@
+{
+  "id": "ciokr-0ed38669",
+  "untranslated": true,
+  "status": "raw",
+  "title": "OpenAI launches invite-only Voyager program to build custom AI with enterprises",
+  "dek": "OpenAI has launched a program that gives select companies early access to its most advanced AI technology and allows them to work with the ChatGPT maker to develop capabilities tailored to their business needs.",
+  "category": "products",
+  "source": {
+    "id": "ciokr",
+    "name": "CIO Korea",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.ciokorea.com/",
+    "tier": 2,
+    "feed": "https://www.ciokorea.com/rss/"
+  },
+  "originalTitle": "OpenAI launches invite-only Voyager program to build custom AI with enterprises",
+  "originalUrl": "https://www.cio.com/article/4264271/openai-launches-invite-only-voyager-program-to-build-custom-ai-with-enterprises.html",
+  "author": "",
+  "publishedAt": "2026-12-22T09:02:07.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.384Z",
+  "readingMinutes": 13,
+  "wordCount": 822,
+  "sourceWordCount": 822,
+  "bodyHtml": "<div>\n <div>\n <div>\n <div>\n\n<p>OpenAI has launched a program that gives select companies early access to its most advanced AI technology and allows them to work with the ChatGPT maker to develop capabilities tailored to their business needs.</p>\n\n<p>The invitation-only program, called Voyager, will initially be limited to a small group of companies and research organizations. OpenAI said it would grant access based on the specific problems participants are trying to solve.</p>\n\n<p>Depending on the project, participants may use the models themselves or have OpenAI researchers test potential solutions using experimental models. Certain capabilities offered through the program could be unique to individual partnerships.</p>\n\n<p>GPT-Ada, the first model OpenAI is making available through Voyager, has already been tested by companies including chipmaker AMD and e-commerce platform Shopify.</p>\n\n<p>In comments published by OpenAI, AMD said GPT-Ada helped it tackle complex chip design tasks that earlier models could not handle. Shopify staff engineer Tom Pritchard said GPT-Ada made more progress on some of his toughest engineering problems in two hours than previous models had in days.</p>\n\n<p>Voyager participants will be able to use GPT-Ada through OpenAI’s <a href=\"https://www.computerworld.com/article/4126485/openai-drops-codex-agentic-ai-as-a-macos-app.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Codex coding tool</a> and API, as well as through partner platforms, the company said.</p>\n\n<p>OpenAI said a team of <a href=\"https://www.computerworld.com/article/4135372\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">AI agents</a> powered by GPT-Ada increased the throughput of its GPT-6.3 Astra model in Codex by more than 30% at comparable latency.</p>\n\n<p>The company plans to incorporate many of the capabilities offered through Voyager into models available to a wider audience. It did not disclose pricing for the program or a timeline for broader access.</p>\n\n<h2>Expanding beyond models</h2>\n\n<p>Voyager could give OpenAI access to a larger share of corporate spending on research and product development.</p>\n\n<p>“As the AI race gets tighter, OpenAI is increasingly looking beyond enterprise technology budgets, targeting specialized investments across R&amp;D, product engineering and innovation,” said <a href=\"https://www.linkedin.com/in/prabhu1ram/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Prabhu Ram</a>, vice president of the industry research group at Cybermedia Research.</p>\n\n<p>OpenAI could compete directly with <a href=\"https://www.computerworld.com/article/4136024/openai-partners-with-consulting-giants-to-deploy-enterprise-ai-agents.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">IT services providers</a> for engineering projects and the development of enterprise AI solutions, according to <a href=\"https://www.forrester.com/analyst-bio/charlie-dai/BIO5344\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Charlie Dai</a>, vice president and principal analyst at Forrester. It could also challenge enterprise software vendors with applications built around AI, he said.</p>\n\n<p>Existing vendors, however, retain a near-term advantage because of their understanding of industry-specific processes, said <a href=\"https://omdia.tech.informa.com/authors/lian-jye-su\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Lian Jye Su</a>, chief analyst at Omdia. Over time, OpenAI could gain an edge in handling complex business processes that require expertise across multiple disciplines and were previously too expensive to undertake, Su added.</p>\n\n<p>Su said OpenAI was already gaining traction in industries with high capital and R&amp;D requirements, including semiconductors, pharmaceuticals and advanced manufacturing.</p>\n\n<p>However, pursuing partnerships across too many industries could stretch OpenAI’s resources thin, particularly as financial returns are likely to vary across sectors, Su said. He expects the company to eventually narrow its focus to select industries.</p>\n\n<p>For IT services providers, the shift could also open up new business opportunities.<br>“While frontier AI labs could increasingly own the research relationship, services firms have an opportunity to differentiate through domain expertise and the ability to translate these capabilities into industry-specific solutions,” Ram said.</p>\n\n<h2>The early access advantage</h2>\n\n<p>For participating enterprises, Voyager could provide a head start over competitors that rely on widely available AI models.</p>\n\n<p>Dai said early access could allow companies to incorporate AI into proprietary business processes and build industry-specific expertise. The benefits could be particularly pronounced in semiconductor design, advanced manufacturing, robotics and software engineering, he said.</p>\n\n<p>“However, lasting advantages depend more on proprietary data, organizational capabilities, and execution than exclusive model access alone,” Dai said.</p>\n\n<h2>Ownership and vendor lock-in</h2>\n\n<p>OpenAI did not specify in its announcement how intellectual property or commercial rights would be divided between the company and its Voyager partners.</p>\n\n<p>Ram said that given OpenAI’s plans to use insights from these partnerships to improve its widely available models, enterprises should establish which capabilities, if any, will remain exclusive to them.</p>\n\n<p>“Enterprises will need to distinguish between background IP and foreground IP, securing ownership or sufficiently broad usage rights over the capabilities they fund or help develop,” Ram added.</p>\n\n<p>Background IP refers to intellectual property that each party brings to a partnership, while foreground IP covers intellectual property created during the collaboration.</p>\n\n<p>Ram said enterprises should also negotiate the duration of any exclusivity agreements and seek safeguards governing data use and portability.</p>\n\n<p>Dai warned that enterprises could become dependent on capabilities available exclusively through a single provider and face uncertainty over future commercial terms.</p>\n\n<p>CIOs should negotiate restrictions on the use of proprietary information for model training or for the benefit of competitors, he said.</p>\n\n<p>Contracts should also include pricing protections and provisions allowing enterprises to continue using the AI capabilities they depend on if the partnership ends, Dai added.</p>\n\n<p>Su expects CIOs to scrutinize how much access AI providers have to proprietary information and industry-specific expertise. That could prompt more enterprises to consider open-weight models as a way to retain technological independence and strengthen their bargaining position with AI providers, he said.</p>\n</div></div></div></div>",
+  "summary": "OpenAI has launched a program that gives select companies early access to its most advanced AI technology and allows them to work with the ChatGPT maker to develop capabilities tailored to their business needs. \n\n The invitation-only program, called Voyager, will initially be limited to a small group of companies and research organizations. OpenAI said it would grant access based on the specific problems participants are trying to solve. \n\n Depending on the project, participants may use the models themselves or have OpenAI researchers test potential solutions using experimental models. Certain",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

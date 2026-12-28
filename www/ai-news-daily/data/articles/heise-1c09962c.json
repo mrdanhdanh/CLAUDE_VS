@@ -1,0 +1,51 @@
+{
+  "id": "heise-1c09962c",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Nvidia ausgebremst: Intel plant KI-Chip-Offensive in China",
+  "dek": "Intel will Hunderttausende KI-Beschleuniger vom Typ Crescent Island mit LPDDR5X-RAM an chinesische Firmen liefern. Doch schärfere Exportregeln drohen.",
+  "category": "bigtech",
+  "source": {
+    "id": "heise",
+    "name": "heise online",
+    "region": "eu",
+    "lang": "de",
+    "langName": "tiếng Đức",
+    "homepage": "https://www.heise.de/",
+    "tier": 1,
+    "feed": "https://www.heise.de/rss/heise-atom.xml"
+  },
+  "originalTitle": "Nvidia ausgebremst: Intel plant KI-Chip-Offensive in China",
+  "originalUrl": "https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+  "author": "Christof Windeck",
+  "publishedAt": "2026-12-22T14:19:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.286Z",
+  "readingMinutes": 1,
+  "wordCount": 18,
+  "sourceWordCount": 18,
+  "bodyHtml": "<p><a href=\"https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img alt=\"Foto des KI-Beschleunigers Intel GPU D270\" title=\"\" src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/0/6/7/newsroom-intel-gpu-d270-16-9-c296410f24d8bc24.jpeg\"></a></p><p>Intel will Hunderttausende KI-Beschleuniger vom Typ Crescent Island mit LPDDR5X-RAM an chinesische Firmen liefern. Doch schärfere Exportregeln drohen.</p>",
+  "summary": "Intel will Hunderttausende KI-Beschleuniger vom Typ Crescent Island mit LPDDR5X-RAM an chinesische Firmen liefern. Doch schärfere Exportregeln drohen.",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "eu",
+    "de",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "de",
+    "sourceLangName": "tiếng Đức",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  },
+  "region": "eu",
+  "lang": "de"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "heise-87e65f57",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Jensen Huang lehnt klare Nachfolgeregelung für Nvidia ab",
+  "dek": "Ein Krisenstab soll Nvidia bei einem Ausfall von Jensen Huang weiterführen. Eine klare Nachfolgeregelung lehnt CEO Jensen Huang jedoch ab.",
+  "category": "bigtech",
+  "source": {
+    "id": "heise",
+    "name": "heise online",
+    "region": "eu",
+    "lang": "de",
+    "langName": "tiếng Đức",
+    "homepage": "https://www.heise.de/",
+    "tier": 1,
+    "feed": "https://www.heise.de/rss/heise-atom.xml"
+  },
+  "originalTitle": "Jensen Huang lehnt klare Nachfolgeregelung für Nvidia ab",
+  "originalUrl": "https://www.heise.de/news/Jensen-Huang-lehnt-klare-Nachfolgeregelung-fuer-Nvidia-ab-11572089.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+  "author": "Nico Ernst",
+  "publishedAt": "2026-12-27T12:57:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.795Z",
+  "readingMinutes": 1,
+  "wordCount": 20,
+  "sourceWordCount": 20,
+  "bodyHtml": "<p><a href=\"https://www.heise.de/news/Jensen-Huang-lehnt-klare-Nachfolgeregelung-fuer-Nvidia-ab-11572089.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img alt=\"Jensen Huang vor einem Mikrofon\" title=\"\" src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/3/1/shutterstock_4255794141-fc7f98f6f5291128.jpeg\"></a></p><p>Ein Krisenstab soll Nvidia bei einem Ausfall von Jensen Huang weiterführen. Eine klare Nachfolgeregelung lehnt CEO Jensen Huang jedoch ab.</p>",
+  "summary": "Ein Krisenstab soll Nvidia bei einem Ausfall von Jensen Huang weiterführen. Eine klare Nachfolgeregelung lehnt CEO Jensen Huang jedoch ab.",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "eu",
+    "de",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "de",
+    "sourceLangName": "tiếng Đức",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  },
+  "region": "eu",
+  "lang": "de"
+}

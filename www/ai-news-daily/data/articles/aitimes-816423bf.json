@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-816423bf",
+  "untranslated": true,
+  "status": "raw",
+  "title": "머스크, '그록 4.8' 성능 공개...종합 지능 순위 26위서 6위로 껑충",
+  "dek": "일론 머스크 CEO가 출시를 앞둔 '그록 4.8'의 내부 성능 평가 결과를 공개했다. 기존 모델보다 종합 지능 평가 순위가 20계단 상승한 것으로, 최근 기업용 AI와 코딩 시장에서 경쟁사에 밀린 그록의 반전을 꾀하고 있다.머스크 CEO는 27일(한국시간) X를 통해 아티피셜 애널리시스(AA)의 종합 지능 지수를 기준으로 측정한 차세대 그록 모델의 내부 벤치마크 결과를 공개했다.이에 따르면 1조8000억개…",
+  "category": "products",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "머스크, '그록 4.8' 성능 공개...종합 지능 순위 26위서 6위로 껑충",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218906",
+  "author": "임대준 기자",
+  "publishedAt": "2026-12-28T00:35:51.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.682Z",
+  "readingMinutes": 1,
+  "wordCount": 67,
+  "sourceWordCount": 67,
+  "bodyHtml": "<p>일론 머스크 CEO가 출시를 앞둔 '그록 4.8'의 내부 성능 평가 결과를 공개했다. 기존 모델보다 종합 지능 평가 순위가 20계단 상승한 것으로, 최근 기업용 AI와 코딩 시장에서 경쟁사에 밀린 그록의 반전을 꾀하고 있다.머스크 CEO는 27일(한국시간) X를 통해 아티피셜 애널리시스(AA)의 종합 지능 지수를 기준으로 측정한 차세대 그록 모델의 내부 벤치마크 결과를 공개했다.이에 따르면 1조8000억개 매개변수 규모의 그록 4.8은 56.8점을 기록했다. 기존 '그록 4.7'의 34.4점에서 무려 22.4점 상승한 것으로, 전체</p>",
+  "summary": "일론 머스크 CEO가 출시를 앞둔 '그록 4.8'의 내부 성능 평가 결과를 공개했다. 기존 모델보다 종합 지능 평가 순위가 20계단 상승한 것으로, 최근 기업용 AI와 코딩 시장에서 경쟁사에 밀린 그록의 반전을 꾀하고 있다.머스크 CEO는 27일(한국시간) X를 통해 아티피셜 애널리시스(AA)의 종합 지능 지수를 기준으로 측정한 차세대 그록 모델의 내부 벤치마크 결과를 공개했다.이에 따르면 1조8000억개 매개변수 규모의 그록 4.8은 56.8점을 기록했다. 기존 '그록 4.7'의 34.4점에서 무려 22.4점 상승한 것으로, 전체",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

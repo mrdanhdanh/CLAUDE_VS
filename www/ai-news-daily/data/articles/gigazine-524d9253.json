@@ -1,0 +1,51 @@
+{
+  "id": "gigazine-524d9253",
+  "untranslated": true,
+  "status": "raw",
+  "title": "ソニーのプライバシーポリシーに「PlayStationのデータを使ってAIをトレーニングする」と明記されていることが判明",
+  "dek": "PlayStationに関連するプライバシーポリシーに、個人情報をAIトレーニングに利用する可能性について記載されていることが分かりました。 続きを読む...",
+  "category": "policy",
+  "source": {
+    "id": "gigazine",
+    "name": "GIGAZINE",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://gigazine.net/",
+    "tier": 2,
+    "feed": "https://gigazine.net/news/rss_2.0/"
+  },
+  "originalTitle": "ソニーのプライバシーポリシーに「PlayStationのデータを使ってAIをトレーニングする」と明記されていることが判明",
+  "originalUrl": "https://gigazine.net/news/20261228-sony-ai-train",
+  "author": "",
+  "publishedAt": "2026-12-28T02:24:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.603Z",
+  "readingMinutes": 1,
+  "wordCount": 2,
+  "sourceWordCount": 2,
+  "bodyHtml": "PlayStationに関連するプライバシーポリシーに、個人情報をAIトレーニングに利用する可能性について記載されていることが分かりました。<p><b><a href=\"https://gigazine.net/news/20261228-sony-ai-train/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">続きを読む...</a></b></p>",
+  "summary": "PlayStationに関連するプライバシーポリシーに、個人情報をAIトレーニングに利用する可能性について記載されていることが分かりました。 続きを読む...",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "jp",
+  "lang": "ja"
+}

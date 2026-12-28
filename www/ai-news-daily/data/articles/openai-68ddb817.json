@@ -1,0 +1,51 @@
+{
+  "id": "openai-68ddb817",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Advancing chip design with OpenAI models",
+  "dek": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
+  "category": "bigtech",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Advancing chip design with OpenAI models",
+  "originalUrl": "https://openai.com/index/advancing-chip-design-with-our-models",
+  "author": "",
+  "publishedAt": "2026-11-18T00:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.679Z",
+  "readingMinutes": 1,
+  "wordCount": 22,
+  "sourceWordCount": 22,
+  "bodyHtml": "<p>OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.</p>",
+  "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

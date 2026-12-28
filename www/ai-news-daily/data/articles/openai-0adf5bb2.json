@@ -1,0 +1,51 @@
+{
+  "id": "openai-0adf5bb2",
+  "untranslated": true,
+  "status": "raw",
+  "title": "The Lenfest Institute grows landmark program with expanded OpenAI support",
+  "dek": "OpenAI is expanding the Lenfest AI Collaborative and Fellowship Program with $5 million in funding and up to $5 million in software credits and engineering support.",
+  "category": "bigtech",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "The Lenfest Institute grows landmark program with expanded OpenAI support",
+  "originalUrl": "https://openai.com/index/lenfest-ai-collaborative-expansion",
+  "author": "",
+  "region": "us",
+  "lang": "en",
+  "publishedAt": "2026-09-28T07:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:18:25.543Z",
+  "readingMinutes": 1,
+  "wordCount": 26,
+  "sourceWordCount": 26,
+  "bodyHtml": "<p>OpenAI is expanding the Lenfest AI Collaborative and Fellowship Program with $5 million in funding and up to $5 million in software credits and engineering support.</p>",
+  "summary": "OpenAI is expanding the Lenfest AI Collaborative and Fellowship Program with $5 million in funding and up to $5 million in software credits and engineering support.",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

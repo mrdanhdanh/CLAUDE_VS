@@ -1,0 +1,51 @@
+{
+  "id": "openai-1a543055",
+  "untranslated": true,
+  "status": "raw",
+  "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
+  "dek": "OpenAI and Poland’s NASK are partnering on AI safety, security, and technical research to strengthen safeguards and support a more resilient digital ecosystem.",
+  "category": "policy",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "OpenAI and Poland’s NASK partner to advance AI safety and security",
+  "originalUrl": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
+  "author": "",
+  "publishedAt": "2026-10-23T00:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.191Z",
+  "readingMinutes": 1,
+  "wordCount": 23,
+  "sourceWordCount": 23,
+  "bodyHtml": "<p>OpenAI and Poland’s NASK are partnering on AI safety, security, and technical research to strengthen safeguards and support a more resilient digital ecosystem.</p>",
+  "summary": "OpenAI and Poland’s NASK are partnering on AI safety, security, and technical research to strengthen safeguards and support a more resilient digital ecosystem.",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

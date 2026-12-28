@@ -1,0 +1,51 @@
+{
+  "id": "techcrunch-d3cd5d84",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+  "dek": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+  "category": "policy",
+  "source": {
+    "id": "techcrunch",
+    "name": "TechCrunch AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://techcrunch.com/category/artificial-intelligence/",
+    "tier": 1,
+    "feed": "https://techcrunch.com/category/artificial-intelligence/feed/"
+  },
+  "originalTitle": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+  "originalUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+  "author": "Zack Whittaker",
+  "publishedAt": "2026-12-23T18:12:10.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.116Z",
+  "readingMinutes": 1,
+  "wordCount": 18,
+  "sourceWordCount": 18,
+  "bodyHtml": "<p>Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.</p>",
+  "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-42892467",
+  "untranslated": true,
+  "status": "raw",
+  "title": "한국딥러닝 \"제조 AX의 해답은 OCR 넘어 데이터를 이해하는 AI\"",
+  "dek": "\"제조 AX는 왜 더딜까.\" 한국딥러닝은 올해 상반기 제조 AX 관련 문의가 전년 동기 대비 약 85% 증가했다고 밝혔다. 김지현 대표는 제조 AX의 핵심 과제로 \"AI가 이해하고 활용할 수 있는 형태의 데이터 확보\"를 꼽았다.김 대표는 우선 데이터를 지목하며, 설계 도면을 대표 사례로 들었다.",
+  "category": "products",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "한국딥러닝 \"제조 AX의 해답은 OCR 넘어 데이터를 이해하는 AI\"",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218724",
+  "author": "김해원 기자",
+  "publishedAt": "2026-12-27T08:43:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.845Z",
+  "readingMinutes": 1,
+  "wordCount": 72,
+  "sourceWordCount": 72,
+  "bodyHtml": "<p>\"제조 AX는 왜 더딜까.\" 한국딥러닝은 올해 상반기 제조 AX 관련 문의가 전년 동기 대비 약 85% 증가했다고 밝혔다. 김지현 대표는 제조 AX의 핵심 과제로 \"AI가 이해하고 활용할 수 있는 형태의 데이터 확보\"를 꼽았다.김 대표는 우선 데이터를 지목하며, 설계 도면을 대표 사례로 들었다. 설계 도면은 제조 기업이 가장 많이 보유하고, 설계부터 구매·생산·품질까지 전 과정의 기준점이 되는 자료지만 AI 데이터화가 가장 까다로운 문서로 꼽힌다.\"도면에는 2~3포인트 크기의 글씨가 빼곡하고, 수기로 썼다 지우고 고친 흔적도 많다\"</p>",
+  "summary": "\"제조 AX는 왜 더딜까.\" 한국딥러닝은 올해 상반기 제조 AX 관련 문의가 전년 동기 대비 약 85% 증가했다고 밝혔다. 김지현 대표는 제조 AX의 핵심 과제로 \"AI가 이해하고 활용할 수 있는 형태의 데이터 확보\"를 꼽았다.김 대표는 우선 데이터를 지목하며, 설계 도면을 대표 사례로 들었다. 설계 도면은 제조 기업이 가장 많이 보유하고, 설계부터 구매·생산·품질까지 전 과정의 기준점이 되는 자료지만 AI 데이터화가 가장 까다로운 문서로 꼽힌다.\"도면에는 2~3포인트 크기의 글씨가 빼곡하고, 수기로 썼다 지우고 고친 흔적도 많다\"",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

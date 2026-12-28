@@ -1,0 +1,51 @@
+{
+  "id": "openai-1cfb6291",
+  "untranslated": true,
+  "status": "raw",
+  "title": "OpenAI acquires Orchestra Bio",
+  "dek": "OpenAI is acquiring Orchestra Bio to bring AI-powered operations to life sciences R&amp;D, helping biopharma teams accelerate drug development and advance new treatments.",
+  "category": "bigtech",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "OpenAI acquires Orchestra Bio",
+  "originalUrl": "https://openai.com/index/openai-to-acquire-orchestra-bio",
+  "author": "",
+  "publishedAt": "2026-10-20T00:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.257Z",
+  "readingMinutes": 1,
+  "wordCount": 23,
+  "sourceWordCount": 23,
+  "bodyHtml": "<p>OpenAI is acquiring Orchestra Bio to bring AI-powered operations to life sciences R&amp;D, helping biopharma teams accelerate drug development and advance new treatments.</p>",
+  "summary": "OpenAI is acquiring Orchestra Bio to bring AI-powered operations to life sciences R&amp;D, helping biopharma teams accelerate drug development and advance new treatments.",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "mitnews-f4d5cc76",
+  "untranslated": true,
+  "status": "raw",
+  "title": "This featherweight, flying robot carries its own sensors and computers",
+  "dek": "The speedy microrobot flies without an attached motion-capture system, moving it closer to applications like agriculture or industrial surveillance.",
+  "category": "products",
+  "source": {
+    "id": "mitnews",
+    "name": "MIT News AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://news.mit.edu/topic/artificial-intelligence2",
+    "tier": 2,
+    "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+  },
+  "originalTitle": "This featherweight, flying robot carries its own sensors and computers",
+  "originalUrl": "https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118",
+  "author": "Adam Zewe | MIT News",
+  "publishedAt": "2026-11-18T19:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.626Z",
+  "readingMinutes": 5,
+  "wordCount": 1073,
+  "sourceWordCount": 1073,
+  "bodyHtml": "<p>Over the past decade, MIT researchers have developed aerial microrobots with bumblebee-like speed, agility, and durability, for tasks like precision agriculture or search-and-rescue. But these featherweight microrobots couldn’t carry the electronics needed for navigation, forcing them to remain connected to a motion-capture system in the lab.</p><p>Now, the researchers have designed a flapping-wing microrobot with onboard sensors and computation, which can follow a complex trajectory and land precisely on a sunflower outside the lab’s motion capture environment.</p><p>While the robot is still connected to an offboard power source, this demonstration highlights the potential of aerial microrobots to be used for precision agriculture in the future.&nbsp;</p><p>For instance, flying microrobots could weave through a field of almond trees or blueberry bushes to carefully pollinate delicate blossoms in regions where natural pollinator populations have been decimated by habitat loss. They could also hover near plants without causing damage, monitoring crop health and spotting pests before they become widespread.</p><p>To enable onboard sensing and computation, the researchers developed a method to expand the artificial muscles that power the robot’s wings, increasing the net payload so the tiny robot could carry the necessary electronics.</p><p>They also designed a sensor suite that can rapidly estimate the robot’s position and orientation without relying on an offboard motion capture system, and a miniature electronics package to securely hold the tiny computational components on the nimble vehicle.</p><p>“This is a really important milestone for the research community. This is the first demonstration of an aerial microrobot that is sensory and compute autonomous. There are many situations, like pollination or industrial surveillance, where you can’t use a larger robot. Small-scale robots are uniquely positioned for these types of tasks, and if this thread of technology becomes successful in the future, it could be very promising,” says Kevin Chen, an associate professor in the Department of Electrical Engineering and Computer Science (EECS), head of the Soft and Micro Robotics Laboratory within the Research Laboratory of Electronics (RLE), and co-corresponding author of a <a href=\"https://www.science.org/doi/10.1126/scirobotics.aeg6618\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">paper on the robot</a>.</p><p>He is joined on the paper by co-lead authors and MIT graduate students Yi-Hsuan (Nemo) Hsiao, Quang Phuc Kieu, and Zhongtao Guan; co-corresponding authors Jonathan P. How, a Ford&nbsp;Professor of Aeronautics and Astronautics and a principal investigator in the Laboratory for Information and Decision Systems (LIDS) and the Aerospace Controls Laboratory (ACL)&nbsp;at MIT; Elizabeth Farrell Helbling, an assistant professor at Cornell University; and others at MIT. The research <a href=\"https://www.science.org/doi/10.1126/scirobotics.aeg6618\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">appears today in <em>Science Robotics</em></a>.</p><p><strong>Increasing the payload</strong></p><p>The MIT researchers previously developed a&nbsp;<a href=\"https://news.mit.edu/2025/mit-engineers-design-aerial-microrobot-fly-like-bumblebee-1203\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">swift, agile aerial microrobot</a> with four wings, each powered by a set of soft actuators, or artificial muscles, that flap the wings rapidly so the bot can perform detailed maneuvers.&nbsp;</p><p>The robot, roughly the same size and shape as a microcassette, weighs less than a paperclip.</p><p>To bring this tiny robot closer to real-world applications, the researchers need it to carry the additional weight from electronics for onboard sensing and computation, while still being fast, maneuverable, and robust to collisions.</p><p>In this research, they developed a method to scale up the artificial muscles without hampering the robot’s performance. They carefully tuned the radius and length of the soft actuators, increasing their size by 50 percent while boosting the robot’s net lift forces by 46 percent.&nbsp;</p><p>“It is very difficult to scale up the actuators without causing the output power of the system to go down, which reduces the lift forces. We tuned the geometry of the robot very precisely so lift proportionally increases with the additional actuator weight,” Chen explains.&nbsp;</p><p>They were able to achieve a lift-to-weight ratio of 1.9, giving the robot more than enough lift force to carry the onboard electronics package they developed, which weighs only 244 milligrams.&nbsp;</p><p>The tiny electronics package contains the sensors, and microcontroller needed for onboard sensing and computation.&nbsp;</p><p>The researchers incorporated an inertial measurement unit to estimate attitude, an optical flow sensor to estimate lateral flight speed and position, and a time-of-flight sensor to measure height.</p><p>But without the precision of the attached motion capture system, the robot does not know its absolute position, causing it to drift off course.</p><p><strong>Speedy sensing</strong></p><p>To overcome this challenge, the team designed a sensing algorithm to calculate the robot orientation, angular velocity, and position extremely quickly, simplifying the calculations to reduce the computational cost.</p><p>They found that estimating position continuously at a faster rate yielded higher performance than a more accurate, slower estimation.</p><p>“We spent a lot of time optimizing the selection of the sensors and position estimators so the robot would have very low drift. Our robot can now fly with positional accuracy that is comparable to flying with offboard cameras,” says Hsiao.&nbsp;</p><p>They integrated the sensors and computing components into a tiny electronics package, which they attached to a fiberglass substrate so it wouldn’t be thrown off by vibrations of the robot.</p><p>“When you are talking about a computer which is that small, everything must be thought through carefully. There are so many factors to consider; it must do both perception and control, while fitting onto the robot and running fast enough that the vehicle will remain stable during flight,” How says.</p><p>They tested the offboard computation capabilities of the aerial microrobot through a series of flight demonstrations, including hovering at different heights and following point-to-point trajectories. The robot maneuvered quickly and precisely, with positional errors of only a few centimeters.</p><p>In addition, they demonstrated the robot’s potential for artificial pollination by using a joystick to send high-level position setpoints, guiding the aerial vehicle around several plants before carefully landing on a sunflower.&nbsp;</p><p>“This is quite difficult to do, even if you do have a motion-capture system,” Hsiao says.</p><p>The researchers analyzed the vehicle’s power expenditures and found the electronics only consume about 6 percent of the total power, with the rest fueling the robot’s artificial muscles and wings.&nbsp;</p><p>They identified ways to further reduce power consumption from the electronics. This would allow for the addition of more components, like a camera that would enable the robot to recognize objects.</p><p>The researchers are now working toward two goals: putting a camera onboard for autonomous object recognition and obstacle avoidance; and integrating power electronics and batteries onto the tiny robot, which would enable untethered flight in an outdoor environment.&nbsp;</p><p>This research was funded by the U.S. National Science Foundation (NSF), U.S. Office of Naval Research, U.S. Air Force Office of Scientific Research, MathWorks, and a Zakhartchenko Fellowship.</p>",
+  "summary": "The speedy microrobot flies without an attached motion-capture system, moving it closer to applications like agriculture or industrial surveillance.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

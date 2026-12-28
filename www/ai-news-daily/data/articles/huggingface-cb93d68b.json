@@ -1,0 +1,51 @@
+{
+  "id": "huggingface-cb93d68b",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+  "dek": "",
+  "category": "bigtech",
+  "source": {
+    "id": "huggingface",
+    "name": "Hugging Face Blog",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://huggingface.co/blog",
+    "tier": 2,
+    "feed": "https://huggingface.co/blog/feed.xml"
+  },
+  "originalTitle": "Pay for Hugging Face Hub with your Google Cloud Account",
+  "originalUrl": "https://huggingface.co/blog/hub-gcp-marketplace",
+  "author": "",
+  "publishedAt": "2026-11-10T00:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.894Z",
+  "readingMinutes": 1,
+  "wordCount": 0,
+  "sourceWordCount": 0,
+  "bodyHtml": "",
+  "summary": "",
+  "contentSource": "none",
+  "tags": [
+    "bigtech",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

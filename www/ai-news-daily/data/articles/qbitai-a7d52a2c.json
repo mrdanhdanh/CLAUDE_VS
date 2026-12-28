@@ -1,0 +1,51 @@
+{
+  "id": "qbitai-a7d52a2c",
+  "untranslated": true,
+  "status": "raw",
+  "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+  "dek": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+  "category": "models",
+  "source": {
+    "id": "qbitai",
+    "name": "量子位 QbitAI",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://www.qbitai.com/",
+    "tier": 1,
+    "feed": "https://www.qbitai.com/feed"
+  },
+  "originalTitle": "20%任务吃掉80%Token预算！大模型算账指南来了",
+  "originalUrl": "https://www.qbitai.com/2026/12/519889.html",
+  "author": "听雨",
+  "publishedAt": "2026-12-28T02:58:09.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.553Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。</p>",
+  "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "cn",
+  "lang": "zh"
+}

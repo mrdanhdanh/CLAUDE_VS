@@ -1,0 +1,51 @@
+{
+  "id": "techeu-9e925f3b",
+  "untranslated": true,
+  "status": "raw",
+  "title": "“The takedown of Hollywood is a good thing,” says CEO of AI startup Asage",
+  "dek": "The CEO and co-founder of an AI startup that helps AI labs improve their image and video generation models by tapping into the expertise of creative professionals says “the takedown of Hollywood” by A...",
+  "category": "models",
+  "source": {
+    "id": "techeu",
+    "name": "Tech.eu",
+    "region": "eu",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://tech.eu/",
+    "tier": 2,
+    "feed": "https://tech.eu/feed/"
+  },
+  "originalTitle": "“The takedown of Hollywood is a good thing,” says CEO of AI startup Asage",
+  "originalUrl": "https://tech.eu/2026/12/23/the-takedown-of-hollywood-is-a-good-thing-says-ceo-of-ai-startup-asage",
+  "author": "John Reynolds",
+  "publishedAt": "2026-12-23T07:13:01.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.204Z",
+  "readingMinutes": 2,
+  "wordCount": 312,
+  "sourceWordCount": 312,
+  "bodyHtml": "<p>The CEO and co-founder of an AI startup that helps AI labs improve their image and video generation models by tapping into the expertise of creative professionals says “the takedown of Hollywood” by AI is a good thing, arguing that the technology is democratising filmmaking.\n</p>\n<p>Former H Company executive François Levy is the CEO of <a href=\"https://www.asage.ai/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Asage</a>, which recently emerged from stealth and is backed by angel investors including a co-founder of Fei-Fei Li’s World Labs, as well as executives from OpenAI, Nebius and Apple along with backing from Entrepreneurs First.</p>\n<p>His co-founder and CTO is Faidra Patsatzi, a machine learning researcher who previously conducted AI research at Stanford University.\nAsage recruits experienced creative professionals, turning their expertise and creative judgement into datasets, benchmarks and reward models used to evaluate and improve AI models, including image, video and world models.\n</p>\n<p>Asage is operating in an increasingly competitive market, with the likes of Scale AI and Mercor among the better-known companies offering AI training and evaluation services.\n</p>\n<p>AI’s impact on the creative sector has divided opinion, with some creatives vehemently opposed to the technology, while others are earning money by helping AI companies train their models</p>\n<p>Speaking on the Tech.eu podcast, Levy said: “I would argue the takedown of Hollywood is actually a good thing.”\nHe argues that AI enables people in countries including India, Brazil and the US to create films from their computers that could be seen by millions of people.\n</p>\n<p>On the podcast, Levy also discussed why he and his co-founder, both with European roots, chose to base their startup in San Francisco.\n</p>\n<p>He highlighted the serendipitous encounters that come from being in close proximity to potential customers and investors, describing the city's tech ecosystem as a small bubble where everyone is concentrated in one place.</p>\n<p>Asage is expected to announce its first major funding round in the coming weeks.</p>\n<a href=\"https://youtu.be/nDYTbDPcL8c\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">\n</a>",
+  "summary": "The CEO and co-founder of an AI startup that helps AI labs improve their image and video generation models by tapping into the expertise of creative professionals says “the takedown of Hollywood” by A...",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "eu",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "eu",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-e2f5edc4",
+  "untranslated": true,
+  "status": "raw",
+  "title": "앤트로픽, 데이터센터 주민 설득 전문가에 연봉 최대 6억5000만원",
+  "dek": "앤트로픽이 데이터센터 건설 지역의 주민과 지방정부를 설득할 전문가 채용에 나서 최대 6억5000만원의 연봉을 제시했다. 주민 반발이 데이터센터 건설을 가로막는 주요 요인으로 떠오르면서, AI 기업들이 지역사회와의 관계 구축에도 상당한 비용을 투입하고 있다.앤트로픽은 최근 공식 채용 홈페이지를 통해 공공정책팀 소속 '커뮤니티 참여 매니저(Community Engagement Manager)'를 모집하고…",
+  "category": "bigtech",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "앤트로픽, 데이터센터 주민 설득 전문가에 연봉 최대 6억5000만원",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218936",
+  "author": "박찬 기자",
+  "publishedAt": "2026-12-28T07:06:53.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.399Z",
+  "readingMinutes": 1,
+  "wordCount": 55,
+  "sourceWordCount": 55,
+  "bodyHtml": "<p>앤트로픽이 데이터센터 건설 지역의 주민과 지방정부를 설득할 전문가 채용에 나서 최대 6억5000만원의 연봉을 제시했다. 주민 반발이 데이터센터 건설을 가로막는 주요 요인으로 떠오르면서, AI 기업들이 지역사회와의 관계 구축에도 상당한 비용을 투입하고 있다.앤트로픽은 최근 공식 채용 홈페이지를 통해 공공정책팀 소속 '커뮤니티 참여 매니저(Community Engagement Manager)'를 모집하고 있다.미국 오하이오주와 텍사스주 등 7개 주가 대상으로, 연봉은 26만5000~29만5000달러(약 3억5000만~4억원)다. 캐나다</p>",
+  "summary": "앤트로픽이 데이터센터 건설 지역의 주민과 지방정부를 설득할 전문가 채용에 나서 최대 6억5000만원의 연봉을 제시했다. 주민 반발이 데이터센터 건설을 가로막는 주요 요인으로 떠오르면서, AI 기업들이 지역사회와의 관계 구축에도 상당한 비용을 투입하고 있다.앤트로픽은 최근 공식 채용 홈페이지를 통해 공공정책팀 소속 '커뮤니티 참여 매니저(Community Engagement Manager)'를 모집하고 있다.미국 오하이오주와 텍사스주 등 7개 주가 대상으로, 연봉은 26만5000~29만5000달러(약 3억5000만~4억원)다. 캐나다",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "gigazine-ccfe7401",
+  "untranslated": true,
+  "status": "raw",
+  "title": "消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けているが経営者の96％はAI生成コンテンツがブランドイメージに合致していると考えている",
+  "dek": "画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。デザインツールを展開するCanvaと市場調査企業のThe Harris Pollが共同実施した調査ではAIによる低品質な宣伝画像がブランドイメージに悪影響を与えている実態が明らかになっています。 続きを読む...",
+  "category": "bigtech",
+  "source": {
+    "id": "gigazine",
+    "name": "GIGAZINE",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://gigazine.net/",
+    "tier": 2,
+    "feed": "https://gigazine.net/news/rss_2.0/"
+  },
+  "originalTitle": "消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けているが経営者の96％はAI生成コンテンツがブランドイメージに合致していると考えている",
+  "originalUrl": "https://gigazine.net/news/20261228-canva-ai-report",
+  "author": "",
+  "publishedAt": "2026-12-28T11:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.211Z",
+  "readingMinutes": 1,
+  "wordCount": 4,
+  "sourceWordCount": 4,
+  "bodyHtml": "画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。デザインツールを展開するCanvaと市場調査企業のThe Harris Pollが共同実施した調査ではAIによる低品質な宣伝画像がブランドイメージに悪影響を与えている実態が明らかになっています。<p><b><a href=\"https://gigazine.net/news/20261228-canva-ai-report/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">続きを読む...</a></b></p>",
+  "summary": "画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。デザインツールを展開するCanvaと市場調査企業のThe Harris Pollが共同実施した調査ではAIによる低品質な宣伝画像がブランドイメージに悪影響を与えている実態が明らかになっています。 続きを読む...",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "jp",
+  "lang": "ja"
+}

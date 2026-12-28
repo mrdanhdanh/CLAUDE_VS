@@ -1,0 +1,51 @@
+{
+  "id": "siliconrepublic-ebd214b0",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Cork’s NeuroBell gets US FDA nod for AI neonatal seizure detector",
+  "dek": "US clearance for the product comes around six months after the company raised $5.5m in a funding round. \n Read more: Cork&#8217;s NeuroBell gets US FDA nod for AI neonatal seizure detector",
+  "category": "bigtech",
+  "source": {
+    "id": "siliconrepublic",
+    "name": "Silicon Republic",
+    "region": "eu",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://www.siliconrepublic.com/",
+    "tier": 2,
+    "feed": "https://www.siliconrepublic.com/feed"
+  },
+  "originalTitle": "Cork’s NeuroBell gets US FDA nod for AI neonatal seizure detector",
+  "originalUrl": "https://www.siliconrepublic.com/start-ups/corks-neurobell-gets-us-fda-nod-for-its-ai-neonatal-seizure-detector",
+  "author": "Suhasini Srinivasaragavan",
+  "publishedAt": "2026-12-22T15:11:44.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.275Z",
+  "readingMinutes": 1,
+  "wordCount": 18,
+  "sourceWordCount": 18,
+  "bodyHtml": "<p>US clearance for the product comes around six months after the company raised $5.5m in a funding round. </p>",
+  "summary": "US clearance for the product comes around six months after the company raised $5.5m in a funding round. \n Read more: Cork&#8217;s NeuroBell gets US FDA nod for AI neonatal seizure detector",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "eu",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "eu",
+  "lang": "en"
+}

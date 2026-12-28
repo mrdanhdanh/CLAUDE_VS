@@ -1,0 +1,51 @@
+{
+  "id": "openai-2167384f",
+  "untranslated": true,
+  "status": "raw",
+  "title": "The Den frees up 10-15 hours a week to grow with ChatGPT Work",
+  "dek": "As it opens a new location, the social club prepares grant applications in 2 hours instead of 3 days and liquor-license materials in 3 hours instead of 4 days.",
+  "category": "society",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "The Den frees up 10-15 hours a week to grow with ChatGPT Work",
+  "originalUrl": "https://openai.com/index/the-den-family-social",
+  "author": "",
+  "region": "us",
+  "lang": "en",
+  "publishedAt": "2026-10-01T00:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:18:25.514Z",
+  "readingMinutes": 1,
+  "wordCount": 29,
+  "sourceWordCount": 29,
+  "bodyHtml": "<p>As it opens a new location, the social club prepares grant applications in 2 hours instead of 3 days and liquor-license materials in 3 hours instead of 4 days.</p>",
+  "summary": "As it opens a new location, the social club prepares grant applications in 2 hours instead of 3 days and liquor-license materials in 3 hours instead of 4 days.",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "openai-b6756c0a",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Benefit Street Partners answers questions faster with Codex",
+  "dek": "Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex for code review and faster follow-ups.",
+  "category": "products",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Benefit Street Partners answers questions faster with Codex",
+  "originalUrl": "https://openai.com/index/benefit-street-partners",
+  "author": "",
+  "publishedAt": "2026-10-16T00:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.267Z",
+  "readingMinutes": 1,
+  "wordCount": 20,
+  "sourceWordCount": 20,
+  "bodyHtml": "<p>Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex for code review and faster follow-ups.</p>",
+  "summary": "Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex for code review and faster follow-ups.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

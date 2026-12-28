@@ -1,0 +1,51 @@
+{
+  "id": "openai-991ad48e",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Introducing Businesses in ChatGPT",
+  "dek": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
+  "category": "products",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Introducing Businesses in ChatGPT",
+  "originalUrl": "https://openai.com/index/introducing-businesses-chatgpt",
+  "author": "",
+  "publishedAt": "2026-11-10T10:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.874Z",
+  "readingMinutes": 1,
+  "wordCount": 19,
+  "sourceWordCount": 19,
+  "bodyHtml": "<p>Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.</p>",
+  "summary": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

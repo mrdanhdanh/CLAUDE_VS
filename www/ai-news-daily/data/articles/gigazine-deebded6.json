@@ -1,0 +1,51 @@
+{
+  "id": "gigazine-deebded6",
+  "untranslated": true,
+  "status": "raw",
+  "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
+  "dek": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。 続きを読む...",
+  "category": "products",
+  "source": {
+    "id": "gigazine",
+    "name": "GIGAZINE",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://gigazine.net/",
+    "tier": 2,
+    "feed": "https://gigazine.net/news/rss_2.0/"
+  },
+  "originalTitle": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
+  "originalUrl": "https://gigazine.net/news/20261228-amazon-instinct",
+  "author": "",
+  "publishedAt": "2026-12-28T12:15:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.026Z",
+  "readingMinutes": 1,
+  "wordCount": 2,
+  "sourceWordCount": 2,
+  "bodyHtml": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。<p><b><a href=\"https://gigazine.net/news/20261228-amazon-instinct/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">続きを読む...</a></b></p>",
+  "summary": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。 続きを読む...",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "jp",
+  "lang": "ja"
+}

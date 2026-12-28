@@ -1,0 +1,51 @@
+{
+  "id": "gigazine-e0a10407",
+  "untranslated": true,
+  "status": "raw",
+  "title": "中国の人型ロボット産業にバブルの兆候、過去2年間で30社近くが廃業",
+  "dek": "中国は人型ロボットの技術開発で先陣を切っており、人型ロボットの運動会を開催するなどして世界中の投資家の関心を引こうとしています。ところが、実世界で役に立つようなロボットはまだ数が少なく、乱立した企業の一部が倒産の危機に立たされていることが分かりました。 続きを読む...",
+  "category": "products",
+  "source": {
+    "id": "gigazine",
+    "name": "GIGAZINE",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://gigazine.net/",
+    "tier": 2,
+    "feed": "https://gigazine.net/news/rss_2.0/"
+  },
+  "originalTitle": "中国の人型ロボット産業にバブルの兆候、過去2年間で30社近くが廃業",
+  "originalUrl": "https://gigazine.net/news/20261228-china-humanoid-robot-bubble",
+  "author": "",
+  "publishedAt": "2026-12-28T08:38:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.291Z",
+  "readingMinutes": 1,
+  "wordCount": 2,
+  "sourceWordCount": 2,
+  "bodyHtml": "中国は人型ロボットの技術開発で先陣を切っており、人型ロボットの運動会を開催するなどして世界中の投資家の関心を引こうとしています。ところが、実世界で役に立つようなロボットはまだ数が少なく、乱立した企業の一部が倒産の危機に立たされていることが分かりました。<p><b><a href=\"https://gigazine.net/news/20261228-china-humanoid-robot-bubble/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">続きを読む...</a></b></p>",
+  "summary": "中国は人型ロボットの技術開発で先陣を切っており、人型ロボットの運動会を開催するなどして世界中の投資家の関心を引こうとしています。ところが、実世界で役に立つようなロボットはまだ数が少なく、乱立した企業の一部が倒産の危機に立たされていることが分かりました。 続きを読む...",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "jp",
+  "lang": "ja"
+}

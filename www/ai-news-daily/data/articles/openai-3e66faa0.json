@@ -1,0 +1,51 @@
+{
+  "id": "openai-3e66faa0",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "dek": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+  "category": "society",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Pillsbury is rethinking access to its collective legal knowledge",
+  "originalUrl": "https://openai.com/business/customer-stories/pillsbury",
+  "author": "",
+  "publishedAt": "2026-12-03T08:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.223Z",
+  "readingMinutes": 1,
+  "wordCount": 24,
+  "sourceWordCount": 24,
+  "bodyHtml": "<p>Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.</p>",
+  "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

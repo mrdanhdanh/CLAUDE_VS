@@ -1,0 +1,51 @@
+{
+  "id": "gigazine-b938aa14",
+  "untranslated": true,
+  "status": "raw",
+  "title": "2027年に起こる「AIに関する4つのトレンド」を専門家が予想",
+  "dek": "AIの発達は目覚ましく、2026年内だけでもさまざまな変化がありました。2027年に予想されているAI関連のトレンドについて、イギリスのカーディフ・メトロポリタン大学でコンピューティングおよび情報システム学科上級講師を務めるサイモン・ソーン氏が解説しています。 続きを読む...",
+  "category": "society",
+  "source": {
+    "id": "gigazine",
+    "name": "GIGAZINE",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://gigazine.net/",
+    "tier": 2,
+    "feed": "https://gigazine.net/news/rss_2.0/"
+  },
+  "originalTitle": "2027年に起こる「AIに関する4つのトレンド」を専門家が予想",
+  "originalUrl": "https://gigazine.net/news/20261228-ai-2027-trends",
+  "author": "",
+  "publishedAt": "2026-12-28T03:31:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.520Z",
+  "readingMinutes": 1,
+  "wordCount": 2,
+  "sourceWordCount": 2,
+  "bodyHtml": "AIの発達は目覚ましく、2026年内だけでもさまざまな変化がありました。2027年に予想されているAI関連のトレンドについて、イギリスのカーディフ・メトロポリタン大学でコンピューティングおよび情報システム学科上級講師を務めるサイモン・ソーン氏が解説しています。<p><b><a href=\"https://gigazine.net/news/20261228-ai-2027-trends/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">続きを読む...</a></b></p>",
+  "summary": "AIの発達は目覚ましく、2026年内だけでもさまざまな変化がありました。2027年に予想されているAI関連のトレンドについて、イギリスのカーディフ・メトロポリタン大学でコンピューティングおよび情報システム学科上級講師を務めるサイモン・ソーン氏が解説しています。 続きを読む...",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "jp",
+  "lang": "ja"
+}

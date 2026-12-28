@@ -1,0 +1,51 @@
+{
+  "id": "bloter-7fb8f178",
+  "untranslated": true,
+  "status": "raw",
+  "title": "AI 비서에 예약·쇼핑 맡기면…개보위 \"보호 책임은 사업자에\"",
+  "dek": "인공지능(AI) 에이전트가 이용자를 대신해 숙소를 예약하거나 상품을 구매하는 서비스가 확산되면서 정부가 개인정보 처리 기준을 마련했다. AI가 자율적으로 개인정보를 처리하더라도 사업자는 개인정보 보호 책임을 진다는 점을 명확히 했다.개인정보보호위원회는 28일 이 같은 내용을 담은 '에이전틱 AI 개인정보 처리 안내서'를 발간했다.",
+  "category": "policy",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "AI 비서에 예약·쇼핑 맡기면…개보위 \"보호 책임은 사업자에\"",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682567",
+  "author": "이채연 기자",
+  "publishedAt": "2026-12-28T10:00:36.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.233Z",
+  "readingMinutes": 1,
+  "wordCount": 64,
+  "sourceWordCount": 64,
+  "bodyHtml": "<p>인공지능(AI) 에이전트가 이용자를 대신해 숙소를 예약하거나 상품을 구매하는 서비스가 확산되면서 정부가 개인정보 처리 기준을 마련했다. AI가 자율적으로 개인정보를 처리하더라도 사업자는 개인정보 보호 책임을 진다는 점을 명확히 했다.개인정보보호위원회는 28일 이 같은 내용을 담은 '에이전틱 AI 개인정보 처리 안내서'를 발간했다. 올해 2월부터 전문가 36명으로 구성된 AI 프라이버시 민관 정책협의회에서 논의했으며 국내외 16개 기업·기관 인터뷰와 연구 용역, 해외 자료 검토 등을 거쳐 안내서를 마련했다.최근 피클의 '피클', 메타</p>",
+  "summary": "인공지능(AI) 에이전트가 이용자를 대신해 숙소를 예약하거나 상품을 구매하는 서비스가 확산되면서 정부가 개인정보 처리 기준을 마련했다. AI가 자율적으로 개인정보를 처리하더라도 사업자는 개인정보 보호 책임을 진다는 점을 명확히 했다.개인정보보호위원회는 28일 이 같은 내용을 담은 '에이전틱 AI 개인정보 처리 안내서'를 발간했다. 올해 2월부터 전문가 36명으로 구성된 AI 프라이버시 민관 정책협의회에서 논의했으며 국내외 16개 기업·기관 인터뷰와 연구 용역, 해외 자료 검토 등을 거쳐 안내서를 마련했다.최근 피클의 '피클', 메타",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

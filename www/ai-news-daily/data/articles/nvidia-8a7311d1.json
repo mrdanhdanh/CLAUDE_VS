@@ -1,0 +1,51 @@
+{
+  "id": "nvidia-8a7311d1",
+  "untranslated": true,
+  "status": "raw",
+  "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+  "dek": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G…",
+  "category": "bigtech",
+  "source": {
+    "id": "nvidia",
+    "name": "NVIDIA AI Blog",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://blogs.nvidia.com/blog/category/generative-ai/",
+    "tier": 2,
+    "feed": "https://blogs.nvidia.com/blog/category/generative-ai/feed/"
+  },
+  "originalTitle": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+  "originalUrl": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
+  "author": "Soma Velayutham",
+  "publishedAt": "2026-12-01T10:00:52.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.354Z",
+  "readingMinutes": 3,
+  "wordCount": 566,
+  "sourceWordCount": 566,
+  "bodyHtml": "<p><span>Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. </span></p>\n<p><span>NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. </span></p>\n<p><span>Aerial Sense includes software, developer tools, datasets and sample applications to help developers build and evaluate sensing services. Using AI techniques including Neural MTI, which helps with detecting and tracking moving targets, NVIDIA estimates up to 1.4x better detection accuracy than non-accelerated methods that combine sensing and communications. </span></p>\n<div><a href=\"https://blogs.nvidia.com/gtc-washington-dc-2026-news/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Read All NVIDIA GTC Washington, D.C., News</a></div>\n\n<p><span>The question becomes whether networks can provide these sensing capabilities while continuing to carry communications traffic.</span></p>\n<p><a href=\"https://www.linkedin.com/pulse/advanced-wireless-mission-critical-connectivity-booz-allen-hamilton-kyrle/?trackingId=yTjfsVY0R9qcxqos%2FkvK0w%3D%3D\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>Booz Allen</span></a><span> is piloting shared AI-RAN — AI-powered radio access network — infrastructure across 10 government field sites, including in three security exercises, to pilot running 5G, sensing and accelerated processing on one platform.</span></p>\n<p><a href=\"https://www.deepsig.ai/real-time-ai-and-sensing-into-the-ran-with-open-dapps/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>DeepSig </span></a><span>is developing open dApps for the OCUDU Initiative that bring real-time sensing into radio networks. <a href=\"https://www.unikie.com/stories/real-time-jamming-detection-to-nvidia-ai-ran-platform/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Unikie</a> is developing an application to detect jamming on Nokia and NVIDIA-powered AI-RAN.</span></p>\n<p><a href=\"https://www.wnc.com.tw/en/news/wnc-32t32r-massive-mimo-o-ru-nvidia-aerial-6g/detail\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>WNC</span></a><span> is contributing radio hardware for antenna-level sensing, giving developers a path to process raw radio samples with NVIDIA accelerated computing. </span><a href=\"https://blog.viavisolutions.com/2026/12/01/viavi-validates-nvidia-aerial-sense-the-digital-twin/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>VIAVI</span></a><span> provides solutions to test designs built on Aerial Sense from device to digital twin, including repeatable channel emulation, realistic device and traffic load, and city-scale network simulation.</span></p>\n<h2><b>Turning Connected Cameras and Robots Into Operational Insight</b></h2>\n<p><span>At </span><span>AEG Dignity Health Sports Park, home of Major League Soccer’s LA Galaxy,</span><span> physical AI is helping manage parking in a pilot deployment. </span></p>\n<p><span>T-Mobile</span><span> provides the service, </span><a href=\"https://www.nokia.com/newsroom/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>Nokia</span></a><span> integrates its 5G anyRAN software and </span><span>Vaidio’s</span><span> vision application runs on the </span><a href=\"https://www.nvidia.com/en-us/industries/telecommunications/ai-ran/arc-family/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>NVIDIA Aerial RAN Computer</span></a><span>. Vehicle counts, occupancy information and heatmaps help teams direct fans to open parking spaces and identify blocked emergency lanes or wrong-way vehicles. </span></p>\n<p><span>The venue architecture includes Dell computing systems and NVIDIA RTX PRO GPUs, the NVIDIA Metropolis Blueprint for video search and summarization and NVIDIA Cosmos open world models. </span></p>\n<p><a href=\"https://www.serverobotics.com/blog/beyond-code-why-every-robot-needs-a-backstory/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>Serve Robotics</span></a><span> has deployed connected robots for interactive fan experiences on the same platform. NVIDIA Cosmos open world models and Nemotron speech models running on the NVIDIA Aerial RAN Computer at the network edge help them converse with fans nearly 2x faster than running the models in the cloud.</span></p>\n<p><span>Wireless startup </span><a href=\"https://highway9.com/nvidia-gtc-dc-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>Highway 9 Networks</span></a><span> is piloting private 5G and edge AI at one of America’s largest automotive manufacturing facilities. NVIDIA Cosmos models run alongside a CUDA-accelerated 5G stack on </span><a href=\"https://www.nvidia.com/en-us/industries/telecommunications/ai-ran/arc-family/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>NVIDIA Aerial RAN Computer</span></a><span>, helping autonomous mobile robots reason about their surroundings and plan routes beyond predefined paths while conserving battery life and maintaining reliable connectivity.</span></p>\n<h2><b>Building the Path From 5G to 6G</b></h2>\n<p><a href=\"https://news.northeastern.edu/2026/12/01/nvidia-wireless-data-center-6g/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>Northeastern University</span> </a><span>and NVIDIA are planning to build an AI-native 6G supercomputing testbed, Colosseum 2.0. </span></p>\n<p><span>The facility will combine NVIDIA AI Aerial open source software, GB300 NVL72 clusters and Aerial RAN Computer systems for training, simulation and wireless emulation. </span></p>\n<p><span>Researchers could simulate the country’s wireless network in a digital twin in under two minutes and validate new models on live networks in hours or days instead of months. Northeastern estimates the facility could serve up to 3,000 researchers in its first three years. </span></p>\n<p><i><span>Developers </span></i><a href=\"https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><i><span>can start building today</span></i></a><i><span> with NVIDIA Aerial Sense software, tools, datasets and sample applications.</span></i></p>\n<div>\n<div>\n<div><i>Livestream the NVIDIA GTC Washington, D.C., </i><i><span><a href=\"https://www.nvidia.com/gtc/dc/spotlight-sessions/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">spotlight sessions</a></span></i><i> from NVIDIA leaders and </i><i><span><a href=\"https://www.nvidia.com/gtc/dc/session-catalog/?\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">explore sessions</a></span></i><i><i>.</i></i></div>\n</div>\n</div>\n\n<div><a href=\"https://blogs.nvidia.com/gtc-washington-dc-2026-news/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Read All NVIDIA GTC Washington, D.C., News</a></div>",
+  "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets [&#8230;]",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

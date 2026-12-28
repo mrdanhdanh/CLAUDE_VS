@@ -1,0 +1,51 @@
+{
+  "id": "openai-d2b5b29b",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Our approach to EU text provenance rules",
+  "dek": "How OpenAI is approaching text watermarking under EU rules. Learn where watermarks apply, how detection works, and why access starts with researchers.",
+  "category": "products",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Our approach to EU text provenance rules",
+  "originalUrl": "https://openai.com/index/eu-text-provenance",
+  "author": "",
+  "region": "us",
+  "lang": "en",
+  "publishedAt": "2026-10-05T15:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:18:25.486Z",
+  "readingMinutes": 1,
+  "wordCount": 22,
+  "sourceWordCount": 22,
+  "bodyHtml": "<p>How OpenAI is approaching text watermarking under EU rules. Learn where watermarks apply, how detection works, and why access starts with researchers.</p>",
+  "summary": "How OpenAI is approaching text watermarking under EU rules. Learn where watermarks apply, how detection works, and why access starts with researchers.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

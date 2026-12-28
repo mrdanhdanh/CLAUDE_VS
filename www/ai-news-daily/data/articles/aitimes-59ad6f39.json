@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-59ad6f39",
+  "untranslated": true,
+  "status": "raw",
+  "title": "카카오모빌리티, 서울 자율주행 플랫폼 재선정…레벨4 대비한다",
+  "dek": "카카오모빌리티(대표 류긍선)는 서울시 자율주행자동차 운송플랫폼 민간사업자에 재선정됐다고 28일 밝혔다.카카오모빌리티 측은 재선정을 계기로 호출 플랫폼과 24시간 통합 관제·자체 종단간(E2E) 주행 기술을 결합해 레벨4 자율주행 서비스 표준 구축에 속도를 낼 계획이다.지난 2년간 '카카오 T'로 서울시 자율주행 서비스를 운영하며, '자율주행 통합 관제시스템(AICS)'을 구축한 이 회사는 지난 3월부터는 자체…",
+  "category": "products",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "카카오모빌리티, 서울 자율주행 플랫폼 재선정…레벨4 대비한다",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218919",
+  "author": "김해원 기자",
+  "publishedAt": "2026-12-28T04:35:57.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.454Z",
+  "readingMinutes": 1,
+  "wordCount": 63,
+  "sourceWordCount": 63,
+  "bodyHtml": "<p>카카오모빌리티(대표 류긍선)는 서울시 자율주행자동차 운송플랫폼 민간사업자에 재선정됐다고 28일 밝혔다.카카오모빌리티 측은 재선정을 계기로 호출 플랫폼과 24시간 통합 관제·자체 종단간(E2E) 주행 기술을 결합해 레벨4 자율주행 서비스 표준 구축에 속도를 낼 계획이다.지난 2년간 '카카오 T'로 서울시 자율주행 서비스를 운영하며, '자율주행 통합 관제시스템(AICS)'을 구축한 이 회사는 지난 3월부터는 자체 기술 기반 차량으로 강남 심야 자율주행차를 직접 운행하고 있다. 강남 심야 자율차는 카카오 T에서 택시처럼 호출할 수 있다.</p>",
+  "summary": "카카오모빌리티(대표 류긍선)는 서울시 자율주행자동차 운송플랫폼 민간사업자에 재선정됐다고 28일 밝혔다.카카오모빌리티 측은 재선정을 계기로 호출 플랫폼과 24시간 통합 관제·자체 종단간(E2E) 주행 기술을 결합해 레벨4 자율주행 서비스 표준 구축에 속도를 낼 계획이다.지난 2년간 '카카오 T'로 서울시 자율주행 서비스를 운영하며, '자율주행 통합 관제시스템(AICS)'을 구축한 이 회사는 지난 3월부터는 자체 기술 기반 차량으로 강남 심야 자율주행차를 직접 운행하고 있다. 강남 심야 자율차는 카카오 T에서 택시처럼 호출할 수 있다.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

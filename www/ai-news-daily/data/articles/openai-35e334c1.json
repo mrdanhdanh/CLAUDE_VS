@@ -1,0 +1,51 @@
+{
+  "id": "openai-35e334c1",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Introducing GPT-6.1 Terra",
+  "dek": "Delivering fast and capable computer use at scale",
+  "category": "models",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Introducing GPT-6.1 Terra",
+  "originalUrl": "https://openai.com/index/introducing-gpt-6-1-terra",
+  "author": "",
+  "publishedAt": "2026-10-26T18:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.156Z",
+  "readingMinutes": 1,
+  "wordCount": 8,
+  "sourceWordCount": 8,
+  "bodyHtml": "<p>Delivering fast and capable computer use at scale</p>",
+  "summary": "Delivering fast and capable computer use at scale",
+  "contentSource": "summary",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-d6531340",
+  "untranslated": true,
+  "status": "raw",
+  "title": "하버드·스탠퍼드 연구진, 클로드 생물학 가설 비판...\"시간 낭비\"",
+  "dek": "앤트로픽이 최대 1억달러를 지원하기로 한 AI 생성 생물학 가설에 대해 하버드대학교와 스탠퍼드대학교 연구진이 강하게 비판했다. '클로드'가 기본적인 생물학 지식을 갖추고도 이를 제대로 고려하지 않은 채 그럴듯한 가설을 제시해, 과학자들의 시간과 연구 자원을 낭비하게 만들 수 있다는 지적이다.하버드대 분자·세포생물학 박사과정생 하오쉬안 탕은 21일 X를 통해 \"앤트로픽의 클로드 컨젝처즈에서 중대한 생물학적…",
+  "category": "models",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "하버드·스탠퍼드 연구진, 클로드 생물학 가설 비판...\"시간 낭비\"",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218898",
+  "author": "박찬 기자",
+  "publishedAt": "2026-12-27T07:37:10.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.857Z",
+  "readingMinutes": 1,
+  "wordCount": 65,
+  "sourceWordCount": 65,
+  "bodyHtml": "<p>앤트로픽이 최대 1억달러를 지원하기로 한 AI 생성 생물학 가설에 대해 하버드대학교와 스탠퍼드대학교 연구진이 강하게 비판했다. '클로드'가 기본적인 생물학 지식을 갖추고도 이를 제대로 고려하지 않은 채 그럴듯한 가설을 제시해, 과학자들의 시간과 연구 자원을 낭비하게 만들 수 있다는 지적이다.하버드대 분자·세포생물학 박사과정생 하오쉬안 탕은 21일 X를 통해 \"앤트로픽의 클로드 컨젝처즈에서 중대한 생물학적 오류를 발견했다\"라며 \"모두의 시간을 낭비하고 있다\"라고 비판했다.이어 23일 하버드대 지샤오 졸린 왕, 스탠퍼드대 아베 보한 후</p>",
+  "summary": "앤트로픽이 최대 1억달러를 지원하기로 한 AI 생성 생물학 가설에 대해 하버드대학교와 스탠퍼드대학교 연구진이 강하게 비판했다. '클로드'가 기본적인 생물학 지식을 갖추고도 이를 제대로 고려하지 않은 채 그럴듯한 가설을 제시해, 과학자들의 시간과 연구 자원을 낭비하게 만들 수 있다는 지적이다.하버드대 분자·세포생물학 박사과정생 하오쉬안 탕은 21일 X를 통해 \"앤트로픽의 클로드 컨젝처즈에서 중대한 생물학적 오류를 발견했다\"라며 \"모두의 시간을 낭비하고 있다\"라고 비판했다.이어 23일 하버드대 지샤오 졸린 왕, 스탠퍼드대 아베 보한 후",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

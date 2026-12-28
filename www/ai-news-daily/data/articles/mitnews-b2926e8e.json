@@ -1,0 +1,51 @@
+{
+  "id": "mitnews-b2926e8e",
+  "untranslated": true,
+  "status": "raw",
+  "title": "New approach enables physically consistent AI models of chaotic systems",
+  "dek": "Enforcing physics-based constraints prevents AI models from generating unreliable predictions for complex nonlinear systems in weather, climate, and turbulent flows.",
+  "category": "models",
+  "source": {
+    "id": "mitnews",
+    "name": "MIT News AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://news.mit.edu/topic/artificial-intelligence2",
+    "tier": 2,
+    "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+  },
+  "originalTitle": "New approach enables physically consistent AI models of chaotic systems",
+  "originalUrl": "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
+  "author": "David Chandler | Laboratory for Information and Decision Systems",
+  "publishedAt": "2026-11-20T20:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.522Z",
+  "readingMinutes": 6,
+  "wordCount": 1180,
+  "sourceWordCount": 1180,
+  "bodyHtml": "<p>Modeling of complex, chaotic processes such as weather and climate patterns and turbulent flows in aviation or in ocean currents has advanced enormously in recent years. However, such models are still prone to drift into physically impossible predictions over time.</p><p>Now, researchers with MIT’s Laboratory for Information and Decision Systems (LIDS) have found a way to introduce physics-based restrictions on machine learning models that can ensure that such models never exceed realistic bounds, based on what is actually possible in the real world. This new approach, using information that is now being made freely available by the team, could significantly improve the usefulness and reliability of such models, which besides climate and weather are also used in a wide range of industrial processes, aeronautics, and hydrology.</p><p>The new findings are <a href=\"https://www.pnas.org/doi/10.1073/pnas.2533077123\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">published</a> in the <em>Proceedings of the National Academy of Sciences (PNAS)</em> in a paper by MIT graduate student Sunbochen Tang and MIT professors Navid Azizan and Themistoklis Sapsis.&nbsp;</p><p>“Lack of guarantees for a bounded response has always been a major obstacle on formulating data-driven models for complex nonlinear systems,” says Sapsis, a professor of mechanical engineering and LIDS affiliate. The approach the team has developed, he says, “paves the way for applying the most advanced machine-learning architectures for prediction and control in a plethora of real-world problems, even those characterized by intrinsic instabilities.”</p><p>Developing reliable models for complex dynamical systems is important across many domains.&nbsp;In fluid dynamics, turbulent flows can disrupt air travel, reduce the efficiency of wind turbines, and affect fuel economy of vehicles. Similarly, in weather forecasting, the chaotic nature of atmospheric dynamics makes accurate long-term predictions difficult.&nbsp;</p><p>“Tiny differences in the starting conditions can lead to dramatically different outcomes in a chaotic system,” Azizan says. “That makes predicting its behavior far into the future extremely difficult.” And yet, there are always physical constraints on the kinds of changes that are possible in the real world.</p><p>“Chaos does not mean anything can happen. These systems often remain bounded, and their models should, too.” But how to introduce those boundaries into the models has been a thorny problem, says Azizan, the Hayes Associate Professor in the Department of Mechanical Engineering and the Institute for Data, Systems, and Society, and a principal investigator in LIDS.</p><p>“A model can match the data over a short period and still fail when you let it run for a long time,” he says. “Small errors can accumulate until the simulation produces values that grow without limit,” producing predictions that could never actually occur in real systems.</p><p>“It’s a fundamental problem with many of the existing machine learning models,” he says. “It’s a question that comes up frequently in different domains: how can we embed physical constraints into these models in a way that preserves their flexibility, but ensures physically meaningful outputs?”</p><p>“We want to preserve the chaos without the artificial runaway behavior that the real system does not have,” he says. “Our approach gives the model room to learn complex dynamics while guaranteeing that its trajectories stay bounded.” This is the first work that establishes such formal guarantees for machine learning models of chaos.</p><p>Previous attempts to prevent unrealistic results from such models have often been based on “imposing penalties or incentives during training,” says Tang, a doctoral student in the Department of Aeronautics and Astronautics and LIDS, using functions that are often designed based on privileged information about the system. But as these only apply during the training process for the model, “there’s no guarantee that the model will satisfy the underlying constraints intended by such incentives at test time” once it is dealing with new inputs when it is actually used. “The model could still produce unbounded predictions,” he says.</p><p>To illustrate why simply imposing arbitrary limits would not be a satisfactory solution to the prediction stability issue, Tang explains, “you can cap the predictions, for example, by setting an arbitrary limit on physical quantities, such as 100 degrees for temperature. That’s one possible way to keep predictions bounded, but it could restrict the model from representing complex and nontrivial features that should be learned directly from the data.”</p><p>He says that “what sets our approach apart is that we formulate energy-based constraints. We let the model learn an energy-like function,” based on real-world chaotic systems, where energy dissipation helps keep trajectories bounded despite their complex behaviors. “Specifically, the model learns an energy-like function, along with a boundary where its chaotic behavior should be confined to. We then add a projection layer, a component that adjusts how the model predicts the system will evolve, to enforce energy dissipation as a hard constraint. Outside this boundary, the energy-like quantity must decrease, so the simulated system is drawn toward the bounded region. That way, we can establish theoretical guarantees that the model prediction remains bounded over arbitrarily long forecast windows.”</p><p>The team tested their approach on a variety of different well-known physical systems, ranging from simple textbook cases to highly complex multidimensional systems, and found that their approach closely matched the true outcomes, while conventional approaches soon deviated into impossible predictions.</p><p>Azizan adds that “the fundamental difference between our approach and the existing approaches is what we call hard constraining versus soft constraining.” While many of the current approaches “try to incentivize the model to satisfy the constraints, they’re not treated as hard constraints. Our approach is based on the concept of hard-constrained neural networks,” so that what comes out “is always physically consistent, even if it’s a completely new case the model hasn’t seen.”</p><p>“AI models shine in scenarios where there’s a large amount of data available,” Azizan says, for example with images or with text, both of which are abundantly available on the internet. However, he says, “for a lot of physical systems, data is not as abundant.” For such cases where the data is limited, he says, “these physics-constrained approaches can help a lot, because the physics of the problem is another source of information.”</p><p>The new approach is broadly useful for any chaotic systems. “This is readily applicable to a wide range of neural network architectures,” Tang says. They plan to continue testing it on ever-larger systems. “We’re trying to see how well this would work on data-driven models of realistic weather systems.”</p><p>“The projection layer is modular: it is model-agnostic and can work with different neural network architectures,” Azizan says. “We hope other researchers and practitioners will build on it and test it on larger and even more complex problems.” The paper, along with open-source code, is <a href=\"https://www.pnas.org/doi/10.1073/pnas.2533077123\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">now accessible online at PNAS</a>.</p><p>A <a href=\"https://proceedings.mlr.press/v331/goertzen26a.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">follow-up work</a> this year by members of the team was presented at the Learning for Dynamics and Control conference. The paper won the conference’s Best Paper Award.</p><p>“Trustworthy and reliable AI needs more than just evidence that a model usually works,” Azizan says. “For high-stakes applications, you need guarantees about the properties that must always hold. In this work, we established one such guarantee: boundedness. Our broader goal is to make principles part of how AI models are built, not just how they are tested.”</p>",
+  "summary": "Enforcing physics-based constraints prevents AI models from generating unreliable predictions for complex nonlinear systems in weather, climate, and turbulent flows.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "deepmind-f3b98ebd",
+  "untranslated": true,
+  "status": "raw",
+  "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+  "dek": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+  "category": "products",
+  "source": {
+    "id": "deepmind",
+    "name": "Google DeepMind",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://deepmind.google/discover/blog/",
+    "tier": 1,
+    "feed": "https://deepmind.google/blog/rss.xml"
+  },
+  "originalTitle": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+  "originalUrl": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+  "author": "",
+  "publishedAt": "2026-12-10T13:59:25.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.991Z",
+  "readingMinutes": 1,
+  "wordCount": 15,
+  "sourceWordCount": 15,
+  "bodyHtml": "<p>AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.</p>",
+  "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

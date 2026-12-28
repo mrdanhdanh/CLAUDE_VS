@@ -1,0 +1,51 @@
+{
+  "id": "openai-37e4452e",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+  "dek": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
+  "category": "models",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Cogent and OpenAI build cyber defense factories for enterprises",
+  "originalUrl": "https://openai.com/index/cogent-security",
+  "author": "",
+  "publishedAt": "2026-11-10T00:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.889Z",
+  "readingMinutes": 1,
+  "wordCount": 14,
+  "sourceWordCount": 14,
+  "bodyHtml": "<p>Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.</p>",
+  "summary": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

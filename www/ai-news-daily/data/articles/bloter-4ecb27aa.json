@@ -1,0 +1,51 @@
+{
+  "id": "bloter-4ecb27aa",
+  "untranslated": true,
+  "status": "raw",
+  "title": "엔비디아 신용등급 '강등'…韓 AI 인프라 기업 자금조달 시험대",
+  "dek": "글로벌 인공지능(AI) 반도체 시장을 주도하는 엔비디아의 신용등급이 하락하면서 국내 네오클라우드 업계에 미칠 영향에 관심이 쏠린다. 국제 신용평가사 스탠더드앤드푸어스(S&P)가 엔비디아의 협력사 및 고객사에 대한 신용지원 확대를 추가 강등 요인으로 지목하면서 AI 인프라 산업 전반의 자금조달 여건이 악화될 수 있다는 우려가 나온다.",
+  "category": "bigtech",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "엔비디아 신용등급 '강등'…韓 AI 인프라 기업 자금조달 시험대",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682566",
+  "author": "김가영 기자",
+  "publishedAt": "2026-12-28T08:44:04.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.287Z",
+  "readingMinutes": 1,
+  "wordCount": 68,
+  "sourceWordCount": 68,
+  "bodyHtml": "<p>글로벌 인공지능(AI) 반도체 시장을 주도하는 엔비디아의 신용등급이 하락하면서 국내 네오클라우드 업계에 미칠 영향에 관심이 쏠린다. 국제 신용평가사 스탠더드앤드푸어스(S&amp;P)가 엔비디아의 협력사 및 고객사에 대한 신용지원 확대를 추가 강등 요인으로 지목하면서 AI 인프라 산업 전반의 자금조달 여건이 악화될 수 있다는 우려가 나온다. 금융시장이 AI 인프라 투자에 대한 위험 평가를 강화할 경우 외부 자본을 활용해 대규모 그래픽처리장치(GPU) 확보에 나선 국내 기업들의 사업 확장에도 변수가 될 전망이다. 매출 두 배 늘었는데 신용등급</p>",
+  "summary": "글로벌 인공지능(AI) 반도체 시장을 주도하는 엔비디아의 신용등급이 하락하면서 국내 네오클라우드 업계에 미칠 영향에 관심이 쏠린다. 국제 신용평가사 스탠더드앤드푸어스(S&P)가 엔비디아의 협력사 및 고객사에 대한 신용지원 확대를 추가 강등 요인으로 지목하면서 AI 인프라 산업 전반의 자금조달 여건이 악화될 수 있다는 우려가 나온다. 금융시장이 AI 인프라 투자에 대한 위험 평가를 강화할 경우 외부 자본을 활용해 대규모 그래픽처리장치(GPU) 확보에 나선 국내 기업들의 사업 확장에도 변수가 될 전망이다. 매출 두 배 늘었는데 신용등급",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

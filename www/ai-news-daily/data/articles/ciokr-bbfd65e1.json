@@ -1,0 +1,51 @@
+{
+  "id": "ciokr-bbfd65e1",
+  "untranslated": true,
+  "status": "raw",
+  "title": "AI is embedding intelligence and efficiency into the IT operations landscape at lower costs",
+  "dek": "Enterprise technology architectures have undergone significant change over the last decade as core technology hardware infrastructure adapted to the cloud, ‘software-defined’ protocols became prevalent, applications became modular…",
+  "category": "bigtech",
+  "source": {
+    "id": "ciokr",
+    "name": "CIO Korea",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.ciokorea.com/",
+    "tier": 2,
+    "feed": "https://www.ciokorea.com/rss/"
+  },
+  "originalTitle": "AI is embedding intelligence and efficiency into the IT operations landscape at lower costs",
+  "originalUrl": "https://www.cio.com/article/4265171/ai-is-embedding-intelligence-and-efficiency-into-the-it-operations-landscape-at-lower-costs.html",
+  "author": "",
+  "publishedAt": "2026-12-25T08:43:53.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.953Z",
+  "readingMinutes": 12,
+  "wordCount": 753,
+  "sourceWordCount": 753,
+  "bodyHtml": "<div>\n\n<div>\n <div>\n <div>\n\n<p>Enterprise technology architectures have undergone significant change over the last decade as core technology hardware infrastructure adapted to the cloud, ‘software-defined’ protocols became prevalent, applications became modular &amp; agile with microservices and technology access was routed via multiple interfaces. This has 2 implications for CIOs – One, the complexity of managing IT architecture has increased and two, the demands on what technology should deliver to business have also increased. Accordingly, CIOs have to adapt to the changing needs of business by reimagining the way they build, manage, govern and deliver IT operations for the benefit of the business. KPIs such as Mean Time to Resolve (MTTR) are passé and CIOs need to track contributions to customer experience &amp; revenue growth, among others.     </p>\n\n<p>Making technology agile, proactive and intelligent to deliver better customer experience and aid revenue growth is therefore the holy grail. Wipro &amp; IBM’s joint solution to enable enterprises reimagine IT operations provides a credible platform for enterprises to undertake this journey. While IPA &amp; RPA automate existing journeys, this agentic AI-powered solution allows enterprises to break silos within large technology teams and redefine processes to deliver value. By enabling intelligent agents to reason, collaborate, orchestrate workflows and take actions across previously disconnected systems and teams, enterprises can move beyond automating individual tasks to transform end-to-end IT operations. The solution combines IBM’s strengths in AI and automation, governance, agent management and observability with Wipro’s expertise in managed services, domain &amp; industry experience and transformation projects.   </p>\n\n&gt;\n<p>Clients have already experienced significant benefits by implementing this ‘deployment-ready’ solution. Mayur Shah, GM &amp; Global Head – platform engineering and innovation at Wipro, cites several examples of clients reaping significant benefits by implementing the solution, such as the $18 mn savings over 3 years by a client, in a cost optimization exercise. For another client in the BFSI domain with an IT transformation mandate, the solution is transforming IT operations with foundation agents managing all basic workflows, breaking silos and then will move into the next phase of delivering business metrics. ROI is established early in the lifecycle which is sustained as the AI keeps learning from current data and keeps correcting itself. The ability to quickly build agents that are aligned to business workloads drives ROI as the enterprise moves from a reactive stance to a proactive stance.  </p>\n\n<p>Soumitra Limaye, Global Leader – IBM Service Partners &amp; WW Service Engineering Lab, emphasizes that enterprises must be mindful of the level of autonomy accorded to AI agents and believes a robust orchestration and governance layer is critical to ensure unintended agent actions do not result in financial, reputational or regulatory risks. He also cautions that enterprises should prioritize the business value delivered by AI over the speed of adoption, focusing on deploying agents against clearly defined business outcomes.  </p>\n\n<p>The solution amplifies this value by correlating signals across disparate systems and workflows in real time, enabling agents to identify potential issues and initiate corrective action before they disrupt business operations. This shift from reactive problem resolution to proactive prevention allows enterprises to move beyond traditional IT metrics such as MTTR towards business outcomes, including improved customer experience, operational efficiency and revenue growth. He reiterates “<em>The real value of agentic AI is not in creating autonomous IT operations. It is in creating IT operations that are intelligent enough to understand business priorities, anticipate problems and act before technology issues become business problems</em>”  </p>\n\n<p>In summary, CIOs need to transform IT operations not only to manage the constantly evolving technology landscape but also to meet business requirements. In future, we may have fully autonomous agentic AI that manages everything seamlessly but for now, partnering with technology leaders to implement proven solutions that put an enterprise firmly on the transformation path seems to be the best way forward.  </p>\n\n<p><strong>About IBM  </strong></p>\n\n<p>IBM is a leading provider of global hybrid cloud and AI, and consulting expertise. We help clients in more than 175 countries capitalize on insights from their data, streamline business processes, reduce costs and gain the competitive edge in their industries. Thousands of governments and corporate entities in critical infrastructure areas such as financial services, telecommunications and healthcare rely on IBM’s hybrid cloud platform and Red Hat OpenShift to affect their digital transformations quickly, efficiently and securely. IBM’s breakthrough innovations in AI, quantum computing, industry-specific cloud solutions and consulting deliver open and flexible options to our clients. All of this is backed by IBM’s long-standing commitment to trust, transparency, responsibility, inclusivity and service.  </p>\n\n<p> Visit <a href=\"https://www.ibm.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">www.ibm.com</a> for more information.  </p>\n\n</div></div></div>\n</div>",
+  "summary": "Enterprise technology architectures have undergone significant change over the last decade as core technology hardware infrastructure adapted to the cloud, ‘software-defined’ protocols became prevalent, applications became modular &amp; agile with microservices and technology access was routed via multiple interfaces. This has 2 implications for CIOs – One, the complexity of managing IT architecture has increased and two, the demands on what technology should deliver to business have also increased. Accordingly, CIOs have to adapt to the changing needs of business by reimagining the way they b",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "deepmind-426d0015",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "dek": "",
+  "category": "models",
+  "source": {
+    "id": "deepmind",
+    "name": "Google DeepMind",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://deepmind.google/discover/blog/",
+    "tier": 1,
+    "feed": "https://deepmind.google/blog/rss.xml"
+  },
+  "originalTitle": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "originalUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+  "author": "",
+  "publishedAt": "2026-12-16T20:03:38.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.720Z",
+  "readingMinutes": 1,
+  "wordCount": 0,
+  "sourceWordCount": 0,
+  "bodyHtml": "",
+  "summary": "",
+  "contentSource": "none",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "openai-277870ff",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Scaling Git at OpenAI",
+  "dek": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.",
+  "category": "products",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Scaling Git at OpenAI",
+  "originalUrl": "https://openai.com/index/scaling-git-at-openai",
+  "author": "",
+  "publishedAt": "2026-11-02T15:30:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.063Z",
+  "readingMinutes": 1,
+  "wordCount": 17,
+  "sourceWordCount": 17,
+  "bodyHtml": "<p>How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.</p>",
+  "summary": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

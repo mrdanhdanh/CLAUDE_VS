@@ -1,0 +1,51 @@
+{
+  "id": "qbitai-edd26436",
+  "untranslated": true,
+  "status": "raw",
+  "title": "刚刚，中国第一家年销百万的新势力诞生了",
+  "dek": "在慢行业里做确定的事",
+  "category": "products",
+  "source": {
+    "id": "qbitai",
+    "name": "量子位 QbitAI",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://www.qbitai.com/",
+    "tier": 1,
+    "feed": "https://www.qbitai.com/feed"
+  },
+  "originalTitle": "刚刚，中国第一家年销百万的新势力诞生了",
+  "originalUrl": "https://www.qbitai.com/2026/12/519965.html",
+  "author": "杰西卡",
+  "region": "cn",
+  "lang": "zh",
+  "publishedAt": "2026-12-28T11:49:55.000Z",
+  "ingestedAt": "2026-12-28T14:18:25.404Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>在慢行业里做确定的事</p>",
+  "summary": "在慢行业里做确定的事",
+  "contentSource": "summary",
+  "tags": [
+    "products",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

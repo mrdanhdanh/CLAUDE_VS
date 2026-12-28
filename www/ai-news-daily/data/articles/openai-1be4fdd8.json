@@ -1,0 +1,51 @@
+{
+  "id": "openai-1be4fdd8",
+  "untranslated": true,
+  "status": "raw",
+  "title": "OpenAI to acquire Pierre Computer Company, Inc.",
+  "dek": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code.",
+  "category": "bigtech",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "OpenAI to acquire Pierre Computer Company, Inc.",
+  "originalUrl": "https://openai.com/index/openai-to-acquire-pierre",
+  "author": "",
+  "publishedAt": "2026-11-04T14:30:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.978Z",
+  "readingMinutes": 1,
+  "wordCount": 15,
+  "sourceWordCount": 15,
+  "bodyHtml": "<p>OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code.</p>",
+  "summary": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code.",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "techeu-a797eb34",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Sablefell raises $7M pre-seed as Europe weighs reliance on overseas cyber AI",
+  "dek": "Sablefell, a British cybersecurity company developing AI defences for critical infrastructure operators, large enterprises and government bodies, has raised $7 million in pre-seed funding to build a U...",
+  "category": "bigtech",
+  "source": {
+    "id": "techeu",
+    "name": "Tech.eu",
+    "region": "eu",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://tech.eu/",
+    "tier": 2,
+    "feed": "https://tech.eu/feed/"
+  },
+  "originalTitle": "Sablefell raises $7M pre-seed as Europe weighs reliance on overseas cyber AI",
+  "originalUrl": "https://tech.eu/2026/12/18/sablefell-raises-7m-as-europe-weighs-reliance-on-overseas-cyber-ai",
+  "author": "Cate Lawrence",
+  "publishedAt": "2026-12-18T09:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.646Z",
+  "readingMinutes": 2,
+  "wordCount": 419,
+  "sourceWordCount": 419,
+  "bodyHtml": "<p><a href=\"https://sablefell.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Sablefell</a>, a British cybersecurity company developing AI defences for critical infrastructure operators, large enterprises and government bodies, has raised $7 million in pre-seed funding to build a UK-developed defensive capability for organisations facing a faster-moving cyber threat landscape. </p>\n<p>Founded by Daniel Pointon and Dr Felix Laumann, Sablefell brings together experience in cyber threat detection, defence and AI. Pointon began his career in threat detection before working on defence projects at Palantir; Laumann led Mimecast’s AI team. </p>\n<p>Defensive cyber models are likely to become a critical component of national security, making dependence on overseas providers a strategic vulnerability. </p>\n<p>There is an established precedent for US restrictions on international access to cybersecurity technologies: US export controls limited the overseas availability of strong cryptography in the 1990s, and temporary restrictions on Anthropic’s Mythos model in June demonstrated that AI models can face similar constraints. For the middle powers, maintaining reliable access to these capabilities is therefore a matter of national resilience. Sablefell is developing its defensive models in the UK to protect organisations worldwide.</p>\n<p>According to Daniel Pointon, what once demanded specialist expertise can now be attempted by teenagers with jailbroken models, at far greater scale. </p>\n<blockquote><p> “Cyber capabilities have a tendency to be export-controlled by the US and China, and Europe cannot assume defensive AI built elsewhere will always be available when it needs it. <br><br>We’re building that capability in the UK for the organisations the world depends on most.” <br> </p></blockquote>\n<p>Felix Laumann, co-founder of Sablefell, contends that we’re at a crucial moment for cybersecurity. </p>\n<blockquote><p>\"Some vulnerabilities are being exploited before they’re publicly disclosed, leaving organisations with little warning and no immediately available patch to apply. <br> </p></blockquote>\n<blockquote><p>AI is helping attackers find and exploit weaknesses faster and at greater scale. Organisations need to stop malicious activity as it happens, rather than relying on disclosure and patching to protect themselves.” <br> </p></blockquote>\n<p><a href=\"https://tech.eu/2026/09/11/luca-bocchio-joins-balderton-as-partner-after-more-than-a-decade-in-european-vc/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Balderton</a> led the round, with participation from <a href=\"https://tech.eu/2025/11/20/mirantus-health-lands-eur55m-to-bring-faster-eye-screening-to-1000-locations/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Revent</a>, Seedcamp and Entrepreneurs First, alongside angel investors. <br> </p>\n<p>James Wise, partner at Balderton, said: </p>\n<blockquote><p>“Daniel and Felix bring experience from two sides of the problem: Daniel from defence projects at Palantir and cyber threat detection at Netcraft, and Felix from leading Mimecast’s AI team and seeing how large language models made targeted social-engineering attacks more convincing and easier to scale. <br> </p></blockquote>\n<blockquote><p>They are using this experience to build frontier defensive cyber models which are then tailored to the systems organisations actually run.” <br> </p></blockquote>\n<p>Sablefell will use the funding to develop its models and simulation platform, expand its engineering team and begin deploying its technology with customers across Europe. <br><br></p>",
+  "summary": "Sablefell, a British cybersecurity company developing AI defences for critical infrastructure operators, large enterprises and government bodies, has raised $7 million in pre-seed funding to build a U...",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "eu",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "eu",
+  "lang": "en"
+}

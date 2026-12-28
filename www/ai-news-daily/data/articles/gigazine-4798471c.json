@@ -1,0 +1,51 @@
+{
+  "id": "gigazine-4798471c",
+  "untranslated": true,
+  "status": "raw",
+  "title": "SKハイニックスが8層32GBの「HBM4E」量産を前倒しで開始",
+  "dek": "韓国の半導体大手・SKハイニックスが32Gbit DRAMを8枚積層した32GB容量の高帯域幅メモリ(HBM)「HBM4E」の開発を完了して量産を開始したと発表しました。当初は12層製品の市場投入を目指していましたが、需要集中のため8層製品の量産スケジュールを前倒しした形です。 続きを読む...",
+  "category": "products",
+  "source": {
+    "id": "gigazine",
+    "name": "GIGAZINE",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://gigazine.net/",
+    "tier": 2,
+    "feed": "https://gigazine.net/news/rss_2.0/"
+  },
+  "originalTitle": "SKハイニックスが8層32GBの「HBM4E」量産を前倒しで開始",
+  "originalUrl": "https://gigazine.net/news/20261227-sk-hynix-begins-mass-production-of-hbm4e",
+  "author": "",
+  "publishedAt": "2026-12-27T12:31:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.798Z",
+  "readingMinutes": 1,
+  "wordCount": 3,
+  "sourceWordCount": 3,
+  "bodyHtml": "韓国の半導体大手・SKハイニックスが32Gbit DRAMを8枚積層した32GB容量の高帯域幅メモリ(HBM)「HBM4E」の開発を完了して量産を開始したと発表しました。当初は12層製品の市場投入を目指していましたが、需要集中のため8層製品の量産スケジュールを前倒しした形です。<p><b><a href=\"https://gigazine.net/news/20261227-sk-hynix-begins-mass-production-of-hbm4e/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">続きを読む...</a></b></p>",
+  "summary": "韓国の半導体大手・SKハイニックスが32Gbit DRAMを8枚積層した32GB容量の高帯域幅メモリ(HBM)「HBM4E」の開発を完了して量産を開始したと発表しました。当初は12層製品の市場投入を目指していましたが、需要集中のため8層製品の量産スケジュールを前倒しした形です。 続きを読む...",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "jp",
+  "lang": "ja"
+}

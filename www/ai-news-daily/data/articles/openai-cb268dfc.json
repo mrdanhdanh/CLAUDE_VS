@@ -1,0 +1,51 @@
+{
+  "id": "openai-cb268dfc",
+  "untranslated": true,
+  "status": "raw",
+  "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+  "dek": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+  "category": "bigtech",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+  "originalUrl": "https://openai.com/business/customer-stories/leave-a-nest",
+  "author": "",
+  "publishedAt": "2026-12-02T20:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.225Z",
+  "readingMinutes": 1,
+  "wordCount": 30,
+  "sourceWordCount": 30,
+  "bodyHtml": "<p>The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.</p>",
+  "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

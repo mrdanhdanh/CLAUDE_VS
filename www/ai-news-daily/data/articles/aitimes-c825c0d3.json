@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-c825c0d3",
+  "untranslated": true,
+  "status": "raw",
+  "title": "\"AI에 일자리를 빼앗기다\"...일본 올해의 신조어 '규라레루'",
+  "dek": "AI에 일자리를 빼앗긴다는 뜻의 일본어 신조어 '규라레루(ギュられる)'가 일본 올해의 신조어로 선정됐다. AI가 인간의 지적 능력을 넘어서는 시점을 뜻하는 '기술적 특이점(Singularity)'에서 파생된 표현으로, AI 발전에 따른 고용 불안을 담고 있다.일본의 대표적인 사전 출판사 산세이도는 지난 1일 '2026 올해의 신조어' 대상으로 규라레루를 선정했다고 발표했다.",
+  "category": "society",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "\"AI에 일자리를 빼앗기다\"...일본 올해의 신조어 '규라레루'",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218926",
+  "author": "박찬 기자",
+  "publishedAt": "2026-12-28T06:35:04.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.421Z",
+  "readingMinutes": 1,
+  "wordCount": 62,
+  "sourceWordCount": 62,
+  "bodyHtml": "<p>AI에 일자리를 빼앗긴다는 뜻의 일본어 신조어 '규라레루(ギュられる)'가 일본 올해의 신조어로 선정됐다. AI가 인간의 지적 능력을 넘어서는 시점을 뜻하는 '기술적 특이점(Singularity)'에서 파생된 표현으로, AI 발전에 따른 고용 불안을 담고 있다.일본의 대표적인 사전 출판사 산세이도는 지난 1일 '2026 올해의 신조어' 대상으로 규라레루를 선정했다고 발표했다. 일반 대중이 제출한 968개 단어, 총 2527건의 응모작을 대상으로 사전 편집자들이 심사한 결과다.규라레루는 싱귤래리티의 일본어 발음에서 일부 음절을 따고 수</p>",
+  "summary": "AI에 일자리를 빼앗긴다는 뜻의 일본어 신조어 '규라레루(ギュられる)'가 일본 올해의 신조어로 선정됐다. AI가 인간의 지적 능력을 넘어서는 시점을 뜻하는 '기술적 특이점(Singularity)'에서 파생된 표현으로, AI 발전에 따른 고용 불안을 담고 있다.일본의 대표적인 사전 출판사 산세이도는 지난 1일 '2026 올해의 신조어' 대상으로 규라레루를 선정했다고 발표했다. 일반 대중이 제출한 968개 단어, 총 2527건의 응모작을 대상으로 사전 편집자들이 심사한 결과다.규라레루는 싱귤래리티의 일본어 발음에서 일부 음절을 따고 수",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

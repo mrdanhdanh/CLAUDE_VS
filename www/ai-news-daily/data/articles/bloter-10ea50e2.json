@@ -1,0 +1,51 @@
+{
+  "id": "bloter-10ea50e2",
+  "untranslated": true,
+  "status": "raw",
+  "title": "한미반도체, 임직원 암보험까지 책임진다…최대 1.5억 보장",
+  "dek": "한미반도체가 임직원 암보험료를 전액 부담한다. 주요 대기업보다 높은 수준의 보장을 마련해 질병 예방부터 실제 치료까지 임직원의 건강을 챙기겠다는 취지다. 여기에 일상에서 체감할 수 있는 복지 혜택을 늘리고 주식 보상제도까지 마련해 장기근속을 유도하고 있다. 주요 대기업 대비 2.5~3배 보장…보험료 전액 부담 28일 한미반도체는 삼성생명과 임직원 대상 'TOP단체암보험 전액 지원' 협약을 체결했다고 밝혔다.",
+  "category": "bigtech",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "한미반도체, 임직원 암보험까지 책임진다…최대 1.5억 보장",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682528",
+  "author": "김나영 기자",
+  "publishedAt": "2026-12-28T07:42:59.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.365Z",
+  "readingMinutes": 1,
+  "wordCount": 70,
+  "sourceWordCount": 70,
+  "bodyHtml": "<p>한미반도체가 임직원 암보험료를 전액 부담한다. 주요 대기업보다 높은 수준의 보장을 마련해 질병 예방부터 실제 치료까지 임직원의 건강을 챙기겠다는 취지다. 여기에 일상에서 체감할 수 있는 복지 혜택을 늘리고 주식 보상제도까지 마련해 장기근속을 유도하고 있다. 주요 대기업 대비 2.5~3배 보장…보험료 전액 부담 28일 한미반도체는 삼성생명과 임직원 대상 'TOP단체암보험 전액 지원' 협약을 체결했다고 밝혔다. 암 발병 시 임직원이 겪을 수 있는 경제적 부담을 줄이고 치료에 전념할 수 있도록 회사가 보험료 전액을 부담하기로 했다.보장</p>",
+  "summary": "한미반도체가 임직원 암보험료를 전액 부담한다. 주요 대기업보다 높은 수준의 보장을 마련해 질병 예방부터 실제 치료까지 임직원의 건강을 챙기겠다는 취지다. 여기에 일상에서 체감할 수 있는 복지 혜택을 늘리고 주식 보상제도까지 마련해 장기근속을 유도하고 있다. 주요 대기업 대비 2.5~3배 보장…보험료 전액 부담 28일 한미반도체는 삼성생명과 임직원 대상 'TOP단체암보험 전액 지원' 협약을 체결했다고 밝혔다. 암 발병 시 임직원이 겪을 수 있는 경제적 부담을 줄이고 치료에 전념할 수 있도록 회사가 보험료 전액을 부담하기로 했다.보장",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

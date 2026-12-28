@@ -1,0 +1,51 @@
+{
+  "id": "mitnews-dfa0b937",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Many languages, one common neural code",
+  "dek": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
+  "category": "society",
+  "source": {
+    "id": "mitnews",
+    "name": "MIT News AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://news.mit.edu/topic/artificial-intelligence2",
+    "tier": 2,
+    "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+  },
+  "originalTitle": "Many languages, one common neural code",
+  "originalUrl": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
+  "author": "Rubina Veerakone | McGovern Institute for Brain Research",
+  "publishedAt": "2026-11-23T21:15:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.484Z",
+  "readingMinutes": 6,
+  "wordCount": 1219,
+  "sourceWordCount": 1219,
+  "bodyHtml": "<p>Languages take on thousands of forms. Some are tonal, like Vietnamese, where shifts in pitch convey distinct meanings. English relies on precise word orders, but this matters less for Russian, where words can be swapped without changing the intended message.&nbsp;</p><p>Despite so much variety in the linguistic kingdom, an MIT study has found that the human brain may process all sorts of languages in a universal way.</p><p>Artificial intelligence made this finding possible. In the study <a href=\"https://www.nature.com/articles/s41593-026-02523-6\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">published today in <em>Nature Neuroscience</em></a><em>, </em>the researchers used multilingual models to predict how the human brain responds to various languages. Those models also helped the researchers detect a shared brain process across people who collectively spoke 21 different languages.</p><p>“Of course, there are many differences in the ways humans converse with each other. But our team found that there is something fundamentally similar in how the brain communicates,” says <a href=\"https://mcgovern.mit.edu/profile/ev-fedorenko/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Evelina Fedorenko</a>, who is an investigator at MIT’s McGovern Institute for Brain Research, an associate professor of brain and cognitive sciences, and the senior author of the paper.</p><p>The study is the first to use multilingual models to predict brain responses across many languages. As researchers develop AI language tools to diagnose brain disorders, this work can extend their benefit to speakers of more languages, and may one day even keep endangered ones from vanishing.</p><p><strong>Parsing the linguistic mind</strong></p><p>Language allows us to share our thoughts about the outside world and the ones we create in our minds. That power lives within a network of brain regions located in the left hemisphere.</p><p>“Every language is managed by these same parts of the brain,” explains Andrea Gregor de Varda, the lead author of the new study, a postdoc in the Fedorenko lab, and fellow in the <a href=\"https://yangtan.mit.edu/our-research/k-lisa-yang-icon-center/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">K. Lisa Yang Integrative Computational Neuroscience (ICoN) Center</a>.</p><p>While scientists know that all languages activate the same parts of the brain, de Varda and Fedorenko wanted to know if that meant the brain processes them in the same way.</p><p>For example, they wondered, does the brain of someone who speaks Korean operate comparably to the brains of a Hindi or Spanish speaker?</p><p>It’s extremely hard to answer that question if you lack the right tools, de Varda says. And they needed one capable of creating a common code for comparing all sorts of languages — a task that is well-suited to artificial intelligence.</p><p><strong>Where AI meets the brain</strong></p><p>Large language models (LLMs) —&nbsp;such as those powering ChatGPT and Claude — interpret language much like the human brain, although they weren’t designed to do so. That surprising similarity is allowing de Varda and others in the field to wield these tools as a piercing <a href=\"https://mcgovern.mit.edu/2025/11/19/the-cost-of-thinking/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">lens into the human mind</a>. Such studies often explore LLMs’ ability to learn or make sense of linguistic elements, such as grammar and meaning, to glean insights into how the brain might handle communication. But early LLMs used to work within a single language. The MIT researchers thought another class of models might help expand that scope.</p><p>“Multilingual language models are LLMs that can process hundreds of languages at once,” explains Fedorenko. Like other AIs of their kind, multilingual models ingest words or phrases and output numbers that scientists can extract. “Those numbers show how the model represents that bit of language,” she says. Now the team could study many languages at once using a single numerical code from the models. But the extent to which the models aligned with the human mind still lurked in the unknowns. De Varda believed he could coax an answer into light through a computational approach.</p><p>Using machine learning, he merged two data sources: the multilingual models’ code and scans of people’s brains as they performed linguistic tasks. The product was an AI tool known as an encoding model. It takes a multilingual model’s code, say, for a sentence, and predicts how the human brain might light up in response to the same input.</p><p>Encoding models at the time only existed for a handful of languages including English, French, and Chinese. But de Varda sought to test whether those models could be extended to more — and importantly, understudied ones. Doing so could reveal new aspects in which AI mirrors the human brain, and even detect a shared neural component across speakers of various languages.</p><p><strong>A mental bridge between languages</strong></p><p>The Fedorenko lab already had preexisting brain imaging data from speakers of 12 languages: Afrikaans, Dutch, Farsi, French, Lithuanian, Marathi, Norwegian, Romanian, Spanish, Tamil, Turkish, and Vietnamese. They recruited speakers of nine additional ones for their new study —&nbsp;Italian, Portuguese, German, Russian, Polish, Hindi, Arabic, Mandarin, and Korean — and recorded their brain activity while they listened to stories from “Alice in Wonderland” in their native language. By coupling that brain imaging data with outputs from multilingual models, the team created encoding models for those 21 languages.</p><p>“We found that the encoding models accurately predicted brain responses in all of the languages we studied —&nbsp;even in Marathi and Lithuanian, that, in contrast to English, we only have a limited amount of data on,” says Fedorenko. “The fact that there’s this emergent similarity between models and humans across so many languages is really quite exciting.”</p><p>Another finding was more interesting still. Even though the researchers trained an encoding model in a single language, it could predict brain activity for a language it had never seen before. For example, an encoding model trained to predict brain responses in French could also predict responses in Vietnamese, without ever being trained in Vietnamese. It was a truly fascinating discovery, de Varda says, because this was only possible if all the speakers’ brains were representing language in a shared way: a neural thread binding human communication.</p><p>What was that shared component? Dissecting different linguistic features across all the languages suggested that it has something to do with meaning. “That’s the intended power of communication, right? To share meaning; new information or our feelings about the world. So it’s fascinating we see that reflected in this work,” says Fedorenko.</p><p>In science, this new study gives brain researchers some explanations for long-held curiosities among them. In society, it could steer emerging technologies into a more inclusive direction. Scientists are starting to explore clinical uses of AI language tools, such as those that can detect cognitive decline based on brain activity patterns during language.<em>&nbsp;</em>But most of those studies, and the methods clinicians use today, are in common and well-studied languages like English. By showing how AI and the human brain overlap across many diverse languages, this new research may be a step toward clinical tools that do not leave most speakers out.</p><p>In another vein, reversing the Fedorenko lab’s approach might help preserve languages on the brink of extinction. “Say you had one single speaker of a language that is dying out. You might imagine a case in which we can train a model in the opposite direction: give it images of that speaker’s brain, and it could translate those into language,” notes Fedorenko.</p><p>De Varda adds that there are features that clearly differ between languages, too, and that those must be somehow represented in the brain and even LLMs. Defining those differences in future research, he says, might unearth new fragments of knowledge to complete the puzzle of the linguistic mind.</p>",
+  "summary": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

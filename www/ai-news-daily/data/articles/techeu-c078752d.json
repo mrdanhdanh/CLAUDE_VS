@@ -1,0 +1,51 @@
+{
+  "id": "techeu-c078752d",
+  "untranslated": true,
+  "status": "raw",
+  "title": "KIME raises €5.8M to help companies market to AI agents",
+  "dek": "Agentic operating system KIME has raised €5.8M in seed funding, led by Seed Capital, with participation from existing investors PSV Tech and Nordic Makers, as well as a group of European angel investo...",
+  "category": "bigtech",
+  "source": {
+    "id": "techeu",
+    "name": "Tech.eu",
+    "region": "eu",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://tech.eu/",
+    "tier": 2,
+    "feed": "https://tech.eu/feed/"
+  },
+  "originalTitle": "KIME raises €5.8M to help companies market to AI agents",
+  "originalUrl": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents",
+  "author": "Cate Lawrence",
+  "publishedAt": "2026-12-17T14:16:47.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.706Z",
+  "readingMinutes": 2,
+  "wordCount": 410,
+  "sourceWordCount": 410,
+  "bodyHtml": "<p>Agentic operating system <a href=\"https://tech.eu/2026/01/26/kime-raises-eur2m-to-turn-ai-search-into-a-transparent-analytics-dashboard/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">KIME</a> has raised €5.8M in seed funding, led by <a href=\"https://tech.eu/2026/09/11/seed-capital-closes-eur130m-fund-v-to-expand-across-the-nordics/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Seed Capital</a>, with participation from existing investors <a href=\"https://tech.eu/2026/12/17/algodin-raises-dkk-125m-to-secure-batteries-and-get-more-energy-from-the-same-cells/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">PSV Tech</a> and <a href=\"https://tech.eu/2026/04/27/atech-raises-pre-seed-to-unlock-the-next-wave-of-physical-ai-builders/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Nordic Makers</a>, as well as a group of European angel investors that include Riccardo Zacconi, founder of King. A group of US-based senior financial executives with experience from J.P. Morgan, Citibank, and Brevan Howard is also participating. </p>\n<p> With offices in Copenhagen and Stockholm, KIME is an agentic operating system for AI search, founded by Vasilij Brandt, Nikolaj Reissmann and Daniel Stein. Together, the three founders bring deep expertise in data science, marketing, and enterprise software delivery. </p>\n<p>According to Vasilij Brandt, co-founder and CEO, we’re witnessing the emergence of a new commercial paradigm, Business-to-Agent (B2A), where AI agents increasingly discover, evaluate, recommend and transact on behalf of humans and businesses. </p>\n<blockquote><p> “As optimising for agent traffic becomes as fundamental as optimising for human traffic, enterprises need more than visibility into what AI says about them. <br><br>They need the ability to influence recommendations and drive measurable business outcomes.” </p></blockquote>\n<p>Buyers increasingly ask AI assistants rather than search engines which products to buy and which services to choose. To compete for AI-assisted buyers, companies need reliable data on what AI says about them, which sources influence those recommendations, and why it recommends competitors instead.</p>\n<p> But insights alone aren't enough. KIME lets enterprises and agencies go beyond AI search dashboards, with AI agents that deliver the work at scale. <br></p>\n<p>The platform provides intelligence into how AI models and interfaces such as ChatGPT, Claude, and Gemini evaluate, describe, and recommend brands within a given industry. </p>\n<p>However, what makes KIME stand out in the AI search space is its Agentic Workforce Execution (AWX) layer, which turns insights into execution, carrying out the work required to improve performance across AI interfaces, both organically and through AI advertising. Since going live commercially in autumn 2025, KIME has signed customers in more than 25 countries, serving industry leaders across B2B and B2C. </p>\n<p> \"We believe AI search is becoming one of the most important new customer acquisition channels since social media. As enterprises adapt to a world where AI agents increasingly influence purchasing decisions, they need new systems built specifically for that reality. KIME is creating that category, combining visibility, decision intelligence and execution in a single agentic operating system,\" says Geeta Schmidt, General Partner at Seed Capital. </p>\n<p> The capital raised will scale the team, expand the platform’s agentic capabilities for enterprises and agencies, and accelerate international expansion. <br><br></p>",
+  "summary": "Agentic operating system KIME has raised €5.8M in seed funding, led by Seed Capital, with participation from existing investors PSV Tech and Nordic Makers, as well as a group of European angel investo...",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "eu",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "eu",
+  "lang": "en"
+}

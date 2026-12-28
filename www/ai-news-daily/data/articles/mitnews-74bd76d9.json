@@ -1,0 +1,51 @@
+{
+  "id": "mitnews-74bd76d9",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Concerto Biosciences is tapping into the power of microbial communities",
+  "dek": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+  "category": "products",
+  "source": {
+    "id": "mitnews",
+    "name": "MIT News AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://news.mit.edu/topic/artificial-intelligence2",
+    "tier": 2,
+    "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+  },
+  "originalTitle": "Concerto Biosciences is tapping into the power of microbial communities",
+  "originalUrl": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+  "author": "Zach Winn | MIT News",
+  "publishedAt": "2026-12-18T16:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.617Z",
+  "readingMinutes": 6,
+  "wordCount": 1173,
+  "sourceWordCount": 1173,
+  "bodyHtml": "<p>To study the function of microbes, scientists often isolate them in a lab and see how they behave under different conditions. But microbes rarely exist in isolation in nature. A single droplet of ocean water or a swab from your skin will produce hundreds to thousands of different microbial strains, which act differently in a community than they do alone.</p><p>Concerto Biosciences, a startup founded by MIT alumni, is trying to tap into the power of microbial interactions to create a slate of high-performing products, from treatments for eczema and yeast infections to healthier food additives.</p><p>For the past six years, the company has used a device the size of a smartphone to create the largest dataset of microbial interactions in the world. The device allows scientists to mix microbes in thousands of tiny wells and track how they work together to do things like suppress pathogens, produce important molecules, and perform other functions. The data from that device are used to train machine-learning models to predict how untested microbial combinations will perform.</p><p>The approach helps the company develop microbe-based solutions that are more likely to work in the real world.</p><p>“We know these microbial communities are critically important to the health of the hosts in which they reside,” Concerto Chief Scientific Officer Jared Kehe PhD ’20 says. “They influence our skin health, our digestive health, the amount of carbon that can be captured in soil, and so much more. The key is that microbial communities have these emergent behaviors that stem from different microbes interacting. It’s the holy grail of microbial ecology and microbiome research to understand how those interactions give rise to community function.”</p><p><strong>Simulating nature</strong></p><p>Kehe joined MIT’s Department of Biological Engineering for his PhD in 2015. His undergraduate degree involved medical device design, and he sought to bridge that work with research in Professor Paul Blainey’s lab, where students often develop technologies to enable new research.</p><p>As Kehe was looking for hard, open questions in biology, he met MIT Professor Eric Alm, who introduced him to the most complex question he’d ever heard of: How can we understand interactions between the trillions of microbes on and inside our body?</p><p>“He said right now we study bacteria by themselves in monoculture, but there’s this problem where we don’t know what happens if you put them together,” Kehe recalls. “How microbes behave depends on the presence of neighboring microbes.”</p><p>Kehe says microbiology research up until 2015 mostly amounted to sequencing the genes of samples to get a list of the microbes present. But that was difficult to connect with the behavior of microbial communities.</p><p>“It became not only my thesis project, but my passion project, working with others in Blainey’s lab, to design a device that would allow us to take libraries of microbes, rapidly mix and match them into millions of combinations, and then measure how each combination behaved,” Kehe says.</p><p>With collaborators at MIT, Kehe developed a prototype of a tool that performs large-scale microbial mixing. He also conducted studies showing researchers could track the performance of microbial combinations against different goals, like facilitating the growth of plant-supporting microbes.</p><p>To test the commercial viability of the product, Kehe collaborated with Cheri Ackerman, then a postdoc at MIT and now Concerto’s CEO, and Bernardo Cervantes PhD ’20, who was then a doctoral student in the lab of Termeer Professor of Medical Engineering and Sciences James Collins. The three founders received support from the MIT Sandbox Innovation Fund, the Deshpande Center for Technological Innovation, and the MIT I-Corps program.</p><p>“My PhD’s focus was prototyping the tool and demonstrating it was useful,” Kehe says. “That was a good foundation to go to investors while defending my thesis and say, ‘Now we want to scale this into something that can make a meaningful impact, and to bring a game-changing discovery method into the world of microbial product development.’”&nbsp;</p><p>Concerto was officially established in 2020. The founders spent the first two years of the company further refining the technology, which they call the kChip.</p><p>Today, using the kChip begins with a set of individual microbes isolated in nanoliter-sized droplets that don’t naturally mix. Each droplet has a distinct color corresponding to the microbe it is holding. Concerto’s scientists pour the droplets onto the kChip so that sets of the microbes randomly pair together in each of the chip’s 100,000 microwells.</p><p>To mix the droplets in each well, Concerto applies an electric field. If the users are studying how the microbes respond to a harmful bacteria, for example, they can put the bacteria into each of the wells prior to adding the microbes. They use light-based methods like fluorescent tags to read out the results of those interactions.</p><p>“In some ways, you can think of it like finding a needle in a haystack because out of all these millions of possible combinations of microbes, we find, say, a perfect trio that interacts in this very specific way,” Kehe explains. “On the other hand, you can think about it like the first systematic survey of interactions among microbes to understand a specific function.”</p><p>Concerto is then able to feed all the data it generates into a machine learning model — what the company calls kAI — to find patterns in the data and predict which microbial combinations will achieve specific goals.</p><p>The founders explored several early applications, ultimately deciding on dermatology and eczema as a starting point. They conducted successful phase one clinical trials before deciding to sell direct to consumers.</p><p>“There’s a major unmet need in eczema,” Kehe says. “Right now, there are products that address the inflammation or skin barrier issues, but it remains a largely unsolved chronic problem affecting 31 million Americans. We think we can develop a product that looks nothing like what’s available on the market today, potentially addressing in a very safe way the frequency and severity of sensitive skin flares.”</p><p>Concerto has since partnered with several companies to use its approach to develop microbial solutions to applications in food science, skin health, women’s health, and nutrition.</p><p><strong>Developing microbial treatments at scale</strong></p><p>Today Concerto has measured results from more than 75 million distinct combinations of microbes using the kChip. Now, it’s using that data to build models that can predict the results from never-before-seen combinations of microbes, which could accelerate product development.</p><p>Concerto develops its own products and partners with global companies to develop and commercialize other products. In one recent agreement, Concerto will use its platform to analyze food-grade cultures from the global biotechnology group Sacco. Microbes affect everything from the shelf life of foods to their taste and nutrition.</p><p>Although they’re focused on microbial interactions now, the founders believe their platform holds potential to deliver insights and products across biology.</p><p>“At its core, kChip is doing combinatorial screening,” Kehe says. “It turns out almost every problem in biology is best approached as a combinatorial problem, where fundamentally different components interact with each other. Whether you’re talking about diagnostics, microbial ecology, or antibiotic potentiation, you’re dealing with combinatorial problems.”</p>",
+  "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

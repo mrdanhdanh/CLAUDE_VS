@@ -1,0 +1,51 @@
+{
+  "id": "deepmind-895b540d",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Finding faster quantum algorithms with agents and formal verification",
+  "dek": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+  "category": "products",
+  "source": {
+    "id": "deepmind",
+    "name": "Google DeepMind",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://deepmind.google/discover/blog/",
+    "tier": 1,
+    "feed": "https://deepmind.google/blog/rss.xml"
+  },
+  "originalTitle": "Finding faster quantum algorithms with agents and formal verification",
+  "originalUrl": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+  "author": "",
+  "publishedAt": "2026-11-23T16:59:40.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.495Z",
+  "readingMinutes": 1,
+  "wordCount": 14,
+  "sourceWordCount": 14,
+  "bodyHtml": "<p>Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.</p>",
+  "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

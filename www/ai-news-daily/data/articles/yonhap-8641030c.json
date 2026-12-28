@@ -1,0 +1,51 @@
+{
+  "id": "yonhap-8641030c",
+  "untranslated": true,
+  "status": "raw",
+  "title": "경찰, 화공안전사 'AI 부정행위' 수사…관세사 수석 합격자의 남편",
+  "dek": "(서울=연합뉴스) 김채린 기자 = 경찰이 화공안전기술사 시험에서 인공지능(AI)을 이용해 부정행위를 한 혐의를 받는 40대 남성을 수사 중이다.",
+  "category": "policy",
+  "source": {
+    "id": "yonhap",
+    "name": "Yonhap News",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.yna.co.kr/",
+    "tier": 1,
+    "feed": "https://www.yna.co.kr/rss/news.xml"
+  },
+  "originalTitle": "경찰, 화공안전사 'AI 부정행위' 수사…관세사 수석 합격자의 남편",
+  "originalUrl": "https://www.yna.co.kr/view/AKR20261228162400004",
+  "author": "김채린",
+  "publishedAt": "2026-12-28T10:58:05.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.214Z",
+  "readingMinutes": 1,
+  "wordCount": 17,
+  "sourceWordCount": 17,
+  "bodyHtml": "<p>(서울=연합뉴스) 김채린 기자 = 경찰이 화공안전기술사 시험에서 인공지능(AI)을 이용해 부정행위를 한 혐의를 받는 40대 남성을 수사 중이다.</p>",
+  "summary": "(서울=연합뉴스) 김채린 기자 = 경찰이 화공안전기술사 시험에서 인공지능(AI)을 이용해 부정행위를 한 혐의를 받는 40대 남성을 수사 중이다.",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

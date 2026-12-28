@@ -1,0 +1,51 @@
+{
+  "id": "deepmind-3b88e631",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+  "dek": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
+  "category": "products",
+  "source": {
+    "id": "deepmind",
+    "name": "Google DeepMind",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://deepmind.google/discover/blog/",
+    "tier": 1,
+    "feed": "https://deepmind.google/blog/rss.xml"
+  },
+  "originalTitle": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+  "originalUrl": "https://deepmind.google/blog/accelerating-antimicrobial-discovery",
+  "author": "",
+  "publishedAt": "2026-10-15T16:08:03.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.283Z",
+  "readingMinutes": 1,
+  "wordCount": 12,
+  "sourceWordCount": 12,
+  "bodyHtml": "<p>Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.</p>",
+  "summary": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

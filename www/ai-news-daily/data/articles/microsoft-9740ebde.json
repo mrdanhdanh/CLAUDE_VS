@@ -1,0 +1,51 @@
+{
+  "id": "microsoft-9740ebde",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Introducing Microsoft’s latest custom chip: Maia 300",
+  "dek": "The post Introducing Microsoft&#8217;s latest custom chip: Maia 300 appeared first on Source .",
+  "category": "bigtech",
+  "source": {
+    "id": "microsoft",
+    "name": "Microsoft Source AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://news.microsoft.com/source/topics/ai/",
+    "tier": 2,
+    "feed": "https://news.microsoft.com/source/topics/ai/feed/"
+  },
+  "originalTitle": "Introducing Microsoft’s latest custom chip: Maia 300",
+  "originalUrl": "https://news.microsoft.com/maia-2026",
+  "author": "sbaynes",
+  "publishedAt": "2026-10-12T13:14:40.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.342Z",
+  "readingMinutes": 1,
+  "wordCount": 14,
+  "sourceWordCount": 14,
+  "bodyHtml": "<p>The post Introducing Microsoft&amp;#8217;s latest custom chip: Maia 300 appeared first on Source .</p>",
+  "summary": "The post Introducing Microsoft&#8217;s latest custom chip: Maia 300 appeared first on Source .",
+  "contentSource": "summary",
+  "tags": [
+    "bigtech",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

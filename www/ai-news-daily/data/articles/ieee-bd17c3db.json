@@ -1,0 +1,51 @@
+{
+  "id": "ieee-bd17c3db",
+  "untranslated": true,
+  "status": "raw",
+  "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
+  "dek": "This article is part of our exclusive IEEE Journal Watch series in partnership with IEEE Xplore. Vincent van Gogh’s The Starry Night has long captivated audiences around the world in large part due to the dynamic brushstrokes the…",
+  "category": "products",
+  "source": {
+    "id": "ieee",
+    "name": "IEEE Spectrum AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://spectrum.ieee.org/topic/artificial-intelligence/",
+    "tier": 2,
+    "feed": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss"
+  },
+  "originalTitle": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
+  "originalUrl": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
+  "author": "Michelle Hampson",
+  "publishedAt": "2026-12-14T15:30:01.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.861Z",
+  "readingMinutes": 4,
+  "wordCount": 855,
+  "sourceWordCount": 855,
+  "bodyHtml": "<img alt=\"\" title=\"\" src=\"https://spectrum.ieee.org/media-library/close-up-of-an-industrial-robotic-arm-using-a-paint-brush-to-create-a-landscape-scene-on-paper.jpg?id=68899896&amp;width=1245&amp;height=700&amp;coordinates=0%2C469%2C0%2C469\"><br><br><p><em><em>This article is part of our exclusive</em></em><a href=\"https://spectrum.ieee.org/collections/journal-watch/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><em> </em><em><em>IEEE Journal Watch series</em></em></a><em><em> in partnership with IEEE Xplore.</em></em></p><p>Vincent van Gogh’s <em><em>The Starry Night</em></em> has long captivated audiences around the world in large part due to the dynamic brushstrokes the artist used across the canvas. Long swirling brushstrokes make up the iconic sky, while short, rhythmic dashes give life to the dancing wind. Can AI ever replicate this sort of intricate and captivating detail that the most talented artists have achieved?</p><p>In a recent study, researchers created an AI-guided robotic system that aims to better harness dynamic brushstrokes, similar to the work of human artists. Dozens of people—including professional artists—evaluated its abilities and agreed: The new system outperformed all the other AI-guided methods evaluated in the study. The <a href=\"https://ieeexplore.ieee.org/document/11693481\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">results</a> were published 16 September in<a href=\"https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=3516\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"> <em><em>IEEE/ASME Transactions on Mechatronics</em></em></a>.</p><p>One of the study’s authors, Chao Guo, an Associate Professor at the Institute of Automation, Chinese Academy of Sciences, Beijing, China, is passionate about art. “When looking at a good painting, it feels like having a conversation with the artist,” he says. “You can sense vivid emotions and atmosphere through the artwork and be deeply struck by it.”</p><p>However, Guo notes that learning to paint can be a long and demanding process that requires years of practice, and he envisions AI one day supporting people as a personalized “creative assistant” that makes art more accessible to everyone.</p><h2>Toward better brushstrokes</h2><p>Many AI systems designed to paint do so by guiding robotic arms. The models often follow pre-defined patterns for laying paint, in which coarse brushstrokes are done first, followed by finer marks. “In contrast, human artists employ different combinations of painting techniques and stroke characteristics, tailored to specific contents and regions,” Guo says.</p><p>He cites an example of a painting containing a table, a cat, a pitcher, and an apple. “Each object requires a distinct painting approach,” he says. “For example, straight strokes are needed to capture the geometric structure and wood grain of the table. Fine, fragmented strokes are used to create the fluffy texture and layered appearance of the cat’s fur.”</p><p>To achieve dynamic brushstrokes that are more natural and human-like, Guo and his colleagues developed a set of <a href=\"https://spectrum.ieee.org/ai-agents\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">AI agents</a> that work together to create a painting <a href=\"https://spectrum.ieee.org/robotic-fabrication-art-installation\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">using a robotic arm</a>. When given an image to replicate, a task planner first breaks down the target painting requirements into subtasks and organizes and delegates the tasks to be executed. One agent then analyzes the content and semantics of the target artwork to derive an overall painting strategy. Another agent conducts multiple rounds of generate-evaluate-revise tactics in simulations to identify an optimal brushstroke sequence, while a final agent adopts the recommended plan and executes the brushstroke sequence on the canvas to produce a physical painting.</p><p>“Through generate-evaluate-revise cycles, the system continuously adjusts painting strategies and brushstroke parameters for different regions, progressively improving the painting quality and ultimately producing robotic paintings that look more natural and closely resemble human-created artworks,” Guo explains.</p><h2>Rating the artwork</h2><p>In their study, the researchers evaluated their robotic painting system by comparing its physical painting results with those of six other AI-driven methods. They evaluated the artwork using LLMs, as well as 80 human evaluators, 37 of whom had professional art backgrounds. AIs and humans alike were asked to rate the paintings based on factors such as brushwork expressiveness, visual defects, human-likeness, and overall appeal.</p><p>On a scale of 0 to 100, the human evaluators rated the paintings done by the researchers’ model a score of 69.5 and awarded the other models’ scores ranging between 47.7 and 66.5. The AI evaluators were more bullish; GPT-5 gave the painting model by Guo and his colleagues an average score of 83.5, whereas the other six models scored between 53.8 and 78.2. </p><p>“Taken together, both AI evaluators and human participants favor our adaptive strategy, as it produces paintings with more coherent local details, more natural stroke organization, and greater overall visual appeal,” says Guo.</p><p>He notes that, currently, their system requires a large number of strokes, including redundant ones, resulting in lengthy painting times. In addition, physically executing brushstrokes remains a technical challenge, meaning there are some discrepancies between the planned brushstrokes and those actually executed by the robot. In future work, his team plans to address this challenge by enabling the robot to make dynamic corrections during the painting process, just like a human artist.</p><p>This work is part of a research initiative, called <a href=\"https://parallel-art.github.io/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Parallel Art</a>, launched in 2017 by <a href=\"https://wm-fs2.must.edu.mo/group1/M00/01/84/rBCDpGWk7fOAQIAhAAU7taXLWCI890.pdf\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Fei-Yue Wang</a>, a professor at the Institute of Automation at the Chinese Academy of Sciences, who set out to explore ways of allowing AI to learn creative processes through human demonstrations, guidance, and evaluation feedback.</p><p>The team’s robotic painting system has continued to evolve over the years, from creating simple sketches to autonomously painting relatively complex art and iteratively optimizing it. “We believe that with support from technologies such as LLM agents and world models, our system will gradually develop creative capabilities closer to those of humans,” Guo says.</p><p><em>This article was updated 16 December to clarify details of the research project. </em><br></p>",
+  "summary": "This article is part of our exclusive IEEE Journal Watch series in partnership with IEEE Xplore. Vincent van Gogh’s The Starry Night has long captivated audiences around the world in large part due to the dynamic brushstrokes the artist used across the canvas. Long swirling brushstrokes make up the iconic sky, while short, rhythmic dashes give life to the dancing wind. Can AI ever replicate this sort of intricate and captivating detail that the most talented artists have achieved? In a recent study, researchers created an AI-guided robotic system that aims to better harness dynamic brushstroke",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  },
+  "region": "us",
+  "lang": "en"
+}

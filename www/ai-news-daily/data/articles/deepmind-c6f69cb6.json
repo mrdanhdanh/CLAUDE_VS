@@ -1,0 +1,51 @@
+{
+  "id": "deepmind-c6f69cb6",
+  "untranslated": true,
+  "status": "raw",
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "dek": "",
+  "category": "models",
+  "source": {
+    "id": "deepmind",
+    "name": "Google DeepMind",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://deepmind.google/discover/blog/",
+    "tier": 1,
+    "feed": "https://deepmind.google/blog/rss.xml"
+  },
+  "originalTitle": "How Gemini 4 is helping scientists accelerate their research",
+  "originalUrl": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+  "author": "",
+  "publishedAt": "2026-12-15T17:53:30.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.768Z",
+  "readingMinutes": 1,
+  "wordCount": 0,
+  "sourceWordCount": 0,
+  "bodyHtml": "",
+  "summary": "",
+  "contentSource": "none",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

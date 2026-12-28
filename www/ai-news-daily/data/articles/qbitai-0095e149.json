@@ -1,0 +1,51 @@
+{
+  "id": "qbitai-0095e149",
+  "untranslated": true,
+  "status": "raw",
+  "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+  "dek": "工业仿真迎来Scaling新维度",
+  "category": "models",
+  "source": {
+    "id": "qbitai",
+    "name": "量子位 QbitAI",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://www.qbitai.com/",
+    "tier": 1,
+    "feed": "https://www.qbitai.com/feed"
+  },
+  "originalTitle": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+  "originalUrl": "https://www.qbitai.com/2026/12/519952.html",
+  "author": "杰西卡",
+  "region": "cn",
+  "lang": "zh",
+  "publishedAt": "2026-12-28T09:03:02.000Z",
+  "ingestedAt": "2026-12-28T14:18:25.416Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>工业仿真迎来Scaling新维度</p>",
+  "summary": "工业仿真迎来Scaling新维度",
+  "contentSource": "summary",
+  "tags": [
+    "models",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

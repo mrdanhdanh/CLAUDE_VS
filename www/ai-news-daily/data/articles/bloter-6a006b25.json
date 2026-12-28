@@ -1,0 +1,51 @@
+{
+  "id": "bloter-6a006b25",
+  "untranslated": true,
+  "status": "raw",
+  "title": "[금융 人事 키워드] 5대 금융 ‘권력 재편’…커진 지주 역할, 무거워진 책임",
+  "dek": "5대 금융그룹의 연말 조직 개편과 임원 인사는 계열사 간 사업 연계, 은행의 조직 효율화, 전문성을 고려한 세대교체, 통제 기능 강화로 압축된다. 지주 중심의 사업 추진 체계를 정비하고 자본시장과 인공지능(AI) 등 성장 분야에 전문 인력을 배치했다. 또 정보보호와 소비자보호, 포용금융에 대한 경영진의 책임을 구체화했다. 그룹 차원의 성장 동력을 확보하면서 이에 상응하는 위험 관리 체계를 마련하려는 움직임이다.",
+  "category": "products",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "[금융 人事 키워드] 5대 금융 ‘권력 재편’…커진 지주 역할, 무거워진 책임",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682496",
+  "author": "이나리 기자",
+  "publishedAt": "2026-12-28T02:22:15.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.607Z",
+  "readingMinutes": 1,
+  "wordCount": 71,
+  "sourceWordCount": 71,
+  "bodyHtml": "<p>5대 금융그룹의 연말 조직 개편과 임원 인사는 계열사 간 사업 연계, 은행의 조직 효율화, 전문성을 고려한 세대교체, 통제 기능 강화로 압축된다. 지주 중심의 사업 추진 체계를 정비하고 자본시장과 인공지능(AI) 등 성장 분야에 전문 인력을 배치했다. 또 정보보호와 소비자보호, 포용금융에 대한 경영진의 책임을 구체화했다. 그룹 차원의 성장 동력을 확보하면서 이에 상응하는 위험 관리 체계를 마련하려는 움직임이다.이번 인사의 핵심은 경영진의 교체 폭보다 권한과 책임의 재배치에 있다. 계열사 간 협업이 실질적인 수익원 다변화로 이어지고</p>",
+  "summary": "5대 금융그룹의 연말 조직 개편과 임원 인사는 계열사 간 사업 연계, 은행의 조직 효율화, 전문성을 고려한 세대교체, 통제 기능 강화로 압축된다. 지주 중심의 사업 추진 체계를 정비하고 자본시장과 인공지능(AI) 등 성장 분야에 전문 인력을 배치했다. 또 정보보호와 소비자보호, 포용금융에 대한 경영진의 책임을 구체화했다. 그룹 차원의 성장 동력을 확보하면서 이에 상응하는 위험 관리 체계를 마련하려는 움직임이다.이번 인사의 핵심은 경영진의 교체 폭보다 권한과 책임의 재배치에 있다. 계열사 간 협업이 실질적인 수익원 다변화로 이어지고",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

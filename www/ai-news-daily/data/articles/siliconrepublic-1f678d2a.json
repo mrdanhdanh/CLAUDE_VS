@@ -1,0 +1,51 @@
+{
+  "id": "siliconrepublic-1f678d2a",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Don’t just rearrange the deck chairs: Dentons’ David Kirton on legal AI economics",
+  "dek": "Dentons Ireland’s David Kirton says high AI adoption can hide slower processes and shifting costs, and that the way to judge its value is to measure the entire workflow.",
+  "category": "policy",
+  "source": {
+    "id": "siliconrepublic",
+    "name": "Silicon Republic",
+    "region": "eu",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://www.siliconrepublic.com/",
+    "tier": 2,
+    "feed": "https://www.siliconrepublic.com/feed"
+  },
+  "originalTitle": "Don’t just rearrange the deck chairs: Dentons’ David Kirton on legal AI economics",
+  "originalUrl": "https://www.siliconrepublic.com/enterprise/dont-just-rearrange-the-deck-chairs-dentons-david-kirton-on-legal-ai-economics",
+  "author": "Ann O’Dea",
+  "publishedAt": "2026-12-22T15:16:29.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.273Z",
+  "readingMinutes": 1,
+  "wordCount": 29,
+  "sourceWordCount": 29,
+  "bodyHtml": "<p>Dentons Ireland’s David Kirton says high AI adoption can hide slower processes and shifting costs, and that the way to judge its value is to measure the entire workflow.</p>",
+  "summary": "Dentons Ireland’s David Kirton says high AI adoption can hide slower processes and shifting costs, and that the way to judge its value is to measure the entire workflow. \n Read more: Don’t just rearrange the deck chairs: Dentons’ David Kirton on legal AI economics",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "eu",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "eu",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "ieee-ed31e642",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
+  "dek": "3.4 billion people did not have access to mobile internet in 2025, according to an estimate from the GSM Association , a mobile communications industry group.",
+  "category": "models",
+  "source": {
+    "id": "ieee",
+    "name": "IEEE Spectrum AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://spectrum.ieee.org/topic/artificial-intelligence/",
+    "tier": 2,
+    "feed": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss"
+  },
+  "originalTitle": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
+  "originalUrl": "https://spectrum.ieee.org/tiny-ai-models-china-startup",
+  "author": "Astin Wu",
+  "publishedAt": "2026-12-15T13:00:01.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.778Z",
+  "readingMinutes": 5,
+  "wordCount": 962,
+  "sourceWordCount": 962,
+  "bodyHtml": "<img alt=\"\" title=\"\" src=\"https://spectrum.ieee.org/media-library/a-man-in-business-casual-attire-smiling-with-his-mouth-closed-while-holding-up-a-push-button-cellphone.jpg?id=68881257&amp;width=1245&amp;height=700&amp;coordinates=0%2C439%2C0%2C440\"><br><br><p>3.4 billion people <a href=\"https://www.gsma.com/somic/wp-content/uploads/2026/09/The-State-of-Mobile-Internet-Connectivity-2026.pdf\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">did not have access to mobile internet</a> in 2025, according to an estimate from the <a href=\"https://www.gsma.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">GSM Association</a>, a mobile communications industry group. Many of them are in lower-income countries, where an entry-level phone can cost some people up to 44 percent of their monthly income. For them, the first device capable of running AI models will not be a US $1,000 phone.</p><p>Most everyday tasks, such as medication reminders or navigation, do not need large AI models, says <a href=\"https://me.stanford.edu/people/thomas-kenny\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Thomas Kenny</a>, a senior associate dean of engineering at Stanford University. Cheap, limited hardware can handle them.</p><p>Limited computational resources can also do exceptional things. Kenny points to the moon: The Apollo Guidance Computer that sent astronauts there and back in 1969 had only <a href=\"https://psmag.com/social-justice/ground-control-to-major-tim-cook/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">tens of kilobytes of memory</a>. “It’s amazing how much you can do with limited resources if you try hard,” he says. The AI industry, he argues, forgot that lesson.</p><p>It’s a lesson that a startup called PMAOS (short for Personal Mobile AI Operating Systems) sees value in relearning. PMAOS, with team members in Shenzhen, China, as well as the United States, says it can put useful <a href=\"https://spectrum.ieee.org/typesafe-ai-hallucination-decision-models\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">AI models</a> on a 2G feature phone—in other words, a keypad handset with voice and text but no high-speed mobile data.</p><p>PMAOS’s regular AI configuration needs 8 megabytes of RAM plus 16 MB of flash memory; a hybrid voice assistant requires 4 MB of each, the company says. That’s significantly less than, for example, Android Go devices running Google’s Gemini Go, which typically ship with at least 2 gigabytes of RAM and 8 GB of flash memory. PMAOS is working with low-end 4G phones, but 2G phones are the real test.</p><p>At a 24 November event at Shenzhen Research Institute of Shanghai Jiao Tong University, PMAOS released the ZNN (Zillion/Zero Neural Network), which it calls its first fully functional personal mobile AI operating system. “PMAOS is providing AI to all of humanity and not just those who can afford a thousand-dollar phone,” says Kenny, who is a science advisor to PMAOS and sits on its board, a few days after the event.</p><h2>Micro AI Models Power 2G Phones</h2><p><span>PMAOS is not cramming a <a href=\"https://spectrum.ieee.org/large-language-model-performance\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">large language model</a> into a 2G phone. Its ZNN μOS architecture places hundreds of kilobyte-scale neural networks—micro models—beside a real-time kernel. An intent engine wakes a model when needed, which runs briefly and then returns to sleep. Microcontrollers respond in about 20 milliseconds, local neural networks in about 100 ms, and the cloud in nearly one second, says </span><a href=\"https://www.linkedin.com/in/pingwang365/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Ping Wang</a><span>, the CEO of PMAOS.</span></p><p>The micro models can team up to handle tasks. More than 20 handle noise suppression during calls, for example; a classifier decides whether the user is in a café, a car, or a windy street, then activates the model built for that scene. A diffusion model sharpens camera images, and another model converts a 300,000-pixel camera image to the functional equivalent of about 2 million pixels.</p><p>When the phone needs to access a more powerful large language model in the cloud, it reaches it through a resident OS service so that apps don’t need to waste data on a fresh handshake. “The system’s communication is the skeleton; the micro models are the muscles,” Wang says. He adds that ZNN μOSships with dozens of micro models currently and expects the operating system to include around 200 models next year.</p><p>PMAOS’s keypad phones support WeChat, WhatsApp, and mobile payments. They can also record voice messages and play videos. The company is testing a mapping feature and says low-cost electric two-wheelers could soon offer navigation and even driver assistance. “PMAOS can also run on high-end phones, but that’s not the best use of its resource optimization,” Kenny says. ”A regular smartphone can handle full-sized apps and high-end AI.” </p><h2>Low-Cost Robotics With Micro Models</h2><p>Beyond phones, PMAOS’s micro models have potential applications in robotics. Wang says PMAOS can cut a small robot’s requirements from a multi-core CPU, 2 GB of RAM and 8 GB of storage to a dual-core microcontroller, 64 MB of RAM and 256 MB, trimming the cost from about $250 to $50. “You don’t want your vacuum-cleaning robot to be so expensive and so complicated because of its access to the full capabilities of the world’s best AI,” Kenny says. “You’d like it to have just what it needs.”</p><p>The extreme test is Nanobot, a PMAOS-developed centimeter-scale robot that walks and jumps without external wires. Kenny calls it “an inspirational example,” not a product.</p><p>“I don’t know that it itself is particularly useful,” he admits, but adds that AI working at that scale should scale. Wang imagines scattering a thousand into a collapsed building after an earthquake; they would hop through the rubble and form a mesh network to help rescuers locate survivors. “There would be no need to recover them because they are so cheap,” he says. The work is at the concept stage with a global fire-safety company.</p><p>The phone business was a happy accident. Wang first discussed a self-aware robot with Kenny on a Stanford golf course in October 2025, then found a team in Shenzhen—probably the world’s densest cluster of machinery and robotics suppliers. “You have to work with hardware, and cheap hardware. In the U.S., that is not realistic,” Wang says.</p><p>Wang came to PMAOS as an investor and later became CEO. The original target was a robot OS, but major makers built only a few thousand units a year, so there was no economy of scale. “People around us said, ‘Try it on feature phones,’” Wang recalls. “We tried it, and orders actually came.” By the end of July, the company says, it had signed four original design manufacturer (ODM) customers for 8 million handsets.</p>",
+  "summary": "3.4 billion people did not have access to mobile internet in 2025, according to an estimate from the GSM Association , a mobile communications industry group. Many of them are in lower-income countries, where an entry-level phone can cost some people up to 44 percent of their monthly income. For them, the first device capable of running AI models will not be a US $1,000 phone. Most everyday tasks, such as medication reminders or navigation, do not need large AI models, says Thomas Kenny , a senior associate dean of engineering at Stanford University. Cheap, limited hardware can handle them. Li",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  },
+  "region": "us",
+  "lang": "en"
+}

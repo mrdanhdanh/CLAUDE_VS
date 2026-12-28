@@ -1,0 +1,51 @@
+{
+  "id": "huggingface-39052ad9",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Apertus 1.5 Release Notes",
+  "dek": "",
+  "category": "products",
+  "source": {
+    "id": "huggingface",
+    "name": "Hugging Face Blog",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://huggingface.co/blog",
+    "tier": 2,
+    "feed": "https://huggingface.co/blog/feed.xml"
+  },
+  "originalTitle": "Apertus 1.5 Release Notes",
+  "originalUrl": "https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes",
+  "author": "",
+  "publishedAt": "2026-10-15T09:08:45.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.292Z",
+  "readingMinutes": 1,
+  "wordCount": 0,
+  "sourceWordCount": 0,
+  "bodyHtml": "",
+  "summary": "",
+  "contentSource": "none",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

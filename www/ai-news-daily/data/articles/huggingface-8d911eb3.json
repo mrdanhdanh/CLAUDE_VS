@@ -1,0 +1,51 @@
+{
+  "id": "huggingface-8d911eb3",
+  "untranslated": true,
+  "status": "raw",
+  "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "dek": "",
+  "category": "products",
+  "source": {
+    "id": "huggingface",
+    "name": "Hugging Face Blog",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://huggingface.co/blog",
+    "tier": 2,
+    "feed": "https://huggingface.co/blog/feed.xml"
+  },
+  "originalTitle": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "originalUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "author": "",
+  "publishedAt": "2026-12-02T15:06:47.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.250Z",
+  "readingMinutes": 1,
+  "wordCount": 0,
+  "sourceWordCount": 0,
+  "bodyHtml": "",
+  "summary": "",
+  "contentSource": "none",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

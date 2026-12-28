@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-5cd09f2e",
+  "untranslated": true,
+  "status": "raw",
+  "title": "인텔, GPU 한 장으로 초당 2000토큰 처리...엔비디아 독주에 도전",
+  "dek": "인텔이 차세대 AI 추론용 GPU 'D270' 한 장으로 초당 2000개 이상의 출력 토큰을 처리했다고 밝혔다. 최근 중국 기업들로부터 최대 220억달러 규모의 구매 약속을 확보한 것으로 알려진 제품으로, 엔비디아가 주도하는 AI 추론 시장을 겨냥하고 있다.인텔은 23일(현지시간) 자체 개발한 Xe3P 아키텍처 기반 D270에서 알리바바의 '큐원4-35B-A3B' 모델을 실행한 결과, 대표적인 오픈 소스 추론…",
+  "category": "models",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "인텔, GPU 한 장으로 초당 2000토큰 처리...엔비디아 독주에 도전",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218929",
+  "author": "박찬 기자",
+  "publishedAt": "2026-12-28T06:43:28.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.415Z",
+  "readingMinutes": 1,
+  "wordCount": 63,
+  "sourceWordCount": 63,
+  "bodyHtml": "<p>인텔이 차세대 AI 추론용 GPU 'D270' 한 장으로 초당 2000개 이상의 출력 토큰을 처리했다고 밝혔다. 최근 중국 기업들로부터 최대 220억달러 규모의 구매 약속을 확보한 것으로 알려진 제품으로, 엔비디아가 주도하는 AI 추론 시장을 겨냥하고 있다.인텔은 23일(현지시간) 자체 개발한 Xe3P 아키텍처 기반 D270에서 알리바바의 '큐원4-35B-A3B' 모델을 실행한 결과, 대표적인 오픈 소스 추론 프레임워크인 vLLM과 SGLang 모두에서 초당 2000개 이상의 출력 토큰을 처리했다고 발표했다.특히 vLLM에서는 64</p>",
+  "summary": "인텔이 차세대 AI 추론용 GPU 'D270' 한 장으로 초당 2000개 이상의 출력 토큰을 처리했다고 밝혔다. 최근 중국 기업들로부터 최대 220억달러 규모의 구매 약속을 확보한 것으로 알려진 제품으로, 엔비디아가 주도하는 AI 추론 시장을 겨냥하고 있다.인텔은 23일(현지시간) 자체 개발한 Xe3P 아키텍처 기반 D270에서 알리바바의 '큐원4-35B-A3B' 모델을 실행한 결과, 대표적인 오픈 소스 추론 프레임워크인 vLLM과 SGLang 모두에서 초당 2000개 이상의 출력 토큰을 처리했다고 발표했다.특히 vLLM에서는 64",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

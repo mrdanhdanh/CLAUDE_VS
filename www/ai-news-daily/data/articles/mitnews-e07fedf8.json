@@ -1,0 +1,51 @@
+{
+  "id": "mitnews-e07fedf8",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Helping robots fit into the human workplace",
+  "dek": "Founded by Anthony Jules ’92, SM ’92 and Professor Emeritus Rodney Brooks, Robust AI’s robots are designed to collaborate with humans in factories and warehouses.",
+  "category": "society",
+  "source": {
+    "id": "mitnews",
+    "name": "MIT News AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://news.mit.edu/topic/artificial-intelligence2",
+    "tier": 2,
+    "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+  },
+  "originalTitle": "Helping robots fit into the human workplace",
+  "originalUrl": "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113",
+  "author": "Zach Winn | MIT News",
+  "publishedAt": "2026-11-13T05:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.797Z",
+  "readingMinutes": 5,
+  "wordCount": 906,
+  "sourceWordCount": 906,
+  "bodyHtml": "<p>Despite fears about robots replacing humans at work, there are still plenty of things humans can do far better than machines. That’s fine with Robust AI, a startup building robots designed to complement what humans do best.</p><p>The company’s mobile robot, named Carter, resembles a utility cart on wheels and is designed to fit seamlessly alongside humans in fast-changing warehouse and factory environments. Carter features a force-sensitive handlebar for easy guidance, an AI-powered vision system, and holonomic wheels for instant movement in any direction.</p><p>As a result, humans can cut Carter off, push and pull it in any direction with one hand, and direct it with gestures or the onboard touch screen.</p><p>The company’s robots are currently deployed in logistics warehouses and on factory floors, where they help humans while picking or stocking shelves and moving items across facilities autonomously.</p><p>“In these environments, what really determines success is how the overall system performs,” explains Anthony Jules ’92, SM ’92, who co-founded the company with MIT Professor Emeritus Rodney Brooks. “The robot does some of the work, the people do some of the work, and the backend systems do some of the work. It’s that combination that determines how well your system performs. We believe it’s really important that people have an appropriate level of agency and input so that they’re always moving the system forward.”</p><p><strong>Collaborative robots</strong></p><p>Brooks was a faculty member at MIT from 1984 until 2010 and served as the director of the Computer Science and Artificial Intelligence Laboratory (CSAIL) from 1997 until 2007. While at MIT, he co-founded iRobot, which invented the popular Roomba vacuum and went public in 2005. Later, he co-founded the company Rethink Robotics, which also designed collaborative robots.</p><p>Jules met Brooks as a graduate student at CSAIL in the 1990s. The two never worked together, but their labs were on the same floor. The pair kept in touch after Jules graduated and co-founded the company Sapient, which went public before being acquired by Publicis in 2015.</p><p>In 2019, Brooks bumped into Jules at a robotics conference. He told Jules he was thinking of starting a robotics software company, which he compared to a video game engine for training robots. Robust AI was founded later that year.</p><p>The Covid-19 pandemic caused the founders to shift to creating robots that could autonomously disinfect surfaces, but when it was discovered that Covid-19 was not transmitted via surfaces, they had to pivot again.</p><p>“That forced us to decide how to use this technology we had been building, which was really about helping robots understand the world more fully,” Jules recalls. “Long story short, I said to Rodney, ‘I have an idea. You’re going to love it and you’re going to hate it. You’re going to love it because it’s solving problems for customers that we’ve been hearing about, and you’re going to hate it because we have to build hardware.”</p><p>The founders had been interviewing potential customers for years through Robust AI’s early pivots. They finally decided on logistics and manufacturing as the industries to target early on.</p><p>“When people think about automation in factories, they think about pictures of the 5 percent that are fully automated with $50 to $200 million dollar systems,” says Jules, who now serves as Robust AI’s chief innovation officer. “They don’t think about the vast majority of factories that aren’t automated at all. These factories don’t even have a conveyor belt. They are not going to tear everything out and replace it with a $200 million system.”</p><p>Robust AI’s robots can be phased into operations as needed and offer several workflows for customers. In one workflow, the robot can guide human workers to specific spaces to retrieve items. In another it can follow humans to important spots for loading. The primary workflows involve Carter robots moving things from one place to another, often in large warehouses or factories, where they say human workers can walk on average 30,000 steps a day.</p><p>“These are huge spaces, so a person might load the robot with things and then need to bring them to another station, but that could be 400 feet away,” says, Brooks, Robust AI’s chief technology officer. “Now the person can just say ‘done’ and the robot brings it instead. How the robots are integrated into the workspace is entirely up to the customer.”</p><p><strong>Getting work done</strong></p><p>Leila Takayama, Robust AI’s vice president of human robot interaction, recently discovered a peer-reviewed study of robots in hospitals, which were used to do things like gather dishes, move sheets, and transport other equipment. The researchers discovered that, in many hospitals, a large number of robots were turned off and against the walls. The nurses said they broke.</p><p>“What really happened was the nurses were rushing with a patient on a gurney, and the robot sees them in the hallway and stops dead, and they couldn’t get the gurney around them,” Brooks says. “The robots were getting in the way of nurses’ primary tasks.”</p><p>Robust AI’s approach to technology development is to understand workers’ primary tasks deeply and build features that accelerate those tasks, whether a human or a robot is doing them.</p><p>“We let humans do what humans are good at in the physical world, which we’ve had millions of years of evolution to get good at, and have the digital system respond to that and provide us with all the things that it is good at,” Brooks explains.</p>",
+  "summary": "Founded by Anthony Jules ’92, SM ’92 and Professor Emeritus Rodney Brooks, Robust AI’s robots are designed to collaborate with humans in factories and warehouses.",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

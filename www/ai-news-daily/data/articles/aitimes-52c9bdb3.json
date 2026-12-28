@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-52c9bdb3",
+  "untranslated": true,
+  "status": "raw",
+  "title": "구글, '제미나이 네온 2' 테스트 정황 잇따라...고속 모델도 포착",
+  "dek": "구글이 '제미나이 4 네온'의 출시 한달여 만에 후속 모델을 테스트 중이라는 정황이 잇따라 포착됐다. 구글 클라우드에서 '네온 2'라는 내부 모델명이 발견된 데 이어, 일부 이용자 사이에서도 새로운 모델이 적용된 것으로 추정되는 테스트 결과가 나왔다.AI 모델을 추적해 온 스태츠 와이어(Stats Wire)는 지난 23일(현지시간) X를 통해 구글 클라우드의 서비스 사용량 관리 기록에서…",
+  "category": "models",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "구글, '제미나이 네온 2' 테스트 정황 잇따라...고속 모델도 포착",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218925",
+  "author": "임대준 기자",
+  "publishedAt": "2026-12-28T05:06:35.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.446Z",
+  "readingMinutes": 1,
+  "wordCount": 64,
+  "sourceWordCount": 64,
+  "bodyHtml": "<p>구글이 '제미나이 4 네온'의 출시 한달여 만에 후속 모델을 테스트 중이라는 정황이 잇따라 포착됐다. 구글 클라우드에서 '네온 2'라는 내부 모델명이 발견된 데 이어, 일부 이용자 사이에서도 새로운 모델이 적용된 것으로 추정되는 테스트 결과가 나왔다.AI 모델을 추적해 온 스태츠 와이어(Stats Wire)는 지난 23일(현지시간) X를 통해 구글 클라우드의 서비스 사용량 관리 기록에서 'gemini-4-neon-2-qcd'라는 모델 식별자를 발견했다고 밝혔다.해당 식별자는 지난 18일 처음 등장했다. 그는 과거 기록 9000여건을</p>",
+  "summary": "구글이 '제미나이 4 네온'의 출시 한달여 만에 후속 모델을 테스트 중이라는 정황이 잇따라 포착됐다. 구글 클라우드에서 '네온 2'라는 내부 모델명이 발견된 데 이어, 일부 이용자 사이에서도 새로운 모델이 적용된 것으로 추정되는 테스트 결과가 나왔다.AI 모델을 추적해 온 스태츠 와이어(Stats Wire)는 지난 23일(현지시간) X를 통해 구글 클라우드의 서비스 사용량 관리 기록에서 'gemini-4-neon-2-qcd'라는 모델 식별자를 발견했다고 밝혔다.해당 식별자는 지난 18일 처음 등장했다. 그는 과거 기록 9000여건을",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

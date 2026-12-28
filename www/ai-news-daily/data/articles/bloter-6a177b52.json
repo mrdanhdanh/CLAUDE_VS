@@ -1,0 +1,51 @@
+{
+  "id": "bloter-6a177b52",
+  "untranslated": true,
+  "status": "raw",
+  "title": "[딜 인사이드] 반도체 테스트 넘어 애플·삼성 공급망 품나 I 아이텍③",
+  "dek": "시스템반도체 테스트 기업 아이텍이 화장품 제조와 의약품 유통 등 여러 업종에 자금을 나눠 투자하던 전략을 바꿨다. 고객사 물량에 의존하는 반도체 테스트 사업만으로 외형을 키우는 데 한계가 있는 데다 과거 사업 다각화 과정에서 잇따라 투자 손실을 경험하면서다. 이번에는 애플과 삼성전자 등 글로벌 스마트폰 제조사의 공급망에 진입한 전자소재 기업 넥스플렉스에 자기자본을 웃도는 자금을 투입해 수익원 다변화에 나선다.",
+  "category": "bigtech",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "[딜 인사이드] 반도체 테스트 넘어 애플·삼성 공급망 품나 I 아이텍③",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682475",
+  "author": "이동현 기자",
+  "publishedAt": "2026-12-28T02:18:28.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.618Z",
+  "readingMinutes": 1,
+  "wordCount": 69,
+  "sourceWordCount": 69,
+  "bodyHtml": "<p>시스템반도체 테스트 기업 아이텍이 화장품 제조와 의약품 유통 등 여러 업종에 자금을 나눠 투자하던 전략을 바꿨다. 고객사 물량에 의존하는 반도체 테스트 사업만으로 외형을 키우는 데 한계가 있는 데다 과거 사업 다각화 과정에서 잇따라 투자 손실을 경험하면서다. 이번에는 애플과 삼성전자 등 글로벌 스마트폰 제조사의 공급망에 진입한 전자소재 기업 넥스플렉스에 자기자본을 웃도는 자금을 투입해 수익원 다변화에 나선다. 본업 설비투자 부담에 비주력 사업 손실…분산서 집중으로아이텍이 넥스플렉스 인수에 나선 건 올해 초부터다. 사모펀드(PEF)</p>",
+  "summary": "시스템반도체 테스트 기업 아이텍이 화장품 제조와 의약품 유통 등 여러 업종에 자금을 나눠 투자하던 전략을 바꿨다. 고객사 물량에 의존하는 반도체 테스트 사업만으로 외형을 키우는 데 한계가 있는 데다 과거 사업 다각화 과정에서 잇따라 투자 손실을 경험하면서다. 이번에는 애플과 삼성전자 등 글로벌 스마트폰 제조사의 공급망에 진입한 전자소재 기업 넥스플렉스에 자기자본을 웃도는 자금을 투입해 수익원 다변화에 나선다. 본업 설비투자 부담에 비주력 사업 손실…분산서 집중으로아이텍이 넥스플렉스 인수에 나선 건 올해 초부터다. 사모펀드(PEF)",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

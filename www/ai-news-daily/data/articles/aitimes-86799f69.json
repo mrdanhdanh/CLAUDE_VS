@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-86799f69",
+  "untranslated": true,
+  "status": "raw",
+  "title": "수츠케버의 SSI, 첫 상용화 준비 정황...미국·유럽에 상표 출원",
+  "dek": "오픈AI 공동 창립자이자 전 수석과학자인 일리야 수츠케버가 설립한 세이프 슈퍼인텔리전스(SSI)가 상용 AI 서비스 출시를 준비하는 정황이 포착됐다. 수츠케버의 명성에 힘입어 설립 당시부터 세계 AI 업계의 큰 기대를 모았으나, 2년 반 동안 AI 모델이나 상용 제품을 한 차례도 공개하지 않은 곳이다.이스라엘 기술 전문 매체 씨테크는 24일(현지시간) SSI가 미국과 영국, 유럽연합(EU)에서 AI 서비스와…",
+  "category": "products",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "수츠케버의 SSI, 첫 상용화 준비 정황...미국·유럽에 상표 출원",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218899",
+  "author": "임대준 기자",
+  "publishedAt": "2026-12-27T01:33:23.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.872Z",
+  "readingMinutes": 1,
+  "wordCount": 65,
+  "sourceWordCount": 65,
+  "bodyHtml": "<p>오픈AI 공동 창립자이자 전 수석과학자인 일리야 수츠케버가 설립한 세이프 슈퍼인텔리전스(SSI)가 상용 AI 서비스 출시를 준비하는 정황이 포착됐다. 수츠케버의 명성에 힘입어 설립 당시부터 세계 AI 업계의 큰 기대를 모았으나, 2년 반 동안 AI 모델이나 상용 제품을 한 차례도 공개하지 않은 곳이다.이스라엘 기술 전문 매체 씨테크는 24일(현지시간) SSI가 미국과 영국, 유럽연합(EU)에서 AI 서비스와 관련한 상표권 확보에 나섰다고 전했다.출원한 상표의 적용 범위에는 AI 연구와 컨설팅은 물론 서비스형 소프트웨어(SaaS)와</p>",
+  "summary": "오픈AI 공동 창립자이자 전 수석과학자인 일리야 수츠케버가 설립한 세이프 슈퍼인텔리전스(SSI)가 상용 AI 서비스 출시를 준비하는 정황이 포착됐다. 수츠케버의 명성에 힘입어 설립 당시부터 세계 AI 업계의 큰 기대를 모았으나, 2년 반 동안 AI 모델이나 상용 제품을 한 차례도 공개하지 않은 곳이다.이스라엘 기술 전문 매체 씨테크는 24일(현지시간) SSI가 미국과 영국, 유럽연합(EU)에서 AI 서비스와 관련한 상표권 확보에 나섰다고 전했다.출원한 상표의 적용 범위에는 AI 연구와 컨설팅은 물론 서비스형 소프트웨어(SaaS)와",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

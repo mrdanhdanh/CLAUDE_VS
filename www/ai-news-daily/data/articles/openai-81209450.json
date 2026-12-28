@@ -1,0 +1,51 @@
+{
+  "id": "openai-81209450",
+  "untranslated": true,
+  "status": "raw",
+  "title": "How VistaPrint helps small businesses get the word out",
+  "dek": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print.",
+  "category": "products",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "How VistaPrint helps small businesses get the word out",
+  "originalUrl": "https://openai.com/ads/customers/vistaprint",
+  "author": "",
+  "publishedAt": "2026-11-09T00:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.926Z",
+  "readingMinutes": 1,
+  "wordCount": 43,
+  "sourceWordCount": 43,
+  "bodyHtml": "<p>Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and branded merchandise can help them get the word out.</p>",
+  "summary": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and branded merchandise can help them get the word out.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

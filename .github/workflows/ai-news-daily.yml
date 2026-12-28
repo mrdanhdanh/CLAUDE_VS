@@ -24,6 +24,15 @@ on:
         required: false
         type: boolean
         default: false
+      raw_backfill:
+        description: "Lưu kho bài gốc chưa dịch (RSS → data/articles, KHÔNG gọi translator)"
+        required: false
+        type: boolean
+        default: false
+      raw_days:
+        description: "Số ngày quét cho kho bài gốc khi bật raw_backfill"
+        required: false
+        default: "90"
 
 permissions:
   contents: write
@@ -57,19 +66,30 @@ jobs:
           INPUT_MAX_AGE_DAYS: ${{ inputs.max_age_days }}
           INPUT_DRY_RUN: ${{ inputs.dry_run }}
           INPUT_REFRESH: ${{ inputs.refresh_illustrations }}
+          INPUT_RAW_BACKFILL: ${{ inputs.raw_backfill }}
+          INPUT_RAW_DAYS: ${{ inputs.raw_days }}
         run: |
           set -euo pipefail
-          ARGS=()
-          if [ "${INPUT_REFRESH}" = "true" ]; then
-            ARGS+=(--refresh-illustrations)
-          else
-            ARGS+=(--max "${INPUT_MAX:-8}" --max-age-days "${INPUT_MAX_AGE_DAYS:-21}")
+          if [ "${INPUT_RAW_BACKFILL}" = "true" ]; then
+            RAW_ARGS=(--days "${INPUT_RAW_DAYS:-90}" --max-items 350)
             if [ "${INPUT_DRY_RUN}" = "true" ]; then
-              ARGS+=(--dry-run)
+              RAW_ARGS+=(--dry-run)
             fi
+            echo "node scripts/ai-news-daily/ingest-raw.mjs ${RAW_ARGS[*]}"
+            node scripts/ai-news-daily/ingest-raw.mjs "${RAW_ARGS[@]}"
+          else
+            ARGS=()
+            if [ "${INPUT_REFRESH}" = "true" ]; then
+              ARGS+=(--refresh-illustrations)
+            else
+              ARGS+=(--max "${INPUT_MAX:-8}" --max-age-days "${INPUT_MAX_AGE_DAYS:-21}")
+              if [ "${INPUT_DRY_RUN}" = "true" ]; then
+                ARGS+=(--dry-run)
+              fi
+            fi
+            echo "node scripts/ai-news-daily/pipeline.mjs ${ARGS[*]}"
+            node scripts/ai-news-daily/pipeline.mjs "${ARGS[@]}"
           fi
-          echo "node scripts/ai-news-daily/pipeline.mjs ${ARGS[*]}"
-          node scripts/ai-news-daily/pipeline.mjs "${ARGS[@]}"
 
       - name: Validate generated JSON
         run: |
@@ -86,7 +106,14 @@ jobs:
               if (!art.bodyHtml || !art.title) throw new Error('incomplete article ' + a.id);
               if (!fs.existsSync(path.join('www/ai-news-daily/assets/illustrations', a.id + '.svg'))) throw new Error('missing illustration ' + a.id);
             }
-            console.log('✅ JSON valid — articles:', manifest.articles.length, '· sources:', manifest.stats.totalSources, '· edition:', manifest.edition && manifest.edition.number, '· seen:', Object.keys(state.seen || {}).length);
+            const rawArticles = Array.isArray(manifest.rawArticles) ? manifest.rawArticles : [];
+            for (const a of rawArticles) {
+              const art = JSON.parse(fs.readFileSync(path.join(root, 'articles', a.id + '.json'), 'utf8'));
+              if (art.untranslated !== true) throw new Error('raw article must be untranslated: ' + a.id);
+              if (!art.translation || art.translation.status !== 'pending') throw new Error('raw article translation must be pending: ' + a.id);
+              if (!art.title || !art.originalUrl || typeof art.bodyHtml !== 'string') throw new Error('incomplete raw article ' + a.id);
+            }
+            console.log('✅ JSON valid — articles:', manifest.articles.length, '· raw:', rawArticles.length, '· sources:', manifest.stats.totalSources, '· edition:', manifest.edition && manifest.edition.number, '· seen:', Object.keys(state.seen || {}).length);
           "
 
       - name: Commit & push if changed

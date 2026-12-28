@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-d729224a",
+  "untranslated": true,
+  "status": "raw",
+  "title": "AI 해커들, 중국 결제업체 50여곳 공격...아시아 금융권 비상",
+  "dek": "AI 도구를 활용한 해커들이 중국 결제업체 50여곳과 연결된 결제 계좌를 공격해 자금을 탈취한 것으로 알려졌다. 싱가포르에서도 최근 잇따른 해킹에 AI 에이전트가 활용된 것으로 확인되는 등 연말을 맞아 각국의 금융기관과 기업, 공공기관에서 피해가 이어지고 있다.중국 경제매체 차이신은 26일 복수의 결제업계 관계자를 인용해 50여개 제3자 결제업체와 연결된 결제 계좌가 AI를 활용한 해커들의 공격을 받았다고…",
+  "category": "products",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "AI 해커들, 중국 결제업체 50여곳 공격...아시아 금융권 비상",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218916",
+  "author": "박찬 기자",
+  "publishedAt": "2026-12-28T04:25:15.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.475Z",
+  "readingMinutes": 1,
+  "wordCount": 64,
+  "sourceWordCount": 64,
+  "bodyHtml": "<p>AI 도구를 활용한 해커들이 중국 결제업체 50여곳과 연결된 결제 계좌를 공격해 자금을 탈취한 것으로 알려졌다. 싱가포르에서도 최근 잇따른 해킹에 AI 에이전트가 활용된 것으로 확인되는 등 연말을 맞아 각국의 금융기관과 기업, 공공기관에서 피해가 이어지고 있다.중국 경제매체 차이신은 26일 복수의 결제업계 관계자를 인용해 50여개 제3자 결제업체와 연결된 결제 계좌가 AI를 활용한 해커들의 공격을 받았다고 보도했다. 가장 최근 공격은 크리스마스이브인 지난 24일 밤 발생했다.해커들은 기업의 전사적자원관리(ERP)와 사무자동화(OA)</p>",
+  "summary": "AI 도구를 활용한 해커들이 중국 결제업체 50여곳과 연결된 결제 계좌를 공격해 자금을 탈취한 것으로 알려졌다. 싱가포르에서도 최근 잇따른 해킹에 AI 에이전트가 활용된 것으로 확인되는 등 연말을 맞아 각국의 금융기관과 기업, 공공기관에서 피해가 이어지고 있다.중국 경제매체 차이신은 26일 복수의 결제업계 관계자를 인용해 50여개 제3자 결제업체와 연결된 결제 계좌가 AI를 활용한 해커들의 공격을 받았다고 보도했다. 가장 최근 공격은 크리스마스이브인 지난 24일 밤 발생했다.해커들은 기업의 전사적자원관리(ERP)와 사무자동화(OA)",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

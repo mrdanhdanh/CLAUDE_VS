@@ -1,0 +1,51 @@
+{
+  "id": "elpais-ba01346d",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Una auditoría inédita de las tripas de Anthropic delata el escaso control sobre las IA: “Un humano podría entender que le ocultamos algo”",
+  "dek": "El primer estudio profundo y externo de una gran empresa de inteligencia artificial prueba la dificultad que tienen los ingenieros para entender qué hacen sus agentes artificiales y descubrir si les hacen trampas",
+  "category": "products",
+  "source": {
+    "id": "elpais",
+    "name": "El País Tecnología",
+    "region": "eu",
+    "lang": "es",
+    "langName": "tiếng Tây Ban Nha",
+    "homepage": "https://elpais.com/tecnologia/",
+    "tier": 1,
+    "feed": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada"
+  },
+  "originalTitle": "Una auditoría inédita de las tripas de Anthropic delata el escaso control sobre las IA: “Un humano podría entender que le ocultamos algo”",
+  "originalUrl": "https://elpais.com/tecnologia/2026-12-23/una-auditoria-inedita-de-las-tripas-de-anthropic-delata-el-escaso-control-sobre-las-ia-un-humano-podria-entender-que-le-ocultamos-algo.html",
+  "author": "jordi perez",
+  "publishedAt": "2026-12-23T15:37:35.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.123Z",
+  "readingMinutes": 1,
+  "wordCount": 114,
+  "sourceWordCount": 114,
+  "bodyHtml": "<p>Anthropic ha abierto sus modelos internos a Metr, una de las organizaciones de referencia en la evaluación de los peligros de la IA más avanzada, que también ha examinado modelos de OpenAI. Sus investigadores pasaron dos meses y medio dentro de la empresa, analizaron más de 100 millones de registros de actividad de la IA y usaron modelos por un valor de unos 100 millones de dólares a precio de mercado. Este nivel de acceso interno es inaudito y el resultado <a href=\"https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#contents\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">es un informe inquietante</a>. “Siento que la industria de la IA está produciendo riesgo más rápido de cuanto podemos valorarlo”, <a href=\"https://x.com/ajeya_cotra/status/2135506377087070252?s=20\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">escribió en X</a> la directora de la investigación, Ajeya Cotra.</p><p><a href=\"https://elpais.com/tecnologia/2026-12-23/una-auditoria-inedita-de-las-tripas-de-anthropic-delata-el-escaso-control-sobre-las-ia-un-humano-podria-entender-que-le-ocultamos-algo.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Seguir leyendo</a></p>",
+  "summary": "El primer estudio profundo y externo de una gran empresa de inteligencia artificial prueba la dificultad que tienen los ingenieros para entender qué hacen sus agentes artificiales y descubrir si les hacen trampas",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "eu",
+    "es",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "es",
+    "sourceLangName": "tiếng Tây Ban Nha",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "eu",
+  "lang": "es"
+}

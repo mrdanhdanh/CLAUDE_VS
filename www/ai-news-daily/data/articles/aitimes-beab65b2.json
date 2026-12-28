@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-beab65b2",
+  "untranslated": true,
+  "status": "raw",
+  "title": "오픈AI, 차세대 '솔' 모델 테스트설...기존 가격 유지 가능성",
+  "dek": "오픈AI가 'GPT-6.2 솔'의 후속 모델을 일부 파트너사에 제공해 테스트 중인 것으로 알려졌다. 신규 모델의 내부 코드명과 API 가격 정보까지 등장하면서 'GPT-6.3 솔'의 출시 가능성이 거론되고 있다.AI 모델을 추적해 온 X 이용자 투직스(to_zix)는 26일(현지시간) 오픈AI가 일부 파트너사를 대상으로 새로운 솔 모델의 테스트를 시작했다고 밝혔다.그가 공개한 이미지에는 '헤일로…",
+  "category": "models",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "오픈AI, 차세대 '솔' 모델 테스트설...기존 가격 유지 가능성",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218928",
+  "author": "임대준 기자",
+  "publishedAt": "2026-12-28T07:10:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.396Z",
+  "readingMinutes": 1,
+  "wordCount": 58,
+  "sourceWordCount": 58,
+  "bodyHtml": "<p>오픈AI가 'GPT-6.2 솔'의 후속 모델을 일부 파트너사에 제공해 테스트 중인 것으로 알려졌다. 신규 모델의 내부 코드명과 API 가격 정보까지 등장하면서 'GPT-6.3 솔'의 출시 가능성이 거론되고 있다.AI 모델을 추적해 온 X 이용자 투직스(to_zix)는 26일(현지시간) 오픈AI가 일부 파트너사를 대상으로 새로운 솔 모델의 테스트를 시작했다고 밝혔다.그가 공개한 이미지에는 '헤일로 알파(haylo-alpha)'와 '하노바 알파(hanova-alpha)'라는 내부 코드명을 사용하는 모델 2종이 오픈AI의 조기 접근 모델</p>",
+  "summary": "오픈AI가 'GPT-6.2 솔'의 후속 모델을 일부 파트너사에 제공해 테스트 중인 것으로 알려졌다. 신규 모델의 내부 코드명과 API 가격 정보까지 등장하면서 'GPT-6.3 솔'의 출시 가능성이 거론되고 있다.AI 모델을 추적해 온 X 이용자 투직스(to_zix)는 26일(현지시간) 오픈AI가 일부 파트너사를 대상으로 새로운 솔 모델의 테스트를 시작했다고 밝혔다.그가 공개한 이미지에는 '헤일로 알파(haylo-alpha)'와 '하노바 알파(hanova-alpha)'라는 내부 코드명을 사용하는 모델 2종이 오픈AI의 조기 접근 모델",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "ieee-6e2507a1",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Startup Makes Headway Toward Formalizing All of Math With AI",
+  "dek": "As Axiom Math ’s AI swarm was putting the final touches on the automatic verification of a 15,000-page proof of the classification of finite simple groups (CFSG) , colloquially referred to as the “enormous theorem,” on Sunday, 25…",
+  "category": "society",
+  "source": {
+    "id": "ieee",
+    "name": "IEEE Spectrum AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://spectrum.ieee.org/topic/artificial-intelligence/",
+    "tier": 2,
+    "feed": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss"
+  },
+  "originalTitle": "Startup Makes Headway Toward Formalizing All of Math With AI",
+  "originalUrl": "https://spectrum.ieee.org/enormous-theorem-ai",
+  "author": "Benjamin Skuse",
+  "publishedAt": "2026-11-18T13:00:03.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.646Z",
+  "readingMinutes": 5,
+  "wordCount": 1013,
+  "sourceWordCount": 1013,
+  "bodyHtml": "<img alt=\"\" title=\"\" src=\"https://spectrum.ieee.org/media-library/a-dot-with-thousands-of-plotted-points-radiating-from-its-center.jpg?id=68692858&amp;width=1245&amp;height=700&amp;coordinates=0%2C150%2C0%2C151\"><br><br><p>As <a href=\"https://axiommath.ai/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Axiom Math</a>’s AI swarm was putting the final touches on the automatic verification of a 15,000-page proof of the <a href=\"https://bookstore.ams.org/view?ProductCode=SURV/40.1\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">classification of finite simple groups (CFSG)</a>, colloquially referred to as the “enormous theorem,” on Sunday, 25 October, the company’s Founding Mathematician <a href=\"https://www.linkedin.com/in/ken-ono-a972191a5/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Ken Ono</a> had nothing to do but watch and reflect on the achievement.</p><p>As the son of a <a href=\"https://spectrum.ieee.org/ai-in-mathematics\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">mathematician</a>, he had grown up surrounded by some of the architects of the CFSG’s proof, widely considered to be the longest mathematical proof ever written by humans. Now, he was contributing to formally verifying what his father and peers had created. “My wife was with me as I watched the team countdown to completing the verification,” he recalls. “God, I cannot tell you how emotional I was.”</p><p>University of St Andrews group theorist<a href=\"https://www.st-andrews.ac.uk/mathematics-statistics/people/cmr1/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"> Colva Roney-Dougal</a> (who was not involved in the work) says of formalizing CFSG: “I held it up as an example of something that was going to be incredibly hard to formalize because I had thought that the amount of computing it was going to require was just unattainable,” she says. “So when I heard the announcement, I was really, really surprised.”</p><p>This result, along with the concurrent formal verification of the 7,500-page <a href=\"https://stacks.math.columbia.edu/about\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Stacks project</a>, represent a huge AI engineering achievement and lay some of the groundwork for digitizing all mathematics.</p><h2>Formally Enormous </h2><p>Why the hoo-ha? The CFSG concerns finite simple groups. These are groups (sets of elements combined with an operation, like addition or multiplication, that follows specific rules) that are simple (in other words, cannot be reduced or simplified further) and finite (as opposed to groups containing an infinite number of elements). For example, all the permutations of a deck of cards form a simple finite group.</p><p>Évariste Galois laid the foundations for group theory almost 200 years ago. Finite simple groups have since been classified by myriad mathematicians into 18 families (plus 26 sporadic simple groups that do not belong to any of these families). The CFSG’s proof confirms that this list is complete.</p><p>But this simple task was achieved only by bringing together results and arguments that far exceed what any individual mathematician can fully absorb from more than 500 journal articles written by around 100 authors over a half-century period. Translating this interconnected web of knowledge into code and verifying its correctness therefore posed a number of significant engineering challenges, even beyond those overcome in <a href=\"https://spectrum.ieee.org/axiom-math-246-theorem-formalization\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">earlier proof formalizations by Axiom Math this year</a>.</p><p>One of the hardest, according to Axiom Math’s <a href=\"https://www.linkedin.com/in/niels-voss-a86bb5279/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Niels Voss</a>, who led the CFSG formalization, was the sheer length of the proof. Over 15,000 pages of dense mathematics, the CFSG proof contains multiple theorems, lemmas, and definitions none of which can be checked until everything has been made machine-readable.</p><p>To get around this required some ingenuity. “We processed all the literature from the CFSG and traced the network structure of the informal proof before we were able to start working on it,” says Voss. “We then broke up the statement of the CFSG into about 100 milestones—landmark results along the way that can be independently verified—which we used to guide the formalization and stay on track.”</p><p>Roney-Dougal says she is very impressed with the result and particularly appreciates how the formal proof finds and clears up several mistakes in the original human proof. She thinks this result is critical to formalizing any modern research in group theory, such as her own work understanding how simple finite groups behave.</p><p>But, Roney-Dougal says, because the verification was done automatically, there are few mathematicians capable of extracting information from the proof to share with the community, and that a new generation of mathematicians may have “missed a chance to gain knowledge from the doing of it.”</p><h2>Stacks of Ingenuity Required</h2><p>Just nine days after the CFSG formalization announcement, Axiom Math revealed it had automatically formalized the Stacks project, too. Started in 2005 by Columbia University mathematician <a href=\"https://www.math.columbia.edu/~dejong/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Aise Johan de Jong</a>, Stacks is a massive, open-source collaborative mathematics textbook and reference work focused on highly abstract algebraic geometry and algebraic stacks (geometric spaces that are vital to modern string theory and number theory). </p><p>Whereas CFSG is a single (huge) landmark theorem, the Stacks project is essentially a well-structured library of thousands of interlocking definitions, constructions, and lemmas bringing all of modern algebraic geometry together. </p><p>The <a href=\"https://axiommath.ai/research/the-stacks-project-formalized/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">final Stacks formalization</a> stands at a mere 16 million lines of code (compared to CFSG’s 43 million lines of code, roughly on a par with the Linux kernel), but it presented a different challenge to Axiom Math engineers: needing to achieve faithfulness and coherence across thousands of interlocking definitions and theorems, says Axiom Math’s <a href=\"https://vilin97.github.io/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Vasily Ilin</a>, who led the project. </p><p>This required the team to design a hierarchical system of AI agents with specialized responsibilities working in parallel, keeping every definition aligned across the library, while also checking faithfulness with multiagent audits, cross-checks against sources, and hard tests. This ensured that every element and task aligned across the entire project.</p><p>A highly efficient, general, reusable, and maintainable formal library of foundational concepts underpinning much of modern mathematics, the impact of the Stacks formalization could be profound. Now, anyone or any bot can access the formal Stacks library and build new formal mathematics upon it. And together, the CFSG and Stacks formalizations represent a significant step toward formalizing all of mathematics. “They show the two ways formalization has to scale: one very long proof, and one very wide body of connected theory,” says Ono.</p><p>Ono and Voss see numerous advantages to a future in which formal mathematics becomes central: rubber-stamping theorems and proofs, preserving knowledge as expertise dwindles over time, and building a shared library as a basis for creating new mathematics. They are also optimistic about humanity’s role when all of mathematics is formalized, viewing formalization as a launchpad for humans to use and understand mathematics in new and innovative ways. “Aren’t we excited to think more broadly about what the future of math can be?” asks Ono. “I’m excited by that. I’m really excited.”</p>",
+  "summary": "As Axiom Math ’s AI swarm was putting the final touches on the automatic verification of a 15,000-page proof of the classification of finite simple groups (CFSG) , colloquially referred to as the “enormous theorem,” on Sunday, 25 October, the company’s Founding Mathematician Ken Ono had nothing to do but watch and reflect on the achievement. As the son of a mathematician , he had grown up surrounded by some of the architects of the CFSG’s proof, widely considered to be the longest mathematical proof ever written by humans. Now, he was contributing to formally verifying what his father and peer",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  },
+  "region": "us",
+  "lang": "en"
+}

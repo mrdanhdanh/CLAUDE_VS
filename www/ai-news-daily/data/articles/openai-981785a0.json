@@ -1,0 +1,51 @@
+{
+  "id": "openai-981785a0",
+  "untranslated": true,
+  "status": "raw",
+  "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
+  "dek": "DevRev uses GPT-6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service.",
+  "category": "models",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
+  "originalUrl": "https://openai.com/index/devrev-enterprise-self-service",
+  "author": "",
+  "publishedAt": "2026-11-04T00:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.005Z",
+  "readingMinutes": 1,
+  "wordCount": 17,
+  "sourceWordCount": 17,
+  "bodyHtml": "<p>DevRev uses GPT-6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service.</p>",
+  "summary": "DevRev uses GPT-6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

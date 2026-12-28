@@ -1,0 +1,51 @@
+{
+  "id": "gigazine-744a26de",
+  "untranslated": true,
+  "status": "raw",
+  "title": "川崎重工の橋本社長が汎用ロボットは特化型ハードウェアに及ばず人型ロボット開発競争を「ほぼ無意味」と指摘",
+  "dek": "産業用ロボットを手がける川崎重工業の橋本康彦社長が経済誌・Finaicial Timesに対し、人型(ヒューマノイド)ロボットが過大評価されていて工場での量産タスクへの導入はほぼ無意味だという見解を示したことがわかりました。 続きを読む...",
+  "category": "products",
+  "source": {
+    "id": "gigazine",
+    "name": "GIGAZINE",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://gigazine.net/",
+    "tier": 2,
+    "feed": "https://gigazine.net/news/rss_2.0/"
+  },
+  "originalTitle": "川崎重工の橋本社長が汎用ロボットは特化型ハードウェアに及ばず人型ロボット開発競争を「ほぼ無意味」と指摘",
+  "originalUrl": "https://gigazine.net/news/20261228-kawasaki-ceo-humanoids",
+  "author": "",
+  "publishedAt": "2026-12-28T10:40:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.218Z",
+  "readingMinutes": 1,
+  "wordCount": 3,
+  "sourceWordCount": 3,
+  "bodyHtml": "産業用ロボットを手がける川崎重工業の橋本康彦社長が経済誌・Finaicial Timesに対し、人型(ヒューマノイド)ロボットが過大評価されていて工場での量産タスクへの導入はほぼ無意味だという見解を示したことがわかりました。<p><b><a href=\"https://gigazine.net/news/20261228-kawasaki-ceo-humanoids/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">続きを読む...</a></b></p>",
+  "summary": "産業用ロボットを手がける川崎重工業の橋本康彦社長が経済誌・Finaicial Timesに対し、人型(ヒューマノイド)ロボットが過大評価されていて工場での量産タスクへの導入はほぼ無意味だという見解を示したことがわかりました。 続きを読む...",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "jp",
+  "lang": "ja"
+}

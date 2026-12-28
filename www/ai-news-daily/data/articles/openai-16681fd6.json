@@ -1,0 +1,51 @@
+{
+  "id": "openai-16681fd6",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Evernote turns AI-driven discovery into paid subscriptions",
+  "dek": "Evernote used ChatGPT Ads to introduce its note-taking app to people working with AI. The team tracked how often free trials led to paid subscriptions.",
+  "category": "products",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Evernote turns AI-driven discovery into paid subscriptions",
+  "originalUrl": "https://openai.com/ads/customers/evernote",
+  "author": "",
+  "publishedAt": "2026-10-28T19:40:49.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.123Z",
+  "readingMinutes": 1,
+  "wordCount": 25,
+  "sourceWordCount": 25,
+  "bodyHtml": "<p>Evernote used ChatGPT Ads to introduce its note-taking app to people working with AI. The team tracked how often free trials led to paid subscriptions.</p>",
+  "summary": "Evernote used ChatGPT Ads to introduce its note-taking app to people working with AI. The team tracked how often free trials led to paid subscriptions.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

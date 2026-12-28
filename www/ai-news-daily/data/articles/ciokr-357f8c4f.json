@@ -1,0 +1,51 @@
+{
+  "id": "ciokr-357f8c4f",
+  "untranslated": true,
+  "status": "raw",
+  "title": "SAP is buying French AI firm Pigment, will make it ‘SAP’s enterprise planning platform of choice’",
+  "dek": "SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment’s offerings as SAP’s enterprise planning centerpiece.",
+  "category": "bigtech",
+  "source": {
+    "id": "ciokr",
+    "name": "CIO Korea",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.ciokorea.com/",
+    "tier": 2,
+    "feed": "https://www.ciokorea.com/rss/"
+  },
+  "originalTitle": "SAP is buying French AI firm Pigment, will make it ‘SAP’s enterprise planning platform of choice’",
+  "originalUrl": "https://www.cio.com/article/4264679/sap-is-buying-french-ai-firm-pigment-will-make-it-saps-enterprise-planning-platform-of-choice.html",
+  "author": "",
+  "publishedAt": "2026-12-23T01:53:13.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.220Z",
+  "readingMinutes": 14,
+  "wordCount": 957,
+  "sourceWordCount": 957,
+  "bodyHtml": "<div>\n <div>\n <div>\n <div>\n\n<p>SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment’s offerings as SAP’s enterprise planning centerpiece.</p>\n\n<p>Pigment, backed by Nvidia among others, has a $2.3 billion valuation, and CNBC is reporting a sale price of $3 billion. Pigment’s site claims customers including Unilever, Palo Alto Networks, Siemens, Anthropic, ServiceNow and Uber.</p>\n\n<p>SAP’s <a href=\"https://www.prnewswire.com/news-releases/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-302973412.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">announcement</a> said that it intends for Pigment “to become SAP’s enterprise planning platform of choice, while continuing to support open, multi-vendor connectivity across customers’ existing technology landscapes.”</p>\n\n<p>SAP would not define what it meant by “of choice.” </p>\n\n<p>The statement added: “SAP is expected to integrate its planning solutions with Pigment’s planning portfolio, ensuring a non-disruptive adoption path for SAP customers. SAP Analytics Cloud and SAP Integrated Business Planning will continue to be core parts of SAP’s enterprise planning solutions.”</p>\n\n<p>The two companies said that they expect to close the deal in “the first half of 2027.” Typically, in such acquisitions it then will take months to decide on the final product mix.</p>\n\n<p>That leaves enterprise CIOs in the awkward position of not knowing what the final SAP product lineup will look like, and having no realistic expectation of knowing those details for perhaps the bulk of a year. </p>\n\n<p><a href=\"https://www.linkedin.com/in/frankdickson/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Frank Dickson</a>, principal analyst at Dickson Research, said he sees the SAP move as one in which SAP couldn’t wait for its native applications to improve sufficiently.</p>\n\n<p>“SAP is buying the planning platform it could not build fast enough,” he said. “SAP wants Pigment because its own planning tools were not getting there quickly enough. Its AI agents cannot wait. An agent without a plan just makes mistakes faster. Nobody buys the house next door when they love the one they just built.”</p>\n\n<p>Dickson recommended that existing SAP customers pause large new planning builds until SAP publishes a detailed roadmap.</p>\n\n<p>“SAP says SAP Analytics Cloud and SAP Integrated Business Planning will remain core, even as Pigment becomes the platform of choice,” Dickson said. “When a vendor has two core planning products and a platform of choice, customers should ask ‘Which one gets the engineers?’”</p>\n\n<p>And, he noted, “SAP’s announcement also never mentions SAP Enterprise Planning, the flagship from May. Is it still the flagship? What happens to the planning models customers have already built?”</p>\n\n<p>Dickson said that Pigment customers that do not run SAP have the most to protect. </p>\n\n<p>“Pigment says its products will remain available regardless of a customer’s ERP. That is a promise,” Dickson said. “It becomes a commitment when it is in the contract, with the specific connectors named.”</p>\n\n<p><a href=\"https://www.infotech.com/profiles/scott-bickley\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Scott Bickley</a>, an advisory fellow at Infotech, was less happy with the SAP statement. </p>\n\n<p>“The announcement seems half-baked and premature, and the timing is odd at best, dropping potential acquisition news right before the holidays,” he said. “This announcement ends the year for me with a question mark around SAP’s intent in the EPM [economic process modeling] space. It is a telling move that SAP seems willing to displace its legacy EPM products with an externally acquired company despite years of investment in SAP Analytics Cloud (SAC) and Integrated Business Planning (IBP). SAP has, perhaps, concluded that acquiring a next-generation planning platform provides a faster and more effective path towards autonomous planning capabilities than extending the legacy products.”</p>\n\n<p>Bickley said that EPM “has not been SAP’s leading product segment historically, and the space has become a hotbed of competition. Pigment provides SAP a modern, business user friendly platform that has the potential to accelerate its competitive position against Anaplan, Oracle, and Workday.”</p>\n\n<p><a href=\"https://greyhoundresearch.com/svg/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Sanchit Vir Gogia</a>, chief analyst at Greyhound Research, agreed with Bickley that the SAP product strategy change is delivering a bit of IT whiplash.</p>\n\n<p>“SAP has its own planning tools, and in October 2025, it was recommending SAP Analytics Cloud for all new planning projects. Fourteen months later, it wants Pigment in that seat. The likely reasons are speed, reach into companies that run other systems, and a planning model that AI agents can work on,” Gogia said. “None of this proves that SAP’s own product failed. Finance chiefs who chose it on SAP’s advice are entitled to feel wrong-footed. SAP’s product leaders should tell them, with dates, what continued investment in Analytics Cloud will include.”</p>\n\n<p>SAP painted this acquisition as a change to its strategy to match what enterprise users need today.</p>\n\n<p>It said in its announcement that the acquisition is designed to connect the core disciplines of enterprise planning—finance, supply chain, HR, spend and sales—and financial consolidation on a single, AI-native platform deeply integrated into SAP Autonomous Suite and SAP Business AI Platform. </p>\n\n<p>“Together, SAP and Pigment aim to close the gap between planning and execution, enabling organizations to sense change, model scenarios in real time and act decisively with full enterprise governance,” the company said. “This will establish AI-driven enterprise planning as a core capability of SAP’s Business AI strategy with Pigment being closely connected to SAP Business Data Cloud and Joule.”</p>\n\n<p>It also reiterated its argument for more strategic integration of AI elements, “where AI agents not only help businesses understand what is happening in real time, but also anticipate what comes next, provide intelligent responses and support the execution of decisions across the enterprise.”</p>\n\n<p>In organizations worldwide, SAP pointed out, “lines of business still plan in disconnected systems and in rigid periodic cycles and rely on data that rarely speaks the same language.”</p>\n\n<p>But although CIOs have strong concerns about those disconnected systems, they are far more worried about the disconnected systems from two vendors merging within their existing environment. Until the SAP-Pigment product reconciliation is complete and made public, LOBs with conflicting data sets will be a relatively minor concern.</p>\n</div></div></div></div>",
+  "summary": "SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment’s offerings as SAP’s enterprise planning centerpiece. \n\n Pigment, backed by Nvidia among others, has a $2.3 billion valuation, and CNBC is reporting a sale price of $3 billion. Pigment’s site claims customers including Unilever, Palo Alto Networks, Siemens, Anthropic, ServiceNow and Uber. \n\n SAP’s announcement said that it intends for Pigment “to become SAP’s enterprise planning platform of choice, while continuing to support open, mul",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "siliconrepublic-18382327",
+  "untranslated": true,
+  "status": "raw",
+  "title": "France’s Mistral hiring AI researchers to join scientific wing",
+  "dek": "Mistral Discovery has been running for a few months and helped develop the start-up's new models. \n Read more: France’s Mistral hiring AI researchers to join scientific wing",
+  "category": "models",
+  "source": {
+    "id": "siliconrepublic",
+    "name": "Silicon Republic",
+    "region": "eu",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://www.siliconrepublic.com/",
+    "tier": 2,
+    "feed": "https://www.siliconrepublic.com/feed"
+  },
+  "originalTitle": "France’s Mistral hiring AI researchers to join scientific wing",
+  "originalUrl": "https://www.siliconrepublic.com/innovation/frances-mistral-hiring-ai-researchers-to-join-scientific-wing",
+  "author": "Suhasini Srinivasaragavan",
+  "publishedAt": "2026-12-23T08:18:18.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.193Z",
+  "readingMinutes": 1,
+  "wordCount": 16,
+  "sourceWordCount": 16,
+  "bodyHtml": "<p>Mistral Discovery has been running for a few months and helped develop the start-up's new models.</p>",
+  "summary": "Mistral Discovery has been running for a few months and helped develop the start-up's new models. \n Read more: France’s Mistral hiring AI researchers to join scientific wing",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "eu",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "eu",
+  "lang": "en"
+}

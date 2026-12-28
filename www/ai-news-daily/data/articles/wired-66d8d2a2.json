@@ -1,0 +1,51 @@
+{
+  "id": "wired-66d8d2a2",
+  "untranslated": true,
+  "status": "raw",
+  "title": "The Most Dangerous People on the Internet in 2026",
+  "dek": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+  "category": "society",
+  "source": {
+    "id": "wired",
+    "name": "WIRED AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://www.wired.com/tag/artificial-intelligence/",
+    "tier": 1,
+    "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
+  },
+  "originalTitle": "The Most Dangerous People on the Internet in 2026",
+  "originalUrl": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026",
+  "author": "WIRED Staff",
+  "publishedAt": "2026-12-28T10:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.236Z",
+  "readingMinutes": 1,
+  "wordCount": 22,
+  "sourceWordCount": 22,
+  "bodyHtml": "<p>From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.</p>",
+  "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

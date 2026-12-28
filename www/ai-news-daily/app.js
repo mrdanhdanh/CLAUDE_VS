@@ -6,6 +6,7 @@
   const MANIFEST_URL = 'data/manifest.json';
   const VN_TZ = 'Asia/Ho_Chi_Minh';
   const PAGE_SIZE = 4;
+  const RAW_PAGE_SIZE = 12;
   const SCAN_CMD = 'npm run news:daily';
   const THEME_KEY = 'ai-news-daily:theme';
   const THEMES = {
@@ -162,6 +163,8 @@
     route: { name: 'home' },
     renderToken: 0,
     homeVisible: PAGE_SIZE,
+    rawLang: 'all',
+    rawVisible: RAW_PAGE_SIZE,
     topicLimits: {},
     lastAnnounce: '',
     theme: DEFAULT_THEME,
@@ -180,6 +183,36 @@
 
   function articles() {
     return state.manifest && Array.isArray(state.manifest.articles) ? state.manifest.articles : [];
+  }
+
+  function rawArticles() {
+    return state.manifest && Array.isArray(state.manifest.rawArticles) ? state.manifest.rawArticles : [];
+  }
+
+  function allSavedArticles() {
+    return [...articles(), ...rawArticles()];
+  }
+
+  function rawMeta() {
+    const list = rawArticles();
+    const meta = (state.manifest && state.manifest.raw) || {};
+    return {
+      count: list.length,
+      windowDays: Number(meta.windowDays) || 90,
+      backfilledAt: meta.backfilledAt || null,
+      disclaimer: meta.disclaimer || 'Toàn bộ bài trong kho gốc được lưu nguyên văn, chưa qua dịch máy.',
+    };
+  }
+
+  function articleLang(a) {
+    return (a && (a.lang || (a.source && a.source.lang))) || 'en';
+  }
+
+  function latestUpdateIso(m) {
+    const stamps = [m && m.lastScanAt, m && m.raw && m.raw.backfilledAt, m && m.generatedAt]
+      .map((v) => (v ? new Date(v).getTime() : NaN))
+      .filter((n) => !Number.isNaN(n));
+    return stamps.length ? new Date(Math.max(...stamps)).toISOString() : null;
   }
 
   function countByCategory() {
@@ -352,11 +385,12 @@
     const m = state.manifest;
     if (!m) return;
     const lastScan = m.lastScanAt || m.generatedAt;
+    const updatedAt = latestUpdateIso(m) || lastScan;
     const dateEl = byId('utility-date');
-    if (dateEl) dateEl.textContent = formatLongDate(lastScan);
+    if (dateEl) dateEl.textContent = formatLongDate(updatedAt);
 
     const updEl = byId('utility-updated');
-    if (updEl) updEl.textContent = lastScan ? `Cập nhật ${formatDateTime(lastScan)} GMT+7` : 'Chưa có lần quét nào';
+    if (updEl) updEl.textContent = updatedAt ? `Cập nhật ${formatDateTime(updatedAt)} GMT+7` : 'Chưa có lần quét nào';
 
     const chipsEl = byId('lang-chips');
     if (chipsEl) {
@@ -378,8 +412,10 @@
 
     const actionEl = byId('mast-action');
     if (actionEl) {
-      const total = m.stats ? m.stats.totalArticles : articles().length;
-      actionEl.innerHTML = `<div class="mast-note">Ấn phẩm số ${pad2(edition.number || 1)}<span>${total} bài · ${totalSources()} nguồn quốc tế</span></div>`;
+      const total = articles().length;
+      const rawTotal = rawArticles().length;
+      const breakdown = rawTotal ? `${total} bài dịch · ${rawTotal} bài gốc` : `${total} bài`;
+      actionEl.innerHTML = `<div class="mast-note">Ấn phẩm số ${pad2(edition.number || 1)}<span>${breakdown} · ${totalSources()} nguồn quốc tế</span></div>`;
     }
 
     const counts = countByCategory();
@@ -447,9 +483,11 @@
     const m = state.manifest;
     const regions = (m.regions && m.regions.length ? m.regions : Object.values(REGION_FALLBACK));
     const sources = Array.isArray(m.sources) ? m.sources : [];
+    const saved = allSavedArticles();
+    const rawCount = rawArticles().length;
     const rows = regions.map((r) => {
       const list = sources.filter((s) => s.region === r.id);
-      const active = list.filter((s) => articles().some((a) => a.source && a.source.id === s.id)).length;
+      const active = list.filter((s) => saved.some((a) => a.source && a.source.id === s.id)).length;
       const names = list.slice(0, 5).map((s) => s.name).join(' · ');
       const more = list.length > 5 ? ` +${list.length - 5}` : '';
       return `<div class="region-row">
@@ -463,25 +501,31 @@
     }).join('');
 
     const langs = (m.stats && m.stats.languages) || [];
+    const rawLangs = (m.stats && Array.isArray(m.stats.rawLanguages) && m.stats.rawLanguages.length)
+      ? m.stats.rawLanguages
+      : [...new Set(rawArticles().map((a) => articleLang(a)))];
+    const summary = rawCount ? `${articles().length} bài dịch · ${rawCount} bài gốc` : `${articles().length} bài đã đăng`;
     return `<section class="panel" aria-labelledby="panel-regions-title">
-      <h2 class="panel-title" id="panel-regions-title">Nguồn quốc tế <span>${articles().length} bài đã đăng</span></h2>
+      <h2 class="panel-title" id="panel-regions-title">Nguồn quốc tế <span>${summary}</span></h2>
       ${rows}
-      <p class="panel-foot">Đã dịch từ <strong>${langs.length || 0} ngôn ngữ</strong>: ${esc(langs.map(langBadge).join(' · '))}. Số đầu tiên là nguồn đã có bài trong ấn phẩm này.</p>
+      <p class="panel-foot">Đã dịch từ <strong>${langs.length || 0} ngôn ngữ</strong>: ${esc(langs.map(langBadge).join(' · '))}.${rawLangs.length ? ` Kho bài gốc lưu nguyên văn <strong>${rawLangs.length} ngôn ngữ</strong>: ${esc(rawLangs.map(langBadge).join(' · '))}.` : ''} Số đầu tiên là nguồn đã có bài trong ấn phẩm hoặc kho bài gốc.</p>
     </section>`;
   }
 
   function sidebarProcess() {
     const m = state.manifest;
     const lastScan = m.lastScanAt || m.generatedAt;
+    const raw = rawMeta();
+    const rawCount = rawArticles().length;
     return `<section class="panel" aria-labelledby="panel-process-title">
       <h2 class="panel-title" id="panel-process-title">Bản tin được làm thế nào <span>4 bước</span></h2>
       <ol class="flow-list">
         <li class="flow-step"><span class="flow-num" aria-hidden="true">1</span><div><span class="flow-title">Quét nguồn</span><span class="flow-desc">Đọc RSS/Atom từ ${totalSources()} nguồn báo lớn ở Mỹ, châu Âu, Nhật Bản, Hàn Quốc và Trung Quốc.</span></div></li>
-        <li class="flow-step"><span class="flow-num" aria-hidden="true">2</span><div><span class="flow-title">Chọn &amp; dịch</span><span class="flow-desc">Lọc bài AI mới, cân bằng theo khu vực, rồi dịch từng khối và giữ nguyên bố cục gốc.</span></div></li>
-        <li class="flow-step"><span class="flow-num" aria-hidden="true">3</span><div><span class="flow-title">Vẽ minh họa</span><span class="flow-desc">Mỗi bài có một minh họa riêng được tạo tự động theo chuyên mục và nội dung.</span></div></li>
+        <li class="flow-step"><span class="flow-num" aria-hidden="true">2</span><div><span class="flow-title">Chọn &amp; dịch</span><span class="flow-desc">Lọc bài AI mới, cân bằng theo khu vực, rồi dịch từng khối và giữ nguyên bố cục gốc. Bài trong kho gốc ${esc(raw.windowDays)} ngày được lưu nguyên văn, chưa dịch.</span></div></li>
+        <li class="flow-step"><span class="flow-num" aria-hidden="true">3</span><div><span class="flow-title">Vẽ minh họa</span><span class="flow-desc">Mỗi bài dịch có một minh họa riêng được tạo tự động theo chuyên mục và nội dung.</span></div></li>
         <li class="flow-step"><span class="flow-num" aria-hidden="true">4</span><div><span class="flow-title">Lưu trạng thái</span><span class="flow-desc">Ghi lại thời điểm quét và URL đã đăng để lần sau không bao giờ đăng trùng.</span></div></li>
       </ol>
-      <p class="panel-foot"><strong>Lần quét gần nhất:</strong> ${esc(lastScan ? formatDateTime(lastScan) : 'chưa có')} GMT+7 · ${esc(m.translation && m.translation.engine ? m.translation.engine : 'dịch tự động')}</p>
+      <p class="panel-foot"><strong>Lần quét gần nhất:</strong> ${esc(lastScan ? formatDateTime(lastScan) : 'chưa có')} GMT+7 · ${esc(m.translation && m.translation.engine ? m.translation.engine : 'dịch tự động')}${rawCount ? `<br><strong>Kho bài gốc:</strong> ${rawCount} bài chưa dịch · lưu lúc ${esc(raw.backfilledAt ? formatDateTime(raw.backfilledAt) : 'chưa rõ')} GMT+7` : ''}</p>
     </section>`;
   }
 
@@ -507,6 +551,122 @@
       rows,
       remaining: Math.max(0, list.length - visible),
     };
+  }
+
+  /* ---------- raw archive (untranslated stories) ---------- */
+
+  function rawLangCounts(list = rawArticles()) {
+    const counts = {};
+    for (const a of list) {
+      const l = articleLang(a);
+      counts[l] = (counts[l] || 0) + 1;
+    }
+    return counts;
+  }
+
+  function rawFiltered(list = rawArticles()) {
+    return state.rawLang === 'all' ? list : list.filter((a) => articleLang(a) === state.rawLang);
+  }
+
+  function rawCard(a) {
+    const cat = catOf(a.category);
+    const lang = articleLang(a);
+    const langAttr = LANG_ATTRS[lang] || lang;
+    const snippet = a.dek ? truncate(a.dek, 210) : '';
+    const origUrl = safeUrl(a.originalUrl, '');
+    const sourceName = a.source && a.source.name ? a.source.name : 'Nguồn';
+    return `<article class="raw-card" data-raw-id="${esc(a.id)}" data-raw-lang="${esc(lang)}" ${topicStyle(cat.id)}>
+      <div class="raw-card-top">
+        <span class="lang-badge" lang="${esc(langAttr)}">${esc(langBadge(lang))}</span>
+        <span class="raw-pill">Chưa dịch</span>
+        <span class="raw-source">${esc(sourceName)}</span>
+      </div>
+      <h3 class="raw-title" lang="${esc(langAttr)}" dir="auto"><a href="${articleHref(a.id)}">${esc(a.title)}</a></h3>
+      ${snippet ? `<p class="raw-dek" lang="${esc(langAttr)}" dir="auto">${esc(snippet)}</p>` : ''}
+      <div class="raw-card-foot">
+        <span class="raw-cat">${esc(cat.short)}</span>
+        <span class="raw-time"><time datetime="${esc(a.publishedAt || '')}">${esc(relativeTime(a.publishedAt))}</time></span>
+        ${origUrl ? `<a class="raw-orig" href="${esc(origUrl)}" target="_blank" rel="noopener noreferrer nofollow" aria-label="Mở bài gốc trên ${esc(sourceName)}">Bài gốc ${ICON.external}</a>` : ''}
+      </div>
+    </article>`;
+  }
+
+  function rawSectionHtml() {
+    const all = rawArticles();
+    if (!all.length) return '';
+    const meta = rawMeta();
+    const counts = rawLangCounts(all);
+    const langs = Object.keys(counts).sort((a, b) => (counts[b] - counts[a]) || a.localeCompare(b));
+    if (state.rawLang !== 'all' && !counts[state.rawLang]) state.rawLang = 'all';
+    const filtered = rawFiltered(all);
+    const visible = Math.min(Math.max(state.rawVisible, RAW_PAGE_SIZE), filtered.length);
+    const shown = filtered.slice(0, visible);
+    const remaining = filtered.length - shown.length;
+    const chip = (id, label, n) => `<button class="raw-chip" type="button" data-raw-lang="${esc(id)}" aria-pressed="${state.rawLang === id ? 'true' : 'false'}" lang="${id === 'all' ? 'vi' : esc(LANG_ATTRS[id] || id)}">${esc(label)} <span class="raw-chip-count">${n}</span></button>`;
+    const chips = [chip('all', 'Tất cả', all.length), ...langs.map((l) => chip(l, langBadge(l), counts[l]))].join('');
+    const sourcesCount = new Set(all.map((a) => a.source && a.source.id).filter(Boolean)).size;
+    return `<section class="raw-section" id="raw-section" aria-labelledby="raw-title">
+      <div class="raw-head">
+        <div class="raw-head-main">
+          <p class="kicker raw-eyebrow">Kho bài gốc · ${esc(meta.windowDays)} ngày gần nhất</p>
+          <h2 class="raw-heading" id="raw-title">Bản tin gốc <span class="raw-count" id="raw-count">${all.length} bài chưa dịch</span></h2>
+          <p class="raw-intro">Toàn bộ bài AI đủ điều kiện trong ${esc(meta.windowDays)} ngày gần nhất từ ${sourcesCount} nguồn, được lưu <strong>nguyên văn theo ngôn ngữ gốc</strong> — chưa qua dịch máy. Nhấn vào tiêu đề để đọc nguyên văn trong trang bài gốc; mỗi bài đều có liên kết mở bài gốc của nguồn.</p>
+        </div>
+        <div class="raw-filters" role="group" aria-label="Lọc bài gốc theo ngôn ngữ" id="raw-filters">${chips}</div>
+      </div>
+      <div class="raw-grid" id="raw-grid">${shown.map(rawCard).join('')}</div>
+      <div class="raw-foot" id="raw-foot">
+        <button class="btn raw-more" type="button" id="raw-more" ${remaining ? '' : 'hidden'}>Xem thêm ${Math.min(RAW_PAGE_SIZE, remaining)} bài</button>
+        <span class="raw-progress" id="raw-progress" role="status">Đang hiển thị ${shown.length}/${filtered.length} bài</span>
+      </div>
+    </section>`;
+  }
+
+  function bindRawArchive(view) {
+    const section = byId('raw-section');
+    if (!section) return;
+    const all = rawArticles();
+    const paint = () => {
+      const filtered = rawFiltered(all);
+      const visible = Math.min(state.rawVisible, filtered.length);
+      const shown = filtered.slice(0, visible);
+      const remaining = filtered.length - shown.length;
+      const grid = byId('raw-grid');
+      if (grid) grid.innerHTML = shown.map(rawCard).join('');
+      section.querySelectorAll('.raw-chip').forEach((chip) => {
+        chip.setAttribute('aria-pressed', chip.dataset.rawLang === state.rawLang ? 'true' : 'false');
+      });
+      const more = byId('raw-more');
+      if (more) {
+        more.hidden = remaining <= 0;
+        more.textContent = `Xem thêm ${Math.min(RAW_PAGE_SIZE, remaining)} bài`;
+      }
+      const progress = byId('raw-progress');
+      if (progress) progress.textContent = `Đang hiển thị ${shown.length}/${filtered.length} bài`;
+    };
+    const filters = byId('raw-filters');
+    if (filters) {
+      filters.addEventListener('click', (e) => {
+        const chip = e.target.closest('.raw-chip');
+        if (!chip) return;
+        const next = chip.dataset.rawLang || 'all';
+        if (next === state.rawLang) return;
+        state.rawLang = next;
+        state.rawVisible = RAW_PAGE_SIZE;
+        paint();
+        const filtered = rawFiltered(all);
+        announce(`Đã lọc ${filtered.length} bài gốc ${next === 'all' ? 'ở tất cả ngôn ngữ' : `tiếng ${langLabel(next)}`}.`);
+      });
+    }
+    const more = byId('raw-more');
+    if (more) {
+      more.addEventListener('click', () => {
+        state.rawVisible += RAW_PAGE_SIZE;
+        paint();
+        const filtered = rawFiltered(all);
+        announce(`Đã hiển thị ${Math.min(state.rawVisible, filtered.length)}/${filtered.length} bài gốc.`);
+      });
+    }
   }
 
   function renderHomeView(view) {
@@ -579,7 +739,11 @@
           ${sidebarTopics()}
         </aside>
       </div>
+
+      ${rawSectionHtml()}
     </div>`;
+
+    bindRawArchive(view);
 
     const showMore = byId('show-more');
     if (showMore) {
@@ -765,7 +929,7 @@
     });
 
     const firstP = body.querySelector('p');
-    if (firstP) {
+    if (firstP && !body.classList.contains('raw-body')) {
       const text = firstP.textContent.replace(/\s+/g, ' ').trim();
       if (text.length >= 40 && !firstP.classList.contains('dropcap')) firstP.classList.add('dropcap');
     }
@@ -1056,8 +1220,133 @@
     });
   }
 
+  function paintRawArticle(view, summary, full) {
+    const a = { ...summary, ...full };
+    const cat = catOf(a.category || summary.category);
+    a.category = cat.id;
+    const src = full.source || summary.source || {};
+    const trans = a.translation || {};
+    const lang = articleLang(a);
+    const langAttr = LANG_ATTRS[lang] || src.lang || lang;
+    const regionKey = a.region || src.region || '';
+    const region = state.regionById[regionKey] || REGION_FALLBACK[regionKey] || { name: regionKey, flag: String(regionKey).toUpperCase() };
+    const origUrl = safeUrl(a.originalUrl, '#');
+    const disclaimer = trans.disclaimer || 'Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc.';
+    const sourceName = src.name || 'Nguồn gốc';
+    const sourceLangName = src.langName || langLabel(lang);
+
+    const related = articles().filter((x) => x.id !== a.id && x.category === cat.id).slice(0, 3);
+    const sideList = articles().slice(0, 4);
+
+    const author = a.author
+      ? `<span class="meta-item" lang="${esc(langAttr)}">${ICON.pen}<span><strong>${esc(a.author)}</strong></span></span>`
+      : '';
+
+    const bodyHtml = String(full.bodyHtml || '').trim();
+    const hasBodyHtml = Boolean(bodyHtml);
+    // RSS summaries usually repeat the first paragraph of the feed body; skip the dek when the body already opens with it.
+    const plain = (s) => String(s || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+    const dekText = plain(a.dek);
+    const bodyText = plain(bodyHtml);
+    const showDek = Boolean(dekText) && !(dekText.length >= 40 && bodyText.startsWith(dekText.slice(0, 60)));
+
+    view.innerHTML = `<article class="article-layout raw-article view-enter" ${topicStyle(cat.id)} data-raw-article="true">
+      <div class="article-main">
+        <header class="article-head">
+          <nav class="breadcrumb" aria-label="Đường dẫn">
+            <a href="#/">Trang nhất</a><span class="crumb-sep" aria-hidden="true">/</span>
+            <a href="${topicHref(cat.id)}">${esc(cat.name)}</a><span class="crumb-sep" aria-hidden="true">/</span>
+            <span aria-current="page">${esc(truncate(a.title, 56))}</span>
+          </nav>
+          <div class="article-kicker">
+            <a class="topic-pill" href="${topicHref(cat.id)}">${esc(cat.name)}</a>
+            <span class="raw-pill">Chưa dịch</span>
+            <span class="article-origin">
+              <span class="region-code" title="Khu vực: ${esc(region.name)}">${esc(region.flag)}</span>
+              <span lang="${esc(langAttr)}">${esc(langBadge(lang))}</span> · ${esc(sourceName)}
+            </span>
+          </div>
+          <h1 class="article-title" tabindex="-1" lang="${esc(langAttr)}" dir="auto">${esc(a.title)}</h1>
+          ${showDek ? `<p class="article-dek" lang="${esc(langAttr)}" dir="auto">${esc(a.dek)}</p>` : ''}
+          <div class="article-meta">
+            ${author}
+            <span class="meta-item">${ICON.clock}<time datetime="${esc(a.publishedAt || '')}">${esc(a.publishedAt ? formatDateTime(a.publishedAt) : 'Không rõ thời gian')}${a.publishedAt ? ' GMT+7' : ''}</time></span>
+            <span class="meta-item"><strong>${esc(a.readingMinutes || 1)} phút đọc</strong></span>
+            <span class="meta-item">${ICON.globe}<span>Ngôn ngữ gốc: <strong>${esc(sourceLangName)}</strong></span></span>
+          </div>
+        </header>
+
+        <aside class="raw-notice" aria-label="Ghi chú bài gốc chưa dịch">
+          <span class="raw-notice-icon" aria-hidden="true">${ICON.globe}</span>
+          <div class="raw-notice-body">
+            <p class="raw-notice-title">Bài gốc chưa dịch</p>
+            <p class="raw-notice-text">Tiêu đề và nội dung dưới đây được lưu nguyên văn theo ngôn ngữ gốc (${esc(sourceLangName)}) từ bảng tin RSS của ${esc(sourceName)}, <strong>không qua dịch máy</strong>. Vui lòng đối chiếu bài gốc.</p>
+          </div>
+          <a class="btn btn-primary raw-notice-cta" href="${esc(origUrl)}" target="_blank" rel="noopener noreferrer nofollow">Đọc bài gốc ${ICON.external}</a>
+        </aside>
+
+        ${hasBodyHtml
+          ? `<div class="article-body raw-body" lang="${esc(langAttr)}" dir="auto">${bodyHtml}</div>`
+          : `<div class="raw-empty" lang="vi">
+              <p>Bảng tin RSS của ${esc(sourceName)} chỉ cung cấp tiêu đề cho bài này nên chưa có nội dung nguyên văn để hiển thị. Hãy mở bài gốc để đọc đầy đủ.</p>
+              <a class="btn btn-primary" href="${esc(origUrl)}" target="_blank" rel="noopener noreferrer nofollow">Đọc bài gốc trên ${esc(sourceName)} ${ICON.external}</a>
+            </div>`}
+
+        <div class="article-end">
+          <a class="btn btn-primary" href="${esc(origUrl)}" target="_blank" rel="noopener noreferrer nofollow">Đọc bài gốc ${ICON.external}</a>
+          <a class="btn" href="#/">${ICON.arrow}Về trang nhất</a>
+        </div>
+
+        <section class="about-box" aria-labelledby="about-title">
+          <h2 class="about-title" id="about-title">Thông tin bài gốc</h2>
+          <dl class="about-grid">
+            <dt>Nguồn</dt><dd><a href="${esc(safeUrl(src.homepage, '#'))}" target="_blank" rel="noopener noreferrer">${esc(sourceName)}</a> · ${esc(region.name)} · ${esc(sourceLangName)}</dd>
+            <dt>Bản gốc</dt><dd><a href="${esc(origUrl)}" target="_blank" rel="noopener noreferrer nofollow">Xem bài gốc trên ${esc(sourceName)} ↗</a></dd>
+            <dt>Đăng lúc</dt><dd>${esc(a.publishedAt ? formatDateTime(a.publishedAt) : 'Không rõ')} GMT+7${a.ingestedAt ? ` · lưu lúc ${esc(formatDateTime(a.ingestedAt))} GMT+7` : ''}</dd>
+            <dt>Dịch</dt><dd>Chưa dịch — đang hiển thị nguyên văn ${esc(sourceLangName)}</dd>
+            <dt>Dữ liệu</dt><dd>${esc(a.contentSource === 'feed' ? 'Thân bài từ bảng tin RSS' : a.contentSource === 'summary' ? 'Chỉ có tóm tắt từ bảng tin RSS' : 'Chỉ có tiêu đề trong bảng tin RSS')} · không tải trang gốc, không tạo minh họa</dd>
+          </dl>
+          <p class="disclaimer">${esc(disclaimer)}</p>
+        </section>
+
+        ${related.length ? `<section class="article-related" aria-labelledby="related-title">
+          <h2 class="section-title" id="related-title">Cùng chuyên mục ${esc(cat.name)}</h2>
+          <div class="topic-related-grid">${related.map(relatedCard).join('')}</div>
+        </section>` : ''}
+      </div>
+
+      <aside class="article-side" aria-label="Thông tin thêm">
+        ${sideList.length ? `<section class="side-card" aria-labelledby="readnext-title">
+          <h2 class="side-card-title" id="readnext-title">Đọc tiếp</h2>
+          <ul class="related-side-list">${sideList.map(relatedSideItem).join('')}</ul>
+        </section>` : ''}
+        <section class="side-card" aria-labelledby="origin-title">
+          <h2 class="side-card-title" id="origin-title">Bài gốc</h2>
+          <span class="kicker" ${topicStyle(cat.id)}>${esc(sourceName)}</span>
+          <p class="orig-title" lang="${esc(langAttr)}" dir="auto">${esc(a.originalTitle || a.title)}</p>
+          <ul class="source-facts">
+            <li>Khu vực: <strong>${esc(region.name)}</strong></li>
+            <li>Ngôn ngữ: <strong>${esc(sourceLangName)}</strong></li>
+            <li>Đăng lúc: <strong>${esc(a.publishedAt ? formatDateTime(a.publishedAt) : 'Không rõ')}</strong></li>
+            <li>Tác giả: <strong>${esc(a.author || 'Không ghi tác giả')}</strong></li>
+            <li>Trạng thái: <strong>Chưa dịch</strong></li>
+          </ul>
+          <div class="source-actions">
+            <a class="btn btn-primary" href="${esc(origUrl)}" target="_blank" rel="noopener noreferrer nofollow">Đọc bài gốc ${ICON.external}</a>
+          </div>
+          <p class="source-note">Bài này nằm trong kho bài gốc: nội dung giữ nguyên ngôn ngữ nguồn, chưa qua dịch máy và không có minh họa tự tạo.</p>
+        </section>
+      </aside>
+    </article>`;
+
+    decorateBody(view);
+    window.scrollTo(0, 0);
+    setDocumentTitle(`${a.title} — ${SITE_NAME}`);
+  }
+
   async function renderArticleView(view, token, id) {
-    const summary = articles().find((a) => a.id === id);
+    const rawSummary = rawArticles().find((a) => a.id === id);
+    const summary = rawSummary || articles().find((a) => a.id === id);
     if (!summary) {
       view.innerHTML = notFoundState({
         mark: '?',
@@ -1068,9 +1357,10 @@
       return;
     }
 
+    const paint = rawSummary ? paintRawArticle : paintArticle;
     const cached = state.articleCache.get(id);
     if (cached) {
-      paintArticle(view, summary, cached);
+      paint(view, summary, cached);
       return;
     }
 
@@ -1084,7 +1374,7 @@
       if (!full || typeof full.bodyHtml !== 'string') throw new Error('Dữ liệu bài không hợp lệ');
       if (token !== state.renderToken) return;
       state.articleCache.set(id, full);
-      paintArticle(view, summary, full);
+      paint(view, summary, full);
     } catch (err) {
       if (token !== state.renderToken) return;
       view.innerHTML = articleErrorHtml(summary);
@@ -1112,7 +1402,7 @@
   function activeTabFor(route) {
     if (route.name === 'topic' && state.catById[route.id]) return route.id;
     if (route.name === 'article') {
-      const a = articles().find((x) => x.id === route.id);
+      const a = articles().find((x) => x.id === route.id) || rawArticles().find((x) => x.id === route.id);
       if (a && state.catById[a.category]) return a.category;
     }
     return 'home';
@@ -1223,7 +1513,8 @@
     if (route.name === 'home') {
       renderHomeView(view);
       setDocumentTitle(`${SITE_NAME} — Nhật báo trí tuệ nhân tạo`);
-      announce(`Trang nhất, ${articles().length} bài viết.`);
+      const rawCount = rawArticles().length;
+      announce(`Trang nhất, ${articles().length} bài dịch${rawCount ? `, ${rawCount} bài gốc chưa dịch` : ''}.`);
     } else if (route.name === 'topic') {
       renderTopicView(view, route.id);
       const cat = state.catById[route.id];
@@ -1236,11 +1527,15 @@
         announce('Không tìm thấy chuyên mục.');
       }
     } else if (route.name === 'article') {
-      const summary = articles().find((a) => a.id === route.id);
+      const summary = articles().find((a) => a.id === route.id) || rawArticles().find((a) => a.id === route.id);
       setDocumentTitle(summary ? `${summary.title} — ${SITE_NAME}` : `Không tìm thấy bài báo — ${SITE_NAME}`);
       await renderArticleView(view, token, route.id);
       if (token !== state.renderToken) return;
-      announce(summary ? `Đã mở bài: ${truncate(summary.title, 90)}.` : 'Không tìm thấy bài báo.');
+      if (summary) {
+        announce(`${summary.untranslated ? 'Đã mở bài gốc chưa dịch' : 'Đã mở bài'}: ${truncate(summary.title, 90)}.`);
+      } else {
+        announce('Không tìm thấy bài báo.');
+      }
     } else {
       view.innerHTML = notFoundState({
         mark: '?',
@@ -1392,6 +1687,8 @@
     }
     state.articleCache.clear();
     state.homeVisible = PAGE_SIZE;
+    state.rawLang = 'all';
+    state.rawVisible = RAW_PAGE_SIZE;
     state.topicLimits = {};
 
     updateHeader();

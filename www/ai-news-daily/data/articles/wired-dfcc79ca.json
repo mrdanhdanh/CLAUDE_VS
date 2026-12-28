@@ -1,0 +1,51 @@
+{
+  "id": "wired-dfcc79ca",
+  "untranslated": true,
+  "status": "raw",
+  "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+  "dek": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+  "category": "society",
+  "source": {
+    "id": "wired",
+    "name": "WIRED AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://www.wired.com/tag/artificial-intelligence/",
+    "tier": 1,
+    "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
+  },
+  "originalTitle": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+  "originalUrl": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai",
+  "author": "Amiee Flynn-Curran",
+  "publishedAt": "2026-12-23T10:30:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.168Z",
+  "readingMinutes": 1,
+  "wordCount": 13,
+  "sourceWordCount": 13,
+  "bodyHtml": "<p>The conversation around artificial intelligence and higher education shouldn’t just be about cheating.</p>",
+  "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

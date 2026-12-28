@@ -1,0 +1,51 @@
+{
+  "id": "gigazine-4b699276",
+  "untranslated": true,
+  "status": "raw",
+  "title": "トランプ大統領が輸出規制近代化法案の成立を容認、ただし「見当違いで悪質・危険」と批判し署名はせず",
+  "dek": "中国への半導体輸出規制を強化する内容を盛り込み議会両院を通過した「2026年輸出規制近代化法案」について、アメリカのドナルド・トランプ大統領が従来見せていた方針とは異なり、署名しないことを明らかにしました。ただし拒否権も行使せずに法律として成立することは容認することも示しています。 続きを読む...",
+  "category": "policy",
+  "source": {
+    "id": "gigazine",
+    "name": "GIGAZINE",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://gigazine.net/",
+    "tier": 2,
+    "feed": "https://gigazine.net/news/rss_2.0/"
+  },
+  "originalTitle": "トランプ大統領が輸出規制近代化法案の成立を容認、ただし「見当違いで悪質・危険」と批判し署名はせず",
+  "originalUrl": "https://gigazine.net/news/20261228-export-control-bill-without-president-signature",
+  "author": "",
+  "publishedAt": "2026-12-28T03:36:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.517Z",
+  "readingMinutes": 1,
+  "wordCount": 2,
+  "sourceWordCount": 2,
+  "bodyHtml": "中国への半導体輸出規制を強化する内容を盛り込み議会両院を通過した「2026年輸出規制近代化法案」について、アメリカのドナルド・トランプ大統領が従来見せていた方針とは異なり、署名しないことを明らかにしました。ただし拒否権も行使せずに法律として成立することは容認することも示しています。<p><b><a href=\"https://gigazine.net/news/20261228-export-control-bill-without-president-signature/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">続きを読む...</a></b></p>",
+  "summary": "中国への半導体輸出規制を強化する内容を盛り込み議会両院を通過した「2026年輸出規制近代化法案」について、アメリカのドナルド・トランプ大統領が従来見せていた方針とは異なり、署名しないことを明らかにしました。ただし拒否権も行使せずに法律として成立することは容認することも示しています。 続きを読む...",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "jp",
+  "lang": "ja"
+}

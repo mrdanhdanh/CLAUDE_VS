@@ -1,0 +1,51 @@
+{
+  "id": "techcrunch-20ffc839",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "dek": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+  "category": "models",
+  "source": {
+    "id": "techcrunch",
+    "name": "TechCrunch AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://techcrunch.com/category/artificial-intelligence/",
+    "tier": 1,
+    "feed": "https://techcrunch.com/category/artificial-intelligence/feed/"
+  },
+  "originalTitle": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "originalUrl": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+  "author": "Anthony Ha",
+  "publishedAt": "2026-12-27T19:32:22.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.784Z",
+  "readingMinutes": 1,
+  "wordCount": 19,
+  "sourceWordCount": 19,
+  "bodyHtml": "<p>It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.</p>",
+  "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

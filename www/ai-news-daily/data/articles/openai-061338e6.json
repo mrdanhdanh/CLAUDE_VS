@@ -1,0 +1,51 @@
+{
+  "id": "openai-061338e6",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Helping small businesses put AI to work",
+  "dek": "OpenAI is partnering with America’s SBDC to expand hands-on AI training and local support for small businesses, alongside a new report on how small teams are using AI.",
+  "category": "society",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Helping small businesses put AI to work",
+  "originalUrl": "https://openai.com/index/helping-small-businesses-put-ai-to-work",
+  "author": "",
+  "region": "us",
+  "lang": "en",
+  "publishedAt": "2026-09-30T10:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:18:25.522Z",
+  "readingMinutes": 1,
+  "wordCount": 28,
+  "sourceWordCount": 28,
+  "bodyHtml": "<p>OpenAI is partnering with America’s SBDC to expand hands-on AI training and local support for small businesses, alongside a new report on how small teams are using AI.</p>",
+  "summary": "OpenAI is partnering with America’s SBDC to expand hands-on AI training and local support for small businesses, alongside a new report on how small teams are using AI.",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

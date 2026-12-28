@@ -1,0 +1,51 @@
+{
+  "id": "openai-4f74d0be",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "dek": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+  "category": "products",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "originalUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "author": "",
+  "publishedAt": "2026-12-05T09:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.167Z",
+  "readingMinutes": 1,
+  "wordCount": 21,
+  "sourceWordCount": 21,
+  "bodyHtml": "<p>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</p>",
+  "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

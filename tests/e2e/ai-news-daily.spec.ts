@@ -165,6 +165,102 @@ test.describe('AI Thời Đại — home, topic, article', () => {
     await expect(panel).toBeHidden();
     expect(errors).toEqual([]);
   });
+
+  test('raw archive: homepage lists untranslated stories after the home grid, filters by language, paginates and opens an original-language article', async ({ page }) => {
+    test.setTimeout(90_000);
+    const errors: string[] = [];
+    page.on('pageerror', (e) => errors.push(String(e)));
+    const raw = (manifest as any).rawArticles as any[];
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await page.goto('/ai-news-daily/', { waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('#raw-section');
+
+    // Section sits after .home-body (full width) and announces the raw archive honestly.
+    expect(await page.evaluate(() => Boolean(document.querySelector('.home-body + .raw-section')))).toBe(true);
+    await expect(page.locator('#raw-count')).toContainText(`${raw.length} bài chưa dịch`);
+    await expect(page.locator('.raw-section .raw-eyebrow')).toContainText('90 ngày');
+    await expect(page.locator('.raw-card')).toHaveCount(12);
+    await expect(page.locator('.raw-card .raw-pill').first()).toHaveText('Chưa dịch');
+    const firstCardLang = await page.locator('.raw-card').first().getAttribute('data-raw-lang');
+    expect(['en', 'ja', 'ko', 'zh', 'de', 'es']).toContain(firstCardLang!);
+    await expect(page.locator('.raw-card .raw-title').first()).toHaveAttribute('dir', 'auto');
+    await expect(page.locator('.raw-card .raw-title').first()).toHaveAttribute('lang', firstCardLang!);
+
+    // Language chips: "Tất cả" equals the archive size, per-language counts add up to it.
+    const chips = await page.locator('.raw-chip').evaluateAll((els) => els.map((el) => ({
+      id: (el as HTMLElement).dataset.rawLang,
+      n: Number(el.querySelector('.raw-chip-count')?.textContent || 0),
+    })));
+    expect(chips[0].id).toBe('all');
+    expect(chips[0].n).toBe(raw.length);
+    expect(chips.slice(1).reduce((sum, c) => sum + c.n, 0)).toBe(raw.length);
+    const jaChip = page.locator('.raw-chip[data-raw-lang="ja"]');
+    await jaChip.click();
+    await expect(jaChip).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.locator('.raw-chip[data-raw-lang="all"]')).toHaveAttribute('aria-pressed', 'false');
+    const jaCount = raw.filter((a) => a.lang === 'ja').length;
+    await expect(page.locator('#raw-progress')).toHaveText(`Đang hiển thị ${Math.min(12, jaCount)}/${jaCount} bài`);
+    const langsShown = await page.locator('.raw-card').evaluateAll((els) => [...new Set(els.map((el) => (el as HTMLElement).dataset.rawLang))]);
+    expect(langsShown).toEqual(['ja']);
+    await page.locator('.raw-chip[data-raw-lang="all"]').click();
+    await expect(page.locator('#raw-progress')).toHaveText(`Đang hiển thị 12/${raw.length} bài`);
+
+    // Pagination: "Xem thêm" adds 12 cards at a time, DOM stays light (never 700+ nodes).
+    await page.locator('#raw-more').click();
+    await expect(page.locator('.raw-card')).toHaveCount(24);
+    await expect(page.locator('#raw-progress')).toHaveText(`Đang hiển thị 24/${raw.length} bài`);
+
+    // Open the first raw card → untranslated article view in the source language.
+    const firstId = await page.locator('.raw-card').first().getAttribute('data-raw-id');
+    const rawSummary = raw.find((a) => a.id === firstId)!;
+    await page.locator('.raw-card .raw-title a').first().click();
+    await page.waitForSelector('.raw-article .article-title');
+    await expect(page.locator('[data-raw-article] .article-title')).toHaveText(rawSummary.title);
+    await expect(page.locator('.raw-article .article-title')).toHaveAttribute('lang', rawSummary.lang);
+    await expect(page.locator('.raw-article .article-title')).toHaveAttribute('dir', 'auto');
+    await expect(page.locator('.raw-article .raw-notice-title')).toHaveText('Bài gốc chưa dịch');
+    await expect(page.locator('.raw-article .raw-pill').first()).toHaveText('Chưa dịch');
+    if (rawSummary.contentSource === 'none') {
+      await expect(page.locator('.raw-article .raw-empty')).toBeVisible();
+      await expect(page.locator('.raw-article .raw-body')).toHaveCount(0);
+    } else {
+      const body = page.locator('.raw-article .raw-body');
+      await expect(body).toBeVisible();
+      await expect(body).toHaveAttribute('lang', rawSummary.lang);
+      await expect(body).toHaveAttribute('dir', 'auto');
+      expect((await body.innerText()).trim().length).toBeGreaterThan(20);
+    }
+    // Raw stories never offer the Vietnamese quick brief / generated hero / "→ VI" label.
+    await expect(page.locator('#quick-brief-toggle')).toHaveCount(0);
+    await expect(page.locator('.quick-brief')).toHaveCount(0);
+    await expect(page.locator('.article-hero')).toHaveCount(0);
+    await expect(page.locator('.raw-article .article-origin')).not.toContainText('→ VI');
+    await expect(page.locator('.raw-article .about-title')).toHaveText('Thông tin bài gốc');
+    await expect(page.locator('.raw-article .about-box')).toContainText('Chưa dịch');
+    const noticeCta = page.locator('.raw-article .raw-notice-cta');
+    await expect(noticeCta).toHaveAttribute('href', rawSummary.originalUrl);
+    await expect(noticeCta).toHaveAttribute('target', '_blank');
+    await expect(noticeCta).toContainText('Đọc bài gốc');
+    // "Đọc tiếp" / related lists only surface translated stories.
+    const translatedIds = new Set(manifest.articles.map((a: any) => a.id));
+    const sideHrefs = await page.locator('.raw-article .related-side-title').evaluateAll((els) => els.map((el) => (el as HTMLAnchorElement).getAttribute('href') || ''));
+    expect(sideHrefs.length).toBeGreaterThan(0);
+    for (const href of sideHrefs) expect(translatedIds.has(decodeURIComponent(href.replace('#/bai/', '')))).toBe(true);
+    expect(await overflowX(page)).toBeLessThanOrEqual(2);
+    await page.locator('.raw-article .article-end a[href="#/"]').click();
+    await expect(page.locator('#raw-section')).toBeVisible();
+
+    // Mobile: raw section collapses to a single column with no horizontal overflow.
+    await page.setViewportSize({ width: 375, height: 812 });
+    await page.goto('/ai-news-daily/', { waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('#raw-section');
+    expect(await overflowX(page)).toBeLessThanOrEqual(2);
+    expect(await page.locator('.raw-grid').evaluate((el) => getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length)).toBe(1);
+    await page.goto(`/ai-news-daily/#/bai/${rawSummary.id}`, { waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('.raw-article .raw-notice');
+    expect(await overflowX(page)).toBeLessThanOrEqual(2);
+    expect(errors).toEqual([]);
+  });
 });
 
 test.describe('AI Thời Đại — theme combobox', () => {
@@ -499,9 +595,76 @@ test.describe('AI Thời Đại — data guarantees', () => {
     expect(manifest.articles.map((a: any) => a.illustration.scene).filter(Boolean).length).toBe(manifest.articles.length);
     expect(new Set(manifest.articles.map((a: any) => a.illustration.scene)).size, 'illustrations vary by subject').toBeGreaterThanOrEqual(4);
 
+    // Raw untranslated archive (3-month backfill): every item is saved verbatim from the feed,
+    // marked untranslated/pending (no translator engine), has no AI illustration and stays unseen
+    // by the translated pipeline.
+    const rawArticles = (manifest as any).rawArticles as any[];
+    expect(Array.isArray(rawArticles), 'manifest.rawArticles array').toBe(true);
+    expect(rawArticles.length, 'raw archive covers the 3-month backfill (700+)').toBeGreaterThanOrEqual(700);
+    expect(manifest.raw?.untranslated).toBe(true);
+    expect(manifest.raw?.windowDays).toBe(90);
+    expect(manifest.raw?.count).toBe(rawArticles.length);
+    expect(manifest.raw?.sources).toBe(28);
+    expect(manifest.stats.rawArticles).toBe(rawArticles.length);
+    expect(manifest.stats.totalArticles).toBe(manifest.articles.length);
+    expect(Object.keys(state.seen).length).toBeGreaterThanOrEqual(manifest.articles.length + rawArticles.length);
+
+    const backfilledMs = new Date(manifest.raw?.backfilledAt).getTime();
+    expect(Number.isNaN(backfilledMs), 'raw.backfilledAt timestamp').toBe(false);
+    const rawIds = new Set<string>();
+    const rawSourceIds = new Set<string>();
+    const rawLangs = new Set<string>();
+    for (const article of rawArticles) {
+      expect(rawIds.has(article.id), `duplicate raw id ${article.id}`).toBe(false);
+      rawIds.add(article.id);
+      expect(article.untranslated, `${article.id} untranslated`).toBe(true);
+      expect(article.translation?.status, `${article.id} translation pending`).toBe('pending');
+      expect(article.translation?.engine, `${article.id} never machine-translated`).toBeNull();
+      expect(article.title, `${article.id} title`).toBeTruthy();
+      expect(article.originalUrl, `${article.id} originalUrl`).toMatch(/^https?:\/\//);
+      expect(article.publishedAt, `${article.id} publishedAt`).toBeTruthy();
+      expect(article.source?.id, `${article.id} source`).toBeTruthy();
+      expect(article.region, `${article.id} region`).toBeTruthy();
+      expect(article.lang, `${article.id} lang`).toBeTruthy();
+      rawSourceIds.add(article.source.id);
+      rawLangs.add(article.lang);
+      expect(removedSources, `${article.id} walled source ${article.source.id}`).not.toContain(article.source.id);
+      const ageDays = (backfilledMs - new Date(article.publishedAt).getTime()) / 86400000;
+      expect(ageDays, `${article.id} inside 90-day window (+fetch margin)`).toBeLessThanOrEqual(95);
+      expect(ageDays, `${article.id} not in the future`).toBeGreaterThanOrEqual(-1);
+      // every raw summary points at a real untranslated JSON file
+      const jsonPath = path.join(process.cwd(), SITE, 'data', 'articles', `${article.id}.json`);
+      expect(fs.existsSync(jsonPath), `${article.id}.json exists`).toBe(true);
+      const full = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+      expect(full.untranslated, `${article.id} JSON untranslated`).toBe(true);
+      expect(full.translation?.status, `${article.id} JSON translation pending`).toBe('pending');
+      expect(full.translation?.engine, `${article.id} JSON engine null`).toBeNull();
+      expect(full.title, `${article.id} JSON title`).toBe(article.title);
+      expect(full.originalUrl, `${article.id} JSON url`).toBe(article.originalUrl);
+      expect(typeof full.bodyHtml, `${article.id} JSON bodyHtml`).toBe('string');
+      expect(full.illustration, `${article.id} raw has no generated illustration`).toBeUndefined();
+      expect(full.extraction?.localImages ?? 0, `${article.id} no local image copies`).toBe(0);
+      expect(fs.existsSync(path.join(process.cwd(), SITE, 'assets', 'illustrations', `${article.id}.svg`)), `${article.id} no illustration SVG`).toBe(false);
+      if (article.contentSource === 'feed') expect(full.bodyHtml.length, `${article.id} feed body content`).toBeGreaterThan(60);
+      else if (article.contentSource === 'summary') {
+        expect(full.bodyHtml.length, `${article.id} summary body content`).toBeGreaterThan(8);
+        expect(full.bodyHtml, `${article.id} summary body fallback`).toContain('<p>');
+      } else {
+        expect(full.bodyHtml, `${article.id} no content`).toBe('');
+      }
+    }
+    expect(rawSourceIds.size, 'raw archive covers all 28 free sources').toBe(28);
+    for (const lang of ['en', 'de', 'es', 'ja', 'ko', 'zh']) expect(rawLangs.has(lang), `raw archive language ${lang}`).toBe(true);
+    expect(rawIds.size).toBe(rawArticles.length);
+    for (const a of manifest.articles) expect(rawIds.has(a.id), 'translated and raw ids are disjoint').toBe(false);
+    const rawSeen = Object.values(state.seen).filter((v: any) => v.status === 'raw') as any[];
+    expect(rawSeen.length, 'state.seen marks raw stories with status raw').toBeGreaterThanOrEqual(rawArticles.length);
+    for (const entry of rawSeen) expect(entry.untranslated, `${entry.articleId} seen untranslated`).toBe(true);
+
     // removed paywalled articles never listed or published
     for (const removedId of ['decoder-5d28b4e8', 'numerama-b86724d2', 'nikkei_xtech-0a1a7333']) {
       expect(manifest.articles.some((a: any) => a.id === removedId)).toBe(false);
+      expect(rawArticles.some((a: any) => a.id === removedId)).toBe(false);
       expect(fs.existsSync(path.join(process.cwd(), SITE, 'data', 'articles', `${removedId}.json`))).toBe(false);
       expect(fs.existsSync(path.join(process.cwd(), SITE, 'assets', 'illustrations', `${removedId}.svg`))).toBe(false);
     }

@@ -1,0 +1,51 @@
+{
+  "id": "deepmind-8a3a6b05",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+  "dek": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+  "category": "products",
+  "source": {
+    "id": "deepmind",
+    "name": "Google DeepMind",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://deepmind.google/discover/blog/",
+    "tier": 1,
+    "feed": "https://deepmind.google/blog/rss.xml"
+  },
+  "originalTitle": "Accurate scientific data curation and citation verification with Google Antigravity",
+  "originalUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+  "author": "",
+  "publishedAt": "2026-12-01T16:58:29.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.337Z",
+  "readingMinutes": 1,
+  "wordCount": 12,
+  "sourceWordCount": 12,
+  "bodyHtml": "<p>New Scientific Literature customizations to turn papers into datasets and verified manuscripts.</p>",
+  "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

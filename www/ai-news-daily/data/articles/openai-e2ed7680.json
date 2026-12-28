@@ -1,0 +1,51 @@
+{
+  "id": "openai-e2ed7680",
+  "untranslated": true,
+  "status": "raw",
+  "title": "The future of the firm",
+  "dek": "How AI might enter the org chart—beneath, beside, and between us.",
+  "category": "products",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "The future of the firm",
+  "originalUrl": "https://openai.com/index/the-future-of-the-firm",
+  "author": "",
+  "publishedAt": "2026-10-28T10:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.129Z",
+  "readingMinutes": 1,
+  "wordCount": 11,
+  "sourceWordCount": 11,
+  "bodyHtml": "<p>How AI might enter the org chart—beneath, beside, and between us.</p>",
+  "summary": "How AI might enter the org chart—beneath, beside, and between us.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

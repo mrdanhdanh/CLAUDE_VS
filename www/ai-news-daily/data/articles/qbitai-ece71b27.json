@@ -1,0 +1,51 @@
+{
+  "id": "qbitai-ece71b27",
+  "untranslated": true,
+  "status": "raw",
+  "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+  "dek": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+  "category": "policy",
+  "source": {
+    "id": "qbitai",
+    "name": "量子位 QbitAI",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://www.qbitai.com/",
+    "tier": 1,
+    "feed": "https://www.qbitai.com/feed"
+  },
+  "originalTitle": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+  "originalUrl": "https://www.qbitai.com/2026/12/519893.html",
+  "author": "鱼羊",
+  "publishedAt": "2026-12-28T03:59:39.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.497Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。</p>",
+  "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+  "contentSource": "summary",
+  "tags": [
+    "policy",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "cn",
+  "lang": "zh"
+}

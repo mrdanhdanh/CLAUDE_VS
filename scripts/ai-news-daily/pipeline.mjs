@@ -392,6 +392,18 @@ async function run() {
       };
     }
   }
+  // Raw archive entries (untranslated) are also "seen": the daily pipeline must
+  // never pick them up for machine translation or publish them twice.
+  for (const article of Array.isArray(manifest.rawArticles) ? manifest.rawArticles : []) {
+    const urlKey = canonicalUrl(article.originalUrl);
+    if (!state.seen[urlKey]) {
+      state.seen[urlKey] = {
+        url: article.originalUrl, titleKey: titleKey(article.originalTitle || article.title),
+        sourceId: article.source?.id, firstSeenAt: article.ingestedAt, status: 'raw', articleId: article.id,
+        untranslated: true, publishedAt: article.publishedAt,
+      };
+    }
+  }
 
   if (options.refreshIllustrations) {
     log('▸ Refreshing illustrations from each article’s own subject…');
@@ -464,6 +476,9 @@ async function run() {
 
   const updateManifest = async (finishedAt) => {
     latestManifestArticles.sort((a, b) => (new Date(b.publishedAt) - new Date(a.publishedAt)) || (new Date(b.ingestedAt) - new Date(a.ingestedAt)));
+    // Keep the raw untranslated archive intact across daily runs.
+    const rawArticles = Array.isArray(manifest.rawArticles) ? manifest.rawArticles : [];
+    const rawMeta = manifest.raw || null;
     const previousEdition = manifest.edition || null;
     const previousNumber = previousEdition?.number || 0;
     let edition;
@@ -479,6 +494,7 @@ async function run() {
     }
     const languageSet = new Set(latestManifestArticles.map((article) => article.lang));
     const regionSet = new Set(latestManifestArticles.map((article) => article.region));
+    const allArticles = [...latestManifestArticles, ...rawArticles];
     manifest = {
       version: 1,
       site: { name: 'AI Thời Đại', tagline: 'Nhật báo trí tuệ nhân tạo · Đọc AI bằng tiếng Việt' },
@@ -490,12 +506,18 @@ async function run() {
       regions: regionCounts(),
       sources: SOURCES.map(publicSource),
       articles: latestManifestArticles,
+      rawArticles,
+      raw: rawMeta,
       stats: {
         totalArticles: latestManifestArticles.length,
+        rawArticles: rawArticles.length,
+        totalItems: allArticles.length,
         totalSources: SOURCES.length,
-        activeSources: new Set(latestManifestArticles.map((article) => article.source.id)).size,
+        activeSources: new Set(allArticles.map((article) => article.source && article.source.id).filter(Boolean)).size,
         languages: [...languageSet].sort(),
         regionsCovered: [...regionSet].sort(),
+        rawLanguages: rawMeta && Array.isArray(rawMeta.languages) ? rawMeta.languages : [...new Set(rawArticles.map((a) => a.lang))].sort(),
+        rawRegions: rawMeta && Array.isArray(rawMeta.regions) ? rawMeta.regions : [...new Set(rawArticles.map((a) => a.region))].sort(),
         newArticlesLastRun: publishedArticles.length,
         lastRunId: runId,
         translationEngine: translator.name,

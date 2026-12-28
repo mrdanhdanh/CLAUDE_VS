@@ -1,0 +1,51 @@
+{
+  "id": "ieee-ef4c6d95",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+  "dek": "I. Odysseus asks the oracle: Shortest route to Ithaca? Avoid Cyclops. Avoid Sirens. Prefer ferries with Wi-Fi. The oracle thinks for three seconds: Recalculating... Thinking... Would you like a more scenic route? II.",
+  "category": "products",
+  "source": {
+    "id": "ieee",
+    "name": "IEEE Spectrum AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://spectrum.ieee.org/topic/artificial-intelligence/",
+    "tier": 2,
+    "feed": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss"
+  },
+  "originalTitle": "Poetry for Engineers: Prompt Engineering for Odysseus",
+  "originalUrl": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+  "author": "Danica Radovanović",
+  "publishedAt": "2026-11-28T14:00:01.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.426Z",
+  "readingMinutes": 1,
+  "wordCount": 154,
+  "sourceWordCount": 154,
+  "bodyHtml": "<img alt=\"\" title=\"\" src=\"https://spectrum.ieee.org/media-library/an-ancient-greek-vase-featuring-an-oracle-and-a-robed-man-the-man-s-face-is-covered-by-a-speech-bubble-from-the-oracle-that-is.png?id=68731315&amp;width=1245&amp;height=700&amp;coordinates=0%2C87%2C0%2C87\"><br><br><div><strong>I. </strong></div><p>Odysseus asks the oracle:<br><em>Shortest route to Ithaca?<br>Avoid Cyclops.<br>Avoid Sirens.<br></em><em>Prefer ferries with Wi-Fi.</em><br>The oracle thinks for three seconds:<br><em>Recalculating...<br>Thinking...<br></em><span><em>Would you like a more scenic route?</em></span></p><p><strong>II. </strong></p><p>Odysseus tries again:<br><em><em>Tell me what lies beyond the known world.</em></em></p><p>The oracle offers twelve sources,<br><span>three maps, two warnings,<br></span><span>and one confident island<br></span><span>that has never existed.</span></p><p>Odysseus mutters to himself:<br><em><em>Oh Muse, yet again<br></em></em><em><em>the oracle is hallucinating...</em></em></p><p>The oracle continues:<br><em><em>Look, I know a special place on Kefalonia,<br></em></em><em><em>and a few tricks to get you back home.<br></em></em><em><em>Would you like me to continue?</em></em></p><p><strong>III. </strong></p><p>So Odysseus asks his final question:<br><em><em>If I can know everything,<br></em></em><em><em>why do I still need to go?<br></em></em><em><em>What is the worth of knowledge<br></em></em><em><em>that has never crossed the salt sea?</em></em></p><p>The oracle pauses.<br><span>A cursor blinks.<br></span><span>No answer.</span></p><p>Still <em><em>polytropos</em></em>, Odysseus sets out to sea and shouts:<br><strong>Who, then, is navigating whom?</strong></p>",
+  "summary": "I. Odysseus asks the oracle: Shortest route to Ithaca? Avoid Cyclops. Avoid Sirens. Prefer ferries with Wi-Fi. The oracle thinks for three seconds: Recalculating... Thinking... Would you like a more scenic route? II. Odysseus tries again: Tell me what lies beyond the known world. The oracle offers twelve sources, three maps, two warnings, and one confident island that has never existed. Odysseus mutters to himself: Oh Muse, yet again the oracle is hallucinating... The oracle continues: Look, I know a special place on Kefalonia, and a few tricks to get you back home. Would you like me to contin",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  },
+  "region": "us",
+  "lang": "en"
+}

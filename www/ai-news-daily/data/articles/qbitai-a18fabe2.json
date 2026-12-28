@@ -1,0 +1,51 @@
+{
+  "id": "qbitai-a18fabe2",
+  "untranslated": true,
+  "status": "raw",
+  "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+  "dek": "成本节省率最高达66.5%",
+  "category": "models",
+  "source": {
+    "id": "qbitai",
+    "name": "量子位 QbitAI",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://www.qbitai.com/",
+    "tier": 1,
+    "feed": "https://www.qbitai.com/feed"
+  },
+  "originalTitle": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+  "originalUrl": "https://www.qbitai.com/2026/12/519915.html",
+  "author": "思邈",
+  "publishedAt": "2026-12-28T07:02:16.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.402Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>成本节省率最高达66.5%</p>",
+  "summary": "成本节省率最高达66.5%",
+  "contentSource": "summary",
+  "tags": [
+    "models",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "cn",
+  "lang": "zh"
+}

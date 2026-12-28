@@ -1,0 +1,51 @@
+{
+  "id": "ciokr-2982b22d",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Third-party access is a first-line cybersecurity priority",
+  "dek": "Most CIOs believe they have a handle on third-party risk — until an incident proves otherwise. It’s a blind spot that sits directly atop an organization’s most critical assets, from automation integrators linking sensors to…",
+  "category": "models",
+  "source": {
+    "id": "ciokr",
+    "name": "CIO Korea",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.ciokorea.com/",
+    "tier": 2,
+    "feed": "https://www.ciokorea.com/rss/"
+  },
+  "originalTitle": "Third-party access is a first-line cybersecurity priority",
+  "originalUrl": "https://www.cio.com/article/4264098/third-party-access-is-a-first-line-cybersecurity-priority.html",
+  "author": "",
+  "publishedAt": "2026-12-21T19:57:08.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.438Z",
+  "readingMinutes": 12,
+  "wordCount": 725,
+  "sourceWordCount": 725,
+  "bodyHtml": "<div>\n <div>\n <div>\n <div>\n\n<p>Most CIOs believe they have a handle on third-party risk — until an incident proves otherwise. It’s a blind spot that sits directly atop an organization’s most critical assets, from automation integrators linking sensors to enterprise networks in manufacturing to medical device vendors managing clinical infrastructure in hospitals.</p>\n\n<p>To compound the issue, frontier AI models are accelerating vulnerability discovery and real-world disruption, such as the <a href=\"https://claroty.com/blog/france-supermarket-hacks-expose-risks-of-internet-facing-refrigeration-systems?utm_source=cio&amp;utm_campaign=foundry-cio-campaign\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">refrigeration and blood bank attacks across Europe</a>. This rapid pace of activity in the threat landscape will force technology and business leaders to approach cybersecurity strategies with a new mindset in which compromise and exploitation are inevitable. They must architect for operational resilience, and third-party and supply-chain integrity is paramount to the success of that approach.</p>\n\n<p><strong>Identifying risks emerging from third-party access</strong></p>\n\n<p><a href=\"https://claroty.com/resources/reports/the-global-state-of-operational-security-2026-the-cio-perspective?utm_source=cio&amp;utm_campaign=foundry-cio-campaign\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Claroty’s recent global survey of 2,000 technology and security leaders</a> responsible for the protection of operational environments reveals some of the risks already associated with third-party access and supply chain security. It also surfaces some gaps and disconnects between CIOs and security teams that must be addressed.</p>\n\n<p>For example, 66% of CIOs responding to the survey said that all third-party connections are fully monitored and reviewed. That contrasts with the global results where 49% said they had only partial or no monitoring of these external connections to cyber-physical systems (CPS), including OT and IoMT.</p>\n\n<p>Third parties require trusted access to critical systems, and that access can be leveraged if it’s not protected by standard security practices such as strong passwords and multifactor authentication. Third parties may also have their own ecosystem of suppliers that introduce another hidden layer of risk. The impacts are evident with CIOs participating in the survey reporting a mean of 3.5 cybersecurity incidents impacting operations originating from third-party access in the last 12 months. Given that 68% of organizations globally said third parties require weekly remote access to operations, locking down these connections is a strategic imperative.</p>\n\n<p>Learn more by reading the <a href=\"https://claroty.com/resources/datasheets/security-principles-of-secure-access?utm_source=cio&amp;utm_campaign=foundry-cio-campaign\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Security Principles of Secure Access</a>.</p>\n\n<p><strong>Digital transformation depends on third-party, supply chain protection</strong></p>\n\n<p>Digital transformation success is also dependent on operational security and the protection of connected cyber-physical assets. 36% of survey respondents said digital transformation was the second-leading driver of cybersecurity investment, behind cyber threats and operational risk. 32% of CIOs, meanwhile, said they consider strong CPS security and risk management as one of the most important factors for the success of their organization’s digital transformation initiatives.</p>\n\n<p>With third parties often at the center of the integration of digital and physical architectural layers, any incident resulting from this layer of external access may impact overall service uptime and physical safety, throwing into question an organization’s overall operational resilience.</p>\n\n<p>Supply-chain partners are essential to operational integrity and digital transformation success. Organizations must maintain some type of visibility into the safety of not only credentialed access but also software applications that vendors introduce into the environment. Compromised third-party software and firmware updates or compromised hardware poses a threat not just to individual organizations but also at scale to others in critical infrastructure sectors.</p>\n\n<p>Legacy systems and the enormous technical debt organizations are realizing in the age of AI-powered threats is another factor CIOs must consider in their cybersecurity strategies. Aging OT controls, insecure protocols, and old hardware managed by third parties expand the attack surface significantly for attackers seeking to disrupt businesses or damage stock.</p>\n\n<p>24% of CIOs in the Claroty survey cited supply chain risk or supplier agreements as a driver of cybersecurity investment in their organization’s CPS environment. Another 24% of CIOs identify supply chain compromise as a cybersecurity threat posing a risk to operational integrity.</p>\n\n<p>CIOs concerned with compliance and the insurability of their environments against cyber threats also cited third-party risk as the biggest operational barrier to achieving full compliance across operations (22%).</p>\n\n<p>The upshot is that CIOs should question the completeness of their visibility into third-party remote sessions given the obvious exposure and demonstrated consequences insecure remote access can create. CIOs must also be able to make the case that they know who is accessing operational assets and the risk they introduce, while ensuring that logging and auditing capabilities are core to the secure access solutions in the environment. Operational resilience, process integrity, patient care, compliance, and so much more hinges on it.</p>\n\n<p><a href=\"https://claroty.com/resources/white-papers/financial-impacts-of-securing-cps-operations?utm_source=cio&amp;utm_campaign=foundry-cio-campaign\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Learn more</a> about how securing third-party access reduces risk and drives business value.</p>\n\n</div></div></div></div>",
+  "summary": "Most CIOs believe they have a handle on third-party risk — until an incident proves otherwise. It’s a blind spot that sits directly atop an organization’s most critical assets, from automation integrators linking sensors to enterprise networks in manufacturing to medical device vendors managing clinical infrastructure in hospitals. \n\n To compound the issue, frontier AI models are accelerating vulnerability discovery and real-world disruption, such as the refrigeration and blood bank attacks across Europe . This rapid pace of activity in the threat landscape will force technology and business l",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

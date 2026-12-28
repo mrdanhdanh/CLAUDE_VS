@@ -1,0 +1,51 @@
+{
+  "id": "deepmind-405742c6",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Bringing real-time security oversight to AI agents",
+  "dek": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+  "category": "policy",
+  "source": {
+    "id": "deepmind",
+    "name": "Google DeepMind",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://deepmind.google/discover/blog/",
+    "tier": 1,
+    "feed": "https://deepmind.google/blog/rss.xml"
+  },
+  "originalTitle": "Bringing real-time security oversight to AI agents",
+  "originalUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+  "author": "",
+  "publishedAt": "2026-12-22T14:02:46.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.288Z",
+  "readingMinutes": 1,
+  "wordCount": 10,
+  "sourceWordCount": 10,
+  "bodyHtml": "<p>An early assessment of Google DeepMind’s built-in security oversight agent.</p>",
+  "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

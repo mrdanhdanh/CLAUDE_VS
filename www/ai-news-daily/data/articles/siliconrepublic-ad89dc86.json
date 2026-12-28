@@ -1,0 +1,51 @@
+{
+  "id": "siliconrepublic-ad89dc86",
+  "untranslated": true,
+  "status": "raw",
+  "title": "US Congress passes AI export control measures",
+  "dek": "The bipartisan legislation was criticised by Europe and China. \n Read more: US Congress passes AI export control measures",
+  "category": "policy",
+  "source": {
+    "id": "siliconrepublic",
+    "name": "Silicon Republic",
+    "region": "eu",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://www.siliconrepublic.com/",
+    "tier": 2,
+    "feed": "https://www.siliconrepublic.com/feed"
+  },
+  "originalTitle": "US Congress passes AI export control measures",
+  "originalUrl": "https://www.siliconrepublic.com/business/us-congress-passes-ai-export-control-measures-chips-china-europe",
+  "author": "Tim Barnwell",
+  "publishedAt": "2026-12-22T09:33:01.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.375Z",
+  "readingMinutes": 1,
+  "wordCount": 9,
+  "sourceWordCount": 9,
+  "bodyHtml": "<p>The bipartisan legislation was criticised by Europe and China. </p>",
+  "summary": "The bipartisan legislation was criticised by Europe and China. \n Read more: US Congress passes AI export control measures",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "eu",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "eu",
+  "lang": "en"
+}

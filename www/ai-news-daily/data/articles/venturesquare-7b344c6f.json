@@ -1,0 +1,51 @@
+{
+  "id": "venturesquare-7b344c6f",
+  "untranslated": true,
+  "status": "raw",
+  "title": "로봇에 ‘반사신경’ 구현한 에이드올, MYSC서 10억 원 투자 유치",
+  "dek": "피지컬 AI 안전 제어 기술 기업 에이드올이 MYSC로부터 10억 원의 투자를 유치했다. 에이드올은 로봇이 위험 상황에 반사적으로 대응하도록 돕는 시각 반사 기술 PNV를 개발했다. 시각장애인 보행 안내 로봇 베디비어의 미국 실증과 독일 연구기관과의 공동연구를 확대하고... \n The post 로봇에 ‘반사신경’ 구현한 에이드올, MYSC서 10억 원 투자 유치 appeared first on 벤처스퀘어 .",
+  "category": "bigtech",
+  "source": {
+    "id": "venturesquare",
+    "name": "VentureSquare",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.venturesquare.net/",
+    "tier": 2,
+    "feed": "https://www.venturesquare.net/feed"
+  },
+  "originalTitle": "로봇에 ‘반사신경’ 구현한 에이드올, MYSC서 10억 원 투자 유치",
+  "originalUrl": "https://www.venturesquare.net/1140417",
+  "author": "한 혜선",
+  "publishedAt": "2026-12-28T03:26:12.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.524Z",
+  "readingMinutes": 4,
+  "wordCount": 386,
+  "sourceWordCount": 386,
+  "bodyHtml": "<p>로봇이 실제 산업 현장과 일상에 투입되면서 돌발 상황에 얼마나 빠르게 대응할 수 있는지가 피지컬 AI의 주요 기술 과제로 떠올랐다. 사람처럼 위험을 감지하는 순간 반사적으로 움직일 수 있는 안전 제어 기술의 중요성도 커지고 있다. 생물의 신경계에서 착안해 로봇에 일종의 반사신경을 구현한 국내 스타트업이 투자 유치에 성공했다.</p>\n<p>피지컬 AI 안전 제어 기술 기업 에이드올(AidALL, 대표 김제필)이 임팩트 투자사 엠와이소셜컴퍼니(대표 김정태, 이하 MYSC)로부터 10억 원을 투자받았다. 이번 투자는 MYSC가 공동 운용하는 ‘카이스트-미스크 더블임팩트 펀드’를 통해 이뤄졌으며 지난 11일 주금 납입을 마쳤다.</p>\n<p>에이드올의 핵심 기술은 ‘시각 반사(Visual Reflex)’를 구현하는 PNV(Psyco-Neu Vision)다. 일반 카메라로 촬영한 영상에서 로봇과 주변 물체 간 상대적인 움직임을 분석해 충돌 가능성을 판단하고 감속과 정지, 회피에 필요한 정보를 로봇 제어기에 전달한다.</p>\n<p>복잡한 AI 모델이 주변 환경을 해석하고 다음 행동을 결정하는 과정과 독립적으로 작동해 긴급 상황에 대응하도록 설계했다. 에이드올은 이러한 기술의 역할을 ‘피지컬 AI의 소뇌와 척수’에 비유한다.</p>\n<figure><img alt=\"\" title=\"\" src=\"https://www.venturesquare.net/wp-content/uploads/2026/12/AidALL-1600x900-1-789x444.png\"><figcaption>피지컬 AI 안전 제어 기술 기업 에이드올(AidALL) 로고 (자료 제공=MYSC)</figcaption></figure>\n<h4><strong>시각장애인 보행 안내 로봇에서 협동로봇·반도체 검사까지</strong></h4>\n<p>PNV는 계산신경과학을 기반으로 뉴로심볼릭 AI에 생물의 신경계 작동 방식을 모방한 뉴로모픽 알고리즘을 적용했다. 물체별 사전 학습 없이 위험을 판단할 수 있으며 동일한 조건과 입력에 일관된 결과를 도출하고 판단 근거도 추적할 수 있다. 별도의 뉴로모픽 전용 칩 없이 일반 중앙처리장치(CPU)에서도 구동된다.</p>\n<p>첫 상용화 대상은 시각장애인 보행 안내 로봇 ‘베디비어(Bedivere)’다. 사용자보다 앞서 이동하면서 손잡이를 통해 이동 방향과 속도 변화를 전달하는 방식이다. 한국과 미국에서 170명 이상이 제품을 체험했으며 CES 2026과 CES 2027에서 2년 연속 혁신상을 수상했다.</p>\n<p>에이드올은 미국 라이트하우스(LightHouse)와 샌프란시스코 도심에서 사용자 연구를 진행한 데 이어 후속 연구계약도 체결했다. 2027년 1월 중순부터 미국 현지에서 대규모 사용자 실증에 착수해 제품 완성도를 높이고 해외 사업화에 나선다.</p>\n<p>유럽에서는 독일 프라운호퍼 IPA, 아우구스트 빌헬름 셰어 연구소(AWSi), CISPA 등의 연구진과 국제공동연구를 추진한다. PNV의 안전 추론과 산업 적용 가능성을 검증하고 로봇 시스템의 보안과 개인정보 보호, 유럽 시장 진출에 필요한 인증 및 안전성 표준화에 대응할 방침이다.</p>\n<p>사업 모델도 다각화한다. 베디비어 완제품 판매와 함께 협동로봇 및 물류장비 제조사를 대상으로 PNV 라이선스 사업을 추진한다. 반도체 펠리클의 비접촉 결함 검사 분야에서는 협력의향서를 확보했으며 방산 분야로도 기술 적용 범위를 넓히고 있다.</p>\n<p>변준재 MYSC 투자센터장은 “에이드올은 AI가 실제 물리적 환경에서 안전하게 작동하기 위해 필요한 핵심 기술을 개발하는 기업”이라며 “특히 이동약자의 안전한 이동을 지원하는 기술에서 출발해 반도체와 방산 등 다양한 산업으로 확장할 수 있다는 점에서 기술적·사업적 가능성을 높게 평가했다”고 말했다.</p>\n<p>김제필 에이드올 대표는 “이번 투자를 바탕으로 미국 현지 대규모 실증과 국제공동연구를 확대하고, 베디비어 사업화와 PNV의 산업 적용을 본격화하겠다”며 “PNV를 다양한 로봇과 산업 장비에 적용되는 글로벌 피지컬 AI의 기반 기술로 키워 나가겠다”고 말했다.</p>",
+  "summary": "피지컬 AI 안전 제어 기술 기업 에이드올이 MYSC로부터 10억 원의 투자를 유치했다. 에이드올은 로봇이 위험 상황에 반사적으로 대응하도록 돕는 시각 반사 기술 PNV를 개발했다. 시각장애인 보행 안내 로봇 베디비어의 미국 실증과 독일 연구기관과의 공동연구를 확대하고... \n The post 로봇에 ‘반사신경’ 구현한 에이드올, MYSC서 10억 원 투자 유치 appeared first on 벤처스퀘어 .",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  },
+  "region": "kr",
+  "lang": "ko"
+}

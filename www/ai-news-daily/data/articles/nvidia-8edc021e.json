@@ -1,0 +1,51 @@
+{
+  "id": "nvidia-8edc021e",
+  "untranslated": true,
+  "status": "raw",
+  "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+  "dek": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk.",
+  "category": "bigtech",
+  "source": {
+    "id": "nvidia",
+    "name": "NVIDIA AI Blog",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://blogs.nvidia.com/blog/category/generative-ai/",
+    "tier": 2,
+    "feed": "https://blogs.nvidia.com/blog/category/generative-ai/feed/"
+  },
+  "originalTitle": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+  "originalUrl": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
+  "author": "May Casterline",
+  "publishedAt": "2026-12-01T10:00:47.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.360Z",
+  "readingMinutes": 3,
+  "wordCount": 655,
+  "sourceWordCount": 655,
+  "bodyHtml": "<p><span>Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. </span></p>\n<p><span>NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and orbital environments.</span></p>\n<p><span>It includes agent skills and tools, accelerated libraries like NVIDIA cuGeo and cuRF for geospatial and radar processing, a reference design and model-tuning tools to adapt foundation models to specialized geospatial AI tasks.</span></p>\n\n<div><a href=\"https://blogs.nvidia.com/gtc-washington-dc-2026-news/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Read All NVIDIA GTC Washington, D.C., News</a></div>\n\n<p><span>AWS</span><span> is exploring deployment options for GeoNeMo across its cloud technologies. </span><span>Esri</span><span> is co-engineering accelerated geospatial and GeoAI systems with NVIDIA, while </span><span>Cesium</span><span>, </span><span>Leidos</span><span>, </span><span>MITRE</span><span>, </span><span>NCSA</span><span> and </span><span>Planet Labs PBC</span><span> are exploring NVIDIA GPU-accelerated satellite data workflows with agents built using GeoNeMo. </span></p>\n<p><span>Together, these efforts could help developers build services for environmental monitoring, infrastructure planning and disaster response.</span></p>\n<p><span>“Physical AI is only as trustworthy as the data behind it,” </span><span>said Roland Barcia, director of worldwide specialist solution architects at AWS.</span><span> “Spatial Data Management on AWS gives organizations one governed foundation for their spatial and geospatial data, with lineage, provenance and access controls built in — and pairing it with NVIDIA GeoNeMo lets customers turn that trusted data into geospatial intelligence, using the scale of NVIDIA accelerated computing on AWS.”</span></p>\n<p><span>“AI is transforming industries and reshaping our world,” </span><span>said Jim McKinney, chief technology officer of Esri.</span><span> “With NVIDIA GeoNeMo, we see an opportunity to bring geospatial data and analysis — the foundation of geographic information systems — to AI models, giving them powerful geospatial reasoning capabilities to help address some of the world’s most pressing challenges.”</span></p>\n<p><span>“GeoNeMo will accelerate the use of agentic and GPU-accelerated 3D geospatial data pipelines, from collection to dissemination,” </span><span>said Patrick Cozzi, chief platform officer at Bentley Systems and founder of Cesium</span><span>. “GeoNeMo extends the 3D geospatial ecosystem, complementing visualization and simulation of OpenUSD and 3D Tiles content in Cesium for NVIDIA Omniverse libraries and deterministic optimized stages in Cesium ion’s Composable 3D tiling pipelines.”</span></p>\n<p><span>“MITRE is incredibly excited to extend our collaboration with NVIDIA on GeoNeMo,” </span><span>said Alex Philp, director of industry engagement at MITRE. </span><span>“MITRE has been working closely with NVIDIA for many years on geospatial intelligence involving modeling, simulation and visualization. Advancing acceleration, using NVIDIA spatial libraries and accessing edge computing allows us to provide our sponsors with advanced capabilities.” </span></p>\n<p><span>“Planet’s mission is to make change visible, accessible, and actionable,” said Kiruthika Devaraj, chief technologist and vice president of spacecraft at Planet Labs. “NVIDIA’s Space Computing Platform gives developers and researchers powerful new building blocks to turn daily satellite data into tools that help people understand changing conditions and make better-informed decisions.” </span></p>\n<p><span>Researchers from the </span><span>Geospatial Data Science Lab at the University of Wisconsin–Madison</span><span>, </span><span>the Wildfire Interdisciplinary Research Center at San José State University</span><span> and </span><span>University of Florida</span><span> are also exploring how GeoNeMo can support wildfire prediction and simulation, disaster risk assessment and response as well as geospatial research.</span></p>\n<h2><b>Space Computing Ecosystem Expands</b></h2>\n<p><span>An expanding ecosystem of space companies, researchers and startups are building the next generation of orbital services and remote-sensing capabilities with NVIDIA technologies. </span></p>\n<p><span>Loft Orbital</span><span> and </span><span>Aethero</span><span> are among others using the </span><a href=\"https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>NVIDIA Jetson</span></a><span> edge platform to support space computing for work spanning hyperspectral monitoring, imagery analysis and wildfire observation. </span></p>\n<p><span>NVIDIA is working alongside nonprofits </span><a href=\"http://renaissancephilanthropy.org/insights/clay-new-model-renaissance-philanthropy-nvidia-aws\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>Clay</span></a><span>, </span><a href=\"https://overturemaps.org/announcements/2026/overture-maps-foundation-brings-planetary-scale-trusted-geospatial-data-to-new-nvidia-geonemo-agentic-ai-toolkit\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>Overture Maps Foundation</span></a><span> and </span><span>Taylor Geospatial</span><span> to expand open geospatial science, from training Earth observation open models to providing global map data and accelerating mapping research. </span></p>\n<p><span>Members of the </span><a href=\"https://www.nvidia.com/en-us/startups/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>NVIDIA Inception</span></a><span> program for startups, including </span><span>Array Labs</span><span>, </span><span>Atomic Maps</span><span>, </span><span>FireScore.Ai</span><span>, </span><span>Globeholder AI</span><span>, </span><span>Legend AI</span><span>, </span><span>SAND</span><span> and </span><span>Wherobots</span><span>, are also exploring GeoNeMo for geospatial agents, Earth observation and location-based services.</span></p>\n<p><i><span>Livestream the NVIDIA GTC Washington, D.C., </span></i><a href=\"https://www.nvidia.com/gtc/dc/spotlight-sessions/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><i><span>spotlight sessions</span></i></a><i><span> from NVIDIA leaders and </span></i><a href=\"https://www.nvidia.com/gtc/dc/session-catalog/?\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><i><span>explore sessions</span></i></a><i><span>.</span></i></p>\n\n<div><a href=\"https://blogs.nvidia.com/gtc-washington-dc-2026-news/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Read All NVIDIA GTC Washington, D.C., News</a></div>",
+  "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and [&#8230;]",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

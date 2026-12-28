@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-350a4929",
+  "untranslated": true,
+  "status": "raw",
+  "title": "로봇이 로봇 만드는 시대...중국, 휴머노이드 생산에 로봇 투입",
+  "dek": "중국 로봇 기업이 휴머노이드 생산라인에 또 다른 로봇을 투입해 반도체 칩 장착과 나사 조립, 베어링 설치 등 정밀 작업을 수행하는 모습을 공개했다. 올해 초 유니트리에 이어 로봇을 로봇 생산에 활용하려는 움직임이 잇따르고 있다.중국 베이징의 휴머노이드 로봇 기업 엑스휴머노이드(X-Humanoid)는 19일 글로벌 파트너 컨퍼런스에서 자사 로봇들이 이족보행 휴머노이드 '톈궁 3.0(TianGong 3.0)'을…",
+  "category": "products",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "로봇이 로봇 만드는 시대...중국, 휴머노이드 생산에 로봇 투입",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218934",
+  "author": "박찬 기자",
+  "publishedAt": "2026-12-28T06:51:14.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.410Z",
+  "readingMinutes": 1,
+  "wordCount": 63,
+  "sourceWordCount": 63,
+  "bodyHtml": "<p>중국 로봇 기업이 휴머노이드 생산라인에 또 다른 로봇을 투입해 반도체 칩 장착과 나사 조립, 베어링 설치 등 정밀 작업을 수행하는 모습을 공개했다. 올해 초 유니트리에 이어 로봇을 로봇 생산에 활용하려는 움직임이 잇따르고 있다.중국 베이징의 휴머노이드 로봇 기업 엑스휴머노이드(X-Humanoid)는 19일 글로벌 파트너 컨퍼런스에서 자사 로봇들이 이족보행 휴머노이드 '톈궁 3.0(TianGong 3.0)'을 조립하는 모습을 공개했다.시범 생산라인을 실시간으로 연결한 영상에는 사람과 비슷한 상체에 바퀴를 장착한 로봇 '톈이(TianY</p>",
+  "summary": "중국 로봇 기업이 휴머노이드 생산라인에 또 다른 로봇을 투입해 반도체 칩 장착과 나사 조립, 베어링 설치 등 정밀 작업을 수행하는 모습을 공개했다. 올해 초 유니트리에 이어 로봇을 로봇 생산에 활용하려는 움직임이 잇따르고 있다.중국 베이징의 휴머노이드 로봇 기업 엑스휴머노이드(X-Humanoid)는 19일 글로벌 파트너 컨퍼런스에서 자사 로봇들이 이족보행 휴머노이드 '톈궁 3.0(TianGong 3.0)'을 조립하는 모습을 공개했다.시범 생산라인을 실시간으로 연결한 영상에는 사람과 비슷한 상체에 바퀴를 장착한 로봇 '톈이(TianY",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

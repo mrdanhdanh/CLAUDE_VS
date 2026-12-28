@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-3c143a0b",
+  "untranslated": true,
+  "status": "raw",
+  "title": "[AI 모델 신작] 텐센트의 업무용 오픈 모델·이미지 레이어 분리 AI 등 6종",
+  "dek": "■ 텐센트, 업무 특화 AI 'Hy4.1 플래시' 가중치 공개텐센트가 지난 21일 베타 테스트를 시작한 업무 특화 모델 'Hy4.1 플래시(Hy4.1 Flash)'의 가중치를 공개했다.전체 2200억(220B)개, 활성 약 120억(12B)개 매개변수의 MoE 모델로, 이미지 입력과 100만 토큰의 컨텍스트 창을 지원한다.",
+  "category": "models",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "[AI 모델 신작] 텐센트의 업무용 오픈 모델·이미지 레이어 분리 AI 등 6종",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218901",
+  "author": "임대준 기자",
+  "publishedAt": "2026-12-27T09:13:12.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.842Z",
+  "readingMinutes": 1,
+  "wordCount": 64,
+  "sourceWordCount": 64,
+  "bodyHtml": "<p>■ 텐센트, 업무 특화 AI 'Hy4.1 플래시' 가중치 공개텐센트가 지난 21일 베타 테스트를 시작한 업무 특화 모델 'Hy4.1 플래시(Hy4.1 Flash)'의 가중치를 공개했다.전체 2200억(220B)개, 활성 약 120억(12B)개 매개변수의 MoE 모델로, 이미지 입력과 100만 토큰의 컨텍스트 창을 지원한다. 문서와 프레젠테이션, 스프레드시트 처리 능력은 물론 웹 탐색과 양식 작성, 파일 관리 등 컴퓨터 제어 능력을 강화했다.컴퓨터 제어 능력을 측정하는 OSWorld 2.1에서 자체 평가 기준 74.9%의 작업 성공률</p>",
+  "summary": "■ 텐센트, 업무 특화 AI 'Hy4.1 플래시' 가중치 공개텐센트가 지난 21일 베타 테스트를 시작한 업무 특화 모델 'Hy4.1 플래시(Hy4.1 Flash)'의 가중치를 공개했다.전체 2200억(220B)개, 활성 약 120억(12B)개 매개변수의 MoE 모델로, 이미지 입력과 100만 토큰의 컨텍스트 창을 지원한다. 문서와 프레젠테이션, 스프레드시트 처리 능력은 물론 웹 탐색과 양식 작성, 파일 관리 등 컴퓨터 제어 능력을 강화했다.컴퓨터 제어 능력을 측정하는 OSWorld 2.1에서 자체 평가 기준 74.9%의 작업 성공률",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

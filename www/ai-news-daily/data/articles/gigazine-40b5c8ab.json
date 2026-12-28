@@ -1,0 +1,51 @@
+{
+  "id": "gigazine-40b5c8ab",
+  "untranslated": true,
+  "status": "raw",
+  "title": "AIエージェントに使わせる前提のOS「t3os」が登場、macOSと比べてエラーを70％削減",
+  "dek": "AIエージェントでの自動操作を前提としたOS「t3os」が登場しました。開発者はコーディングエージェント「T3 Code」の開発で知られるTheo氏です。 続きを読む...",
+  "category": "products",
+  "source": {
+    "id": "gigazine",
+    "name": "GIGAZINE",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://gigazine.net/",
+    "tier": 2,
+    "feed": "https://gigazine.net/news/rss_2.0/"
+  },
+  "originalTitle": "AIエージェントに使わせる前提のOS「t3os」が登場、macOSと比べてエラーを70％削減",
+  "originalUrl": "https://gigazine.net/news/20261228-t3os-ai-agent-os",
+  "author": "",
+  "publishedAt": "2026-12-28T06:29:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.423Z",
+  "readingMinutes": 1,
+  "wordCount": 3,
+  "sourceWordCount": 3,
+  "bodyHtml": "AIエージェントでの自動操作を前提としたOS「t3os」が登場しました。開発者はコーディングエージェント「T3 Code」の開発で知られるTheo氏です。<p><b><a href=\"https://gigazine.net/news/20261228-t3os-ai-agent-os/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">続きを読む...</a></b></p>",
+  "summary": "AIエージェントでの自動操作を前提としたOS「t3os」が登場しました。開発者はコーディングエージェント「T3 Code」の開発で知られるTheo氏です。 続きを読む...",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "jp",
+  "lang": "ja"
+}

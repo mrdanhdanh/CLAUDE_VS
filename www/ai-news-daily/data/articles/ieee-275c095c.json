@@ -1,0 +1,51 @@
+{
+  "id": "ieee-275c095c",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+  "dek": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia.",
+  "category": "bigtech",
+  "source": {
+    "id": "ieee",
+    "name": "IEEE Spectrum AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://spectrum.ieee.org/topic/artificial-intelligence/",
+    "tier": 2,
+    "feed": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss"
+  },
+  "originalTitle": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+  "originalUrl": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+  "author": "Lucas Laursen",
+  "publishedAt": "2026-12-12T14:00:01.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.930Z",
+  "readingMinutes": 4,
+  "wordCount": 765,
+  "sourceWordCount": 765,
+  "bodyHtml": "<br><br><p>Since the U.S. Department of Commerce <a href=\"https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">restricted</a> remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful chips is one thing. Enforcing where the chips are and who is using them is another.</p><p>Last month <em><em>IEEE Spectrum</em></em> <a href=\"https://spectrum.ieee.org/find-my-ai-chip\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">reported</a> on a handful of efforts to locate restricted AI chips. Some of those methods involved requiring the chip to send a signal to trusted servers, or physically inspecting chips. A November <a href=\"https://unemploymentlabs.com/checkpoint-forensics\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">forensic analysis</a> by <a href=\"https://openai.com/index/sora/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Sora</a> co-creator and independent AI researcher <a href=\"https://willdepue.net/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Will DePue</a> shows a new avenue for investigating from afar: DePue used the parameter weights of several <a href=\"https://spectrum.ieee.org/open-ai-models\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">open-weight AI models</a> to infer which chips they were trained on. He concluded that four Chinese companies—DeepSeek, Moonshot AI, MiniMax, and Ant Group—used advanced Nvidia chips to train their models.</p><p>Remote access to those chips was legal until the recent restrictions, and the labs could have trained their models in one of the countries where those chips were legal, so the finding is not about wrongdoing. But it does interest those who follow the great <a href=\"https://spectrum.ieee.org/us-china-ai\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">game China and the United States are playing</a> with strategic technologies including AI chips.</p><p>“I think it’s an interesting result, a robust result,” says <a href=\"https://ifp.org/author/tim-fist/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Tim Fist</a>, president of the Institute for Progress (IFP), a Washington, D.C., think tank. “It’s useful to have multiple lines of evidence” of how Chinese companies have trained and built their prominent open-weight AI models on U.S. hardware, he says. The <a href=\"https://github.com/Institute-for-Progress/checkpoint-forensics-verification-public\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">IFP</a> and at least <a href=\"https://github.com/bojieli/checkpoint-forensics\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">one other independent researcher</a> have verified DePue’s results.</p><h2>Finding patterns in random numbers<br></h2><p>DePue’s work was possible because most AI model designers use software called PyTorch to set initial values for the model’s weights, or parameters. PyTorch takes a starting number called a seed and generates a sequence of random numbers. It assigns each of those numbers to be the initial value of one parameter in the future AI model. Later, the training changes many values of the initial data. Some values remain unchanged, for example, if they aren’t used in training.</p><p>The GPU processes the values using a team of sub-units called threads, which are arranged into components called streaming multiprocessors (SM). One type of Nvidia chip DePue analyzed (Blackwell) can have up to 148 SMs. Each SM hosts a fixed number of threads, up to 2,048 on <a href=\"https://spectrum.ieee.org/nvidia-blackwell\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Blackwell chips</a>. After each thread has done its calculation, it hands the values it has generated to the GPU’s memory for use as parameter weights. But because the threads work in parallel, they insert their numbers into the memory in an interleaving fashion, spaced apart by the total thread count.</p><h3></h3><br><p>Running the process again with the same seed would give the same numbers. But because some chip classes have different thread counts, starting with the same seed on a different chip class yields a different distribution of the same initial values. That means the model weights themselves carry a signature of the chip class with which they were trained. (It would technically be possible for, say, AMD and Nvidia chips that shared a layout to produce similar distributions of initial values, but other minor differences in how they calculate might distinguish them.)</p><p>Both the seed and chip structure affect the distribution of initial values, so DePue searched for them at the same time. He tested a long sequence of potential seeds against the thread layout of two recent Nvidia chip classes to see if he could reproduce the unchanged initial values in the published model weights.</p><h2>Treating AI chips like arms</h2><p>In his study, DePue examined six leading Chinese open-weight AI models and found matching seeds and thread counts for four of those models and restricted chips. “It’s surprising that random initial training survives and can be recognized so reliably,” he says.</p><p>The method helps confirm suspicions that open-weight models derive some of their power from the latest-generation AI chips. But now that the method is public, AI labs could change their weights to hide signs of their initial training.</p><p>Fist says that similar analyses of model weights might be useful for revealing other things about the models, such as whether they were distilled from another AI model. That would require access to the weights in the original model. But both DePue and Fist say that more advanced independent chip tracking will require arms control–type monitoring, such as following <a href=\"https://epoch.ai/data/ai-chip-imports?view=graph&amp;tab=h100_equivalents\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">trade data</a> and satellite analysis of data centers.</p><p>“The nuclear arms control world has a lot of parables here,” DePue says.</p>",
+  "summary": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful chips is one thing. Enforcing where the chips are and who is using them is another. Last month IEEE Spectrum reported on a handful of efforts to locate restricted AI chips. Some of those methods involved requiring the chip to send a signal to trusted servers, or physically inspecting chips. A November forensic analysis by Sora co-creator a",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

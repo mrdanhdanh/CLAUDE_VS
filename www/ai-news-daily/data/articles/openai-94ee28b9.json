@@ -1,0 +1,51 @@
+{
+  "id": "openai-94ee28b9",
+  "untranslated": true,
+  "status": "raw",
+  "title": "How Block is building AI-powered security with OpenAI technology",
+  "dek": "Block is building AI-powered security with OpenAI. Its security team investigates threats faster and proposes patches in minutes.",
+  "category": "policy",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "How Block is building AI-powered security with OpenAI technology",
+  "originalUrl": "https://openai.com/index/block-ai-powered-security",
+  "author": "",
+  "region": "us",
+  "lang": "en",
+  "publishedAt": "2026-10-14T07:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:18:25.420Z",
+  "readingMinutes": 1,
+  "wordCount": 18,
+  "sourceWordCount": 18,
+  "bodyHtml": "<p>Block is building AI-powered security with OpenAI. Its security team investigates threats faster and proposes patches in minutes.</p>",
+  "summary": "Block is building AI-powered security with OpenAI. Its security team investigates threats faster and proposes patches in minutes.",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

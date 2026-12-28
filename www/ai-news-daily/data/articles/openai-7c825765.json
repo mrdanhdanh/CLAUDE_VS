@@ -1,0 +1,51 @@
+{
+  "id": "openai-7c825765",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Animating worlds",
+  "dek": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+  "category": "society",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Animating worlds",
+  "originalUrl": "https://openai.com/index/animating-worlds",
+  "author": "",
+  "publishedAt": "2026-12-23T00:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.225Z",
+  "readingMinutes": 1,
+  "wordCount": 16,
+  "sourceWordCount": 16,
+  "bodyHtml": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>",
+  "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

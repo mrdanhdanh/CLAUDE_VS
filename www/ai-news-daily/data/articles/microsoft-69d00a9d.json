@@ -1,0 +1,51 @@
+{
+  "id": "microsoft-69d00a9d",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Before the ambulance arrives: How AI is helping the NHS rethink patient care",
+  "dek": "The post Before the ambulance arrives: How AI is helping the NHS rethink patient care appeared first on Source .",
+  "category": "products",
+  "source": {
+    "id": "microsoft",
+    "name": "Microsoft Source AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://news.microsoft.com/source/topics/ai/",
+    "tier": 2,
+    "feed": "https://news.microsoft.com/source/topics/ai/feed/"
+  },
+  "originalTitle": "Before the ambulance arrives: How AI is helping the NHS rethink patient care",
+  "originalUrl": "https://news.microsoft.com/source/emea/features/before-the-ambulance-arrives-how-ai-is-helping-the-nhs-rethink-patient-care",
+  "author": "sbaynes",
+  "publishedAt": "2026-10-21T16:24:40.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.222Z",
+  "readingMinutes": 1,
+  "wordCount": 20,
+  "sourceWordCount": 20,
+  "bodyHtml": "<p>The post Before the ambulance arrives: How AI is helping the NHS rethink patient care appeared first on Source .</p>",
+  "summary": "The post Before the ambulance arrives: How AI is helping the NHS rethink patient care appeared first on Source .",
+  "contentSource": "summary",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

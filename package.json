@@ -18,7 +18,9 @@
     "dream": "node .github/harness/scripts/dream.mjs",
     "news:report": "node www/ai-news/report.mjs",
     "news:daily": "node scripts/ai-news-daily/pipeline.mjs",
-    "news:daily:dry": "node scripts/ai-news-daily/pipeline.mjs --dry-run"
+    "news:daily:dry": "node scripts/ai-news-daily/pipeline.mjs --dry-run",
+    "news:raw": "node scripts/ai-news-daily/ingest-raw.mjs",
+    "news:raw:dry": "node scripts/ai-news-daily/ingest-raw.mjs --dry-run"
   },
   "devDependencies": {
     "@playwright/test": "^1.62.1",

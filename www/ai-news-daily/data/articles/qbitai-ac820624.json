@@ -1,0 +1,51 @@
+{
+  "id": "qbitai-ac820624",
+  "untranslated": true,
+  "status": "raw",
+  "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+  "dek": "7款在研，1款上市，搭建肾病新药矩阵",
+  "category": "models",
+  "source": {
+    "id": "qbitai",
+    "name": "量子位 QbitAI",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://www.qbitai.com/",
+    "tier": 1,
+    "feed": "https://www.qbitai.com/feed"
+  },
+  "originalTitle": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+  "originalUrl": "https://www.qbitai.com/2026/12/519838.html",
+  "author": "思邈",
+  "publishedAt": "2026-12-27T11:05:09.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.809Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>7款在研，1款上市，搭建肾病新药矩阵</p>",
+  "summary": "7款在研，1款上市，搭建肾病新药矩阵",
+  "contentSource": "summary",
+  "tags": [
+    "models",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "cn",
+  "lang": "zh"
+}

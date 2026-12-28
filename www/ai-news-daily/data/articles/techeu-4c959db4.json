@@ -1,0 +1,51 @@
+{
+  "id": "techeu-4c959db4",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Moth brings quantum computing to Go, a decade after AlphaGo",
+  "dek": "Ten years after Google DeepMind’s AlphaGo defeated Lee Sedol, UK quantum computing company Moth is using the same game to show what today’s quantum hardware can do. Its online Go bot, MothGo, uses cal...",
+  "category": "society",
+  "source": {
+    "id": "techeu",
+    "name": "Tech.eu",
+    "region": "eu",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://tech.eu/",
+    "tier": 2,
+    "feed": "https://tech.eu/feed/"
+  },
+  "originalTitle": "Moth brings quantum computing to Go, a decade after AlphaGo",
+  "originalUrl": "https://tech.eu/2026/12/18/moth-brings-quantum-computing-to-go-a-decade-after-alphago",
+  "author": "Cate Lawrence",
+  "publishedAt": "2026-12-18T09:32:35.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.642Z",
+  "readingMinutes": 2,
+  "wordCount": 409,
+  "sourceWordCount": 409,
+  "bodyHtml": "<p>Ten years after Google DeepMind’s AlphaGo defeated Lee Sedol, UK quantum computing company Moth is using the same game to show what today’s quantum hardware can do. </p>\n<p>Its online Go bot, MothGo, uses calculations performed on Quantinuum’s Helios and IBM’s Nighthawk r2 to help evaluate positions on the board. For players, the experience is familiar. You place a stone and the bot responds. The difference is in how MothGo assesses the position before making its move. </p>\n<h2>How a quantum computer reads a Go board</h2>\n<p> The Go board gives Moth a familiar way to demonstrate a problem from physics. By treating points on the board like interacting magnets, the team can use a quantum computer to model how local interactions spread.</p>\n<p> Similar models are used to study magnetism in materials. In MothGo, those simulations produce maps showing how strongly the stones influence different points on the board. A full board has 361 points, while the two machines Moth used have roughly 100 qubits each. </p>\n<p>The team runs simulations on sections of the board and passes the resulting maps to a conventional AI, which chooses its next move. In one test, Moth ran a single 9×9 Go position on Quantinuum’s Helios and compared the resulting map with an exact classical calculation. The measured probabilities differed from the classical result by an average of 2.5 percentage points across the board. </p>\n<p>“That's what this run is: a calibration, carried to a depth of 2,464 two-qubit gates on 81 qubits, where Helios still reads the board clearly,” wrote Spencer Topel, Moth’s CTO.</p>\n<p>Moth says the quantum maps have yet to make the bot a stronger player. The test measured how closely Helios reproduced the influence map for a given position. Whether those maps help the bot choose better moves is a separate question.</p>\n<p><img alt=\"\" title=\"figure-1-9x9-go-board-on-81-qubits-ideal-answer-vs-helios-vs-mean-field-twin-637\" src=\"https://cdn.tech.eu/uploads/2026/12/figure-1-9x9-go-board-on-81-qubits-ideal-answer-vs-helios-vs-mean-field-twin-637.png\"></p>\n<h2>Why Moth chose Go</h2>\n<p> Quantum computing progress is often reported in qubit counts and error rates. Moth, which develops quantum applications for the creative industries, sees games as a way to give people something they can try for themselves. </p>\n<p>“Every quantum computing provider reports its progress in its own terms, which makes it very hard for anyone outside the field to judge how far the machines have really come,” said Harry Kumar, Moth’s co-founder and chief commercial officer.</p>\n<blockquote><p> “Games such as Go give all of us, including those unfamiliar with the science, a way to appreciate how far quantum computing is advancing.” </p></blockquote>\n<p>Anyone can play against MothGo for free at <a href=\"https://go.mothquantum.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">go.mothquantum.com.</a></p>",
+  "summary": "Ten years after Google DeepMind’s AlphaGo defeated Lee Sedol, UK quantum computing company Moth is using the same game to show what today’s quantum hardware can do. Its online Go bot, MothGo, uses cal...",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "eu",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  },
+  "region": "eu",
+  "lang": "en"
+}

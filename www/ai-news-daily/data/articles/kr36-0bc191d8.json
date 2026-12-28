@@ -1,0 +1,51 @@
+{
+  "id": "kr36-0bc191d8",
+  "untranslated": true,
+  "status": "raw",
+  "title": "蚂蚁灵光、阿福已规模化应用真武AI芯片算力",
+  "dek": "36氪获悉，蚂蚁百灵最新开源的原生多模态MoE模型Ling-3.3-flash已适配平头哥真武系列AI芯片。目前，蚂蚁集团联合平头哥已完成Qwen、Ling、DeepSeek、Kimi等多款模型在真武AI芯片上的适配与推理优化，多项关键性能指标显著超越默认部署基线。除模型适配和推理优化外，双方的合作还进一步延伸至实际应用，真武AI芯片已为阿福、灵光等产品提供推理算力，在高并发环境中平稳承接用户请求，为国产算力支撑大模型应用提供了规模化实践。",
+  "category": "models",
+  "source": {
+    "id": "kr36",
+    "name": "36Kr",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://36kr.com/",
+    "tier": 1,
+    "feed": "https://www.36kr.com/feed"
+  },
+  "originalTitle": "蚂蚁灵光、阿福已规模化应用真武AI芯片算力",
+  "originalUrl": "https://36kr.com/newsflashes/4131830754764544?f=rss",
+  "author": "",
+  "publishedAt": "2026-12-28T11:55:35.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.036Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>36氪获悉，蚂蚁百灵最新开源的原生多模态MoE模型Ling-3.3-flash已适配平头哥真武系列AI芯片。目前，蚂蚁集团联合平头哥已完成Qwen、Ling、DeepSeek、Kimi等多款模型在真武AI芯片上的适配与推理优化，多项关键性能指标显著超越默认部署基线。除模型适配和推理优化外，双方的合作还进一步延伸至实际应用，真武AI芯片已为阿福、灵光等产品提供推理算力，在高并发环境中平稳承接用户请求，为国产算力支撑大模型应用提供了规模化实践。</p>",
+  "summary": "36氪获悉，蚂蚁百灵最新开源的原生多模态MoE模型Ling-3.3-flash已适配平头哥真武系列AI芯片。目前，蚂蚁集团联合平头哥已完成Qwen、Ling、DeepSeek、Kimi等多款模型在真武AI芯片上的适配与推理优化，多项关键性能指标显著超越默认部署基线。除模型适配和推理优化外，双方的合作还进一步延伸至实际应用，真武AI芯片已为阿福、灵光等产品提供推理算力，在高并发环境中平稳承接用户请求，为国产算力支撑大模型应用提供了规模化实践。",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "cn",
+  "lang": "zh"
+}

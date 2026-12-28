@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-01d3e090",
+  "untranslated": true,
+  "status": "raw",
+  "title": "AI가 만들어낸 가짜 논문 인용 급증...동료 평가도 절반 가까이 놓쳐",
+  "dek": "AI가 존재하지 않는 논문을 참고문헌으로 만들어내는 사례가 급증하고 있다. 지난해 주요 학술 데이터베이스 4곳에서 12만8000건 이상의 가짜 인용이 발생한 것으로 추산됐으며, 일부 사례를 추적한 결과 절반 가까이가 동료 평가에서도 걸러지지 않은 것으로 나타났다.미국 UC버클리 하스경영대학원과 코넬대학교 연구진은 23일(현지시간) 국제 학술지 네이처에 'LLM 사용이 환각 인용으로 과학 기록을…",
+  "category": "models",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "AI가 만들어낸 가짜 논문 인용 급증...동료 평가도 절반 가까이 놓쳐",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218895",
+  "author": "박찬 기자",
+  "publishedAt": "2026-12-27T07:52:01.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.855Z",
+  "readingMinutes": 1,
+  "wordCount": 57,
+  "sourceWordCount": 57,
+  "bodyHtml": "<p>AI가 존재하지 않는 논문을 참고문헌으로 만들어내는 사례가 급증하고 있다. 지난해 주요 학술 데이터베이스 4곳에서 12만8000건 이상의 가짜 인용이 발생한 것으로 추산됐으며, 일부 사례를 추적한 결과 절반 가까이가 동료 평가에서도 걸러지지 않은 것으로 나타났다.미국 UC버클리 하스경영대학원과 코넬대학교 연구진은 23일(현지시간) 국제 학술지 네이처에 'LLM 사용이 환각 인용으로 과학 기록을 왜곡한다(Large language model use distorts the scientific record with hallucinated</p>",
+  "summary": "AI가 존재하지 않는 논문을 참고문헌으로 만들어내는 사례가 급증하고 있다. 지난해 주요 학술 데이터베이스 4곳에서 12만8000건 이상의 가짜 인용이 발생한 것으로 추산됐으며, 일부 사례를 추적한 결과 절반 가까이가 동료 평가에서도 걸러지지 않은 것으로 나타났다.미국 UC버클리 하스경영대학원과 코넬대학교 연구진은 23일(현지시간) 국제 학술지 네이처에 'LLM 사용이 환각 인용으로 과학 기록을 왜곡한다(Large language model use distorts the scientific record with hallucinated",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

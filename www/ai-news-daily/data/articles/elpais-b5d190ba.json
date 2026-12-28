@@ -1,0 +1,51 @@
+{
+  "id": "elpais-b5d190ba",
+  "untranslated": true,
+  "status": "raw",
+  "title": "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses",
+  "dek": "Las herramientas desarrolladas por la inteligencia artificial para enfrentarse a la conjetura de Birch y Swinnerton-Dyer podrían tener implicaciones en la seguridad de las comunicaciones",
+  "category": "products",
+  "source": {
+    "id": "elpais",
+    "name": "El País Tecnología",
+    "region": "eu",
+    "lang": "es",
+    "langName": "tiếng Tây Ban Nha",
+    "homepage": "https://elpais.com/tecnologia/",
+    "tier": 1,
+    "feed": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada"
+  },
+  "originalTitle": "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses",
+  "originalUrl": "https://elpais.com/ciencia/2026-12-20/openai-anuncia-la-tercera-resolucion-de-uno-de-los-problemas-matematicos-del-milenio-en-apenas-tres-meses.html",
+  "author": "Manuel Ansede",
+  "publishedAt": "2026-12-20T17:54:14.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.596Z",
+  "readingMinutes": 1,
+  "wordCount": 135,
+  "sourceWordCount": 135,
+  "bodyHtml": "<p>Continúa el terremoto en el mundo de las matemáticas. La empresa de inteligencia artificial OpenAI ha asegurado este domingo que ha logrado <a href=\"https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">resolver la conjetura de Birch y Swinnerton-Dyer</a>, uno de los siete “problemas del milenio” cuya solución está premiada con un millón de dólares por el Instituto Clay de Matemáticas de EE UU. Son los enigmas más endiablados de la disciplina, pero es el tercer anuncio similar en poco más de tres meses. El 8 de septiembre, la estadounidense OpenAI, creadora del asistente ChatGPT, comunicó la resolución del <a href=\"https://elpais.com/ciencia/2026-09-09/el-anuncio-de-openai-de-que-ha-resuelto-uno-de-los-mayores-enigmas-matematicos-de-la-historia-desata-acusaciones-de-plagio.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">problema de Navier-Stokes</a>, relacionado con singularidades explosivas en el movimiento de los fluidos. El 20 de noviembre, su empresa rival, la Anthropic del programa Claude, anunció la demostración de <a href=\"https://elpais.com/ciencia/2026-11-24/las-250000-paginas-de-una-ia-con-la-presunta-solucion-a-un-enigma-irresoluble-conmocionan-al-mundo-de-las-matematicas.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">la hipótesis de Riemann</a>, sobre el misterioso orden de los números primos.</p><p><a href=\"https://elpais.com/ciencia/2026-12-20/openai-anuncia-la-tercera-resolucion-de-uno-de-los-problemas-matematicos-del-milenio-en-apenas-tres-meses.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Seguir leyendo</a></p>",
+  "summary": "Las herramientas desarrolladas por la inteligencia artificial para enfrentarse a la conjetura de Birch y Swinnerton-Dyer podrían tener implicaciones en la seguridad de las comunicaciones",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "eu",
+    "es",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "es",
+    "sourceLangName": "tiếng Tây Ban Nha",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "eu",
+  "lang": "es"
+}

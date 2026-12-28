@@ -1,0 +1,51 @@
+{
+  "id": "siliconrepublic-baf9e6dc",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Reuters: Intel to rival Nvidia with major Chinese AI chip deals",
+  "dek": "Intel’s breakthrough comes at a time of turmoil for Nvidia, which has been embroiled in various controversies. \n Read more: Reuters: Intel to rival Nvidia with major Chinese AI chip deals",
+  "category": "bigtech",
+  "source": {
+    "id": "siliconrepublic",
+    "name": "Silicon Republic",
+    "region": "eu",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://www.siliconrepublic.com/",
+    "tier": 2,
+    "feed": "https://www.siliconrepublic.com/feed"
+  },
+  "originalTitle": "Reuters: Intel to rival Nvidia with major Chinese AI chip deals",
+  "originalUrl": "https://www.siliconrepublic.com/business/reuters-intel-rival-nvidia-major-china-ai-chip-commitments",
+  "author": "Laura Varley",
+  "publishedAt": "2026-12-22T09:24:36.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.378Z",
+  "readingMinutes": 1,
+  "wordCount": 17,
+  "sourceWordCount": 17,
+  "bodyHtml": "<p>Intel’s breakthrough comes at a time of turmoil for Nvidia, which has been embroiled in various controversies. </p>",
+  "summary": "Intel’s breakthrough comes at a time of turmoil for Nvidia, which has been embroiled in various controversies. \n Read more: Reuters: Intel to rival Nvidia with major Chinese AI chip deals",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "eu",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "eu",
+  "lang": "en"
+}

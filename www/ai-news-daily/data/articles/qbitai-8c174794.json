@@ -1,0 +1,51 @@
+{
+  "id": "qbitai-8c174794",
+  "untranslated": true,
+  "status": "raw",
+  "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+  "dek": "巨头集体拉闸",
+  "category": "models",
+  "source": {
+    "id": "qbitai",
+    "name": "量子位 QbitAI",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://www.qbitai.com/",
+    "tier": 1,
+    "feed": "https://www.qbitai.com/feed"
+  },
+  "originalTitle": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+  "originalUrl": "https://www.qbitai.com/2026/12/519945.html",
+  "author": "听雨",
+  "publishedAt": "2026-12-28T07:32:44.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.377Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>巨头集体拉闸</p>",
+  "summary": "巨头集体拉闸",
+  "contentSource": "summary",
+  "tags": [
+    "models",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "cn",
+  "lang": "zh"
+}

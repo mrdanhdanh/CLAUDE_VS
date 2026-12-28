@@ -1,0 +1,51 @@
+{
+  "id": "gigazine-82412b90",
+  "untranslated": true,
+  "status": "raw",
+  "title": "わずか2795バイトの音声合成AI「sanoTTS」を1枚のQRコードに収めることに成功",
+  "dek": "ネパールのAI研究チームであるAmpixa Labsが、音声合成AI「sanoTTS」のモデルをわずか2795バイトにまで軽量化し、1枚のQRコードに収めることに成功しました。さらに、英文を発音に変換するためのデータも別のQRコードに収め、2枚のQRコードを使って任意の英文を読み上げられるデモを公開しています。 続きを読む...",
+  "category": "models",
+  "source": {
+    "id": "gigazine",
+    "name": "GIGAZINE",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://gigazine.net/",
+    "tier": 2,
+    "feed": "https://gigazine.net/news/rss_2.0/"
+  },
+  "originalTitle": "わずか2795バイトの音声合成AI「sanoTTS」を1枚のQRコードに収めることに成功",
+  "originalUrl": "https://gigazine.net/news/20261228-sanotts-qr-code",
+  "author": "",
+  "publishedAt": "2026-12-28T02:52:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.556Z",
+  "readingMinutes": 1,
+  "wordCount": 3,
+  "sourceWordCount": 3,
+  "bodyHtml": "ネパールのAI研究チームであるAmpixa Labsが、音声合成AI「sanoTTS」のモデルをわずか2795バイトにまで軽量化し、1枚のQRコードに収めることに成功しました。さらに、英文を発音に変換するためのデータも別のQRコードに収め、2枚のQRコードを使って任意の英文を読み上げられるデモを公開しています。<p><b><a href=\"https://gigazine.net/news/20261228-sanotts-qr-code/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">続きを読む...</a></b></p>",
+  "summary": "ネパールのAI研究チームであるAmpixa Labsが、音声合成AI「sanoTTS」のモデルをわずか2795バイトにまで軽量化し、1枚のQRコードに収めることに成功しました。さらに、英文を発音に変換するためのデータも別のQRコードに収め、2枚のQRコードを使って任意の英文を読み上げられるデモを公開しています。 続きを読む...",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "jp",
+  "lang": "ja"
+}

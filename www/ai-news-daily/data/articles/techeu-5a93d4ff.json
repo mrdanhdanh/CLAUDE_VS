@@ -1,0 +1,51 @@
+{
+  "id": "techeu-5a93d4ff",
+  "untranslated": true,
+  "status": "raw",
+  "title": "European tech’s biggest stories of 2026, from AI Agents to EU Inc and what comes next",
+  "dek": "What can an AI agent learn by calling 3,000 pubs to ask the price of a pint? And what would it take to make building a company across Europe as straightforward as starting one at home? In our year-end...",
+  "category": "products",
+  "source": {
+    "id": "techeu",
+    "name": "Tech.eu",
+    "region": "eu",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://tech.eu/",
+    "tier": 2,
+    "feed": "https://tech.eu/feed/"
+  },
+  "originalTitle": "European tech’s biggest stories of 2026, from AI Agents to EU Inc and what comes next",
+  "originalUrl": "https://tech.eu/2026/12/23/european-techs-biggest-stories-of-2026-from-ai-agents-to-eu-inc-and-what-comes-next",
+  "author": "Cate Lawrence",
+  "publishedAt": "2026-12-23T12:11:28.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.157Z",
+  "readingMinutes": 1,
+  "wordCount": 186,
+  "sourceWordCount": 186,
+  "bodyHtml": "<p>What can an AI agent learn by calling 3,000 pubs to ask the price of a pint? <br>And what would it take to make building a company across Europe as straightforward as starting one at home? </p>\n<p>In our year-end Tech.eu podcast, Cate Lawrence and John Reynolds revisit the stories that shaped European tech in 2026 and ask founders and investors what they’re watching in 2027. </p>\n<p><strong>Matt Cortland</strong>, founder of Meet Rachel, takes us back to the AI agent that picked up the phone. </p>\n<p><strong>Simon Millar</strong>, general manager of partnerships at Isembard, joins the discussion on industrial and defence tech, while <strong>Roman Sulzhyk</strong>, founding partner of Resist UA, shares his perspective on investing in Ukrainian defence startups. <strong>Elzan Godlewski</strong>, investor at Kopa Ventures, looks at climate tech through an investor’s lens. </p>\n<p>We also hear from <strong>Jos Poortvliet</strong>, co-founder of Euro-Office, on digital sovereignty, <strong>Iwona Bierna</strong>t, co-founder of EU Inc, on the push for a common European company framework, and <strong>Rachel Bremer</strong>, head of communications and marketing at Balderton, on the story behind the Built in Europe campaign.</p>\n<p><strong>Take a watch/listen: </strong></p>",
+  "summary": "What can an AI agent learn by calling 3,000 pubs to ask the price of a pint? And what would it take to make building a company across Europe as straightforward as starting one at home? In our year-end...",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "eu",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "eu",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "openai-ed1489c8",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "dek": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+  "category": "products",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Scaling a coordinated response to critical vulnerabilities",
+  "originalUrl": "https://openai.com/index/vulnerability-response-with-ai",
+  "author": "",
+  "publishedAt": "2026-12-08T18:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.099Z",
+  "readingMinutes": 1,
+  "wordCount": 21,
+  "sourceWordCount": 21,
+  "bodyHtml": "<p>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</p>",
+  "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

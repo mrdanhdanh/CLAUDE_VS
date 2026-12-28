@@ -1,0 +1,51 @@
+{
+  "id": "openai-6400feb6",
+  "untranslated": true,
+  "status": "raw",
+  "title": "What FDE means at OpenAI",
+  "dek": "What forward deployed engineering means at OpenAI",
+  "category": "products",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "What FDE means at OpenAI",
+  "originalUrl": "https://openai.com/index/forward-deployed-engineering-means",
+  "author": "",
+  "publishedAt": "2026-10-22T06:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.206Z",
+  "readingMinutes": 1,
+  "wordCount": 7,
+  "sourceWordCount": 7,
+  "bodyHtml": "<p>What forward deployed engineering means at OpenAI</p>",
+  "summary": "What forward deployed engineering means at OpenAI",
+  "contentSource": "summary",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "qbitai-a8074b50",
+  "untranslated": true,
+  "status": "raw",
+  "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+  "dek": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+  "category": "models",
+  "source": {
+    "id": "qbitai",
+    "name": "量子位 QbitAI",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://www.qbitai.com/",
+    "tier": 1,
+    "feed": "https://www.qbitai.com/feed"
+  },
+  "originalTitle": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+  "originalUrl": "https://www.qbitai.com/2026/12/519897.html",
+  "author": "henry",
+  "publishedAt": "2026-12-28T05:51:57.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.434Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>通过一条可以持续数月的主对话，最多同时推进20项独立任务。</p>",
+  "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+  "contentSource": "summary",
+  "tags": [
+    "models",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "cn",
+  "lang": "zh"
+}

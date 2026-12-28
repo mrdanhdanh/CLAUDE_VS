@@ -1,0 +1,51 @@
+{
+  "id": "deepmind-7ca95df8",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Easing power grid congestion",
+  "dek": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+  "category": "products",
+  "source": {
+    "id": "deepmind",
+    "name": "Google DeepMind",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://deepmind.google/discover/blog/",
+    "tier": 1,
+    "feed": "https://deepmind.google/blog/rss.xml"
+  },
+  "originalTitle": "Easing power grid congestion",
+  "originalUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+  "author": "",
+  "publishedAt": "2026-12-11T14:59:34.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.936Z",
+  "readingMinutes": 1,
+  "wordCount": 12,
+  "sourceWordCount": 12,
+  "bodyHtml": "<p>CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.</p>",
+  "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "elpais-c5a949c3",
+  "untranslated": true,
+  "status": "raw",
+  "title": "La ciencia según la IA: la máquina hace las preguntas y ofrece 100 millones para que científicos humanos las respondan",
+  "dek": "Anthropic hace un llamamiento para validar las ‘Conjeturas de Claude’ a cambio de dinero en metálico y tiempo de computación. Varios expertos alertan del peligro de que una empresa dirija la investigación y anule la creatividad…",
+  "category": "models",
+  "source": {
+    "id": "elpais",
+    "name": "El País Tecnología",
+    "region": "eu",
+    "lang": "es",
+    "langName": "tiếng Tây Ban Nha",
+    "homepage": "https://elpais.com/tecnologia/",
+    "tier": 1,
+    "feed": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada"
+  },
+  "originalTitle": "La ciencia según la IA: la máquina hace las preguntas y ofrece 100 millones para que científicos humanos las respondan",
+  "originalUrl": "https://elpais.com/ciencia/2026-12-22/la-ia-pone-a-trabajar-a-los-cientificos-100-millones-de-dolares-para-investigar-sus-ideas.html",
+  "author": "Nuño Domínguez",
+  "publishedAt": "2026-12-22T15:02:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.280Z",
+  "readingMinutes": 1,
+  "wordCount": 148,
+  "sourceWordCount": 148,
+  "bodyHtml": "<p>La <a href=\"https://elpais.com/ciencia/2026-11-27/rebelion-cientifica-tras-el-anuncio-de-un-colaborador-de-openai-que-asegura-haber-resuelto-el-gran-problema-de-la-fisica.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">inteligencia artificial</a> (IA) acaba de dar un nuevo salto cualitativo. Por primera vez, los agentes de la compañía estadounidense Anthropic han analizado amplísimas bases de datos genéticos y han formulado miles de conjeturas sobre biología, genética y evolución. La empresa acaba de publicar lo que ha denominado “<a href=\"https://www.anthropic.com/conjectures\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Conjeturas de Claude</a>”, en referencia a su famoso <i>chatbot</i>, y ha hecho un llamamiento a la comunidad científica internacional para que se ponga a resolverlas en sus respectivos laboratorios, pues sería imposible para la compañía hacerlo en sus propias instalaciones. A cambio ofrece dinero, una parte en metálico, otra en tiempo de computación con la inteligencia artificial de la propia empresa. En total ofrecen 100 millones de dólares —más de 90 millones de euros—, una cantidad varias veces superior al presupuesto anual de alguno de los centros de investigación más punteros de España, por ejemplo.</p><p><a href=\"https://elpais.com/ciencia/2026-12-22/la-ia-pone-a-trabajar-a-los-cientificos-100-millones-de-dolares-para-investigar-sus-ideas.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Seguir leyendo</a></p>",
+  "summary": "Anthropic hace un llamamiento para validar las ‘Conjeturas de Claude’ a cambio de dinero en metálico y tiempo de computación. Varios expertos alertan del peligro de que una empresa dirija la investigación y anule la creatividad humana",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "eu",
+    "es",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "es",
+    "sourceLangName": "tiếng Tây Ban Nha",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "eu",
+  "lang": "es"
+}

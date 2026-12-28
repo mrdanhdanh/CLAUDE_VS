@@ -1,0 +1,51 @@
+{
+  "id": "huggingface-cbda9238",
+  "untranslated": true,
+  "status": "raw",
+  "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+  "dek": "",
+  "category": "models",
+  "source": {
+    "id": "huggingface",
+    "name": "Hugging Face Blog",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://huggingface.co/blog",
+    "tier": 2,
+    "feed": "https://huggingface.co/blog/feed.xml"
+  },
+  "originalTitle": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+  "originalUrl": "https://huggingface.co/blog/3d-lora-finetuning",
+  "author": "",
+  "publishedAt": "2026-11-12T00:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.843Z",
+  "readingMinutes": 1,
+  "wordCount": 0,
+  "sourceWordCount": 0,
+  "bodyHtml": "",
+  "summary": "",
+  "contentSource": "none",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

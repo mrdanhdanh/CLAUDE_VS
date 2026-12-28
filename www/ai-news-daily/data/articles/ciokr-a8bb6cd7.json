@@ -1,0 +1,51 @@
+{
+  "id": "ciokr-a8bb6cd7",
+  "untranslated": true,
+  "status": "raw",
+  "title": "If AI speeds up coding, why don’t companies see real benefits?",
+  "dek": "One of AI’s most advanced abilities is coding but math is a strong contender, too. Math moves quickly because it’s easy to double-check the work. The answer is either right or it isn’t.",
+  "category": "society",
+  "source": {
+    "id": "ciokr",
+    "name": "CIO Korea",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.ciokorea.com/",
+    "tier": 2,
+    "feed": "https://www.ciokorea.com/rss/"
+  },
+  "originalTitle": "If AI speeds up coding, why don’t companies see real benefits?",
+  "originalUrl": "https://www.cio.com/article/4261682/if-ai-speeds-up-coding-why-dont-companies-see-real-benefits.html",
+  "author": "",
+  "publishedAt": "2026-12-28T10:02:04.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.228Z",
+  "readingMinutes": 15,
+  "wordCount": 1104,
+  "sourceWordCount": 1104,
+  "bodyHtml": "<div>\n <div>\n <div>\n <div>\n\n<p>One of AI’s most advanced abilities is coding but math is a strong contender, too. Math moves quickly because it’s easy to double-check the work. The answer is either right or it isn’t. As a result, it’s possible to generate an infinite amount of training data, and give AIs an unlimited number of machine-speed learning opportunities.</p>\n\n<p>Coding is almost like that. An AI can write the code, and then it can be run through all the traditional checks to see if it works or not, and if it passes the tests. The checks don’t prove that the code is perfect, but they’re close enough to give AI super-human coding abilities.</p>\n\n<p>Vibe coders have recently recreated the Adobe suite, Microsoft Excel, and an uncountable number of video games, and according to a <a href=\"https://blog.jetbrains.com/research/2026/11/state-of-developer-ecosystem-2026/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">JetBrains survey</a> of nearly 30,000 developers released in November, 96% use at least one AI tool at work, and more than half are using AI agents for over 60% of their work tasks.</p>\n\n<p>And of those who use AI, 76% say they see faster coding and development, but 58% also say they spend more time reviewing code or other AI-generated artifacts.</p>\n\n<p>The big question is does this make an actual impact for companies. According to the JetBrains survey, more than a third of companies don’t track AI’s impact at all. And of those companies that do measure, the most common metric is token use, which means they’re measuring costs rather than results.</p>\n\n<p>The <a href=\"https://www.nber.org/papers/w35275\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">National Bureau of Economic Research</a> took this a step further, using data from more than half a million GitHub developers and combining it with AI usage telemetry. They found that using AI at its most basic level, in effect as an auto-complete tool, coding activities grew by 30%. With interactive AI coding agents, the increase was 180%, and, with autonomous coding AI agents, it went up 240%. But that increase only translated to a 30% rise in actual releases.</p>\n\n<p>“The strong productivity gains from AI are attenuated by human bottlenecks in the production chain,” the authors say in the report.</p>\n\n<p>Shubhradeep Guha, global chief delivery officer at digital consultancy Publicis Sapient says he recently experienced just such a situation. On a project with a retail company customer, AI helped improve developer productivity by 76%.</p>\n\n<p>“We were able to finish much faster,” he says. But then the project ran into its first delay, what he calls decision debt.</p>\n\n<p>“The decision just wasn’t coming through,” he says. “Are we done? Are we good? Shall we move to the next step? Part of the reason why this was happening was the business itself wasn’t ready. They hadn’t anticipated that pace of productivity.”</p>\n\n<p>It takes time to consult with multiple internal functions, and ultimately, the agents did their work in a subtly unexpected way resulting in worse outcomes than predicted. “It’s a blind spot,” says Guha, adding you don’t know what you don’t know, so it can take time to figure out just where things are going wrong.</p>\n\n<p>With the approval delays, and the unexpected problems that needed solving, that initial 76% productivity improvement only translated to 8% savings with the time, effort, and everything else added in.</p>\n\n<p>“That’s how sizable the role of each of those roadblocks has been in eroding all of those productivity gains away,” he says.</p>\n\n<h2>Focus on business goals, not technology</h2>\n\n<p>In hindsight, Guha says he and his team should have started from the outcome itself, and then worked backward to the critical parameters and components.</p>\n\n<p>“I would’ve probably done things by not initially building as many agents as we did, and not designing the workflows as early because we have to continuously redo them,” he says. “We would’ve probably had more human-in-the-loop moments, especially in the early stages.”</p>\n\n<p>Starting with the desired business outcome is the approach that Framestore, an Academy Award-winning visual effects company, now takes to ensure it’s getting value out of its investment in AI-powered software development.</p>\n\n<p>“We’re definitely seeing the opportunity of AI-assisted coding to accelerate delivery,” says Lincoln Wallen, the company’s CTO. “Our technology organization is primarily used to transform the business for opportunity, so the ability to accelerate that is a commercial benefit.”</p>\n\n<p>To ensure the use of AI is aligned with this goal, the cost of using it is built into the ROI calculations for specific transformation projects.</p>\n\n<p>“It needs to be accounted for explicitly,” he says. “And that’s what we do.” And the cost isn’t negligible. In the past, the cost of execution of coding projects has been third-party licenses and headcount. “Now it has an extra budget line, which is AI processing,” he says. “That has to be all put on one side of the ledger, against the impact on the business and the ROI that the business can generate for having executed that transformation.”</p>\n\n<p>By accounting for the AI use up front, he says they’ll stay on the good side of the CFO and get more projects done.</p>\n\n<p>Colm Sparks-Austin, EY Americas technology consulting leader, says many companies optimize individual functions but don’t pay enough attention to ensure that the optimization — faster or better code — is in service to something more. Only 5% of companies, he estimates, are measuring the impacts that the business cares about.</p>\n\n<p>“And the other 95% are stuck in the rut,” he says. “We’ve enabled everybody, everyone’s adopting it, but we haven’t seen any returns.”</p>\n\n<h2>The accountability challenge</h2>\n\n<p>When a company first rolls out AI coding agents, the initial benefits might not be clearly visible. “If an engineer realizes they can accomplish 40 hours of work in 10, they’re not running out to tell everyone,” says Ben Coffman, SVP of product and engineering at STACK Construction Technologies, a software company specializing in the construction industry. “The company won’t see any gains. The developer just has a healthier work-life balance.”</p>\n\n<p>So the first step, he says, is to have accountability and the incentives in place so engineers are willing to brag about getting work done early. Then projects that used to take weeks or months can sometimes get done the same day.</p>\n\n<p>At his company, output of engineering features increased by 500% between November 2025 and November 2026. “We just need to know what the outcome we’re trying to achieve is, and put the right tools in place to achieve that outcome,” he says. “It’s just taking a minute for the rest of the pipeline to catch up to see that profitability. If you don’t stay on top of it and address the next weakest link, you’re never going to fully recognize either the profitability that’s being delivered, or the increase in efficiencies.”</p>\n</div></div></div></div>",
+  "summary": "One of AI’s most advanced abilities is coding but math is a strong contender, too. Math moves quickly because it’s easy to double-check the work. The answer is either right or it isn’t. As a result, it’s possible to generate an infinite amount of training data, and give AIs an unlimited number of machine-speed learning opportunities. \n\n Coding is almost like that. An AI can write the code, and then it can be run through all the traditional checks to see if it works or not, and if it passes the tests. The checks don’t prove that the code is perfect, but they’re close enough to give AI super-hum",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

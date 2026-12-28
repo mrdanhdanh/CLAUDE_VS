@@ -1,0 +1,51 @@
+{
+  "id": "techcrunch-fe5c30f3",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+  "dek": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+  "category": "products",
+  "source": {
+    "id": "techcrunch",
+    "name": "TechCrunch AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://techcrunch.com/category/artificial-intelligence/",
+    "tier": 1,
+    "feed": "https://techcrunch.com/category/artificial-intelligence/feed/"
+  },
+  "originalTitle": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+  "originalUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+  "author": "Sarah Perez",
+  "publishedAt": "2026-12-22T16:41:50.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.267Z",
+  "readingMinutes": 1,
+  "wordCount": 20,
+  "sourceWordCount": 20,
+  "bodyHtml": "<p>Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.</p>",
+  "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

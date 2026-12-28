@@ -1,0 +1,51 @@
+{
+  "id": "ciokr-5e38311d",
+  "untranslated": true,
+  "status": "raw",
+  "title": "AI vendor dependence: Why the model is the wrong layer to rely on",
+  "dek": "CIOs are evaluating AI vendors on the wrong layer. I see technology leaders putting enormous energy into weighing vendors and deciding which AI model is best. That energy is misplaced.",
+  "category": "models",
+  "source": {
+    "id": "ciokr",
+    "name": "CIO Korea",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.ciokorea.com/",
+    "tier": 2,
+    "feed": "https://www.ciokorea.com/rss/"
+  },
+  "originalTitle": "AI vendor dependence: Why the model is the wrong layer to rely on",
+  "originalUrl": "https://www.cio.com/article/4263935/ai-vendor-dependence-why-the-model-is-the-wrong-layer-to-rely-on.html",
+  "author": "",
+  "publishedAt": "2026-12-22T09:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.392Z",
+  "readingMinutes": 16,
+  "wordCount": 1208,
+  "sourceWordCount": 1208,
+  "bodyHtml": "<div>\n <div>\n <div>\n <div>\n\n<p>CIOs are <a href=\"https://www.cio.com/article/4231525/how-to-make-sense-of-the-agentic-ai-tools-ecosystem.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">evaluating AI vendors</a> on the wrong layer. I see technology leaders putting enormous energy into weighing vendors and deciding which AI model is best. That energy is misplaced.</p>\n\n<p>Models converge and get swapped quarterly, which makes them the least defensible layer to bet on. Whichever model wins this quarter’s comparison will be matched or surpassed soon enough, so a decision based on being the best today expires with the next release.</p>\n\n<p>The better question is what we won’t be able to rip out in 18 months. The answer tells us how much dependence we are accepting, and whether we chose it on purpose.</p>\n\n<h2>Dashboards show the cost, not the cause</h2>\n\n<p>I learned how little the model matters when we audited our own AI spend. I went in convinced the problem was people using expensive models for simple work. The usage dashboards supported that story, but then I read the actual conversation logs, and they told a different one. Model choice explained less than a quarter of the waste.</p>\n\n<p>The dashboard flagged one person as expensive. The transcript showed why: their workflow read the same file 610 times in a single run. In another case, one user’s content workflow made 11,398 web fetches, and 11,208 of them were identical. A reusable skill had stayed quietly broken for weeks because nothing flags a blog post that costs 1,500 tool calls. AI fails expensively and silently: nothing errors out, the bill just grows.</p>\n\n<p>The second pattern was duplicated effort and missing shared memory. Six people had independently built email and Slack triage, on three different models, without knowing about each other. When three people, all in different roles, read the same call transcript in separate AI sessions, we pay for it three times. AI cost scales with the number of readers, not the number of records. That is a platform problem, not a policy problem.</p>\n\n<p>Swapping in a cheaper model would not have fixed any of these issues. The waste lived in how the work was set up, not in which model was used. Usage counters measure activity; only the work itself shows what is happening. That setup is the layer worth caring about. It is also where lock-in lives: swap the model and the workflow survives, but lose the workflow and you start over.</p>\n\n<h2>Choose AI dependence wisely</h2>\n\n<p>I ask two questions when considering any tool: how deep does it sit, and what would it cost to leave? If a tool sits deep in a revenue-critical workflow, that is real dependence, and I want it to be a deliberate choice. If it’s a thin wrapper, we treat it as a feature we can replace in an afternoon. The mistake is letting the first kind of dependence look like the second.</p>\n\n<p>Our proposal workflow is the first kind, and we chose it knowingly. Our reps struggled to turn discovery and demo calls into proposals that reflected what the customer had actually said. It usually took a solutions engineer going back through recordings by hand.</p>\n\n<p>We built an automation so reps could self-serve. It pulls every call and email thread with the customer, applies our internal framework and sales plays, then drafts a diagnostic of the main problem, the secondary problems, and how we would solve them.</p>\n\n<p>Win rate went up about 30%. I believe the link is causal because the leading indicators moved first: reps started producing proposals far more often, and the quality of the diagnostics we shared with customers visibly improved. That workflow now sits in the middle of how we sell, so I treat it as a dependence to manage, not a feature to swap.</p>\n\n<p>Our sales retros are the second kind. The old version was either a 90-minute meeting dominated by the loudest voices or a form nobody wanted to fill out. Now each rep has a 15-minute voice conversation with an AI chat assistant, guided by a prompt that asks one question at a time and probes for specifics.</p>\n\n<p>A second prompt synthesizes the conversations, flags where reps agree and disagree, and plays devil’s advocate on their conclusions. For us, this approach yields more candid answers and surfaces patterns we had missed in group settings. Two prompts and a model are things we could replace easily.</p>\n\n<p>Both our proposal workflow and sales retro process are useful. The difference is how much of our business would stop working if we had to take one out.</p>\n\n<h2>Three ways to address dependence</h2>\n\n<p>Choosing our dependence on purpose takes more than good intentions. These three approaches help keep it deliberate and preserve a way out if we ever need one.</p>\n\n<ol>\n<li><strong>Keep</strong> <a href=\"https://www.cio.com/article/4021176/ai-agent-orchestration-the-cios-crucial-next-step.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><strong>orchestration</strong></a> <strong>separate from model choice.</strong> Our internal agents route search work to a small model, most implementation to a mid-tier model, and only the hard reasoning to the frontier model. Because that routing lives in our orchestration, not in any one vendor’s product, replacing a single model means changing one link, not rebuilding the workflow. A second model provider reviews plans and outputs, which keeps switching a live option.</li>\n\n<li><strong>Let governance drive the choice when the data is sensitive.</strong> We rolled out on-device voice dictation instead of cloud alternatives, and it was not about price or quality. Voice captures things people would never write down. Running locally removed the data-exposure question almost entirely, and no vendor ends up holding the most candid data we have. When the data is that sensitive, it should choose the architecture before cost does.</li>\n\n<li><strong>Own the workflows that are our intellectual property.</strong> If we outsource how we operate, we outsource our advantage. The workflows we let a vendor own are the ones we’ll struggle to reclaim. At MadKudu, the company I cofounded before HG Insights acquired it, we went from struggling to run marketing with an entire team of five to handling release notes, feature emails, and webinar distribution with half a person.</li>\n</ol>\n\n<p>We did not just speed up the old process; we codified it into agents. Every time my cofounder gave feedback, we fed the correction back into the agent and reran the whole pipeline. Over time, the agent accumulated judgment.</p>\n\n<p>That is what I mean by <a href=\"https://www.cio.com/article/4128101/ai-workflow-tools-could-change-work-across-the-enterprise.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">owning a workflow</a>: the framework, the plays, and the corrections stay ours, so we never have to ask a provider to hand them back. When HG Insights acquired MadKudu, part of what it wanted was exactly those internal agents and workflows. Had we built it all on generic automation templates, there would have been nothing to buy.</p>\n\n<h2>Move fast, but purposefully</h2>\n\n<p>None of this means moving slowly. Deep dependence is sometimes the right decision, and I will take it when the workflow earns it, as our proposal automation did. Not everything deserves optionality, which costs money and attention.</p>\n\n<p>A thin wrapper that saves a team a few hours a week does not need a contingency plan. The test is whether we chose the dependence, knew what it would take to leave, and decided the speed was worth it anyway.</p>\n\n<p>Dependence is not the risk. Unexamined dependence is.</p>\n\n<p>Vendors will keep changing, and models will keep converging and getting swapped. What we build around them is what we will still have in 18 months. That is the layer to focus on and get right.</p>\n</div></div></div></div>",
+  "summary": "CIOs are evaluating AI vendors on the wrong layer. I see technology leaders putting enormous energy into weighing vendors and deciding which AI model is best. That energy is misplaced. \n\n Models converge and get swapped quarterly, which makes them the least defensible layer to bet on. Whichever model wins this quarter’s comparison will be matched or surpassed soon enough, so a decision based on being the best today expires with the next release. \n\n The better question is what we won’t be able to rip out in 18 months. The answer tells us how much dependence we are accepting, and whether we chos",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

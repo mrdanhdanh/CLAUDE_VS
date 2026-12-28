@@ -1,0 +1,51 @@
+{
+  "id": "ieee-1d06c773",
+  "untranslated": true,
+  "status": "raw",
+  "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+  "dek": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them from misbehaving .",
+  "category": "products",
+  "source": {
+    "id": "ieee",
+    "name": "IEEE Spectrum AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://spectrum.ieee.org/topic/artificial-intelligence/",
+    "tier": 2,
+    "feed": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss"
+  },
+  "originalTitle": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+  "originalUrl": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+  "author": "Edd Gent",
+  "publishedAt": "2026-12-01T16:30:02.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.346Z",
+  "readingMinutes": 5,
+  "wordCount": 1086,
+  "sourceWordCount": 1086,
+  "bodyHtml": "<br><br><p>Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them from <a href=\"https://spectrum.ieee.org/ai-agents-safety\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">misbehaving</a>. Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into mathematically verifiable policies that agents can’t break.</p><p>Unlike traditional software, whose behavior is determined by hand-written, deterministic code, agents are powered by large language models (LLMs), which are probabilistic. Their output can vary from run to run, making it tricky to guarantee they will behave predictably. And while developers have built deterministic scaffolding around the models to keep agents on the straight and narrow, it remains far from foolproof.</p><p>To mitigate this, companies typically severely <a href=\"https://spectrum.ieee.org/ai-agent-security\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">constrain agents’ actions</a> or require a human to approve critical steps. This adds friction that can limit their usefulness and introduce “allow fatigue” in human overseers, says <a href=\"https://www.linkedin.com/in/cami-novelli-killeen-a005514b\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Cami Novelli-Killeen</a>, director of product management for neurosymbolic AI at AWS.</p><p>“Formal methods” offer a promising alternative. These techniques define mathematically what software should do and prove it complies. The challenge is that writing these rules has traditionally required expert <a href=\"https://spectrum.ieee.org/ai-in-mathematics\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">mathematicians</a>, says Novelli-Killeen. AWS’s new tool, called Greenlight, sidesteps this by using LLMs to automatically convert rules stated in natural language into formally verified policies that constrain an agent’s behavior at runtime. It can even suggest policies based on an agent’s role, and recommend updates as deployed agents encounter new situations.</p><p>“This experience is all about helping a person who is the subject-matter expert in this particular job, and translating their tribal knowledge, translating their common sense, translating what they know to be right and wrong about that job into very precise policies that an agent can follow deterministically,” says Novelli-Killeen.</p><h2>How AWS Greenlight prevents rogue agents</h2><p>Agents’ creativity makes listing every bad behavior they should avoid effectively impossible. So Greenlight runs agents in Strands Box, a software sandbox AWS <a href=\"https://aws.amazon.com/blogs/opensource/introducing-strands-box-ai-agent-sandboxes-powered-by-dogwood/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">released in October</a>, which intercepts every action that affects the outside world—such as calling an API or writing a file—and then approves or denies it.</p><p>Those decisions are determined by a set of policies written in Dogwood, a new language AWS <a href=\"https://aws.amazon.com/blogs/opensource/introducing-dogwood-runtime-verification-for-ai-agents/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">launched in August</a> to write rules for agents. It relies on a branch of formal methods called first-order temporal logic, which is particularly useful for governing agents as it can handle concepts of how things change over time. “If you say, ‘I want this personal agent to have my credit card details, but I don’t want it to spend more than $1,000 a month,’ that was something that was very difficult to express in previous policy languages,” says <a href=\"https://aws.amazon.com/blogs/database/author/mbrooker/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Marc Brooker</a>, vice president and distinguished engineer at AWS. “It has to remember how much it’s spent so far and...it has to know what a month is.”</p><p>The sandbox is set to deny by default, says Novelli-Killeen, and the user then “pokes holes in the box” by writing policies governing what actions it can take. What’s new with Greenlight is that this process is now automated. The tool is a plug-in for AI coding assistants such as Claude Code, Codex, and Kiro, and when building an agent, users simply prompt the assistant to propose policies to govern it.</p><p>The tool reads the agent’s documentation and logs to infer its job, proposes policies in natural language, and writes formal versions in Dogwood in the background. Users can also add their own rules in natural language and inspect the Dogwood versions if desired. The goal, says Novelli-Killeen, is an experience that “feels like you have a mathematician sitting next to you helping you figure out the specifications for your agent.”</p><p>The tool then converts the rules from Dogwood into Lean, a programming language for writing machine-checkable mathematical proofs. Proprietary “automated reasoning engines” then check how the rules interact with each other and the agent’s tools to spot unintended loopholes. Once approved, the policies are compiled to Structured Query Language and every action the agent attempts is checked against them, which typically adds just tens of milliseconds to a tool call, says Brooker. Crucially, because the rules have a formal mathematical foundation, each decision can come with an auditable proof of why it was made.</p><p>What made the tool possible is LLMs’ growing ability to translate natural language into formal languages, an outstanding problem in computer science for decades. “This is one of those problems that’s gone over the last five years from almost intractable to very, very tractable,” says Brooker.</p><h2>Where Greenlight may fall short</h2><p>However, there will always be a danger of translation errors, says André Platzer, a professor at Karlsruhe Institute of Technology in Germany who applies formal methods to autonomous systems. Paraphrasing renowned computer scientist Alan Perlis, he notes that there is “no formal way to go from the informal to the formal.” </p><p>“You’re never really sure whether the informal natural English language was rendered correctly in logic,” Platzer says.</p><p>Nor does the tool solve a longstanding problem in formal methods: They can only prove that an action doesn’t violate the user’s specification, not that the specification captures the desired behavior. “There’s a difference between ‘Did I build the right thing’ [and] ‘Did I build the thing right,’ ” says Platzer. “Ultimately, you need to answer both.”</p><p>Nonetheless, he thinks Greenlight could be of real practical benefit because few people understand formal logic. Making formal methods accessible to nonexperts could be “super impactful” even if the results aren’t airtight.</p><p>Novelli-Killeen concedes the tool is not a “one and done” solution and must be part of a process of continuous improvement. To that end, a replay feature lets users run previous agent sessions against new policies to see how they perform. “What we’re trying to do is add moments of determinism while maintaining that creativity and flexibility of the agent,” she adds.</p><p>It could be a promising alternative to existing agent governance approaches, says <a href=\"https://moorinsightsstrategy.com/team/jason-andersen/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Jason Andersen</a>, vice president and principal analyst for apps, agents, and automation at Moor Insights &amp; Strategy, who was briefed on Greenlight ahead of launch. The most popular approach to governance today uses multiple LLMs to vet an agent’s output, but this is expensive and still boils down to one probabilistic model assessing another. “[Greenlight] is a different approach to correctness that is arguably better,” he says. “It’s two different methodologies of evaluation versus two of the same.”</p><p>He thinks it’s likely to prove particularly valuable for agents running critical business processes with low tolerance for errors, especially in domains such as finance and medicine.</p>",
+  "summary": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them from misbehaving . Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into mathematically verifiable policies that agents can’t break. Unlike traditional software, whose behavior is determined by hand-written, deterministic code, agents are powered by large language models (LLMs), which are probabilistic. Their output can vary from run to run, making it tricky to guarantee they will behave predictably. And while",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "openai-4cb875fa",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "dek": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+  "category": "products",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "originalUrl": "https://openai.com/business/customer-stories/intuit",
+  "author": "",
+  "publishedAt": "2026-12-03T14:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.216Z",
+  "readingMinutes": 1,
+  "wordCount": 15,
+  "sourceWordCount": 15,
+  "bodyHtml": "<p>NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</p>",
+  "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

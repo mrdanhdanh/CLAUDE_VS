@@ -1,0 +1,51 @@
+{
+  "id": "gigazine-57c36686",
+  "untranslated": true,
+  "status": "raw",
+  "title": "AIエージェントの問題解決能力をテストする「ARC-AGI-3」の結果が3月時点では0.5％しかなかったのに「GPT-6 Astra」で99.9％へと急上昇",
+  "dek": "Googleの元研究員でAIの研究を先導してきたフランソワ・ショレ氏が開発したAIベンチマーク「ARC-AGI-3」は、2026年3月に発表された時点では全てのゲームを人間は100％クリアできたにもかかわらず、AIは1％未満とかなり低いスコアを記録していました。しかし、9月初旬にはAIの最高スコアが30％まで上昇、OpenAIが「GPT-6…",
+  "category": "models",
+  "source": {
+    "id": "gigazine",
+    "name": "GIGAZINE",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://gigazine.net/",
+    "tier": 2,
+    "feed": "https://gigazine.net/news/rss_2.0/"
+  },
+  "originalTitle": "AIエージェントの問題解決能力をテストする「ARC-AGI-3」の結果が3月時点では0.5％しかなかったのに「GPT-6 Astra」で99.9％へと急上昇",
+  "originalUrl": "https://gigazine.net/news/20261228-arc-agi-3",
+  "author": "",
+  "publishedAt": "2026-12-28T04:40:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.451Z",
+  "readingMinutes": 1,
+  "wordCount": 3,
+  "sourceWordCount": 3,
+  "bodyHtml": "Googleの元研究員でAIの研究を先導してきたフランソワ・ショレ氏が開発したAIベンチマーク「ARC-AGI-3」は、2026年3月に発表された時点では全てのゲームを人間は100％クリアできたにもかかわらず、AIは1％未満とかなり低いスコアを記録していました。しかし、9月初旬にはAIの最高スコアが30％まで上昇、OpenAIが「GPT-6 Astra」を公開した際にはARC-AGI-3で99.9％を達成したことも発表され、他モデルも相次いで高スコアを出すようになりました。このようにARC-AGI-3のAIによるスコアが急上昇した理由について、専門家が解説しています。<p><b><a href=\"https://gigazine.net/news/20261228-arc-agi-3/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">続きを読む...</a></b></p>",
+  "summary": "Googleの元研究員でAIの研究を先導してきたフランソワ・ショレ氏が開発したAIベンチマーク「ARC-AGI-3」は、2026年3月に発表された時点では全てのゲームを人間は100％クリアできたにもかかわらず、AIは1％未満とかなり低いスコアを記録していました。しかし、9月初旬にはAIの最高スコアが30％まで上昇、OpenAIが「GPT-6 Astra」を公開した際にはARC-AGI-3で99.9％を達成したことも発表され、他モデルも相次いで高スコアを出すようになりました。このようにARC-AGI-3のAIによるスコアが急上昇した理由について、専門家が解説しています。 続きを読む...",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "jp",
+  "lang": "ja"
+}

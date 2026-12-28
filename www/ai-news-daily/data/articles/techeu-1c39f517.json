@@ -1,0 +1,51 @@
+{
+  "id": "techeu-1c39f517",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Sweden’s XIOS/3 raises €12M backing to make AI-generated apps easier to maintain",
+  "dek": "XIOS/3, the Swedish AI company, today disclosed €12 million backing from angel investors and family offices. The funding supports original research, development, and patent work by Xcerion, whose fami...",
+  "category": "bigtech",
+  "source": {
+    "id": "techeu",
+    "name": "Tech.eu",
+    "region": "eu",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://tech.eu/",
+    "tier": 2,
+    "feed": "https://tech.eu/feed/"
+  },
+  "originalTitle": "Sweden’s XIOS/3 raises €12M backing to make AI-generated apps easier to maintain",
+  "originalUrl": "https://tech.eu/2026/12/18/swedens-xios3-discloses-eur12m-backing-to-make-ai-generated-apps-easier-to-maintain",
+  "author": "Cate Lawrence",
+  "publishedAt": "2026-12-18T09:54:08.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.636Z",
+  "readingMinutes": 2,
+  "wordCount": 324,
+  "sourceWordCount": 324,
+  "bodyHtml": "<p><a href=\"https://xios3.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">XIOS/3</a>, the Swedish AI company, today disclosed €12 million backing from angel investors and family offices. The funding supports original research, development, and patent work by Xcerion, whose family office was established with proceeds from Xcerion's invention and exit to Apple. XIOS/3’s premise is simple. Anyone can now get an app from a prompt. </p>\n<p>The challenge XIOS/3 solves is to guarantee security, cost-efficiency, maintainability and global scalability. It achieves this through a compact, low-token AI output format and a distributed Device Edge Computing runtime for any device form factor.</p>\n<h2> Designed for AI efficiency, rather than the inefficient legacy code currently produced by LLMs</h2>\n<p> “AI is now creating software at an unparalleled speed, amplifying the problem of how much legacy code has to be maintained, secured, and kept scalable. GenAI companies have formed a groundbreaking industry around vibe coding, but with it come new challenges,” said Karl Hyltberg, CEO, XIOS/3 AB. </p>\n<blockquote><p>“We believe the format AI will use to write the next generation of software is still being defined. We’ve built XIOS/3 to be the AI output format.”<br></p></blockquote>\n<p>XIOS/3 Studio is now available with integration to Anthropic’s Claude, with more models to follow. People will be let in on a first-come, first-served basis through a waiting list, enabling early adopters to test the new AI output format and experience its efficiency firsthand. Builders may use any cloud infrastructure to distribute the apps they build. </p>\n<p>Out of the box, CloudBackend, the Swedish AI cloud infrastructure company, provides monetisation and operations. CloudBackend extends XIOS/3 with an operations platform that allows builders to make a business out of what is AI-prompted.</p>\n<p> \"The AI output format for apps is the new frontier for LLM companies to solve, as current practices are not sustainable for the continued transition of all software being authored by models. XIOS/3 represent the solution to this very urgent problem, affecting global cloud computing capacity as well as energy consumption,” said Daniel Arthursson, Chairman, Xcerion</p>",
+  "summary": "XIOS/3, the Swedish AI company, today disclosed €12 million backing from angel investors and family offices. The funding supports original research, development, and patent work by Xcerion, whose fami...",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "eu",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "eu",
+  "lang": "en"
+}

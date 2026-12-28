@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-439fcf21",
+  "untranslated": true,
+  "status": "raw",
+  "title": "테슬라, '그록' 음성 제어 FSD로 확대...목적지 말하면 주행 시작",
+  "dek": "테슬라가 차량 내 AI 비서 '그록(Grok)'의 음성 제어 기능을 FSD까지 확대했다. 기존에는 목적지를 음성으로 설정하더라도 FSD는 운전자가 직접 실행해야 했으나, 이제는 목적지를 말하는 것만으로 주행을 시작하고 이동 중 경로나 속도 설정도 변경할 수 있게 됐다.일론 머스크 CEO는 26일(현지시간) X를 통해 \"이제 전문 운전기사를 둔 것처럼 테슬라와 대화할 수 있다\"라고 밝혔다.이는 테슬라가 전날부터…",
+  "category": "products",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "테슬라, '그록' 음성 제어 FSD로 확대...목적지 말하면 주행 시작",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218900",
+  "author": "박찬 기자",
+  "publishedAt": "2026-12-27T07:07:58.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.861Z",
+  "readingMinutes": 1,
+  "wordCount": 67,
+  "sourceWordCount": 67,
+  "bodyHtml": "<p>테슬라가 차량 내 AI 비서 '그록(Grok)'의 음성 제어 기능을 FSD까지 확대했다. 기존에는 목적지를 음성으로 설정하더라도 FSD는 운전자가 직접 실행해야 했으나, 이제는 목적지를 말하는 것만으로 주행을 시작하고 이동 중 경로나 속도 설정도 변경할 수 있게 됐다.일론 머스크 CEO는 26일(현지시간) X를 통해 \"이제 전문 운전기사를 둔 것처럼 테슬라와 대화할 수 있다\"라고 밝혔다.이는 테슬라가 전날부터 일부 초기 테스터에게 배포한 'FSD v15.2'에 추가한 기능이다.머스크 CEO가 소개한 초기 테스터 데빈 올슨은 그록에</p>",
+  "summary": "테슬라가 차량 내 AI 비서 '그록(Grok)'의 음성 제어 기능을 FSD까지 확대했다. 기존에는 목적지를 음성으로 설정하더라도 FSD는 운전자가 직접 실행해야 했으나, 이제는 목적지를 말하는 것만으로 주행을 시작하고 이동 중 경로나 속도 설정도 변경할 수 있게 됐다.일론 머스크 CEO는 26일(현지시간) X를 통해 \"이제 전문 운전기사를 둔 것처럼 테슬라와 대화할 수 있다\"라고 밝혔다.이는 테슬라가 전날부터 일부 초기 테스터에게 배포한 'FSD v15.2'에 추가한 기능이다.머스크 CEO가 소개한 초기 테스터 데빈 올슨은 그록에",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "deepmind-1dc99b61",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Developing Gemini 4 Argon responsibly and safely",
+  "dek": "",
+  "category": "models",
+  "source": {
+    "id": "deepmind",
+    "name": "Google DeepMind",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://deepmind.google/discover/blog/",
+    "tier": 1,
+    "feed": "https://deepmind.google/blog/rss.xml"
+  },
+  "originalTitle": "Developing Gemini 4 Argon responsibly and safely",
+  "originalUrl": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
+  "author": "",
+  "publishedAt": "2026-10-13T19:43:07.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.333Z",
+  "readingMinutes": 1,
+  "wordCount": 0,
+  "sourceWordCount": 0,
+  "bodyHtml": "",
+  "summary": "",
+  "contentSource": "none",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

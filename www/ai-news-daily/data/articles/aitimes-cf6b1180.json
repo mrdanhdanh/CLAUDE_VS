@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-cf6b1180",
+  "untranslated": true,
+  "status": "raw",
+  "title": "[AI리더의 서가] 백엔드 개발자를 위한 시스템 설계 with 클로드 코드",
+  "dek": "백엔드 개발자를 위한 시스템 설계 with 클로드 코드손경덕 | 영진닷컴2026년 12월 18일추천이유저자는 온라인 경매 서비스를 처음부터 끝까지 구축하면서 이벤트 스토밍, 유스케이스 분석, 도메인 주도 설계의 실제 적용 방법을 보여줍니다. 독자는 아키텍처 선택, 이벤트 기반 연동, 동시성 설계 등 실무 문제를 해결하며 AI 시대에 필요한 설계 역량을 기를 수 있습니다.상세보기 AI는 몇 분 만에 수천 줄의…",
+  "category": "policy",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "[AI리더의 서가] 백엔드 개발자를 위한 시스템 설계 with 클로드 코드",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218775",
+  "author": "AI타임스",
+  "publishedAt": "2026-12-28T00:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.705Z",
+  "readingMinutes": 1,
+  "wordCount": 74,
+  "sourceWordCount": 74,
+  "bodyHtml": "<p>백엔드 개발자를 위한 시스템 설계 with 클로드 코드손경덕 | 영진닷컴2026년 12월 18일추천이유저자는 온라인 경매 서비스를 처음부터 끝까지 구축하면서 이벤트 스토밍, 유스케이스 분석, 도메인 주도 설계의 실제 적용 방법을 보여줍니다. 독자는 아키텍처 선택, 이벤트 기반 연동, 동시성 설계 등 실무 문제를 해결하며 AI 시대에 필요한 설계 역량을 기를 수 있습니다.상세보기 AI는 몇 분 만에 수천 줄의 코드를 내놓지만, 어디서 경계를 나누고 어떤 규칙을 지킬지까지 정해 주지는 않는다. 정해 둔 것 없이 쌓인 코드는 규모가 커질</p>",
+  "summary": "백엔드 개발자를 위한 시스템 설계 with 클로드 코드손경덕 | 영진닷컴2026년 12월 18일추천이유저자는 온라인 경매 서비스를 처음부터 끝까지 구축하면서 이벤트 스토밍, 유스케이스 분석, 도메인 주도 설계의 실제 적용 방법을 보여줍니다. 독자는 아키텍처 선택, 이벤트 기반 연동, 동시성 설계 등 실무 문제를 해결하며 AI 시대에 필요한 설계 역량을 기를 수 있습니다.상세보기 AI는 몇 분 만에 수천 줄의 코드를 내놓지만, 어디서 경계를 나누고 어떤 규칙을 지킬지까지 정해 주지는 않는다. 정해 둔 것 없이 쌓인 코드는 규모가 커질",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

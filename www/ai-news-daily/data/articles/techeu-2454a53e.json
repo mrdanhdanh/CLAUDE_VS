@@ -1,0 +1,51 @@
+{
+  "id": "techeu-2454a53e",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Backed by Plural and Relentless, Desert Ant Labs raises €21M to rethink the economics of AI",
+  "dek": "European AI lab Desert Ant Labs hasraised €21 million in seed funding in a round co-led by Plural and Relentlessto develop efficient AI models and software designed to run directly oneveryday devices,...",
+  "category": "bigtech",
+  "source": {
+    "id": "techeu",
+    "name": "Tech.eu",
+    "region": "eu",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://tech.eu/",
+    "tier": 2,
+    "feed": "https://tech.eu/feed/"
+  },
+  "originalTitle": "Backed by Plural and Relentless, Desert Ant Labs raises €21M to rethink the economics of AI",
+  "originalUrl": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai",
+  "author": "Tamara Djurickovic",
+  "publishedAt": "2026-12-21T10:09:45.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.491Z",
+  "readingMinutes": 3,
+  "wordCount": 554,
+  "sourceWordCount": 554,
+  "bodyHtml": "<p><span>European AI lab <a href=\"https://desertant.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Desert Ant Labs</a> has\nraised €21 million in seed funding in a round co-led by <a href=\"https://www.pluralplatform.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Plural</a> and <a href=\"https://apmxc.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Relentless</a>\nto develop efficient AI models and software designed to run directly on\neveryday devices, including smartphones and laptops.</span></p>\n<p><span>As businesses increasingly integrate\nAI into their products and services, the cost of running models is becoming a\nbarrier to wider adoption. However, many everyday AI tasks, such as\ntranscribing audio, extracting information from messages and redacting personal\ndata, could be performed using the computing power already available on\nbillions of devices.</span></p>\n<p><span>Most on-device AI models rely on\ngeneral-purpose software engines designed to accommodate different types of\nmodels. This approach can create unnecessary processing and memory demands,\nslowing down applications, increasing battery consumption and limiting the\nnumber of models that can run simultaneously.</span></p>\n<p><span>Founded by <a href=\"https://www.linkedin.com/in/pveugen/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Paul Veugen</a>, <a href=\"https://www.linkedin.com/in/laurier-rochon/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Laurier Rochon</a>\nand <a href=\"https://www.linkedin.com/in/fredrikk/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Fredrik Wallin</a>, Desert Ant Labs aims to reduce the cost of running AI by\nshifting routine tasks from the cloud to devices. The company develops its AI\nmodels alongside the software that runs them, allowing performance to be\noptimised at the individual chip level, reducing memory and energy consumption\nwhile improving processing speeds.</span></p>\n<p><span>In December, the company launched Ant\nKernels, an AI engine that supports both its own models and leading open models\nacross smartphones, browsers, desktops, edge boards and servers. According to\nthe company, the engine runs models from a single file up to three times faster\nthan comparable engines while using up to 75 per cent less memory. It also\nreduces browser runtime download sizes by more than 80 per cent compared with\nother cross-platform engines.</span></p>\n<p><span>Through a single software development\nkit (SDK), developers can integrate AI models into their applications, with the\nsoftware automatically selecting the fastest hardware available on each device.</span></p>\n<p><span>Alongside its engine, Desert Ant Labs\ndevelops small, specialised AI models for audio, text and vision applications.\nIts speech-to-text model, Voz, can transcribe ten minutes of audio in one\nsecond on an iPhone, without requiring an internet connection or transferring\ndata to the cloud. Other models support tasks such as personal data redaction,\nlanguage identification and content moderation.</span></p>\n<p><span>The efficiency gains also extend to\ndata centres, where, according to the company, Voz can transcribe more than ten\nhours of speech in one second using a single NVIDIA H200 chip. </span><span>Desert Ant Labs' portfolio of 18\nmodels recorded more than 90,000 downloads on Hugging Face in November alone.</span></p>\n<p><span>Paul Veugen, co-founder and CEO of\nDesert Ant Labs, said:</span></p>\n<blockquote><p><span>The economics of AI need to change if\nintelligence is going to become part of every product and service we use. Most\nof what we ask AI to do today is routine work, and billions of devices already\nhave the computing power to do it. <br><br></span><span>By putting that capacity to work, we\ncan make AI faster, more private, and dramatically cheaper to run.\nBreakthroughs in efficiency will define the next generation of global AI\ncompanies, and there is an enormous opportunity to build those companies from\nEurope.</span></p></blockquote>\n<p><span>The new\nfunding will support research into its next generation of AI models, expand\nhardware and platform compatibility, and grow its research and engineering\nteam.</span></p>\n<p><span>In the longer term, Desert Ant Labs\naims to prioritise on-device AI processing, relying on the cloud only when\nnecessary, while developing larger, more efficient models of its own. </span></p>",
+  "summary": "European AI lab Desert Ant Labs hasraised €21 million in seed funding in a round co-led by Plural and Relentlessto develop efficient AI models and software designed to run directly oneveryday devices,...",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "eu",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "eu",
+  "lang": "en"
+}

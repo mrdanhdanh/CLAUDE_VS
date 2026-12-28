@@ -1,0 +1,51 @@
+{
+  "id": "itworld_kr-77157a00",
+  "untranslated": true,
+  "status": "raw",
+  "title": "코드 수정 없이 파이썬 속도를 3배 높이는 파이파이",
+  "dek": "파이썬 은 강력하고 유연하며 다루기 쉽다는 평가를 얻어왔다. 이런 장점 덕분에 파이썬은 폭넓고 계속 늘어나는 애플리케이션, 워크플로우, 분야에서 쓰이고 있다. 하지만 인터프리터 방식이라는 특성과 런타임 동적성이라는 언어 설계 탓에, 파이썬은 C나 C++ 같은 기계어 기반 언어보다 자릿수 하나 정도 느릴 수밖에 없었다. \n\n 개발자는 수년에 걸쳐 파이썬의 속도 한계를 넘어서기 위한 여러 우회책을 내놓았다.",
+  "category": "products",
+  "source": {
+    "id": "itworld_kr",
+    "name": "ITWorld Korea",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.itworld.co.kr/",
+    "tier": 2,
+    "feed": "https://www.itworld.co.kr/rss/"
+  },
+  "originalTitle": "코드 수정 없이 파이썬 속도를 3배 높이는 파이파이",
+  "originalUrl": "https://www.itworld.co.kr/article/4262885/%EC%BD%94%EB%93%9C-%EC%88%98%EC%A0%95-%EC%97%86%EC%9D%B4-%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EC%86%8D%EB%8F%84%EB%A5%BC-3%EB%B0%B0-%EB%86%92%EC%9D%B4%EB%8A%94-%ED%8C%8C%EC%9D%B4%ED%8C%8C%EC%9D%B4.html",
+  "author": "",
+  "publishedAt": "2026-12-18T03:11:50.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.668Z",
+  "readingMinutes": 9,
+  "wordCount": 836,
+  "sourceWordCount": 836,
+  "bodyHtml": "<div>\n <div>\n <div>\n <div>\n\n<p><a href=\"https://www.infoworld.com/article/2253770/what-is-python-powerful-intuitive-programming.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">파이썬</a>은 강력하고 유연하며 다루기 쉽다는 평가를 얻어왔다. 이런 장점 덕분에 파이썬은 폭넓고 계속 늘어나는 애플리케이션, 워크플로우, 분야에서 쓰이고 있다. 하지만 인터프리터 방식이라는 특성과 런타임 동적성이라는 언어 설계 탓에, 파이썬은 C나 C++ 같은 기계어 기반 언어보다 자릿수 하나 정도 느릴 수밖에 없었다.</p>\n\n<p>개발자는 수년에 걸쳐 파이썬의 속도 한계를 넘어서기 위한 여러 우회책을 내놓았다. 예를 들어 성능이 중요한 작업을 C로 작성한 뒤 그 C 코드를 <a href=\"https://www.infoworld.com/article/2253770/what-is-python-powerful-intuitive-programming.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">파이썬</a>으로 감싸 쓸 수 있으며, 많은 머신러닝 라이브러리가 실제로 이렇게 구현돼 있다. 파이썬 코드에 런타임 타입 정보를 곁들여 C로 컴파일할 수 있게 해주는 프로젝트인 <a href=\"https://www.infoworld.com/article/2262455/what-is-cython-python-at-the-speed-of-c.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">사이썬(Cython)</a>을 쓸 수도 있다.</p>\n\n<p>그러나 우회책이 이상적인 경우는 드물다. 기존 파이썬 프로그램을 수정 없이 그대로 훨씬 빠르게 실행할 수 있다면 좋지 않겠는가? <a href=\"https://pypy.org/index.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">파이파이</a>라면 가능하다.</p>\n\n<h2>파이파이 대 씨파이썬(CPython)</h2>\n\n<p>파이파이는 표준 파이썬 인터프리터인 씨파이썬을 그대로 대체할 수 있다. 씨파이썬은 파이썬 코드를 중간 단계인 바이트코드로 컴파일한 뒤 가상머신이 해석해 실행하는 반면, 파이파이는 적시(JIT) 컴파일로 파이썬 코드를 기계어 어셈블리 언어로 변환한다.</p>\n\n<p>작업 종류에 따라 성능 향상 폭은 극적일 수 있다. 기하 평균 기준으로 <a href=\"https://speed.pypy.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">파이파이는 파이썬 속도를 약 3.3배 높인다</a>. 비교 대상은 파이파이가 지원하는 최신 버전인 파이썬 3.12다. 씨파이썬 인터프리터의 새 버전에도 일부 런타임 최적화가 추가되고 있지만, 현재 파이파이가 수행하는 최적화와는 범위와 위력이 같지 않다. 앞으로 그렇게 될 가능성을 배제할 수는 없지만, 지금은 그렇지 않다.</p>\n\n<p>가장 큰 장점은 개발자가 거의 또는 전혀 노력하지 않아도 파이파이의 성능 향상 효과를 누릴 수 있다는 점이다. 씨파이썬을 파이파이로 바꾸기만 하면 대부분 끝난다. 다만 몇 가지 예외가 있으며 뒤에서 설명한다. 파이파이가 공식적으로 내세우는 목표는 기존 파이썬 코드를 수정 없이 실행하면서 자동으로 속도를 높여주는 것이다.</p>\n\n<p>파이파이는 현재 파이썬 2와 파이썬 3를 모두 지원하는데, 각각 별도 프로젝트 형태로 나뉘어 있다. 즉 실행하려는 파이썬 버전에 따라 내려받아야 하는 파이파이 버전이 다르다. 파이썬 2용 파이파이는 훨씬 오래전부터 개발돼 왔으며, 파이썬 3용 버전은 최근 들어 격차를 따라잡았다. 현재 파이파이는 파이썬 3.12까지 지원한다(파이파이 8.0 버전 기준).</p>\n\n<p>파이파이는 파이썬 핵심 언어를 모두 지원할 뿐 아니라, 패키징용 핍(pip)이나 <a href=\"https://www.infoworld.com/article/2260103/virtualenv-and-venv-python-virtual-environments-explained.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">가상 환경</a>용 버추얼엔브(virtualenv) 같은 파이썬 생태계 도구 대부분과도 호환된다. C 모듈을 쓰는 패키지를 포함해 대다수 파이썬 패키지는 그대로 작동한다. 한계도 있으며 곧 설명한다.</p>\n\n<h2>파이파이의 작동 방식</h2>\n\n<p>파이파이는 다른 동적 언어용 적시 컴파일러에서 쓰이는 최적화 기법을 활용한다. 실행 중인 파이썬 프로그램을 분석해 객체가 생성되고 사용되는 시점에 타입 정보를 파악한 뒤, 그 정보를 길잡이 삼아 속도를 끌어올린다. 예를 들어 파이썬 함수가 한두 가지 객체 타입만 다룬다면, 파이파이는 그 경우에 특화된 기계어 코드를 생성한다.</p>\n\n<p>파이파이의 최적화는 런타임에 자동으로 처리되므로 보통 성능을 따로 조정할 필요가 없다. 고급 사용자라면 특수한 경우에 더 빠른 코드를 만들기 위해 파이파이의 <a href=\"https://doc.pypy.org/en/latest/config/commandline.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">명령줄 옵션</a>을 시험해볼 수 있지만, 그럴 필요는 드물다.</p>\n\n<p>파이파이는 일부 내부 기능을 처리하는 방식도 씨파이썬과 다르지만, 호환되는 동작을 유지하려 한다. 예컨대 가비지 컬렉션 처리 방식이 다르다. 범위를 벗어난 객체가 모두 즉시 수거되는 것은 아니므로, 파이파이에서 실행하는 파이썬 프로그램은 씨파이썬보다 메모리 사용량이 클 수 있다. 그래도 <code>gc</code> 모듈로 노출되는 <code>gc.enable()</code>, <code>gc.disable()</code>, <code>gc.collect()</code> 같은 파이썬의 상위 수준 가비지 컬렉션 제어 기능은 그대로 쓸 수 있다.</p>\n\n<p>실행 중 파이파이의 JIT 동작 정보가 필요하다면, 파이파이에 포함된 <a href=\"https://pypy.readthedocs.io/en/latest/jit-hooks.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">pypyjit</a> 모듈이 다양한 JIT 훅을 파이썬 애플리케이션에 노출한다. JIT에서 성능이 떨어지는 것으로 보이는 함수나 모듈이 있다면 <code>pypyjit</code>로 상세한 통계를 얻을 수 있다.</p>\n\n<p>또 다른 파이파이 전용 모듈인 <a href=\"https://pypy.readthedocs.io/en/latest/__pypy__-module.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">__pypy__</a>는 파이파이에만 있는 기능을 노출하므로, 그런 기능을 활용하는 애플리케이션을 작성할 때 유용하다. 파이썬의 런타임 동적성 덕분에, 파이파이가 있을 때는 그 기능을 쓰고 없을 때는 무시하는 파이썬 애플리케이션을 만들 수 있다.</p>\n\n<h2>파이파이의 그린 스레드(‘스택리스’ 파이썬)</h2>\n\n<p>또 다른 파이썬 런타임인 스택리스 파이썬(Stackless Python)은 현재 개발이 중단됐으며, 스레드처럼 동작하면서도 스레드보다 다루기 복잡하지 않은 세밀한 동시성 시스템을 사용했다.</p>\n\n<p>스택리스 파이썬은 더 이상 개발되지 않지만, <a href=\"https://doc.pypy.org/stackless.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">파이파이에는 비슷한 기능이 기본 내장돼 있다</a>. 파이파이에서 실행되는 파이썬 프로그램은 ‘컨티뉴렛(continulet)’이라는 기본 요소를 쓸 수 있으며, 실행 중인 프로그램 하나가 컨티뉴렛을 아주 많이 가질 수 있다. 본질적으로 파이파이용 ‘그린 스레드’인 셈이다.</p>\n\n<p>파이파이에서 컨티뉴렛을 쓸 때의 단점은 컨티뉴렛을 사용하는 프로그램이 씨파이썬에서는 실행되지 않는다는 점이다. 그렇지만 씨파이썬 프로그램에서는 <a href=\"https://greenlet.readthedocs.io/en/latest/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">그린렛(greenlet)</a>을 사용해 같은 효과를 얻을 수 있고, 파이파이도 그린렛 인터페이스의 자체 내부 구현을 쓸 수 있다.</p>\n\n<h2>파이파이의 한계</h2>\n\n<p>파이파이가 마법처럼 보일 수는 있어도 마법은 아니다. 파이파이는 표준 씨파이썬 런타임을 완전히 대체할 만능 대안이 아니다. 일부 한계는 특정 종류의 프로그램에서 파이파이의 효과를 줄이거나 아예 없앤다. 가장 중요한 한계를 살펴본다.</p>\n\n<h3>순수 파이썬 앱에서 가장 효과적인 파이파이</h3>\n\n<p>파이파이는 예전부터 파이썬만으로 작성된 ‘순수’ 파이썬 애플리케이션에서 가장 좋은 성능을 냈다. 넘파이처럼 C 라이브러리와 연동되는 파이썬 패키지는 파이파이가 씨파이썬의 네이티브 바이너리 인터페이스를 에뮬레이션하는 방식 때문에 성능이 좋지 못했다.</p>\n\n<p>파이파이 개발자는 이 문제를 꾸준히 줄여왔고, C 확장에 의존하는 대다수 파이썬 패키지와의 호환성을 높였다. 예를 들어 넘파이는 이제 파이파이에서 매우 잘 작동한다. C 확장과의 최대 호환성이 필요하다면 씨파이썬을 사용해야 한다.</p>\n\n<h3>오래 실행되는 프로그램에 유리한 파이파이</h3>\n\n<p>파이썬 프로그램을 최적화하는 파이파이의 방식 탓에, 오래 실행되는 프로그램일수록 최적화 효과를 크게 본다. 프로그램이 오래 실행될수록 파이파이가 수집하는 런타임 타입 정보가 늘어나고, 수행할 수 있는 최적화도 많아진다. 한 번 실행하고 끝나는 파이썬 스크립트는 이런 이점을 누리지 못한다. 효과를 보는 애플리케이션은 대개 오랜 시간 도는 반복문이 있거나 웹 프레임워크처럼 백그라운드에서 계속 실행된다.</p>\n\n<h3>사전 컴파일을 지원하지 않는 파이파이</h3>\n\n<p>파이파이는 파이썬 코드를 컴파일하지만 파이썬 코드용 컴파일러는 아니다. 최적화를 수행하는 방식과 파이썬 고유의 동적성 때문에, 적시 컴파일된 결과 코드를 독립 실행형 바이너리로 내보내 재사용할 방법이 없다. <a href=\"https://doc.pypy.org/en/latest/faq.html#couldn-t-the-jit-dump-and-reload-already-compiled-machine-code\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">문서에 설명돼 있듯</a> 프로그램은 실행할 때마다 컴파일돼야 한다. 파이썬을 더 빠른 코드로 컴파일해 독립 실행형 애플리케이션으로 실행하고 싶다면 <a href=\"https://cython.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">사이썬</a>, <a href=\"https://numba.pydata.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">넘바(Numba)</a>, 현재 실험 단계인 <a href=\"https://nuitka.net/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">뉴이트카(Nuitka)</a> 프로젝트를 쓰면 된다.<br><a href=\"mailto:dl-itworldkorea@foundryco.com\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">dl-itworldkorea@foundryco.com</a></p>\n\n</div></div></div></div>",
+  "summary": "파이썬 은 강력하고 유연하며 다루기 쉽다는 평가를 얻어왔다. 이런 장점 덕분에 파이썬은 폭넓고 계속 늘어나는 애플리케이션, 워크플로우, 분야에서 쓰이고 있다. 하지만 인터프리터 방식이라는 특성과 런타임 동적성이라는 언어 설계 탓에, 파이썬은 C나 C++ 같은 기계어 기반 언어보다 자릿수 하나 정도 느릴 수밖에 없었다. \n\n 개발자는 수년에 걸쳐 파이썬의 속도 한계를 넘어서기 위한 여러 우회책을 내놓았다. 예를 들어 성능이 중요한 작업을 C로 작성한 뒤 그 C 코드를 파이썬 으로 감싸 쓸 수 있으며, 많은 머신러닝 라이브러리가 실제로 이렇게 구현돼 있다. 파이썬 코드에 런타임 타입 정보를 곁들여 C로 컴파일할 수 있게 해주는 프로젝트인 사이썬(Cython) 을 쓸 수도 있다. \n\n 그러나 우회책이 이상적인 경우는 드물다. 기존 파이썬 프로그램을 수정 없이 그대로 훨씬 빠르게 실행할 수 있다면 좋지 않겠는가? 파이파이 라면 가능하다. \n\n 파이파이 대 씨파이썬(CPython) \n\n 파이파이는 표준 파이썬 인터프리터인 씨파이썬을 그대로 대체할 수 있다. 씨파이썬은 파이썬 코드를 중간 단계인 바이트코드로 컴파일한 뒤 가상머신이 해석해 실행하는 반면, 파이파이는 적시",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

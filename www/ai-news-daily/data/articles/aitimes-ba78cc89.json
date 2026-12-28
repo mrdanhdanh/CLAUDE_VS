@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-ba78cc89",
+  "untranslated": true,
+  "status": "raw",
+  "title": "가와사키 CEO \"공장 양산용 휴머노이드 경쟁은 거의 무의미\"",
+  "dek": "일본의 대표적인 산업용 로봇 제조업체 가와사키중공업의 CEO가 미국과 중국의 휴머노이드 로봇 개발 경쟁에 회의적인 시각을 드러냈다. 10년 넘게 자체 휴머노이드를 개발해 온 기업이지만, 공장의 반복 작업에는 인간형 로봇이 아닌 작업별 특화 로봇이 적합하다는 입장이다.하시모토 야스히코 가와사키중공업 CEO는 27일 파이낸셜 타임스(FT)와의 인터뷰에서 공장 대량 생산라인에 휴머노이드를 투입하려는 미국과 중국…",
+  "category": "products",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "가와사키 CEO \"공장 양산용 휴머노이드 경쟁은 거의 무의미\"",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218904",
+  "author": "임대준 기자",
+  "publishedAt": "2026-12-27T10:20:02.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.831Z",
+  "readingMinutes": 1,
+  "wordCount": 63,
+  "sourceWordCount": 63,
+  "bodyHtml": "<p>일본의 대표적인 산업용 로봇 제조업체 가와사키중공업의 CEO가 미국과 중국의 휴머노이드 로봇 개발 경쟁에 회의적인 시각을 드러냈다. 10년 넘게 자체 휴머노이드를 개발해 온 기업이지만, 공장의 반복 작업에는 인간형 로봇이 아닌 작업별 특화 로봇이 적합하다는 입장이다.하시모토 야스히코 가와사키중공업 CEO는 27일 파이낸셜 타임스(FT)와의 인터뷰에서 공장 대량 생산라인에 휴머노이드를 투입하려는 미국과 중국 기업들의 경쟁이 \"거의 무의미하다\"라고 말했다.범용 로봇이 대량 생산라인에서 기존의 특화 로봇을 능가할 것이라는 개발 업체들의</p>",
+  "summary": "일본의 대표적인 산업용 로봇 제조업체 가와사키중공업의 CEO가 미국과 중국의 휴머노이드 로봇 개발 경쟁에 회의적인 시각을 드러냈다. 10년 넘게 자체 휴머노이드를 개발해 온 기업이지만, 공장의 반복 작업에는 인간형 로봇이 아닌 작업별 특화 로봇이 적합하다는 입장이다.하시모토 야스히코 가와사키중공업 CEO는 27일 파이낸셜 타임스(FT)와의 인터뷰에서 공장 대량 생산라인에 휴머노이드를 투입하려는 미국과 중국 기업들의 경쟁이 \"거의 무의미하다\"라고 말했다.범용 로봇이 대량 생산라인에서 기존의 특화 로봇을 능가할 것이라는 개발 업체들의",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

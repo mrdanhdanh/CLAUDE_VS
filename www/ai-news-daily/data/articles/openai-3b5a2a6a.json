@@ -1,0 +1,51 @@
+{
+  "id": "openai-3b5a2a6a",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live",
+  "dek": "Anima expands what care teams can do with OpenAI models, giving them more capacity to respond to patients.",
+  "category": "models",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live",
+  "originalUrl": "https://openai.com/index/anima",
+  "author": "",
+  "publishedAt": "2026-10-23T00:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:17.186Z",
+  "readingMinutes": 1,
+  "wordCount": 18,
+  "sourceWordCount": 18,
+  "bodyHtml": "<p>Anima expands what care teams can do with OpenAI models, giving them more capacity to respond to patients.</p>",
+  "summary": "Anima expands what care teams can do with OpenAI models, giving them more capacity to respond to patients.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

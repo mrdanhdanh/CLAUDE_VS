@@ -1,0 +1,51 @@
+{
+  "id": "mitnews-d652bf4e",
+  "untranslated": true,
+  "status": "raw",
+  "title": "New research could lead to faster, trustworthy AI models for climate prediction",
+  "dek": "MIT scientists developed a training method to generate models that simulate the effects of human activities on climate much more quickly than other approaches.",
+  "category": "models",
+  "source": {
+    "id": "mitnews",
+    "name": "MIT News AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://news.mit.edu/topic/artificial-intelligence2",
+    "tier": 2,
+    "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+  },
+  "originalTitle": "New research could lead to faster, trustworthy AI models for climate prediction",
+  "originalUrl": "https://news.mit.edu/2026/new-research-could-lead-faster-trustworthy-ai-models-climate-prediction-1112",
+  "author": "Adam Zewe | MIT News",
+  "publishedAt": "2026-11-12T05:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:16.832Z",
+  "readingMinutes": 5,
+  "wordCount": 1040,
+  "sourceWordCount": 1040,
+  "bodyHtml": "<p>Accurate, up-to-date climate projections are essential for planning decisions that enhance the resilience of power grids, protect public health, maximize agricultural yields, and more.</p><p>Now, MIT researchers have developed a technique that streamlines the production of fast, trustworthy, and adaptable artificial intelligence models for climate prediction.</p><p>These specialized AI models, known as climate emulators, can rapidly simulate the effects of human activities onto a future climate, predicting impacts on temperatures or sea level, for example.&nbsp;</p><p>Because emulators run in a matter of seconds, scientists use them to efficiently test thousands of varied climate scenarios. This provides more reliable estimates and can identify unexpected outcomes of regional interventions.</p><p>The MIT researchers developed a training technique that boosts the performance and adaptability of a climate emulator while using only a fraction of the data typically required. This significantly cuts production time for these practical scientific tools.</p><p>They show that an emulator trained with a much smaller amount of carefully selected synthetic data accurately predicts outcomes of scenarios it did not see during training, while traditional emulators failed to adapt to new situations.</p><p>“Climate emulators are especially well-suited for modeling policy-relevant scenarios. By using our method to generate optimized training data for an emulator, we can speed up the production of much more reliable emulators, so we can better trust their outputs for making policy decisions,” says Christopher Womack ’22, SM ’24, PhD ’26, who is now a postdoc at ETH Zurich and lead author of a <a href=\"https://www.pnas.org/doi/10.1073/pnas.2620731123\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">paper on this technique</a>.</p><p>He is joined on the paper by Shahine Bouabid, a postdoc in the MIT Department of Earth, Atmospheric and Planetary Sciences (EAPS); Andrei Sokolov, a research scientist in MIT’s Center for Sustainability Science and Strategy (CS3); Popat Salunke, a postdoc in CS3; Glenn Flierl, a professor of oceanography in EAPS; Sebastian D. Eastham, an associate professor at Imperial College London; and senior author Noelle E. Selin,&nbsp;a professor in the MIT Institute for Data, Systems, and Society (IDSS) and EAPS, and director of CS3. The research <a href=\"https://www.pnas.org/doi/10.1073/pnas.2620731123\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">appears this week</a> in the <em>Proceedings of the National Academy of Sciences.&nbsp;</em></p><p><strong>Speedier surrogates</strong></p><p>Climate scientists typically use earth system models (ESMs) to make long-term projections about how global temperature or precipitation could change in response to varying greenhouse gas emissions.</p><p>These enormous, physics-based models capture the major components and interactions of the earth’s climate in extreme detail. While powerful, ESMs can take months to run on a cluster of supercomputers — and that’s only to project one possible future climate scenario.&nbsp;</p><p>Selin and her collaborators design climate emulators, which are fast AI surrogate models that mimic the behavior of full-scale ESMs. Emulators help scientists test many scenarios, make more accurate forecasts, and explore specific pollutants and regional effects.</p><p>“Climate emulators can run in just a few seconds, so it really expands what we can do in terms of exploring these future climate scenarios,” Womack says.</p><p>When scientists design a climate emulator, they often train the AI model using a set of six to eight future scenarios based on realistic future trajectories of emissions. They must run each scenario through a full-scale ESM, making these datasets costly and time-consuming to generate.&nbsp;</p><p>The MIT researchers recently found that using realistic future scenarios as training data can lead to underperforming emulators that fail to predict unfamiliar or novel scenarios.&nbsp;</p><p>In this work, they developed an algorithm that generates a synthetic dataset of optimized climate scenarios tailored to boost one emulator’s predictive performance.</p><p>“Our algorithm might generate some weird scenarios which look nothing like a realistic future, but we don’t care so much if the training scenarios are realistic. We are just trying to make the best possible dataset to train an emulator,” Womack says.</p><p>Importantly, rather than needing to run a full ESM six or eight times to generate training data, a user would only need to run that model once.</p><p><strong>Tuning the training data&nbsp;</strong></p><p>The researchers begin by generating an arbitrary climate scenario using a fast and simple climate model. They test how well their emulator can reproduce the results of that ESM, which gives them a measure of error.</p><p>Because of the programming technique they used to build the training pipeline, they can iteratively update the training data to increase the emulator’s predictive skill. For instance, the algorithm could increase CO<sub>2</sub> emissions dramatically in the year 2050 or rapidly decrease methane emissions in 2037.</p><p>Then the optimization updates the training data until the emulator’s error level reaches a certain threshold.</p><p>In the end, rather than resembling realistic scenarios in which emissions follow smooth trajectories, the synthetic data contain rapid variations.</p><p>“By introducing these high-frequency wiggles and oscillations, our data enable the emulator to extract a lot more information about the overall system,” Womack explains.</p><p>Their training algorithm outputs these emissions scenarios, which they can use to train an emulator that is more accurate and adaptable.</p><p>“In the future, we are definitely going to see climates and scenarios we haven’t seen before. If we can simulate these different scenarios more robustly, we can provide more reliable information to the stakeholders who need it,” Selin says.</p><p>For instance, an emulator trained with their technique can capture the effects of local pollutant control policies that reduce one pollutant while other emissions continue rising. The traditional emulators they evaluated failed this test.&nbsp;&nbsp;</p><p>In the long run, Womack hopes this work improves the usefulness of fast and adaptable climate emulators for policy formulation.&nbsp;</p><p>“This is such an important piece of the pipeline when it comes to creating useful tools that speak to stakeholder needs. Because the process of training an emulator can takes months or even years, the emulators we have are usually out-of-date. By cutting down that production time, I think this technique will be a game-changer in terms of getting updated tools into the hands of researchers and practitioners,” Selin adds.</p><p>In the future, the researchers want to test their technique using an emissions scenario generated by a full ESM. They also want to apply it to other types of climate models and explore its effectiveness in broader machine learning and computer vision applications.</p><p>This research was part of the Bringing Computation to the Climate Challenge (BC3) project and supported by Schmidt Sciences through the MIT Grand Challenges.</p>",
+  "summary": "MIT scientists developed a training method to generate models that simulate the effects of human activities on climate much more quickly than other approaches.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

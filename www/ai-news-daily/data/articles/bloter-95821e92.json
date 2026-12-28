@@ -1,0 +1,51 @@
+{
+  "id": "bloter-95821e92",
+  "untranslated": true,
+  "status": "raw",
+  "title": "플리토 '보글 스테이지' 3년간 1350건 도입…AI 통번역 사업 확대",
+  "dek": "인공지능(AI) 데이터 기업 플리토가 기업 간 거래(B2B)를 중심으로 실시간 통번역 사업을 확대하고 있다. 국제회의와 기업 행사 등에서 AI 통번역 서비스 도입이 늘어나면서 내년에는 기업 전용 시스템과 하드웨어 등으로 제품군을 넓힌다.플리토는 올해 AI 통번역 사업부 매출이 전년 대비 200% 이상 증가할 것으로 전망한다고 28일 밝혔다.",
+  "category": "products",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "플리토 '보글 스테이지' 3년간 1350건 도입…AI 통번역 사업 확대",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682507",
+  "author": "이동현 기자",
+  "publishedAt": "2026-12-28T04:28:05.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.472Z",
+  "readingMinutes": 1,
+  "wordCount": 68,
+  "sourceWordCount": 68,
+  "bodyHtml": "<p>인공지능(AI) 데이터 기업 플리토가 기업 간 거래(B2B)를 중심으로 실시간 통번역 사업을 확대하고 있다. 국제회의와 기업 행사 등에서 AI 통번역 서비스 도입이 늘어나면서 내년에는 기업 전용 시스템과 하드웨어 등으로 제품군을 넓힌다.플리토는 올해 AI 통번역 사업부 매출이 전년 대비 200% 이상 증가할 것으로 전망한다고 28일 밝혔다. 실시간 AI 통번역 솔루션 '보글 스테이지(Vogl Stage)'의 2024년부터 올해까지 3년간 누적 도입 건수는 약 1350건이다. 올해 도입이 확정된 건수는 연내 진행 예정인 행사까지 포함</p>",
+  "summary": "인공지능(AI) 데이터 기업 플리토가 기업 간 거래(B2B)를 중심으로 실시간 통번역 사업을 확대하고 있다. 국제회의와 기업 행사 등에서 AI 통번역 서비스 도입이 늘어나면서 내년에는 기업 전용 시스템과 하드웨어 등으로 제품군을 넓힌다.플리토는 올해 AI 통번역 사업부 매출이 전년 대비 200% 이상 증가할 것으로 전망한다고 28일 밝혔다. 실시간 AI 통번역 솔루션 '보글 스테이지(Vogl Stage)'의 2024년부터 올해까지 3년간 누적 도입 건수는 약 1350건이다. 올해 도입이 확정된 건수는 연내 진행 예정인 행사까지 포함",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

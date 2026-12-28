@@ -1,0 +1,51 @@
+{
+  "id": "openai-eb674100",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
+  "dek": "GPT-6 Astra completed a 50-tab tax workbook twice as fast as GPT-5.6 Sol, and its stronger understanding of user intent gives Basis more confidence in real-world use.",
+  "category": "models",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
+  "originalUrl": "https://openai.com/index/basis-tax-workbook-with-astra",
+  "author": "",
+  "region": "us",
+  "lang": "en",
+  "publishedAt": "2026-09-28T00:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:18:25.549Z",
+  "readingMinutes": 1,
+  "wordCount": 27,
+  "sourceWordCount": 27,
+  "bodyHtml": "<p>GPT-6 Astra completed a 50-tab tax workbook twice as fast as GPT-5.6 Sol, and its stronger understanding of user intent gives Basis more confidence in real-world use.</p>",
+  "summary": "GPT-6 Astra completed a 50-tab tax workbook twice as fast as GPT-5.6 Sol, and its stronger understanding of user intent gives Basis more confidence in real-world use.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

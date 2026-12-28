@@ -1,0 +1,51 @@
+{
+  "id": "bloter-ca643b02",
+  "untranslated": true,
+  "status": "raw",
+  "title": "KT, 스마트폰 한 대로 업무·개인용 통신망 분리",
+  "dek": "KT가 스마트폰 한 대에서 업무용 애플리케이션(앱)과 개인용 앱의 통신 경로를 분리하는 기술을 도입했다. 기업의 업무 데이터 보안을 강화하면서 임직원이 업무용과 개인용 스마트폰을 별도로 휴대해야 하는 불편을 줄이기 위해서다.28일 KT에 따르면 회사는 5G 단독모드(SA) 기반 기업용 무선 서비스에 '앱슬라이싱' 기술을 적용했다.",
+  "category": "products",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "KT, 스마트폰 한 대로 업무·개인용 통신망 분리",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682585",
+  "author": "최이담 기자",
+  "publishedAt": "2026-12-28T09:17:46.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.258Z",
+  "readingMinutes": 1,
+  "wordCount": 63,
+  "sourceWordCount": 63,
+  "bodyHtml": "<p>KT가 스마트폰 한 대에서 업무용 애플리케이션(앱)과 개인용 앱의 통신 경로를 분리하는 기술을 도입했다. 기업의 업무 데이터 보안을 강화하면서 임직원이 업무용과 개인용 스마트폰을 별도로 휴대해야 하는 불편을 줄이기 위해서다.28일 KT에 따르면 회사는 5G 단독모드(SA) 기반 기업용 무선 서비스에 '앱슬라이싱' 기술을 적용했다. 앱슬라이싱은 스마트폰에서 실행하는 앱의 용도에 따라 기업전용 5G망과 일반 인터넷망을 구분해 연결하는 기술이다.임직원은 그룹웨어와 전자결재, 현장 업무용 앱, 사내 인공지능(AI) 에이전트 등을 기업전용</p>",
+  "summary": "KT가 스마트폰 한 대에서 업무용 애플리케이션(앱)과 개인용 앱의 통신 경로를 분리하는 기술을 도입했다. 기업의 업무 데이터 보안을 강화하면서 임직원이 업무용과 개인용 스마트폰을 별도로 휴대해야 하는 불편을 줄이기 위해서다.28일 KT에 따르면 회사는 5G 단독모드(SA) 기반 기업용 무선 서비스에 '앱슬라이싱' 기술을 적용했다. 앱슬라이싱은 스마트폰에서 실행하는 앱의 용도에 따라 기업전용 5G망과 일반 인터넷망을 구분해 연결하는 기술이다.임직원은 그룹웨어와 전자결재, 현장 업무용 앱, 사내 인공지능(AI) 에이전트 등을 기업전용",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

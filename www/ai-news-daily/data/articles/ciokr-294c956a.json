@@ -1,0 +1,51 @@
+{
+  "id": "ciokr-294c956a",
+  "untranslated": true,
+  "status": "raw",
+  "title": "The AI rush is over",
+  "dek": "Many IT leaders have put the brakes on the mad rush to roll out AI tools, as they shift their priorities to security, compliance, and data control rather than pushing out as many AI pilots as their organizations can handle.",
+  "category": "policy",
+  "source": {
+    "id": "ciokr",
+    "name": "CIO Korea",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.ciokorea.com/",
+    "tier": 2,
+    "feed": "https://www.ciokorea.com/rss/"
+  },
+  "originalTitle": "The AI rush is over",
+  "originalUrl": "https://www.cio.com/article/4263240/the-ai-rush-is-over.html",
+  "author": "",
+  "publishedAt": "2026-12-22T10:01:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.357Z",
+  "readingMinutes": 14,
+  "wordCount": 978,
+  "sourceWordCount": 978,
+  "bodyHtml": "<div>\n <div>\n <div>\n <div>\n\n<p>Many IT leaders have put the brakes on <a href=\"https://www.cio.com/article/4128960/ai-gold-rush-to-drive-2026-it-spending-as-it-services-get-the-squeeze.html?utm=hybrid_search\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">the mad rush</a> to roll out AI tools, as they shift their priorities to security, compliance, and data control rather than pushing out as many AI pilots as their organizations can handle.</p>\n\n<p>Although overall AI spending isn’t close to slowing, the number of AI projects being deployed is declining at many organizations as IT leaders narrow their focus on delivering impactful and secure rollouts.</p>\n\n<p>“I think we’re seeing a shift toward more disciplined AI adoption,” says Marc Kermisch, chief AI and technology officer at digital manufacturing firm Protolabs. “Conversations are moving beyond deploying more AI and toward understanding what that deployment actually costs and delivers.”</p>\n\n<p>In addition to concerns about security, compliance, and related issues, the <a href=\"https://www.cio.com/article/3996256/what-roi-ai-misfires-spur-ceos-to-rethink-adoption.html?utm=hybrid_search\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">cost of AI</a> is causing some IT leaders and their business colleagues to rein in project rollouts, he says.</p>\n\n<p>“Organizations need to balance the speed of adoption with the rising consumption costs of AI,” Kermisch advises. “The trick is ensuring you don’t get overly caught up in ROI analysis at the detriment of innovation.”</p>\n\n<p>Protolabs, for one, is increasingly focused on usage visibility, spending transparency, and strong governance as it scales its AI projects, he notes.</p>\n\n<h2>AI strategies grow up</h2>\n\n<p>Nitin Chopra, CIO and CISO at AI-based learning platform provider Docebo, sees the change as less of a slowdown and more of a maturing of CIOs’ AI strategies.</p>\n\n<p>“When AI moves out of experiments and into real workflows and decisions, security, compliance, data control, and auditability become what you need in order to scale,” he points out. “So the question isn’t only how fast you can launch; it’s how fast you can show that a use case is safe, useful, and repeatable.”</p>\n\n<p>CIOs and CISOs are now asking about data control, auditability, and vendor dependance at the start of an AI project, he notes. “Two years ago, those questions came at the end, if they came at all,” he adds.</p>\n\n<p>While Chopra sees IT leaders becoming more selective about deployment, one area that is receiving more attention is in the security arena, as enterprises look for ways to better defend against AI-aided attacks.</p>\n\n<p>“The hype has cooled, but usage hasn’t,” he says. “I expect fewer pilots that exist because the tech is new, and more focus on measurable gains in specific workflows. The work now is picking the right problems, helping people use AI well, and owning the results.”</p>\n\n<p>The observations from Kermisch and Chopra are backed up by a <a href=\"https://www.ey.com/en_us/services/ai/ai-pulse?WT.mc_id=14001828&amp;AA.tsrc=pr\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">recent report</a> from consulting and tax firm EY, which surveyed 504 US-based decision-makers about their AI strategies.</p>\n\n<p>Sixty-nine percent of those surveyed say they now prioritize security and compliance, while 31% still focus on time to market and speed. Asked to choose between data control and deployment speed, 64% favored data control.</p>\n\n<p>“Four years after generative AI became the dominant conversation in C-suites, senior leaders report changing gears, downshifting from speed at any cost into a more careful navigation toward transformation,” EY’s authors write. “These senior leaders are more certain than ever that AI has power beyond automation that cuts costs, yet they remain less certain about how to achieve the operational change and trust that deliver value.”</p>\n\n<h2>Change from pure FOMO</h2>\n\n<p>Rovita Nawbatt, founder of HR and AI consulting firm Ro &amp; Co Consulting, is surprised that security and compliance aren’t prioritized by a higher percentage of senior decision-makers at this point in the AI adoption lifecycle. She too sees many enterprises turning away from rapid deployments.</p>\n\n<p>“For the past couple of years, organizations were operating on <a href=\"https://www.cio.com/article/4164155/your-ceo-just-got-ai-fomo-here-are-6-tips-on-what-to-do-next.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">pure FOMO</a>,” she says. “Boards were demanding an AI strategy, so teams rushed to buy licenses and spin up pilots just to say they were doing something. Now the dust is settling, and IT and people leaders are left cleaning up the mess.”</p>\n\n<p>After the rush to deploy, IT leaders now must deal with <a href=\"https://www.csoonline.com/article/4143302/the-cisos-guide-to-responding-to-shadow-ai.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">shadow AI</a>, messy data pipelines, and questions about the use of proprietary company data, she adds.</p>\n\n<p>“The shift from ‘How fast can we ship?’ to ‘How do we lock this down and make it safe for our teams?’ isn’t just a trend in a survey, it is the main topic in every leadership room I walk into right now,” Nawbatt says.</p>\n\n<p>When Nawbatt talks to companies about adding AI to their workflows, the conversation starts with guardrails, data boundaries, and human readiness before the conversation turns to scaling, she says. The focus is on slower, more responsible deployment, she adds.</p>\n\n<p>“The hype has definitely cooled off, and I think that is a great thing,” says Nawbatt. “What we are seeing isn’t a permanent freeze on AI, though — it is a transition from reckless experimentation to disciplined execution. Leaders are done funding science projects.”</p>\n\n<h2>Spending still increasing</h2>\n\n<p>At the same time, AI spending is increasing at many enterprises, notes Kristie Grinnell, EVP and CIO at IT solutions provider TD SYNNEX. The company’s recent <a href=\"https://content.tdsynnex.com/dot/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Direction of Technology Global Annual Report</a> found that two-thirds of the companies surveyed are putting more money into AI.</p>\n\n<p>Still, respondents noted several challenges. The top barrier for customers in moving from AI pilot to production is security, legal, and governance concerns, cited by 42% of the IT resellers surveyed.</p>\n\n<p>TD SYNNEX doesn’t see the tension between speed to deployment and security, compliance, and data control as a trade-off, according to Grinnell.</p>\n\n<p>“If governance only shows up at the end, it slows everything down,” she says. “But if you build it from the start, you can move faster with less risk.”</p>\n\n<p>Still, only 13% of the IT resellers surveyed say that most of their customers’ AI pilots have reached scaled production, she notes.</p>\n\n<p>“The hype has cooled, and that’s healthy,” she adds. “The question has moved from, ‘What can this technology do?’ to ‘What value is it creating?’ What’s phasing out is experimentation for its own sake.”</p>\n</div></div></div></div>",
+  "summary": "Many IT leaders have put the brakes on the mad rush to roll out AI tools, as they shift their priorities to security, compliance, and data control rather than pushing out as many AI pilots as their organizations can handle. \n\n Although overall AI spending isn’t close to slowing, the number of AI projects being deployed is declining at many organizations as IT leaders narrow their focus on delivering impactful and secure rollouts. \n\n “I think we’re seeing a shift toward more disciplined AI adoption,” says Marc Kermisch, chief AI and technology officer at digital manufacturing firm Protolabs. “C",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

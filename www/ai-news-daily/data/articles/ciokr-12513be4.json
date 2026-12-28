@@ -1,0 +1,51 @@
+{
+  "id": "ciokr-12513be4",
+  "untranslated": true,
+  "status": "raw",
+  "title": "6 IT jobs earning more in 2027",
+  "dek": "The Robert Half 2027 Salary Guide reports that technology and IT salaries are becoming increasingly competitive as organizations look to hire professionals with specialized skills in data, AI, cybersecurity, and cloud…",
+  "category": "society",
+  "source": {
+    "id": "ciokr",
+    "name": "CIO Korea",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.ciokorea.com/",
+    "tier": 2,
+    "feed": "https://www.ciokorea.com/rss/"
+  },
+  "originalTitle": "6 IT jobs earning more in 2027",
+  "originalUrl": "https://www.cio.com/article/4259616/6-tech-jobs-earning-the-most-in-2027.html",
+  "author": "",
+  "publishedAt": "2026-12-23T10:01:57.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.184Z",
+  "readingMinutes": 11,
+  "wordCount": 691,
+  "sourceWordCount": 691,
+  "bodyHtml": "<div>\n <div>\n <div>\n <div>\n\n<p>The Robert Half 2027 Salary Guide reports that technology and IT salaries are becoming increasingly competitive as organizations look to hire professionals with specialized skills in data, AI, cybersecurity, and cloud modernization. Many companies have realized AI plans and now look for talent to oversee, maintain, and manage automation.</p>\n\n<p>Tech leaders were asked of their hiring plans for 2027, and 72% said they’re expecting to make more competitive offers, while 65% said they’re offering salaries above their planned range. But 92% said they’re willing to pay higher for AI skills. Overall, specialized skills in tech are projected to earn IT professionals an overall average 2.1% increase in salary growth, and these six roles are top of the list.</p>\n\n<h3>Business intelligence developer</h3>\n\n<p>BI developers are responsible for taking raw data and using it to identify ways to improve the business. It’s a role increasingly in demand as organizations implement AI to help process and analyze raw data, and BI developers are critical in providing analytic-driven insights. Relevant skills for the role include Agile Scrum, cloud data platforms, data analysis, data dashboards, data lake solutions, data modeling, ETL, and programming knowledge.</p>\n\n<p>BI developer jobs outpace the average tech salary by 3.3%, with a reported annual salary range of $112,000 to $160,500. — Robert Half</p>\n\n<h3>Data scientist</h3>\n\n<p><a href=\"https://www.cio.com/article/230532/what-is-a-data-scientist-a-key-data-analytics-role-and-a-lucrative-career.html?utm=hybrid_search\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Data scientists</a> are at the helm of developing solutions to help businesses manage, access, and secure large datasets. These IT pros work closely with data, managing multiple data sets across the organization, and merging them together to generate relevant reports. They’re focused on the optimization side of data storage, ensuring the organization collects the right data, stores it effectively, and that everyone has quick access to the data they need. It’s a role that requires experience with writing and developing algorithms to process large-scale data models, and presenting complex analyses of that data to stakeholders.</p>\n\n<p>Data scientist jobs outpace the average tech salary by 3.3%, with a reported annual salary range of $123,750 to $186,750. — Dice</p>\n\n<h3>Cybersecurity engineer</h3>\n\n<p>Whether organizations are looking to integrate AI into cybersecurity solutions or help prevent new sophisticated attacks that use AI to breach systems, security remains paramount as AI initiatives are implemented. Cybersecurity engineers help by designing, implementing, and monitoring effective security measures. These security pros are also tasked with working closely with IT teams across the organization and staying on top of all the latest security threats and vulnerabilities.</p>\n\n<p>Cybersecurity engineer jobs outpace the average tech salary by 3.1%, with a reported annual salary range of $120,750 to $194,750. — Dice</p>\n\n<h3>Network/cloud engineer</h3>\n\n<p>Network/cloud engineers are responsible for the design, implementation, and management of an organization’s cloud-based networks, and are tasked to oversee network management, virtualization and virtual LAN, WAN, TCP/IP, HTTP, network security, and integration of hybrid cloud and multi-cloud deployments. In this role, engineers are also focused on managing and resolving network and cloud issues as they arise.</p>\n\n<p>Network/cloud engineer jobs outpace the average tech salary by 3%, with a reported annual salary range of $112,750 to $159,250. — Dice</p>\n\n<h3>Software engineer</h3>\n\n<p>Software engineers design and create software programs and applications to suit business needs. It’s a role that requires cross-collaboration and communication skills, and the ability to work in a team environment. They’re also tasked with producing quality source code that’s well documented and organized, and then work closely with quality assurance to make sure software is properly tested. As more organizations build AI tools and software either for internal or external clients, software engineers are increasingly in demand.</p>\n\n<p>Software engineer jobs outpace the average tech salary by 3%, with a reported annual salary range of $111,500 to $179,000 per year. — Dice</p>\n\n<h3>AI/ML analyst</h3>\n\n<p>An AI/ML analyst is responsible for using AI and ML tools and technologies to analyze data and provide insights into the organization’s overall value and productivity. The role requires working closely across teams to develop, implement, and maintain AI and ML models that support complex business processes, solve business problems, and help drive decision-making in the organization.</p>\n\n<p>AI/ML analyst roles outpace the average tech salary by 2.9%, with a reported annual salary range of $121,250 to $174,000 per year. — Dice</p>\n</div></div></div></div>",
+  "summary": "The Robert Half 2027 Salary Guide reports that technology and IT salaries are becoming increasingly competitive as organizations look to hire professionals with specialized skills in data, AI, cybersecurity, and cloud modernization. Many companies have realized AI plans and now look for talent to oversee, maintain, and manage automation. \n\n Tech leaders were asked of their hiring plans for 2027, and 72% said they’re expecting to make more competitive offers, while 65% said they’re offering salaries above their planned range. But 92% said they’re willing to pay higher for AI skills. Overall, sp",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

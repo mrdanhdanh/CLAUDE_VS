@@ -1,0 +1,51 @@
+{
+  "id": "openai-c530ccf1",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Introducing GPT‑6.3 Astra",
+  "dek": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+  "category": "models",
+  "source": {
+    "id": "openai",
+    "name": "OpenAI News",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://openai.com/news/",
+    "tier": 1,
+    "feed": "https://openai.com/news/rss.xml"
+  },
+  "originalTitle": "Introducing GPT‑6.3 Astra",
+  "originalUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "author": "",
+  "publishedAt": "2026-12-11T19:00:00.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.933Z",
+  "readingMinutes": 1,
+  "wordCount": 12,
+  "sourceWordCount": 12,
+  "bodyHtml": "<p>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</p>",
+  "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-3c7b06af",
+  "untranslated": true,
+  "status": "raw",
+  "title": "EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전",
+  "dek": "유럽연합(EU)의 지원을 받아 개발 중인 독자 AI 모델 '유로파(EUROPA)'가 수개월 내 초기 버전을 선보일 예정이다. 유럽은 제조업 등 기존 강점 분야의 AI 도입에 집중해 왔지만, 산업 경쟁력과 기술 주권을 확보하려면 기반이 되는 최첨단 AI 모델 경쟁도 포기해서는 안 된다는 목소리가 커지고 있다.파이낸셜 타임스(FT)는 27일(현지시간) 이탈리아 AI 기업 도민(Domyn)이 주도하는 유로파…",
+  "category": "models",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "EU 독자 AI '유로파' 수개월 내 공개...미중 최첨단 모델 경쟁 도전",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218903",
+  "author": "임대준 기자",
+  "publishedAt": "2026-12-27T09:46:39.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.838Z",
+  "readingMinutes": 1,
+  "wordCount": 66,
+  "sourceWordCount": 66,
+  "bodyHtml": "<p>유럽연합(EU)의 지원을 받아 개발 중인 독자 AI 모델 '유로파(EUROPA)'가 수개월 내 초기 버전을 선보일 예정이다. 유럽은 제조업 등 기존 강점 분야의 AI 도입에 집중해 왔지만, 산업 경쟁력과 기술 주권을 확보하려면 기반이 되는 최첨단 AI 모델 경쟁도 포기해서는 안 된다는 목소리가 커지고 있다.파이낸셜 타임스(FT)는 27일(현지시간) 이탈리아 AI 기업 도민(Domyn)이 주도하는 유로파 컨소시엄이 독일의 '주피터(JUPITER)'를 비롯한 유럽의 슈퍼컴퓨터를 활용해 AI 모델을 학습 중이며, 수개월 내 초기 버전 공</p>",
+  "summary": "유럽연합(EU)의 지원을 받아 개발 중인 독자 AI 모델 '유로파(EUROPA)'가 수개월 내 초기 버전을 선보일 예정이다. 유럽은 제조업 등 기존 강점 분야의 AI 도입에 집중해 왔지만, 산업 경쟁력과 기술 주권을 확보하려면 기반이 되는 최첨단 AI 모델 경쟁도 포기해서는 안 된다는 목소리가 커지고 있다.파이낸셜 타임스(FT)는 27일(현지시간) 이탈리아 AI 기업 도민(Domyn)이 주도하는 유로파 컨소시엄이 독일의 '주피터(JUPITER)'를 비롯한 유럽의 슈퍼컴퓨터를 활용해 AI 모델을 학습 중이며, 수개월 내 초기 버전 공",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

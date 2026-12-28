@@ -1,0 +1,51 @@
+{
+  "id": "bloter-46e1a776",
+  "untranslated": true,
+  "status": "raw",
+  "title": "네이버·NHN·LG CNS 잇단 해킹…'고객의 고객'까지 뚫렸다",
+  "dek": "국내 주요 클라우드 사업자가 잇따라 해킹 피해를 보면서 대학과 금융·자동차 업계까지 보안 위협에 노출됐다. 네이버클라우드에서는 전국 100여 개 대학에 인공지능(AI) 플랫폼을 공급하는 기업의 인증 정보가 유출됐다. NHN클라우드에서 발생한 침해사고는 간편결제 서비스와 온라인 쇼핑몰 이용자의 개인정보 유출로 이어졌다.기업들이 정보기술(IT) 인프라와 서비스 운영을 외부에 맡기면서 클라우드 사업자 한 곳의…",
+  "category": "products",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "네이버·NHN·LG CNS 잇단 해킹…'고객의 고객'까지 뚫렸다",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682584",
+  "author": "강준혁 기자",
+  "publishedAt": "2026-12-28T09:23:37.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.252Z",
+  "readingMinutes": 1,
+  "wordCount": 64,
+  "sourceWordCount": 64,
+  "bodyHtml": "<p>국내 주요 클라우드 사업자가 잇따라 해킹 피해를 보면서 대학과 금융·자동차 업계까지 보안 위협에 노출됐다. 네이버클라우드에서는 전국 100여 개 대학에 인공지능(AI) 플랫폼을 공급하는 기업의 인증 정보가 유출됐다. NHN클라우드에서 발생한 침해사고는 간편결제 서비스와 온라인 쇼핑몰 이용자의 개인정보 유출로 이어졌다.기업들이 정보기술(IT) 인프라와 서비스 운영을 외부에 맡기면서 클라우드 사업자 한 곳의 침해사고가 고객사를 거쳐 그 서비스 이용자에게까지 영향을 미치고 있다. 계열사의 IT 인프라를 통합 관리하는 LG CNS에서도 침</p>",
+  "summary": "국내 주요 클라우드 사업자가 잇따라 해킹 피해를 보면서 대학과 금융·자동차 업계까지 보안 위협에 노출됐다. 네이버클라우드에서는 전국 100여 개 대학에 인공지능(AI) 플랫폼을 공급하는 기업의 인증 정보가 유출됐다. NHN클라우드에서 발생한 침해사고는 간편결제 서비스와 온라인 쇼핑몰 이용자의 개인정보 유출로 이어졌다.기업들이 정보기술(IT) 인프라와 서비스 운영을 외부에 맡기면서 클라우드 사업자 한 곳의 침해사고가 고객사를 거쳐 그 서비스 이용자에게까지 영향을 미치고 있다. 계열사의 IT 인프라를 통합 관리하는 LG CNS에서도 침",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

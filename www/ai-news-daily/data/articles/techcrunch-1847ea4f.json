@@ -1,0 +1,51 @@
+{
+  "id": "techcrunch-1847ea4f",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+  "dek": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+  "category": "society",
+  "source": {
+    "id": "techcrunch",
+    "name": "TechCrunch AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://techcrunch.com/category/artificial-intelligence/",
+    "tier": 1,
+    "feed": "https://techcrunch.com/category/artificial-intelligence/feed/"
+  },
+  "originalTitle": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+  "originalUrl": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+  "author": "Sarah Perez",
+  "publishedAt": "2026-12-22T15:45:15.000Z",
+  "ingestedAt": "2026-12-28T14:12:15.271Z",
+  "readingMinutes": 1,
+  "wordCount": 21,
+  "sourceWordCount": 21,
+  "bodyHtml": "<p>Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.</p>",
+  "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "us",
+  "lang": "en"
+}

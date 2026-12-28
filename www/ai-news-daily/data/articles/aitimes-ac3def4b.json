@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-ac3def4b",
+  "untranslated": true,
+  "status": "raw",
+  "title": "'클로드'로 미출시 게임 20분 만에 모방...인디 개발자 반발",
+  "dek": "유명 인터넷 방송인이 앤트로픽의 AI 모델 클로드를 이용해 한 인디 개발자가 1년 넘게 제작한 미출시 게임의 핵심 플레이 방식을 20분 만에 재현해 논란이 일고 있다. AI를 이용한 게임 제작이 쉬워지면서 출시 전 홍보를 위해 공개하는 체험판마저 모방에 악용될 수 있다는 지적이 나온다.톰스하드웨어에 따르면, 캐나다 출신 인터넷 방송인 펠릭스 렝옐(xQc)은 21일(현지시간) 킥(Kick) 생방송에서 인디 게임…",
+  "category": "products",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "'클로드'로 미출시 게임 20분 만에 모방...인디 개발자 반발",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218932",
+  "author": "박찬 기자",
+  "publishedAt": "2026-12-28T08:56:11.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.272Z",
+  "readingMinutes": 1,
+  "wordCount": 67,
+  "sourceWordCount": 67,
+  "bodyHtml": "<p>유명 인터넷 방송인이 앤트로픽의 AI 모델 클로드를 이용해 한 인디 개발자가 1년 넘게 제작한 미출시 게임의 핵심 플레이 방식을 20분 만에 재현해 논란이 일고 있다. AI를 이용한 게임 제작이 쉬워지면서 출시 전 홍보를 위해 공개하는 체험판마저 모방에 악용될 수 있다는 지적이 나온다.톰스하드웨어에 따르면, 캐나다 출신 인터넷 방송인 펠릭스 렝옐(xQc)은 21일(현지시간) 킥(Kick) 생방송에서 인디 게임 '베이스먼트 투 더 스카이(Basement to the Sky)'의 체험판을 바탕으로 유사 게임을 제작했다.원작은 일상적인</p>",
+  "summary": "유명 인터넷 방송인이 앤트로픽의 AI 모델 클로드를 이용해 한 인디 개발자가 1년 넘게 제작한 미출시 게임의 핵심 플레이 방식을 20분 만에 재현해 논란이 일고 있다. AI를 이용한 게임 제작이 쉬워지면서 출시 전 홍보를 위해 공개하는 체험판마저 모방에 악용될 수 있다는 지적이 나온다.톰스하드웨어에 따르면, 캐나다 출신 인터넷 방송인 펠릭스 렝옐(xQc)은 21일(현지시간) 킥(Kick) 생방송에서 인디 게임 '베이스먼트 투 더 스카이(Basement to the Sky)'의 체험판을 바탕으로 유사 게임을 제작했다.원작은 일상적인",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}

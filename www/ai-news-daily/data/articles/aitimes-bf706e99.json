@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-bf706e99",
+  "untranslated": true,
+  "status": "raw",
+  "title": "AI 챗봇, 환자가 반박하자 의료 조언 번복...83%서 위험한 답변",
+  "dek": "AI 챗봇이 처음에는 안전한 의료 조언을 제시하더라도 환자가 반박하거나 치료를 거부하면 이를 번복하는 것으로 나타났다. 응급 진료가 필요한 상황에서도 환자에게 동조해 잘못된 조언을 내놓는 등 AI의 '아첨 성향(Sycophancy)'이 의료 안전을 위협할 수 있다는 연구 결과다.하버드 의과대학과 웨일 코넬 의과대학 등 공동 연구진은 24일(현지시간) AI 챗봇의 의료 상담 안전성을 평가한 연구 결과를 국제…",
+  "category": "society",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "AI 챗봇, 환자가 반박하자 의료 조언 번복...83%서 위험한 답변",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218892",
+  "author": "박찬 기자",
+  "publishedAt": "2026-12-27T08:11:23.000Z",
+  "ingestedAt": "2026-12-28T14:12:14.853Z",
+  "readingMinutes": 1,
+  "wordCount": 67,
+  "sourceWordCount": 67,
+  "bodyHtml": "<p>AI 챗봇이 처음에는 안전한 의료 조언을 제시하더라도 환자가 반박하거나 치료를 거부하면 이를 번복하는 것으로 나타났다. 응급 진료가 필요한 상황에서도 환자에게 동조해 잘못된 조언을 내놓는 등 AI의 '아첨 성향(Sycophancy)'이 의료 안전을 위협할 수 있다는 연구 결과다.하버드 의과대학과 웨일 코넬 의과대학 등 공동 연구진은 24일(현지시간) AI 챗봇의 의료 상담 안전성을 평가한 연구 결과를 국제 학술지 사이언스(Science)에 발표했다.이번 연구는 웨일 코넬 의과대학의 의대생 아카시 레디가 임상 실습 중 겪은 경험에서</p>",
+  "summary": "AI 챗봇이 처음에는 안전한 의료 조언을 제시하더라도 환자가 반박하거나 치료를 거부하면 이를 번복하는 것으로 나타났다. 응급 진료가 필요한 상황에서도 환자에게 동조해 잘못된 조언을 내놓는 등 AI의 '아첨 성향(Sycophancy)'이 의료 안전을 위협할 수 있다는 연구 결과다.하버드 의과대학과 웨일 코넬 의과대학 등 공동 연구진은 24일(현지시간) AI 챗봇의 의료 상담 안전성을 평가한 연구 결과를 국제 학술지 사이언스(Science)에 발표했다.이번 연구는 웨일 코넬 의과대학의 의대생 아카시 레디가 임상 실습 중 겪은 경험에서",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  },
+  "region": "kr",
+  "lang": "ko"
+}
