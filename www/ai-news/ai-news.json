@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T09:22:37.160Z",
+  "generatedAt": "2026-12-29T09:06:42.119Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-28",
+    "since": "2026-11-29",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,177 +55,193 @@
   ],
   "articles": [
     {
+      "id": "dev-5400892",
+      "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
+      "summary": "A thank you to the people in my comments, and to DEV for creating this space. Also, one bot.   TL;DR:... — 37 reactions, 6 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
+      "category": "products",
+      "date": "2026-12-29",
+      "hot": true,
+      "score": 37,
+      "tags": [
+        "DEV.to",
+        "ai",
+        "ai",
+        "community"
+      ]
+    },
+    {
+      "id": "hn-51100819",
+      "title": "Reality TV in China Has a New Cast. AI Plays Everyone",
+      "summary": "Reality TV in China Has a New Cast. AI Plays Everyone — 3 points, 0 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.sixthtone.com/news/1019419",
+      "category": "products",
+      "date": "2026-12-29",
+      "hot": false,
+      "score": 3,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_geox"
+      ]
+    },
+    {
+      "id": "hn-51100747",
+      "title": "Antigravity: Sandboxed run command resets umask, creates world writable files",
+      "summary": "Antigravity: Sandboxed run command resets umask, creates world writable files — 3 points, 0 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://discuss.ai.google.dev/t/sandboxed-run-command-resets-umask-to-0000-creating-world-writable-files/219418",
+      "category": "products",
+      "date": "2026-12-29",
+      "hot": false,
+      "score": 3,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_eVeechu7"
+      ]
+    },
+    {
+      "id": "hn-51100570",
+      "title": "56% of startups ship /llms.txt, 86% miss security.txt, 48% don't enforce DMARC",
+      "summary": "56% of startups ship /llms.txt, 86% miss security.txt, 48% don't enforce DMARC — 3 points, 0 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.worknproof.online/reports/startup-security-ai-crawler-benchmark-2026",
+      "category": "safety",
+      "date": "2026-12-29",
+      "hot": false,
+      "score": 3,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_Vakra"
+      ]
+    },
+    {
+      "id": "hn-51100256",
+      "title": "AI traffic light system called NoTraffic brings traffic to a standstill",
+      "summary": "AI traffic light system called NoTraffic brings traffic to a standstill — 3 points, 1 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+      "category": "products",
+      "date": "2026-12-29",
+      "hot": false,
+      "score": 3,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_logxroot"
+      ]
+    },
+    {
       "id": "hntop-51080837",
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop — 1329 points, 373 comments on HN.",
+      "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop — 2996 points, 786 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://twitter.com/addyosmani/status/2137276318526148657",
       "category": "big-tech",
       "date": "2026-12-28",
       "hot": true,
-      "score": 1329,
+      "score": 2996,
       "tags": [
         "HN",
         "top"
       ]
     },
     {
-      "id": "hn-51083345",
+      "id": "hntop-51083345",
       "title": "I'm Exhausted",
-      "summary": "I&#x27;ll most likely end this post by blaming everything on AI, but I know very well that isn&#x27;t the case. Yes, a huge change is happening. I&#x27;ve been working in software for 15 years, and some habits need to ch — 157 points, 69 comments on HN.",
+      "summary": "I&#x27;ll most likely end this post by blaming everything on AI, but I know very well that isn&#x27;t the case. Yes, a huge change is happening. I&#x27;ve been working in software for 15 years, and some habits need to ch — 2051 points, 854 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com/item?id=51083345",
       "category": "products",
       "date": "2026-12-28",
       "hot": true,
-      "score": 157,
+      "score": 2051,
       "tags": [
         "HN",
-        "AI",
-        "story",
-        "author_eayurt"
+        "top"
       ]
     },
     {
-      "id": "hnoon-claudemd-skill-subagent-or-prompt-i-gave-claude-the-same-rul",
-      "title": "CLAUDE.md, Skill, Subagent or Prompt? I Gave Claude the Same Rules 6 Ways and Measured",
-      "summary": "I put one 5-step migration procedure and one always-on coding rule into CLAUDE.md, a skill, a subagent, the prompt, a CLAUDE.md + skill split, and nowhere, then ran 72 headless Cla — by Viktor Tr on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/claudemd-skill-subagent-or-prompt-i-gave-claude-the-same-rules-6-ways-and-measured",
-      "category": "products",
-      "date": "2026-12-28",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "claude-code",
-        "AI"
-      ]
-    },
-    {
-      "id": "hn-51083624",
-      "title": "YouTube's AI Rabbit Hole [Video]",
-      "summary": "YouTube's AI Rabbit Hole [Video] — 3 points, 0 comments on HN.",
+      "id": "hntop-51086611",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "summary": "Anthropic is stealing researchers' work and banning their accounts? — 1974 points, 571 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://www.youtube.com/watch?v=JN38JoH5Vec",
-      "category": "products",
+      "sourceUrl": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "category": "big-tech",
       "date": "2026-12-28",
-      "hot": false,
-      "score": 3,
+      "hot": true,
+      "score": 1974,
       "tags": [
         "HN",
-        "AI",
-        "story",
-        "author_rukshn"
+        "top"
       ]
     },
     {
-      "id": "hn-51083017",
-      "title": "Is it still worth spending years learning something when AI learns it faster?",
-      "summary": "I am an engineering student and I have been into robotics about 3 years. I am still learning, but lately i have been having a hard time committing to anything that takes years to good at it.<p>When i started, AI tools we — 3 points, 3 comments on HN.",
+      "id": "hntop-51093837",
+      "title": "Time to DeClaude",
+      "summary": "Time to DeClaude — 1671 points, 376 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51083017",
-      "category": "fun",
+      "sourceUrl": "https://de-claude.net/",
+      "category": "products",
       "date": "2026-12-28",
-      "hot": false,
-      "score": 3,
+      "hot": true,
+      "score": 1671,
       "tags": [
         "HN",
-        "AI",
-        "story",
-        "author_renanuya"
+        "top"
       ]
     },
     {
-      "id": "hnoon-venkata-tirupathi-raju-bhupathi-raju-redefines-machine-visio",
-      "title": "Venkata Tirupathi Raju Bhupathi Raju Redefines Machine Vision Through Registered Design Innovation",
-      "summary": "Explore Venkata Tirupathi Raju Bhupathi Raju’s UK-registered design for multi-stage image defect detection and predictive quality control. — by Sanya Kapoor on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/venkata-tirupathi-raju-bhupathi-raju-redefines-machine-vision-through-registered-design-innovation",
+      "id": "ax-2612.45343v1",
+      "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+      "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of log",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.45343v1",
+      "category": "self-improving",
+      "date": "2026-12-28",
+      "hot": true,
+      "score": 800,
+      "tags": [
+        "arXiv",
+        "paper",
+        "AI"
+      ]
+    },
+    {
+      "id": "dev-5388156",
+      "title": "Over 400 comments fixed my AI audit record",
+      "summary": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a... — 70 reactions, 68 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
       "category": "products",
       "date": "2026-12-27",
       "hot": true,
-      "score": 100,
+      "score": 70,
       "tags": [
-        "HackerNoon",
-        "registered-design-innovation",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-how-a-modern-prop-firm-checks-a-trader-before-funding-them",
-      "title": "How a Modern Prop Firm Checks a Trader Before Funding Them",
-      "summary": "How MassFunded's two-step evaluation, static drawdown limits and payout scaling check a trader before funding them. — by Mass Funded on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/how-a-modern-prop-firm-checks-a-trader-before-funding-them",
-      "category": "big-tech",
-      "date": "2026-12-27",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "trading",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-coding-agents-are-generalists-can-you-make-them-subject-matt",
-      "title": "Coding Agents Are Generalists: Can You Make Them Subject-Matter Experts?",
-      "summary": "AI coding agents excel at prototyping but struggle in production. Discover why they lack domain expertise and how production repositories can help. — by Yonatan Kagansky on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/coding-agents-are-generalists-can-you-make-them-subject-matter-experts",
-      "category": "products",
-      "date": "2026-12-27",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "artificial-intelligence",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-san-francisco-tribune-ranks-10-ai-infrastructure-companies-f",
-      "title": "San Francisco Tribune Ranks 10 AI Infrastructure Companies, From GPU Computing to Enterprise Context",
-      "summary": "San Francisco Tribune ranks 10 AI infrastructure companies spanning GPU computing, model deployment, vector databases, and enterprise context. — by Kevin John on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/san-francisco-tribune-ranks-10-ai-infrastructure-companies-from-gpu-computing-to-enterprise-context",
-      "category": "products",
-      "date": "2026-12-27",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "ai-infrastructure",
-        "AI"
-      ]
-    },
-    {
-      "id": "hnoon-metas-muse-charm-is-a--299-exercise-in-redundancy",
-      "title": "Meta’s Muse Charm Is a $299 Exercise in Redundancy",
-      "summary": "Meta's $299 Muse Charm exposes the limitations of dedicated AI gadgets, from usability and privacy concerns to competition from smartphones. — by Geek on record on HackerNoon.",
-      "source": "HackerNoon",
-      "sourceUrl": "https://hackernoon.com/metas-muse-charm-is-a-$299-exercise-in-redundancy",
-      "category": "big-tech",
-      "date": "2026-12-27",
-      "hot": true,
-      "score": 100,
-      "tags": [
-        "HackerNoon",
-        "meta-ai",
-        "AI"
+        "DEV.to",
+        "ai",
+        "ai",
+        "discuss"
       ]
     },
     {
       "id": "hntop-51061881",
       "title": "Tell HN: Everyone is building something and no one is using anything",
-      "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using  — 1858 points, 1333 comments on HN.",
+      "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using  — 1892 points, 1365 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://news.ycombinator.com/item?id=51061881",
       "category": "safety",
       "date": "2026-12-26",
       "hot": true,
-      "score": 1858,
+      "score": 1892,
       "tags": [
         "HN",
         "top"
@@ -234,13 +250,13 @@
     {
       "id": "hntop-51062875",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later — 1182 points, 469 comments on HN.",
+      "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later — 1201 points, 476 comments on HN.",
       "source": "Hacker News",
       "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "category": "products",
       "date": "2026-12-26",
       "hot": true,
-      "score": 1182,
+      "score": 1201,
       "tags": [
         "HN",
         "top"
@@ -249,7 +265,7 @@
     {
       "id": "dev-5357033",
       "title": "Free Coffee for Anyone Who Doesn't Ask",
-      "summary": "At 9 PM on Christmas Eve, Dennis had a window seat, total confidence and no coffee. The confidence... — 62 reactions, 30 comments on DEV.to.",
+      "summary": "At 9 PM on Christmas Eve, Dennis had a window seat, total confidence and no coffee. The confidence... — 62 reactions, 33 comments on DEV.to.",
       "source": "DEV.to",
       "sourceUrl": "https://dev.to/thethirdcup/free-coffee-for-anyone-who-doesnt-ask-2d1e",
       "category": "products",
@@ -279,34 +295,17 @@
         "opensource",
         "discuss"
       ]
-    },
-    {
-      "id": "dev-5362533",
-      "title": "We're Using StoreString on the Wire Here",
-      "summary": "Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-safe agent checkpoints and wire logs. — 15 reactions, 35 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051",
-      "category": "products",
-      "date": "2026-12-25",
-      "hot": false,
-      "score": 15,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "smalltalk",
-        "ai"
-      ]
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-28T09:22:37.160Z",
+    "fetchedAt": "2026-12-29T09:06:42.119Z",
     "topic": "AI",
     "total": 15,
-    "hot": 12,
+    "hot": 11,
     "sources": [
+      "DEV.to",
       "Hacker News",
-      "HackerNoon",
-      "DEV.to"
+      "arXiv"
     ]
   }
 }
