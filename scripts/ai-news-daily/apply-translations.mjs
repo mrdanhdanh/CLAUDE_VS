@@ -54,6 +54,9 @@ import {
 import { localizeImages } from './extract.mjs';
 import { analyzeSubject, buildIllustration } from './illustrate.mjs';
 import { CATEGORIES, LANG_NAMES, SOURCES } from './sources.mjs';
+import {
+  applyFullContent, buildErrorEntry, describeFullError, isFullContent, loadFullContent, rawSummaryFromArticle,
+} from './full-content.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..', '..');
@@ -295,9 +298,10 @@ function rebuildRawMeta(list, previous, nowIso, overrides = {}) {
     languages,
     regions,
     sources: sourceIds.length,
-    withBody: countBy('feed'),
+    withBody: countBy('feed') + countBy('page'),
     summaryOnly: countBy('summary'),
     noContent: countBy('none'),
+    errorCount: Number.isFinite(overrides.errorCount) ? overrides.errorCount : (Number.isFinite(prev.errorCount) ? prev.errorCount : 0),
     untranslated: true,
     disclaimer: prev.disclaimer || 'Toàn bộ bài trong kho gốc được lưu nguyên văn, chưa qua dịch máy.',
     backfilledAt: prev.backfilledAt || nowIso,
@@ -316,6 +320,7 @@ async function printStatus() {
   const manifest = await readJson(MANIFEST_PATH, null);
   if (!manifest) throw new Error('manifest.json not found');
   const raw = Array.isArray(manifest.rawArticles) ? manifest.rawArticles : [];
+  const errors = Array.isArray(manifest.errorArticles) ? manifest.errorArticles : [];
   const rawMeta = manifest.raw || {};
   const translated = Array.isArray(manifest.articles) ? manifest.articles : [];
   const promoted = translated.filter((a) => a.translation && a.translation.mode === 'chat');
@@ -325,7 +330,16 @@ async function printStatus() {
   console.log(`AI Thời Đại — tiến độ dịch trong chat`);
   console.log(`  Bài đã dịch (tổng): ${translated.length} (13 gốc + ${promoted.length} từ kho gốc)`);
   console.log(`  Kho gốc đợt đầu: ${originalCount} · đã get thêm: ${addedCount} · tổng từng có: ${archiveTotal}`);
-  console.log(`  Danh sách chờ còn lại: ${raw.length}/${archiveTotal} chưa dịch · đã dịch & xóa khỏi chờ: ${rawMeta.translatedCount || 0}`);
+  console.log(`  Danh sách chờ còn lại: ${raw.length}/${archiveTotal} chưa dịch · đã dịch & xóa khỏi chờ: ${rawMeta.translatedCount || 0} · danh sách lỗi: ${errors.length}`);
+  console.log('  Quy tắc: không lấy được đủ nội dung bài gốc → KHÔNG dịch, chuyển sang danh sách lỗi (kiểm tra lại sau bằng fetch-full.mjs --retry-errors).');
+  if (errors.length) {
+    console.log(`  Danh sách lỗi (${errors.length}):`);
+    for (const entry of errors.slice(0, 20)) {
+      const err = entry.error || {};
+      console.log(`    ⚠️  ${String(entry.id).padEnd(26)} ${String(entry.lang || '').padEnd(3)} ${String(entry.publishedAt || '').slice(0, 10)} attempts=${err.attempts || 1} ${String(err.reason || '').slice(0, 90)}`);
+    }
+    if (errors.length > 20) console.log(`    … và ${errors.length - 20} bài khác (xem manifest.errorArticles)`);
+  }
   const byLang = {};
   for (const a of raw) byLang[a.lang] = (byLang[a.lang] || 0) + 1;
   console.log(`  Còn theo ngôn ngữ: ${Object.entries(byLang).sort().map(([k, v]) => `${k} ${v}`).join(' · ')}`);
@@ -354,6 +368,7 @@ async function applyBatch(options, log, verboseLog) {
   state.seen = state.seen || {};
 
   const rawList = [...manifest.rawArticles];
+  let errorList = Array.isArray(manifest.errorArticles) ? [...manifest.errorArticles] : [];
   let translated = [...manifest.articles];
   let rawMeta = manifest.raw ? { ...manifest.raw } : {};
   // Snapshot the archive totals once (756 stories, 28 sources, 6 languages) so
@@ -368,10 +383,11 @@ async function applyBatch(options, log, verboseLog) {
   }
   rawMeta.addedCount = Number.isFinite(rawMeta.addedCount) ? rawMeta.addedCount : 0;
   rawMeta.translatedCount = Number.isFinite(rawMeta.translatedCount) ? rawMeta.translatedCount : 0;
-  // Track three independent counters: initial archive (originalCount, fixed),
-  // stories appended by later get runs (addedCount) and stories promoted out of
-  // the waiting list by this script (translatedCount). Invariant:
-  //   rawArticles.length + translatedCount === originalCount + addedCount
+  // Track independent counters: initial archive (originalCount, fixed),
+  // stories appended by later get runs (addedCount), stories promoted out of
+  // the waiting list (translatedCount) and stories moved to the error list
+  // (full content unavailable — never translated). Invariant:
+  //   rawArticles.length + translatedCount + errorCount === originalCount + addedCount
   const baseOriginalCount = rawMeta.originalCount;
   const baseAddedCount = rawMeta.addedCount;
   const baseTranslatedCount = rawMeta.translatedCount;
@@ -380,8 +396,10 @@ async function applyBatch(options, log, verboseLog) {
   const nowIso = now.toISOString();
   const batch = options.batch || null;
 
-  const results = { applied: [], updated: [], failed: [], rawRemoved: 0 };
+  const results = { applied: [], updated: [], failed: [], movedToError: [], rawRemoved: 0 };
   const seenUpdates = new Map();
+  let errorsMoved = 0;
+  let rawEnriched = 0;
 
   for (const payload of options.articles) {
     const id = String(payload && payload.id || '').trim();
@@ -407,6 +425,57 @@ async function applyBatch(options, log, verboseLog) {
         base = existingTranslated;
       } else {
         throw new Error('id not found in raw archive or translated articles');
+      }
+
+      // RULE: never translate a story whose full content is unavailable. Before
+      // promoting a raw story, make sure it has full content (fetch the source
+      // page via extractArticle if needed). If that fails for any reason, move
+      // the story out of the waiting list into the error list (manifest
+      // .errorArticles) and refuse the translation.
+      if (isPromotion && !isFullContent(base)) {
+        try {
+          const res = await loadFullContent(base, { log: verboseLog });
+          const enriched = applyFullContent(base, res, nowIso);
+          if (!options.dryRun) {
+            await writeJsonAtomic(articlePath, enriched);
+            rawList[rawIndex] = rawSummaryFromArticle(enriched);
+            rawEnriched += 1;
+          }
+          base = enriched;
+          verboseLog(`    ↳ full content: ${res.textLength} chars (${res.usedFeedContent ? 'feed' : 'page'})`);
+        } catch (error) {
+          const info = describeFullError(error);
+          if (!options.dryRun) {
+            const existingErr = errorList.find((entry) => entry.id === id) || null;
+            const errorEntry = buildErrorEntry({ ...rawList[rawIndex] }, info, nowIso, existingErr);
+            rawList.splice(rawIndex, 1);
+            if (existingErr) errorList = errorList.map((entry) => (entry.id === id ? errorEntry : entry));
+            else errorList.push(errorEntry);
+            await writeJsonAtomic(articlePath, { ...base, status: 'error', fetchError: { ...errorEntry.error } });
+            const urlKey = canonicalUrl(base.originalUrl);
+            let seenKey = null;
+            for (const [key, entry] of Object.entries(state.seen)) {
+              if (entry && (entry.articleId === id || canonicalUrl(entry.url || key) === urlKey)) { seenKey = key; break; }
+            }
+            const prevSeen = seenKey ? state.seen[seenKey] : {};
+            state.seen[seenKey || urlKey] = {
+              ...prevSeen,
+              url: prevSeen.url || base.originalUrl,
+              titleKey: prevSeen.titleKey || titleKey(base.originalTitle || base.title),
+              sourceId: prevSeen.sourceId || (base.source && base.source.id),
+              firstSeenAt: prevSeen.firstSeenAt || base.ingestedAt || nowIso,
+              status: 'error',
+              articleId: id,
+              untranslated: true,
+              publishedAt: prevSeen.publishedAt || base.publishedAt,
+              error: { stage: 'fetch-full', code: info.code, reason: info.reason, attempts: errorEntry.error.attempts },
+              lastErrorAt: nowIso,
+            };
+            errorsMoved += 1;
+          }
+          results.movedToError.push({ id, reason: info.reason, dryRun: options.dryRun });
+          throw new Error(`cannot obtain full content (${info.reason}) — ${options.dryRun ? 'would move to' : 'moved to'} error list`);
+        }
       }
 
       const title = tidyText(payload.title);
@@ -535,6 +604,7 @@ async function applyBatch(options, log, verboseLog) {
           originalCount: baseOriginalCount,
           addedCount: baseAddedCount,
           translatedCount: baseTranslatedCount + results.rawRemoved,
+          errorCount: errorList.length,
         });
         translated = [summary, ...translated.filter((entry) => entry.id !== id)];
         const urlKey = canonicalUrl(article.originalUrl);
@@ -573,7 +643,7 @@ async function applyBatch(options, log, verboseLog) {
   }
 
   if (options.dryRun) return results;
-  if (results.applied.length === 0 && results.updated.length === 0) {
+  if (results.applied.length === 0 && results.updated.length === 0 && errorsMoved === 0 && rawEnriched === 0) {
     log('No articles changed — manifest/state untouched.');
     return results;
   }
@@ -584,6 +654,7 @@ async function applyBatch(options, log, verboseLog) {
       originalCount: baseOriginalCount,
       addedCount: baseAddedCount,
       translatedCount: baseTranslatedCount + results.rawRemoved,
+      errorCount: errorList.length,
     });
   }
   const rawLangs = rawMeta ? rawMeta.languages : [...new Set(rawList.map((a) => a.lang))].sort();
@@ -597,6 +668,7 @@ async function applyBatch(options, log, verboseLog) {
     languages: [...new Set(translated.map((a) => a.source && a.source.lang).filter(Boolean))].sort(),
     regionsCovered: [...new Set(translated.map((a) => a.region || (a.source && a.source.region)).filter(Boolean))].sort(),
     rawArticles: rawList.length,
+    errorArticles: errorList.length,
     totalItems: translated.length + rawList.length,
     rawLanguages: rawLangs,
     rawRegions,
@@ -604,6 +676,7 @@ async function applyBatch(options, log, verboseLog) {
 
   manifest.articles = translated;
   manifest.rawArticles = rawList;
+  manifest.errorArticles = errorList;
   manifest.raw = rawMeta;
   manifest.stats = stats;
   manifest.generatedAt = nowIso;
@@ -611,8 +684,8 @@ async function applyBatch(options, log, verboseLog) {
   await writeJsonAtomic(STATE_PATH, state);
 
   const remaining = rawList.length;
-  log(`\nDone · promoted ${results.applied.filter((x) => x.mode === 'promote').length} · updated ${results.updated.length} · failed ${results.failed.length}`);
-  log(`  Translated total: ${translated.length} · waiting list remaining: ${remaining}/${baseArchiveTotal} · batch: ${batch || '(none)'}`);
+  log(`\nDone · promoted ${results.applied.filter((x) => x.mode === 'promote').length} · updated ${results.updated.length} · failed ${results.failed.length} · moved to error list ${errorsMoved} · raw enriched ${rawEnriched}`);
+  log(`  Translated total: ${translated.length} · waiting list remaining: ${remaining}/${baseArchiveTotal} · error list: ${errorList.length} · batch: ${batch || '(none)'}`);
   return results;
 }
 
@@ -638,6 +711,10 @@ async function run() {
   if (results.failed.length) {
     log(`\nFailed (${results.failed.length}):`);
     for (const f of results.failed) log(`  - ${f.id}: ${f.reason}`);
+    if (results.movedToError && results.movedToError.length) {
+      log(`\nMoved to error list (${results.movedToError.length}) — không dịch, kiểm tra lại sau bằng fetch-full.mjs --retry-errors:`);
+      for (const m of results.movedToError) log(`  - ${m.id}: ${m.reason}${m.dryRun ? ' (dry-run)' : ''}`);
+    }
     process.exitCode = 1;
   }
 }

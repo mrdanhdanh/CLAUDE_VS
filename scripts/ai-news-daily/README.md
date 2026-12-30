@@ -44,7 +44,7 @@ node scripts/ai-news-daily/ingest-raw.mjs --reindex    # chỉ dựng lại mani
 | `--reindex` | — | Không quét feed; đọc `data/articles/*.json` có `untranslated: true` để dựng lại `rawArticles`/`raw` |
 
 - Lọc AI (nguồn `aiOnly` giữ nguyên), dedupe URL/titleKey, bỏ mọi thứ đã có trong `state.seen` (kể cả bài đã dịch, bỏ qua vì paywall hay lỗi) → chạy lại không nhân đôi và không bao giờ gọi Google Translate cho bài trong kho gốc.
-- Mỗi bài lưu `data/articles/<id>.json`: `untranslated: true`, `translation.status: 'pending'`, `translation.engine: null`, `region`, `lang`, `originalUrl`, `publishedAt`, `bodyHtml` (HTML feed đã sanitize; nếu thiếu thân thì dùng tóm tắt, ghi `contentSource: 'feed' | 'summary' | 'none'`), **không có `illustration`/ảnh local**.
+- Mỗi bài lưu `data/articles/<id>.json`: `untranslated: true`, `translation.status: 'pending'`, `translation.engine: null`, `region`, `lang`, `originalUrl`, `publishedAt`, `bodyHtml` (HTML feed đã sanitize; nếu thiếu thân thì dùng tóm tắt, ghi `contentSource: 'feed' | 'summary' | 'none'`; sau khi `fetch-full` tải đủ trang gốc → `contentSource: 'page'` + `extraction.fullText: true`), **không có `illustration`/ảnh local**.
 - `manifest.rawArticles[]` giữ summary gọn cho trang chủ (id, title, dek, category, source rút gọn, url, publishedAt, region, lang, contentSource, translation status). `manifest.raw` giữ metadata kho (`windowDays`, `cutoff`, `from`, `to`, `count`, `languages`, `regions`, `sources`, `withBody`, `summaryOnly`, `noContent`, `backfilledAt`). `manifest.articles` (bài dịch) và `manifest.edition` không đổi; `manifest.stats` thêm `rawArticles`, `totalItems`, `rawLanguages`, `rawRegions` và tính `activeSources` trên cả hai kho.
 - `state.seen[url]` ghi `status: 'raw'`, `articleId`, `untranslated: true`; `state.rawBackfillAt` + một entry `mode: 'raw-backfill'` trong `state.runs` (giữ 30 run gần nhất). `state.lastScanAt` của ấn phẩm dịch không bị đổi.
 - `pipeline.mjs` (bản dịch) tự "chữa" `state.seen` từ `manifest.rawArticles`, bỏ qua bài `raw`, và giữ nguyên `rawArticles`/`raw` khi ghi manifest — không làm mất kho gốc ở lần chạy sau.
@@ -56,12 +56,15 @@ node scripts/ai-news-daily/ingest-raw.mjs --reindex    # chỉ dựng lại mani
 - Không có key → Google Translate endpoint miễn phí (dịch theo block HTML, giữ bố cục ảnh/heading/list).
 - **Nghiên cứu công cụ dịch chính xác hơn Google Translate (2026)** — benchmark WMT26/Intento/Alconost, so sánh Claude, Gemini, Qwen-MT, DeepL, Hy-MT3 và đề xuất harness (ngữ cảnh bài, glossary, QA 2–3 bước, bộ vàng): `.agent/plans/ai-news-daily/translation-tools-research.md` (chưa tích hợp).
 
-## Dịch dần trong chat (`apply-translations.mjs`)
+## Dịch dần trong chat (`apply-translations.mjs` + `fetch-full.mjs`)
 
 Phương án đang dùng (chốt 28/12/2026, xem mục 9 báo cáo nghiên cứu): dịch **từng lô thủ công trong phiên chat OpenCode** bằng model miễn phí (hiện tại DeepSeek V4.1 Flash 1214 Free), không gọi translator tự động, không cần API key.
 
 ```bash
-node scripts/ai-news-daily/apply-translations.mjs --status                                    # tiến độ + gợi ý bài kế tiếp
+node scripts/ai-news-daily/apply-translations.mjs --status                                    # tiến độ + gợi ý bài kế tiếp + danh sách lỗi
+node scripts/ai-news-daily/fetch-full.mjs --id <id>[,<id>]                                    # lấy đủ nội dung bài gốc trước khi dịch (bài lỗi → thử lại)
+node scripts/ai-news-daily/fetch-full.mjs --retry-errors                                      # thử lại toàn bộ danh sách lỗi
+node scripts/ai-news-daily/fetch-full.mjs --status                                            # xem danh sách chờ + danh sách lỗi
 npm run news:apply-translations -- --input <batch.json> --dry-run --verbose                    # kiểm tra trước
 npm run news:apply-translations -- --input <batch.json> --verbose                              # áp vào site
 ```
@@ -70,9 +73,19 @@ npm run news:apply-translations -- --input <batch.json> --verbose               
 - Mỗi bài: phải là bài gốc (`untranslated: true`) hoặc bài đã dịch `mode: 'chat'` (cập nhật lại); **chặn ghi đè** 13 bài legacy của pipeline; thân tối thiểu 40 ký tự và ≥ 35% độ dài bài gốc; phải giữ đủ link `<a href>` gốc; ảnh trong bản dịch phải có trong bài gốc; HTML qua allowlist `sanitizeBodyHtml`.
 - Script tải ảnh gốc về `assets/originals/<id>/` (tối đa 24, lỗi/quá 6MB thì giữ URL gốc), dựng minh họa chủ đề `assets/illustrations/<id>.svg` bằng `illustrate.mjs`, ghi `data/articles/<id>.json` (`translation.mode: 'chat'`, `engine`, `batch`, `translatedBlocks`, `disclaimer`), chuyển bài khỏi `manifest.rawArticles` sang `manifest.articles` (cùng `id`), cập nhật `raw.*` (giữ mốc gốc `originalCount: 756`, `originalSources: 28`, `originalSourceIds`, `originalLanguages`, `originalRegions`; tăng `translatedCount`) và `state.seen[url]` (`raw` → `published`, thêm `promotedAt`, `promotedBatch`, bỏ `untranslated`). `edition.number` và `state.runs` giữ nguyên.
 - Cờ: `--dry-run`, `--no-images`, `--engine <tên>`, `--batch <tên>`, `--status`, `--verbose`.
-- Ba bộ đếm trong `manifest.raw`: `originalCount` (756, đợt backfill đầu — cố định), `addedCount` (bài mới do các lần get sau thêm vào danh sách chờ) và `translatedCount` (bài đã dịch & xóa khỏi chờ). Bất biến: **`rawArticles.length + translatedCount === originalCount + addedCount`**; `stats.totalItems === archiveTotal + 13`.
+- Ba bộ đếm trong `manifest.raw`: `originalCount` (756, đợt backfill đầu — cố định), `addedCount` (bài mới do các lần get sau thêm vào danh sách chờ), `translatedCount` (bài đã dịch & xóa khỏi chờ) và `errorCount` (bài trong danh sách lỗi — không dịch). Bất biến: **`rawArticles.length + translatedCount + errorCount === originalCount + addedCount`**; `stats.totalItems === archiveTotal + 13 - errorCount`.
 - Test kho gốc kiểm tra bất biến này (không còn assert `rawArticles.length ≥ 700` hay `totalItems === 769` cố định).
-- **Quy trình lặp:** (1) get bài mới bằng `npm run news:raw -- --days 90 --max-items 350` (hoặc `news:raw:dry` xem trước) — append bài mới vào danh sách chờ `rawArticles`, tăng `addedCount`, giữ nguyên mốc gốc `originalCount`/`originalSourceIds`/`originalLanguages`; (2) dịch dần từng lô trong chat rồi áp bằng `apply-translations.mjs` — bài đã dịch bị **xóa khỏi danh sách chờ** và chuyển sang `articles`, tăng `translatedCount`; (3) `state.seen` giữ cả bài đã dịch (`published`) nên lần get sau không bao giờ đưa lại bài đã dịch vào danh sách chờ (dedupe theo URL + titleKey). Feed có summary rỗng/placeholder (`·`, `-`…) được xếp `contentSource: 'none'` (chỉ tiêu đề) thay vì tạo thân `<p>·</p>`.
+- **Quy tắc đủ nội dung trước khi dịch (bắt buộc):** chỉ dịch bài đã có **đủ nội dung** (`extraction.fullText === true`, lấy bằng `extractArticle` — trang gốc qua Readability hoặc feed đủ dài). Nếu **không thể lấy đủ nội dung vì bất kỳ lý do gì** (feed chỉ có tiêu đề/tóm tắt, tải trang lỗi, paywall/login, thân quá ngắn…) thì **KHÔNG dịch** — bài bị gỡ khỏi danh sách chờ `rawArticles`, chuyển sang **danh sách lỗi** `manifest.errorArticles` (`error: { stage: 'fetch-full', code, reason, attempts, firstFailedAt, lastAttemptAt }`), JSON bài gốc có `status: 'error'` + `fetchError`, `state.seen[url].status = 'error'` (vẫn `untranslated: true`, không bao giờ bị get lại). Kiểm tra lại sau bằng `fetch-full.mjs --retry-errors` hoặc `--id <id>`: thành công → bài trở lại danh sách chờ với đủ nội dung; thất bại → tăng `attempts`, cập nhật lý do.
+
+```bash
+node scripts/ai-news-daily/fetch-full.mjs --status                  # xem danh sách chờ + danh sách lỗi
+node scripts/ai-news-daily/fetch-full.mjs --id <id>[,<id>]          # lấy đủ nội dung trước khi dịch (bài lỗi → thử lại)
+node scripts/ai-news-daily/fetch-full.mjs --retry-errors            # thử lại toàn bộ danh sách lỗi
+npm run news:fetch-full -- --id <id> --dry-run --verbose            # xem trước, không ghi file
+```
+
+- `apply-translations.mjs` tự kiểm tra quy tắc này trước khi promote: bài chưa có `extraction.fullText` → tự gọi `extractArticle` để lấy đủ nội dung; nếu fetch thất bại → chuyển bài sang danh sách lỗi và từ chối bản dịch (`failed`). Nếu lấy được đủ nội dung nhưng bản dịch quá ngắn so với bài đầy đủ (check 35%) → chỉ báo `failed`, bài vẫn ở danh sách chờ (đã enrich, dịch lại từ bản đầy đủ). `--status` in thêm danh sách lỗi + lý do.
+- **Quy trình lặp:** (1) get bài mới bằng `npm run news:raw -- --days 90 --max-items 350` (hoặc `news:raw:dry` xem trước) — append bài mới vào danh sách chờ `rawArticles`, tăng `addedCount`, giữ nguyên mốc gốc `originalCount`/`originalSourceIds`/`originalLanguages`; (2) trước khi dịch một bài, chạy `fetch-full.mjs --id <id>` (hoặc để `apply-translations.mjs` tự lấy); không đủ nội dung → danh sách lỗi, không dịch; (3) dịch dần từng lô trong chat rồi áp bằng `apply-translations.mjs` — bài đã dịch bị **xóa khỏi danh sách chờ** và chuyển sang `articles`, tăng `translatedCount`; (4) `state.seen` giữ cả bài đã dịch (`published`), bài chờ (`raw`) và bài lỗi (`error`) nên lần get sau không bao giờ đưa lại các bài này vào danh sách chờ (dedupe theo URL + titleKey). Feed có summary rỗng/placeholder (`·`, `-`…) được xếp `contentSource: 'none'` (chỉ tiêu đề) thay vì tạo thân `<p>·</p>`.
 
 ## Nguồn & paywall (`sources.mjs`, `access.mjs`, `extract.mjs`)
 
@@ -89,9 +102,9 @@ npm run news:apply-translations -- --input <batch.json> --verbose               
 ## Dữ liệu xuất ra
 
 ```
-www/ai-news-daily/data/manifest.json           # metadata + articles (dịch) + rawArticles (gốc chưa dịch) + raw + stats + edition
-www/ai-news-daily/data/state.json              # lastScanAt + rawBackfillAt + seen (url/titleKey/status/reason) + runs
-www/ai-news-daily/data/articles/<id>.json      # bài dịch (illustration subject) HOẶC bài gốc (untranslated: true)
+www/ai-news-daily/data/manifest.json           # metadata + articles (dịch) + rawArticles (gốc chờ dịch) + errorArticles (lỗi chưa đủ nội dung, không dịch) + raw + stats + edition
+www/ai-news-daily/data/state.json              # lastScanAt + rawBackfillAt + seen (url/titleKey/status raw|published|error/reason) + runs
+www/ai-news-daily/data/articles/<id>.json      # bài dịch (illustration subject) HOẶC bài gốc (untranslated: true; bài lỗi có fetchError)
 www/ai-news-daily/assets/illustrations/<id>.svg  # chỉ cho bài dịch
 www/ai-news-daily/assets/originals/<id>/...      # chỉ cho bài dịch
 ```

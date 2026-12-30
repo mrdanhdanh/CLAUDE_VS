@@ -602,11 +602,15 @@ test.describe('AI Thời Đại — data guarantees', () => {
     // by the translated pipeline.
     const rawArticles = (manifest as any).rawArticles as any[];
     expect(Array.isArray(rawArticles), 'manifest.rawArticles array').toBe(true);
+    const errorArticles = Array.isArray((manifest as any).errorArticles) ? (manifest as any).errorArticles as any[] : [];
+    const errorCount = errorArticles.length;
     // The 3-month archive started at 756 raw stories (28 sources, 6 languages).
     // Translating in chat promotes stories from rawArticles into articles (they
-    // leave the waiting list) and later get runs append new stories (addedCount),
-    // so the stable invariant is:
-    //   rawArticles.length + raw.translatedCount === raw.originalCount + raw.addedCount
+    // leave the waiting list), stories whose full content cannot be obtained
+    // move from the waiting list to the error list (manifest.errorArticles,
+    // never translated) and later get runs append new stories (addedCount), so
+    // the stable invariant is:
+    //   rawArticles.length + raw.translatedCount + errorCount === raw.originalCount + raw.addedCount
     expect(manifest.raw?.untranslated).toBe(true);
     expect(manifest.raw?.windowDays).toBe(90);
     expect(manifest.raw?.originalCount, 'archive original size').toBe(756);
@@ -619,14 +623,16 @@ test.describe('AI Thời Đại — data guarantees', () => {
     expect(manifest.raw.originalSourceIds.length).toBe(28);
     for (const s of manifest.sources) expect(manifest.raw.originalSourceIds, `archive covered ${s.id}`).toContain(s.id);
     for (const lang of ['en', 'de', 'es', 'ja', 'ko', 'zh']) expect(manifest.raw?.originalLanguages, `archive original language ${lang}`).toContain(lang);
-    expect(manifest.raw?.translatedCount, 'raw stories promoted by in-chat translation').toBe(archiveTotal - rawArticles.length);
+    expect(manifest.raw?.errorCount ?? 0, 'raw.errorCount mirrors manifest.errorArticles').toBe(errorCount);
+    expect(manifest.stats.errorArticles ?? 0, 'stats.errorArticles mirrors manifest.errorArticles').toBe(errorCount);
+    expect(manifest.raw?.translatedCount, 'raw stories promoted by in-chat translation').toBe(archiveTotal - rawArticles.length - errorCount);
     expect(rawArticles.length, 'waiting list still has untranslated stories').toBeGreaterThan(0);
     expect(manifest.raw?.count).toBe(rawArticles.length);
     expect(manifest.stats.rawArticles).toBe(rawArticles.length);
     expect(manifest.stats.totalArticles).toBe(manifest.articles.length);
     expect(manifest.stats.totalItems).toBe(manifest.articles.length + rawArticles.length);
-    expect(manifest.stats.totalItems).toBe(archiveTotal + 13);
-    expect(Object.keys(state.seen).length).toBeGreaterThanOrEqual(manifest.articles.length + rawArticles.length);
+    expect(manifest.stats.totalItems).toBe(archiveTotal + 13 - errorCount);
+    expect(Object.keys(state.seen).length).toBeGreaterThanOrEqual(manifest.articles.length + rawArticles.length + errorCount);
 
     const backfilledMs = new Date(manifest.raw?.backfilledAt).getTime();
     expect(Number.isNaN(backfilledMs), 'raw.backfilledAt timestamp').toBe(false);
@@ -664,7 +670,7 @@ test.describe('AI Thời Đại — data guarantees', () => {
       expect(full.illustration, `${article.id} raw has no generated illustration`).toBeUndefined();
       expect(full.extraction?.localImages ?? 0, `${article.id} no local image copies`).toBe(0);
       expect(fs.existsSync(path.join(process.cwd(), SITE, 'assets', 'illustrations', `${article.id}.svg`)), `${article.id} no illustration SVG`).toBe(false);
-      if (article.contentSource === 'feed') expect(full.bodyHtml.length, `${article.id} feed body content`).toBeGreaterThan(60);
+      if (article.contentSource === 'feed' || article.contentSource === 'page') expect(full.bodyHtml.length, `${article.id} feed/page body content`).toBeGreaterThan(60);
       else if (article.contentSource === 'summary') {
         expect(full.bodyHtml.length, `${article.id} summary body content`).toBeGreaterThan(8);
         expect(full.bodyHtml, `${article.id} summary body fallback`).toContain('<p>');
@@ -680,6 +686,31 @@ test.describe('AI Thời Đại — data guarantees', () => {
     const rawSeen = Object.values(state.seen).filter((v: any) => v.status === 'raw') as any[];
     expect(rawSeen.length, 'state.seen marks raw stories with status raw').toBe(rawArticles.length);
     for (const entry of rawSeen) expect(entry.untranslated, `${entry.articleId} seen untranslated`).toBe(true);
+
+    // Error list: stories whose full content could not be obtained are NOT
+    // translated — they leave the waiting list, keep untranslated JSON + reason
+    // and stay in state.seen with status 'error' for a later retry.
+    for (const entry of errorArticles) {
+      expect(entry.status, `${entry.id} error status`).toBe('error');
+      expect(entry.error?.stage, `${entry.id} error stage`).toBe('fetch-full');
+      expect(entry.error?.reason, `${entry.id} error reason`).toBeTruthy();
+      expect(entry.error?.lastAttemptAt, `${entry.id} error timestamp`).toBeTruthy();
+      expect(entry.error?.attempts, `${entry.id} error attempts`).toBeGreaterThanOrEqual(1);
+      expect(rawIds.has(entry.id), `${entry.id} not in waiting list`).toBe(false);
+      expect(manifest.articles.some((a: any) => a.id === entry.id), `${entry.id} never translated`).toBe(false);
+      const jsonPath = path.join(process.cwd(), SITE, 'data', 'articles', `${entry.id}.json`);
+      expect(fs.existsSync(jsonPath), `${entry.id}.json exists`).toBe(true);
+      const full = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+      expect(full.untranslated, `${entry.id} JSON still untranslated`).toBe(true);
+      expect(full.translation?.status, `${entry.id} JSON translation pending`).toBe('pending');
+      expect(full.fetchError?.reason, `${entry.id} JSON fetchError reason`).toBeTruthy();
+    }
+    const errorSeen = Object.values(state.seen).filter((v: any) => v.status === 'error') as any[];
+    expect(errorSeen.length, 'state.seen records error-list stories with status error').toBe(errorCount);
+    for (const entry of errorSeen) {
+      expect(entry.untranslated, `${entry.articleId} error seen untranslated`).toBe(true);
+      expect(Array.isArray(errorArticles) && errorArticles.some((e: any) => e.id === entry.articleId), `${entry.articleId} in errorArticles`).toBe(true);
+    }
 
     // In-chat translation batches: a promoted raw story keeps its id, becomes a
     // normal translated article (subject SVG, engine/batch recorded), leaves the

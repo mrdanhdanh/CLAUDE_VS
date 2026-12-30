@@ -405,6 +405,17 @@ async function run() {
       };
     }
   }
+  // Error-list stories (full content unavailable, never translated) stay seen too.
+  for (const article of Array.isArray(manifest.errorArticles) ? manifest.errorArticles : []) {
+    const urlKey = canonicalUrl(article.originalUrl);
+    if (!state.seen[urlKey]) {
+      state.seen[urlKey] = {
+        url: article.originalUrl, titleKey: titleKey(article.originalTitle || article.title),
+        sourceId: article.source?.id, firstSeenAt: article.ingestedAt, status: 'error', articleId: article.id,
+        untranslated: true, publishedAt: article.publishedAt, error: article.error,
+      };
+    }
+  }
 
   if (options.refreshIllustrations) {
     log('▸ Refreshing illustrations from each article’s own subject…');
@@ -479,6 +490,7 @@ async function run() {
     latestManifestArticles.sort((a, b) => (new Date(b.publishedAt) - new Date(a.publishedAt)) || (new Date(b.ingestedAt) - new Date(a.ingestedAt)));
     // Keep the raw untranslated archive intact across daily runs.
     const rawArticles = Array.isArray(manifest.rawArticles) ? manifest.rawArticles : [];
+    const errorArticles = Array.isArray(manifest.errorArticles) ? manifest.errorArticles : [];
     const rawMeta = manifest.raw || null;
     const previousEdition = manifest.edition || null;
     const previousNumber = previousEdition?.number || 0;
@@ -508,10 +520,12 @@ async function run() {
       sources: SOURCES.map(publicSource),
       articles: latestManifestArticles,
       rawArticles,
+      errorArticles,
       raw: rawMeta,
       stats: {
         totalArticles: latestManifestArticles.length,
         rawArticles: rawArticles.length,
+        errorArticles: errorArticles.length,
         totalItems: allArticles.length,
         totalSources: SOURCES.length,
         activeSources: new Set(allArticles.map((article) => article.source && article.source.id).filter(Boolean)).size,

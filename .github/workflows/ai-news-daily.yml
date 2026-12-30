@@ -113,7 +113,14 @@ jobs:
               if (!art.translation || art.translation.status !== 'pending') throw new Error('raw article translation must be pending: ' + a.id);
               if (!art.title || !art.originalUrl || typeof art.bodyHtml !== 'string') throw new Error('incomplete raw article ' + a.id);
             }
-            console.log('✅ JSON valid — articles:', manifest.articles.length, '· raw:', rawArticles.length, '· sources:', manifest.stats.totalSources, '· edition:', manifest.edition && manifest.edition.number, '· seen:', Object.keys(state.seen || {}).length);
+            const errorArticles = Array.isArray(manifest.errorArticles) ? manifest.errorArticles : [];
+            for (const a of errorArticles) {
+              const art = JSON.parse(fs.readFileSync(path.join(root, 'articles', a.id + '.json'), 'utf8'));
+              if (art.untranslated !== true) throw new Error('error article must stay untranslated: ' + a.id);
+              if (!art.translation || art.translation.status !== 'pending') throw new Error('error article translation must stay pending: ' + a.id);
+              if (!art.fetchError || !art.fetchError.reason) throw new Error('error article missing fetchError: ' + a.id);
+            }
+            console.log('✅ JSON valid — articles:', manifest.articles.length, '· raw:', rawArticles.length, '· errors:', errorArticles.length, '· sources:', manifest.stats.totalSources, '· edition:', manifest.edition && manifest.edition.number, '· seen:', Object.keys(state.seen || {}).length);
           "
 
       - name: Commit & push if changed

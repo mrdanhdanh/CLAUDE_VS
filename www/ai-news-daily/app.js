@@ -1304,7 +1304,7 @@
             <dt>Bản gốc</dt><dd><a href="${esc(origUrl)}" target="_blank" rel="noopener noreferrer nofollow">Xem bài gốc trên ${esc(sourceName)} ↗</a></dd>
             <dt>Đăng lúc</dt><dd>${esc(a.publishedAt ? formatDateTime(a.publishedAt) : 'Không rõ')} GMT+7${a.ingestedAt ? ` · lưu lúc ${esc(formatDateTime(a.ingestedAt))} GMT+7` : ''}</dd>
             <dt>Dịch</dt><dd>Chưa dịch — đang hiển thị nguyên văn ${esc(sourceLangName)}</dd>
-            <dt>Dữ liệu</dt><dd>${esc(a.contentSource === 'feed' ? 'Thân bài từ bảng tin RSS' : a.contentSource === 'summary' ? 'Chỉ có tóm tắt từ bảng tin RSS' : 'Chỉ có tiêu đề trong bảng tin RSS')} · không tải trang gốc, không tạo minh họa</dd>
+            <dt>Dữ liệu</dt><dd>${esc(a.contentSource === 'page' ? 'Thân bài đã tải đầy đủ từ trang gốc' : a.contentSource === 'feed' ? 'Thân bài từ bảng tin RSS' : a.contentSource === 'summary' ? 'Chỉ có tóm tắt từ bảng tin RSS' : 'Chỉ có tiêu đề trong bảng tin RSS')} · ${a.contentSource === 'page' ? 'đã tải trang gốc' : 'không tải trang gốc'}, không tạo minh họa</dd>
           </dl>
           <p class="disclaimer">${esc(disclaimer)}</p>
         </section>

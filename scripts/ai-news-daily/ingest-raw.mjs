@@ -37,6 +37,7 @@ import { fetchFeed } from './feed.mjs';
 import { cleanEditorialText, sanitizeArticleHtml } from './extract.mjs';
 import { stripTailChrome } from './access.mjs';
 import { LANG_NAMES, SOURCES, categorize, isAIRelated, publicSource } from './sources.mjs';
+import { rawSummaryFromArticle } from './full-content.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..', '..');
@@ -91,6 +92,7 @@ Usage: node scripts/ai-news-daily/ingest-raw.mjs [options]
 /** Rebuild raw manifest summaries + metadata from the saved article JSON files. */
 async function reindexRaw(manifest, state, startedAt, log) {
   const rawById = new Map((manifest.rawArticles || []).map((entry) => [entry.id, entry]));
+  const errorIds = new Set((manifest.errorArticles || []).map((entry) => entry.id));
   let files = [];
   try {
     files = (await fs.readdir(ARTICLES_DIR)).filter((name) => name.endsWith('.json'));
@@ -118,9 +120,10 @@ async function reindexRaw(manifest, state, startedAt, log) {
   // Pick up raw article JSON files that exist on disk but are not indexed yet.
   for (const name of files) {
     const id = name.replace(/\.json$/, '');
-    if (nextById.has(id)) continue;
+    if (nextById.has(id) || errorIds.has(id)) continue;
     const article = await readJson(path.join(ARTICLES_DIR, name), null);
     if (!article || article.untranslated !== true) continue;
+    if (article.fetchError || article.status === 'error') continue;
     if (!article.region || !article.lang) {
       article.region = article.region || article.source?.region || '';
       article.lang = article.lang || article.source?.lang || '';
@@ -133,12 +136,14 @@ async function reindexRaw(manifest, state, startedAt, log) {
   const rawList = [...nextById.values()].sort((a, b) => (new Date(b.publishedAt) - new Date(a.publishedAt)) || (new Date(b.ingestedAt) - new Date(a.ingestedAt)));
   const translated = manifest.articles || [];
   manifest.rawArticles = rawList;
-  manifest.raw = buildRawMeta(rawList, manifest.raw, { windowDays: manifest.raw?.windowDays || 90, cutoff: manifest.raw?.cutoff || null });
+  const errorCount = Array.isArray(manifest.errorArticles) ? manifest.errorArticles.length : 0;
+  manifest.raw = buildRawMeta(rawList, manifest.raw, { windowDays: manifest.raw?.windowDays || 90, cutoff: manifest.raw?.cutoff || null, errorCount });
   manifest.generatedAt = new Date().toISOString();
   manifest.stats = {
     ...(manifest.stats || {}),
     totalArticles: translated.length,
     rawArticles: rawList.length,
+    errorArticles: errorCount,
     totalItems: translated.length + rawList.length,
     totalSources: SOURCES.length,
     activeSources: new Set([...translated, ...rawList].map((a) => a.source && a.source.id).filter(Boolean)).size,
@@ -193,37 +198,7 @@ async function writeJsonAtomic(file, value) {
   await fs.rm(temp, { force: true }).catch(() => {});
 }
 
-function rawSummaryFromArticle(article) {
-  const src = article.source || {};
-  // Compact summary for the manifest (the full source object lives in the article JSON).
-  return {
-    id: article.id,
-    untranslated: true,
-    status: 'raw',
-    title: article.title,
-    dek: article.dek,
-    category: article.category,
-    source: { id: src.id, name: src.name, region: src.region, lang: src.lang, langName: src.langName },
-    originalUrl: article.originalUrl,
-    publishedAt: article.publishedAt,
-    ingestedAt: article.ingestedAt,
-    readingMinutes: article.readingMinutes,
-    wordCount: article.wordCount,
-    region: article.region || src.region || '',
-    lang: article.lang || src.lang || '',
-    contentSource: article.contentSource,
-    hasBody: article.contentSource === 'feed',
-    hasSummary: Boolean(article.summary),
-    translation: {
-      status: 'pending',
-      engine: null,
-      sourceLang: article.translation.sourceLang,
-      sourceLangName: article.translation.sourceLangName,
-    },
-  };
-}
-
-function buildRawMeta(list, existingMeta, { windowDays, cutoff, daySpan, addedCount } = {}) {
+function buildRawMeta(list, existingMeta, { windowDays, cutoff, daySpan, addedCount, errorCount } = {}) {
   const sorted = [...list].sort((a, b) => (new Date(b.publishedAt) - new Date(a.publishedAt)) || (new Date(b.ingestedAt) - new Date(a.ingestedAt)));
   const oldCutoff = existingMeta && existingMeta.cutoff ? new Date(existingMeta.cutoff).getTime() : NaN;
   const newCutoff = cutoff ? new Date(cutoff).getTime() : NaN;
@@ -259,9 +234,10 @@ function buildRawMeta(list, existingMeta, { windowDays, cutoff, daySpan, addedCo
     languages,
     regions,
     sources: sourceIds.length,
-    withBody: countBy('feed'),
+    withBody: countBy('feed') + countBy('page'),
     summaryOnly: countBy('summary'),
     noContent: countBy('none'),
+    errorCount: Number.isFinite(errorCount) ? errorCount : (Number.isFinite(prev.errorCount) ? prev.errorCount : 0),
     untranslated: true,
     disclaimer: prev.disclaimer || 'Toàn bộ bài trong kho gốc được lưu nguyên văn, chưa qua dịch máy.',
     backfilledAt: new Date().toISOString(),
@@ -441,6 +417,7 @@ async function run() {
     : { version: 1, generatedAt: null, articles: [], rawArticles: [], edition: null };
   manifest.articles = Array.isArray(manifest.articles) ? manifest.articles : [];
   manifest.rawArticles = Array.isArray(manifest.rawArticles) ? manifest.rawArticles : [];
+  manifest.errorArticles = Array.isArray(manifest.errorArticles) ? manifest.errorArticles : [];
 
   if (options.reindex) {
     await reindexRaw(manifest, state, startedAt, log);
@@ -467,10 +444,22 @@ async function run() {
       };
     }
   }
+  // Error-list stories (full content unavailable) are never re-ingested either.
+  for (const article of manifest.errorArticles) {
+    const urlKey = canonicalUrl(article.originalUrl);
+    if (!state.seen[urlKey]) {
+      state.seen[urlKey] = {
+        url: article.originalUrl, titleKey: titleKey(article.originalTitle || article.title),
+        sourceId: article.source?.id, firstSeenAt: article.ingestedAt, status: 'error', articleId: article.id,
+        untranslated: true, publishedAt: article.publishedAt, error: article.error,
+      };
+    }
+  }
 
   const usedIds = new Set([
     ...manifest.articles.map((a) => a.id),
     ...manifest.rawArticles.map((a) => a.id),
+    ...manifest.errorArticles.map((a) => a.id),
   ]);
 
   log('╔══════════════════════════════════════════════════════════════╗');
@@ -519,6 +508,7 @@ async function run() {
       ...(manifest.stats || {}),
       totalArticles: translated.length,
       rawArticles: rawList.length,
+      errorArticles: (manifest.errorArticles || []).length,
       totalItems: translated.length + rawList.length,
       totalSources: SOURCES.length,
       activeSources: new Set(all.map((a) => a.source && a.source.id).filter(Boolean)).size,
@@ -537,7 +527,7 @@ async function run() {
       version: 1,
       generatedAt: new Date().toISOString(),
       rawArticles: rawList,
-      raw: buildRawMeta(rawList, manifest.raw, { windowDays: options.days, cutoff, addedCount: initialAddedCount + addedThisRun }),
+      raw: buildRawMeta(rawList, manifest.raw, { windowDays: options.days, cutoff, addedCount: initialAddedCount + addedThisRun, errorCount: (manifest.errorArticles || []).length }),
       stats: computeStats(rawList),
     };
     await writeJsonAtomic(MANIFEST_PATH, manifest);
