@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-ba9b2597",
+  "untranslated": true,
+  "status": "raw",
+  "title": "영국 금융당국 \"AI 에이전트에 은행 비밀번호 알려주지 말라\"",
+  "dek": "영국 금융당국이 개인용 AI 에이전트에 은행 비밀번호나 로그인 정보를 제공하지 말라고 경고했다. 성인 8명 중 1명이 개별 거래를 승인하지 않고도 AI에 투자를 맡길 의향이 있다는 조사 결과가 나온 데 따른 것이다.영국 금융행위감독청(FCA)은 29일(현지시간) 공식 홈페이지를 통해 이달 성인 667명을 대상으로 실시한 개인용 AI 에이전트 이용 관련 조사 결과를 발표했다.100파운드(약 17만원)를…",
+  "category": "products",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "영국 금융당국 \"AI 에이전트에 은행 비밀번호 알려주지 말라\"",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=219033",
+  "author": "박찬 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T08:20:16.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.423Z",
+  "readingMinutes": 1,
+  "wordCount": 69,
+  "sourceWordCount": 69,
+  "bodyHtml": "<p>영국 금융당국이 개인용 AI 에이전트에 은행 비밀번호나 로그인 정보를 제공하지 말라고 경고했다. 성인 8명 중 1명이 개별 거래를 승인하지 않고도 AI에 투자를 맡길 의향이 있다는 조사 결과가 나온 데 따른 것이다.영국 금융행위감독청(FCA)은 29일(현지시간) 공식 홈페이지를 통해 이달 성인 667명을 대상으로 실시한 개인용 AI 에이전트 이용 관련 조사 결과를 발표했다.100파운드(약 17만원)를 투자한다고 가정했을 때 응답자의 8%는 사전에 정한 한도 내에서 AI 에이전트에 투자를 맡길 의향이 있다고 답했다. 4%는 사전 한도</p>",
+  "summary": "영국 금융당국이 개인용 AI 에이전트에 은행 비밀번호나 로그인 정보를 제공하지 말라고 경고했다. 성인 8명 중 1명이 개별 거래를 승인하지 않고도 AI에 투자를 맡길 의향이 있다는 조사 결과가 나온 데 따른 것이다.영국 금융행위감독청(FCA)은 29일(현지시간) 공식 홈페이지를 통해 이달 성인 667명을 대상으로 실시한 개인용 AI 에이전트 이용 관련 조사 결과를 발표했다.100파운드(약 17만원)를 투자한다고 가정했을 때 응답자의 8%는 사전에 정한 한도 내에서 AI 에이전트에 투자를 맡길 의향이 있다고 답했다. 4%는 사전 한도",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

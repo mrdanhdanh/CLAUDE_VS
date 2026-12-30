@@ -1,0 +1,51 @@
+{
+  "id": "qbitai-994c9e78",
+  "untranslated": true,
+  "status": "raw",
+  "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+  "dek": "10余款新品齐发，开发者突破100万",
+  "category": "bigtech",
+  "source": {
+    "id": "qbitai",
+    "name": "量子位 QbitAI",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://www.qbitai.com/",
+    "tier": 1,
+    "feed": "https://www.qbitai.com/feed"
+  },
+  "originalTitle": "国产GPU高光时刻：这片晶圆，纯国产的！",
+  "originalUrl": "https://www.qbitai.com/2026/12/520127.html",
+  "author": "十三",
+  "region": "cn",
+  "lang": "zh",
+  "publishedAt": "2026-12-30T11:51:56.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.280Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>10余款新品齐发，开发者突破100万</p>",
+  "summary": "10余款新品齐发，开发者突破100万",
+  "contentSource": "summary",
+  "tags": [
+    "bigtech",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

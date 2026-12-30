@@ -1,0 +1,51 @@
+{
+  "id": "heise-96338a97",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
+  "dek": "Nutzer entdeckten ein mutmaßliches Überwachungsprogramm im Code von Claude Desktop. Anthropic räumt Fehler ein und entfernt die Funktion per Update.",
+  "category": "models",
+  "source": {
+    "id": "heise",
+    "name": "heise online",
+    "region": "eu",
+    "lang": "de",
+    "langName": "tiếng Đức",
+    "homepage": "https://www.heise.de/",
+    "tier": 1,
+    "feed": "https://www.heise.de/rss/heise-atom.xml"
+  },
+  "originalTitle": "Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
+  "originalUrl": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+  "author": "Niklas Engelking",
+  "region": "eu",
+  "lang": "de",
+  "publishedAt": "2026-12-29T17:04:00.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.200Z",
+  "readingMinutes": 1,
+  "wordCount": 20,
+  "sourceWordCount": 20,
+  "bodyHtml": "<p><a href=\"https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img alt=\"Das Claude-Logo von Anthropic auf einem Smartphone-Bildschirm.\" title=\"\" src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/8/5/1/shutterstock_2755945563-b430354074a5e07a.jpeg\"></a></p><p>Nutzer entdeckten ein mutmaßliches Überwachungsprogramm im Code von Claude Desktop. Anthropic räumt Fehler ein und entfernt die Funktion per Update.</p>",
+  "summary": "Nutzer entdeckten ein mutmaßliches Überwachungsprogramm im Code von Claude Desktop. Anthropic räumt Fehler ein und entfernt die Funktion per Update.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "eu",
+    "de",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "de",
+    "sourceLangName": "tiếng Đức",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  }
+}

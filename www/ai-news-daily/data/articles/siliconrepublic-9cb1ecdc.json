@@ -1,0 +1,51 @@
+{
+  "id": "siliconrepublic-9cb1ecdc",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Opinion: In 2027, the most effective AI leadership will be collective",
+  "dek": "2027 will be the year of digital identities, invisible threats and collective leadership, says ServiceNow’s EMEA president Cathy Mauzaize. \n Read more: Opinion: In 2027, the most effective AI leadership will be collective",
+  "category": "products",
+  "source": {
+    "id": "siliconrepublic",
+    "name": "Silicon Republic",
+    "region": "eu",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://www.siliconrepublic.com/",
+    "tier": 2,
+    "feed": "https://www.siliconrepublic.com/feed"
+  },
+  "originalTitle": "Opinion: In 2027, the most effective AI leadership will be collective",
+  "originalUrl": "https://www.siliconrepublic.com/business/opinion-in-2027-the-most-effective-ai-leadership-will-be-collective",
+  "author": "silicon",
+  "region": "eu",
+  "lang": "en",
+  "publishedAt": "2026-12-30T08:00:58.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.437Z",
+  "readingMinutes": 1,
+  "wordCount": 19,
+  "sourceWordCount": 19,
+  "bodyHtml": "<p>2027 will be the year of digital identities, invisible threats and collective leadership, says ServiceNow’s EMEA president Cathy Mauzaize.</p>",
+  "summary": "2027 will be the year of digital identities, invisible threats and collective leadership, says ServiceNow’s EMEA president Cathy Mauzaize. \n Read more: Opinion: In 2027, the most effective AI leadership will be collective",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "eu",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

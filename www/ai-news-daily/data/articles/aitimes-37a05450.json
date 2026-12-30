@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-37a05450",
+  "untranslated": true,
+  "status": "raw",
+  "title": "리만 가설 증명 코드로 AI 학습...큐원 수학 증명 성공률 39%→70%",
+  "dek": "'클로드'가 리만 가설을 증명하는 과정에서 생성한 방대한 수학 코드를 활용해 다른 AI의 수학 능력을 크게 향상하는 데 성공했다. AI가 만들어낸 수학 연구 성과를 다른 AI의 학습 교재로 활용한 것으로, 문제 해결 능력은 물론 연산 효율까지 높인 것으로 나타났다.중국 상하이교통대학교와 선전대학교 등의 공동 연구진은 지난 19일 아카이브를 통해 리만 가설 증명 코드를 활용한 AI 학습 데이터셋…",
+  "category": "models",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "리만 가설 증명 코드로 AI 학습...큐원 수학 증명 성공률 39%→70%",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218984",
+  "author": "임대준 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-29T09:00:00.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.322Z",
+  "readingMinutes": 1,
+  "wordCount": 69,
+  "sourceWordCount": 69,
+  "bodyHtml": "<p>'클로드'가 리만 가설을 증명하는 과정에서 생성한 방대한 수학 코드를 활용해 다른 AI의 수학 능력을 크게 향상하는 데 성공했다. AI가 만들어낸 수학 연구 성과를 다른 AI의 학습 교재로 활용한 것으로, 문제 해결 능력은 물론 연산 효율까지 높인 것으로 나타났다.중국 상하이교통대학교와 선전대학교 등의 공동 연구진은 지난 19일 아카이브를 통해 리만 가설 증명 코드를 활용한 AI 학습 데이터셋 '리만-8K(Riemann-8K)'를 공개했다.앞서 앤트로픽의 수학자 레벤트 알푀게는 지난달 20일 클로드와 함께 소수의 분포에 관한 167</p>",
+  "summary": "'클로드'가 리만 가설을 증명하는 과정에서 생성한 방대한 수학 코드를 활용해 다른 AI의 수학 능력을 크게 향상하는 데 성공했다. AI가 만들어낸 수학 연구 성과를 다른 AI의 학습 교재로 활용한 것으로, 문제 해결 능력은 물론 연산 효율까지 높인 것으로 나타났다.중국 상하이교통대학교와 선전대학교 등의 공동 연구진은 지난 19일 아카이브를 통해 리만 가설 증명 코드를 활용한 AI 학습 데이터셋 '리만-8K(Riemann-8K)'를 공개했다.앞서 앤트로픽의 수학자 레벤트 알푀게는 지난달 20일 클로드와 함께 소수의 분포에 관한 167",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

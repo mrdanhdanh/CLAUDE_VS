@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-01d9e2ee",
+  "untranslated": true,
+  "status": "raw",
+  "title": "보행자 감지하고 눈 치우는 AI 로봇…서울 강서구, 제설작업 시범 투입",
+  "dek": "서울 강서구가 보행자를 인식하고 장애물 발견 시 자동으로 정지하는 AI 제설 로봇을 실제 제설작업에 투입했다. 로봇 기업과 공동 개발 및 실증을 진행한 것으로, 현장에서 수집한 데이터를 활용해 자율주행과 원격제어 기술을 고도화할 계획이다.서울 강서구는 지난 27일 대설주의보 발효에 맞춰 마곡역 인근 보도에 AI 제설 로봇 2대를 투입하고 시범 운영을 시작했다고 29일 밝혔다.",
+  "category": "products",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "보행자 감지하고 눈 치우는 AI 로봇…서울 강서구, 제설작업 시범 투입",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218993",
+  "author": "신우준 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T06:56:43.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.471Z",
+  "readingMinutes": 1,
+  "wordCount": 73,
+  "sourceWordCount": 73,
+  "bodyHtml": "<p>서울 강서구가 보행자를 인식하고 장애물 발견 시 자동으로 정지하는 AI 제설 로봇을 실제 제설작업에 투입했다. 로봇 기업과 공동 개발 및 실증을 진행한 것으로, 현장에서 수집한 데이터를 활용해 자율주행과 원격제어 기술을 고도화할 계획이다.서울 강서구는 지난 27일 대설주의보 발효에 맞춰 마곡역 인근 보도에 AI 제설 로봇 2대를 투입하고 시범 운영을 시작했다고 29일 밝혔다. 강서구는 이번 AI 제설 로봇 시범 운영이 전국 최초라고 설명했다.이번에 투입된 로봇은 높이 1.2m, 길이 1.4m, 무게 약 150kg 규모다. 눈을 밀어</p>",
+  "summary": "서울 강서구가 보행자를 인식하고 장애물 발견 시 자동으로 정지하는 AI 제설 로봇을 실제 제설작업에 투입했다. 로봇 기업과 공동 개발 및 실증을 진행한 것으로, 현장에서 수집한 데이터를 활용해 자율주행과 원격제어 기술을 고도화할 계획이다.서울 강서구는 지난 27일 대설주의보 발효에 맞춰 마곡역 인근 보도에 AI 제설 로봇 2대를 투입하고 시범 운영을 시작했다고 29일 밝혔다. 강서구는 이번 AI 제설 로봇 시범 운영이 전국 최초라고 설명했다.이번에 투입된 로봇은 높이 1.2m, 길이 1.4m, 무게 약 150kg 규모다. 눈을 밀어",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-a87254e3",
+  "untranslated": true,
+  "status": "raw",
+  "title": "[AI리더의 서가] AI 시대의 엔지니어링 전략",
+  "dek": "AI 시대의 엔지니어링 전략드류 호스킨스 | 한빛미디어2026년 7월 31일추천이유저자는 AI 시대에 개발자의 경쟁력이 코드 작성에서 '왜'를 판단하는 능력으로 이동함을 강조하며, 페르소나, 피드백, 인터랙션 설계 등 구체적 방법론을 통해 프로덕트 중심 엔지니어로 성장하는 방법을 제시합니다.상세보기 요구사항대로 만든 기능이 사용자에게 외면받는 일은 구현이 빨라졌다고 줄어들지 않는다.",
+  "category": "policy",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "[AI리더의 서가] AI 시대의 엔지니어링 전략",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218778",
+  "author": "AI타임스",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T00:00:00.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.129Z",
+  "readingMinutes": 1,
+  "wordCount": 65,
+  "sourceWordCount": 65,
+  "bodyHtml": "<p>AI 시대의 엔지니어링 전략드류 호스킨스 | 한빛미디어2026년 7월 31일추천이유저자는 AI 시대에 개발자의 경쟁력이 코드 작성에서 '왜'를 판단하는 능력으로 이동함을 강조하며, 페르소나, 피드백, 인터랙션 설계 등 구체적 방법론을 통해 프로덕트 중심 엔지니어로 성장하는 방법을 제시합니다.상세보기 요구사항대로 만든 기능이 사용자에게 외면받는 일은 구현이 빨라졌다고 줄어들지 않는다. 오히려 코드를 만드는 시간이 짧아질수록 잘못 고른 문제를 더 빨리 완성하게 된다. 드류 호스킨스가 쓰고 조쉬(김승권)가 옮겨 지난 7월 31일 한빛미디</p>",
+  "summary": "AI 시대의 엔지니어링 전략드류 호스킨스 | 한빛미디어2026년 7월 31일추천이유저자는 AI 시대에 개발자의 경쟁력이 코드 작성에서 '왜'를 판단하는 능력으로 이동함을 강조하며, 페르소나, 피드백, 인터랙션 설계 등 구체적 방법론을 통해 프로덕트 중심 엔지니어로 성장하는 방법을 제시합니다.상세보기 요구사항대로 만든 기능이 사용자에게 외면받는 일은 구현이 빨라졌다고 줄어들지 않는다. 오히려 코드를 만드는 시간이 짧아질수록 잘못 고른 문제를 더 빨리 완성하게 된다. 드류 호스킨스가 쓰고 조쉬(김승권)가 옮겨 지난 7월 31일 한빛미디",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

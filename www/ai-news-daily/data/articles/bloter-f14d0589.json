@@ -1,0 +1,51 @@
+{
+  "id": "bloter-f14d0589",
+  "untranslated": true,
+  "status": "raw",
+  "title": "공장 설비 이어 '로봇'도 지킨다…안랩, '피지컬 AI' 시장 정조준",
+  "dek": "안랩이 로봇 전용 보안 솔루션을 출시하고 피지컬 인공지능(AI) 보안 시장 공략에 나선다. 기존 산업제어시스템과 특수목적시스템 분야에서 축적한 보안 기술을 로봇으로 확장해 새로운 성장 동력을 확보한다는 전략이다.안랩은 로봇의 안전한 운영을 지원하는 전용 보안 솔루션 '안랩 EPS for ROS'를 출시했다고 30일 밝혔다.",
+  "category": "products",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "공장 설비 이어 '로봇'도 지킨다…안랩, '피지컬 AI' 시장 정조준",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682836",
+  "author": "김가영 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T07:22:43.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.455Z",
+  "readingMinutes": 1,
+  "wordCount": 70,
+  "sourceWordCount": 70,
+  "bodyHtml": "<p>안랩이 로봇 전용 보안 솔루션을 출시하고 피지컬 인공지능(AI) 보안 시장 공략에 나선다. 기존 산업제어시스템과 특수목적시스템 분야에서 축적한 보안 기술을 로봇으로 확장해 새로운 성장 동력을 확보한다는 전략이다.안랩은 로봇의 안전한 운영을 지원하는 전용 보안 솔루션 '안랩 EPS for ROS'를 출시했다고 30일 밝혔다. 최근 피지컬 AI 시장이 급속도로 확산되고 있는 만큼, 새로운 보안 솔루션으로 고객 확보에 적극 나서기 위해서다.실제 AI 기술이 디지털 환경을 넘어 현실 세계를 인식하고 직접 움직임을 제어하는 피지컬 AI로 발</p>",
+  "summary": "안랩이 로봇 전용 보안 솔루션을 출시하고 피지컬 인공지능(AI) 보안 시장 공략에 나선다. 기존 산업제어시스템과 특수목적시스템 분야에서 축적한 보안 기술을 로봇으로 확장해 새로운 성장 동력을 확보한다는 전략이다.안랩은 로봇의 안전한 운영을 지원하는 전용 보안 솔루션 '안랩 EPS for ROS'를 출시했다고 30일 밝혔다. 최근 피지컬 AI 시장이 급속도로 확산되고 있는 만큼, 새로운 보안 솔루션으로 고객 확보에 적극 나서기 위해서다.실제 AI 기술이 디지털 환경을 넘어 현실 세계를 인식하고 직접 움직임을 제어하는 피지컬 AI로 발",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

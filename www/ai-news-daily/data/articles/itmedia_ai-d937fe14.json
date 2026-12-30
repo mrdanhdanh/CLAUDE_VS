@@ -1,0 +1,51 @@
+{
+  "id": "itmedia_ai-d937fe14",
+  "untranslated": true,
+  "status": "raw",
+  "title": "米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で",
+  "dek": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。",
+  "category": "models",
+  "source": {
+    "id": "itmedia_ai",
+    "name": "ITmedia AI+",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://www.itmedia.co.jp/aiplus/",
+    "tier": 1,
+    "feed": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"
+  },
+  "originalTitle": "米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で",
+  "originalUrl": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478",
+  "author": "",
+  "region": "jp",
+  "lang": "ja",
+  "publishedAt": "2026-12-30T00:00:20.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.126Z",
+  "readingMinutes": 1,
+  "wordCount": 5,
+  "sourceWordCount": 5,
+  "bodyHtml": "<p>米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。</p>",
+  "summary": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

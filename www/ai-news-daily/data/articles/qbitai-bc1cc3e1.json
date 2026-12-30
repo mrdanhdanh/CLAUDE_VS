@@ -1,0 +1,51 @@
+{
+  "id": "qbitai-bc1cc3e1",
+  "untranslated": true,
+  "status": "raw",
+  "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+  "dek": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
+  "category": "models",
+  "source": {
+    "id": "qbitai",
+    "name": "量子位 QbitAI",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://www.qbitai.com/",
+    "tier": 1,
+    "feed": "https://www.qbitai.com/feed"
+  },
+  "originalTitle": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+  "originalUrl": "https://www.qbitai.com/2026/12/520043.html",
+  "author": "henry",
+  "region": "cn",
+  "lang": "zh",
+  "publishedAt": "2026-12-29T07:58:20.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.346Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>今天慢的，明天就会变快；今天贵的，明天就会变便宜。</p>",
+  "summary": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
+  "contentSource": "summary",
+  "tags": [
+    "models",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

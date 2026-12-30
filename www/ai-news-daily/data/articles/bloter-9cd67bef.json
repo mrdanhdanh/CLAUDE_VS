@@ -1,0 +1,51 @@
+{
+  "id": "bloter-9cd67bef",
+  "untranslated": true,
+  "status": "raw",
+  "title": "삼성·SK, '3D D램' 원가 경쟁 대비나서…산화물 반도체 기술 선점",
+  "dek": "삼성전자와 SK하이닉스가 3D D램의 원가 경쟁에 대비해 실리콘 대체 기술인 산화물 반도체 개발에 주력하고 있다. 산화물 반도체는 셀을 쌓는 데 드는 공정비를 줄이고 웨이퍼당 D램 생산 용량을 늘리는 데 유리하다. 실리콘 대신 산화물…적층 비용 절감 모색30일 시장 조사 업체 카운터포인트리서치에 따르면 메모리 셀을 수직으로 쌓은 3D D램이 2029년경 등장할 전망이다.",
+  "category": "bigtech",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "삼성·SK, '3D D램' 원가 경쟁 대비나서…산화물 반도체 기술 선점",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682842",
+  "author": "최민수 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T07:10:08.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.466Z",
+  "readingMinutes": 1,
+  "wordCount": 67,
+  "sourceWordCount": 67,
+  "bodyHtml": "<p>삼성전자와 SK하이닉스가 3D D램의 원가 경쟁에 대비해 실리콘 대체 기술인 산화물 반도체 개발에 주력하고 있다. 산화물 반도체는 셀을 쌓는 데 드는 공정비를 줄이고 웨이퍼당 D램 생산 용량을 늘리는 데 유리하다. 실리콘 대신 산화물…적층 비용 절감 모색30일 시장 조사 업체 카운터포인트리서치에 따르면 메모리 셀을 수직으로 쌓은 3D D램이 2029년경 등장할 전망이다. 삼성전자와 SK하이닉스는 셀 내부에서 전류가 흐르는 통로인 트랜지스터 채널의 소재를 실리콘에서 IGZO(인듐갈륨아연산화물)로 바꾸는 기술을 연구하고 있다.실리콘 기</p>",
+  "summary": "삼성전자와 SK하이닉스가 3D D램의 원가 경쟁에 대비해 실리콘 대체 기술인 산화물 반도체 개발에 주력하고 있다. 산화물 반도체는 셀을 쌓는 데 드는 공정비를 줄이고 웨이퍼당 D램 생산 용량을 늘리는 데 유리하다. 실리콘 대신 산화물…적층 비용 절감 모색30일 시장 조사 업체 카운터포인트리서치에 따르면 메모리 셀을 수직으로 쌓은 3D D램이 2029년경 등장할 전망이다. 삼성전자와 SK하이닉스는 셀 내부에서 전류가 흐르는 통로인 트랜지스터 채널의 소재를 실리콘에서 IGZO(인듐갈륨아연산화물)로 바꾸는 기술을 연구하고 있다.실리콘 기",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "qbitai-99eba0d3",
+  "untranslated": true,
+  "status": "raw",
+  "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+  "dek": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
+  "category": "products",
+  "source": {
+    "id": "qbitai",
+    "name": "量子位 QbitAI",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://www.qbitai.com/",
+    "tier": 1,
+    "feed": "https://www.qbitai.com/feed"
+  },
+  "originalTitle": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+  "originalUrl": "https://www.qbitai.com/2026/12/520070.html",
+  "author": "量子位的朋友们",
+  "region": "cn",
+  "lang": "zh",
+  "publishedAt": "2026-12-29T09:43:52.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.303Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会</p>",
+  "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
+  "contentSource": "summary",
+  "tags": [
+    "products",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

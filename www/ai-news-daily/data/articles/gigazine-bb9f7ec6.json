@@ -1,0 +1,51 @@
+{
+  "id": "gigazine-bb9f7ec6",
+  "untranslated": true,
+  "status": "raw",
+  "title": "「人間の従業員がいない店舗」での買い物が他人を助けたり寄付したりする意欲を低下させる可能性",
+  "dek": "近年では店舗運営にAIや自動化システムを活用するケースが増えており、ほぼ完全に人間の従業員が排除されている店舗も存在します。ところが、学術誌のJournal of Marketingに掲載された研究では、人間の従業員がいない店舗での買い物が、客に意外な影響をもたらす可能性があることが示されました。 続きを読む...",
+  "category": "society",
+  "source": {
+    "id": "gigazine",
+    "name": "GIGAZINE",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://gigazine.net/",
+    "tier": 2,
+    "feed": "https://gigazine.net/news/rss_2.0/"
+  },
+  "originalTitle": "「人間の従業員がいない店舗」での買い物が他人を助けたり寄付したりする意欲を低下させる可能性",
+  "originalUrl": "https://gigazine.net/news/20261229-hidden-social-cost-cashierless-stores",
+  "author": "",
+  "region": "jp",
+  "lang": "ja",
+  "publishedAt": "2026-12-29T13:00:00.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.265Z",
+  "readingMinutes": 1,
+  "wordCount": 4,
+  "sourceWordCount": 4,
+  "bodyHtml": "近年では店舗運営にAIや自動化システムを活用するケースが増えており、ほぼ完全に人間の従業員が排除されている店舗も存在します。ところが、学術誌のJournal of Marketingに掲載された研究では、人間の従業員がいない店舗での買い物が、客に意外な影響をもたらす可能性があることが示されました。<p><b><a href=\"https://gigazine.net/news/20261229-hidden-social-cost-cashierless-stores/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">続きを読む...</a></b></p>",
+  "summary": "近年では店舗運営にAIや自動化システムを活用するケースが増えており、ほぼ完全に人間の従業員が排除されている店舗も存在します。ところが、学術誌のJournal of Marketingに掲載された研究では、人間の従業員がいない店舗での買い物が、客に意外な影響をもたらす可能性があることが示されました。 続きを読む...",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-b043e983",
+  "untranslated": true,
+  "status": "raw",
+  "title": "앤트로픽, 이번엔 기업 고객 반발...데이터 30일 보관 의무화",
+  "dek": "앤트로픽이 최신 모델 '클로드 오퍼스 5.6'의 API 이용 고객에게 원칙적으로 30일간 데이터 보관을 요구하면서 기업 고객의 반발이 일고 있다. AI 연구 기능 제한과 비공개 사용자 기기 정보 수집에 이어 기업 고객과의 신뢰 문제까지 불거지면서, 경쟁사인 오픈AI에는 고객을 확보할 기회가 될 수 있다는 분석이 나왔다.디 인포메이션은 29일(현지시간) 앤트로픽이 오퍼스 5.6에 적용한 새로운 데이터 보관…",
+  "category": "models",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "앤트로픽, 이번엔 기업 고객 반발...데이터 30일 보관 의무화",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=219020",
+  "author": "임대준 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T08:40:00.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.386Z",
+  "readingMinutes": 1,
+  "wordCount": 70,
+  "sourceWordCount": 70,
+  "bodyHtml": "<p>앤트로픽이 최신 모델 '클로드 오퍼스 5.6'의 API 이용 고객에게 원칙적으로 30일간 데이터 보관을 요구하면서 기업 고객의 반발이 일고 있다. AI 연구 기능 제한과 비공개 사용자 기기 정보 수집에 이어 기업 고객과의 신뢰 문제까지 불거지면서, 경쟁사인 오픈AI에는 고객을 확보할 기회가 될 수 있다는 분석이 나왔다.디 인포메이션은 29일(현지시간) 앤트로픽이 오퍼스 5.6에 적용한 새로운 데이터 보관 정책으로 인해 고객 데이터 보호를 약속한 소프트웨어 업체들이 최신 모델 도입에 어려움을 겪고 있다고 보도했다.앤트로픽은 그동안 다</p>",
+  "summary": "앤트로픽이 최신 모델 '클로드 오퍼스 5.6'의 API 이용 고객에게 원칙적으로 30일간 데이터 보관을 요구하면서 기업 고객의 반발이 일고 있다. AI 연구 기능 제한과 비공개 사용자 기기 정보 수집에 이어 기업 고객과의 신뢰 문제까지 불거지면서, 경쟁사인 오픈AI에는 고객을 확보할 기회가 될 수 있다는 분석이 나왔다.디 인포메이션은 29일(현지시간) 앤트로픽이 오퍼스 5.6에 적용한 새로운 데이터 보관 정책으로 인해 고객 데이터 보호를 약속한 소프트웨어 업체들이 최신 모델 도입에 어려움을 겪고 있다고 보도했다.앤트로픽은 그동안 다",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

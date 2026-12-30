@@ -1,0 +1,51 @@
+{
+  "id": "itmedia_ai-db0327b3",
+  "untranslated": true,
+  "status": "raw",
+  "title": "半導体でかせぐ企業たち　ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+  "dek": "AIブームを商機と捉える半導体企業たち。一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている。東京エレクトロン、富士通、JSRなど半導体関連企業は、ビジネス戦略をどうねっているのか。",
+  "category": "bigtech",
+  "source": {
+    "id": "itmedia_ai",
+    "name": "ITmedia AI+",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://www.itmedia.co.jp/aiplus/",
+    "tier": 1,
+    "feed": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"
+  },
+  "originalTitle": "半導体でかせぐ企業たち　ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+  "originalUrl": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+  "author": "",
+  "region": "jp",
+  "lang": "ja",
+  "publishedAt": "2026-12-29T23:00:00.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.172Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>AIブームを商機と捉える半導体企業たち。一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている。東京エレクトロン、富士通、JSRなど半導体関連企業は、ビジネス戦略をどうねっているのか。</p>",
+  "summary": "AIブームを商機と捉える半導体企業たち。一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている。東京エレクトロン、富士通、JSRなど半導体関連企業は、ビジネス戦略をどうねっているのか。",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

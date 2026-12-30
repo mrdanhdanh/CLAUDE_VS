@@ -1,0 +1,51 @@
+{
+  "id": "qbitai-1ff5b121",
+  "untranslated": true,
+  "status": "raw",
+  "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+  "dek": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+  "category": "society",
+  "source": {
+    "id": "qbitai",
+    "name": "量子位 QbitAI",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://www.qbitai.com/",
+    "tier": 1,
+    "feed": "https://www.qbitai.com/feed"
+  },
+  "originalTitle": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+  "originalUrl": "https://www.qbitai.com/2026/12/520088.html",
+  "author": "量子位的朋友们",
+  "region": "cn",
+  "lang": "zh",
+  "publishedAt": "2026-12-30T06:13:28.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.498Z",
+  "readingMinutes": 1,
+  "wordCount": 2,
+  "sourceWordCount": 2,
+  "bodyHtml": "<p>12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单</p>",
+  "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+  "contentSource": "summary",
+  "tags": [
+    "society",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

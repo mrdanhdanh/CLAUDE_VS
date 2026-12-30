@@ -1,0 +1,51 @@
+{
+  "id": "heise-37b4c65a",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Unbefugter Zugriff auf Mistral-Sandboxes: API-Schlüssel in Gefahr",
+  "dek": "Unbefugte griffen unlängst auf Sandboxes von Mistral zu. Was genau erbeutet wurde, ist unklar. Darunter könnten aber brisante API-Schlüssel und Quellcode sein.",
+  "category": "models",
+  "source": {
+    "id": "heise",
+    "name": "heise online",
+    "region": "eu",
+    "lang": "de",
+    "langName": "tiếng Đức",
+    "homepage": "https://www.heise.de/",
+    "tier": 1,
+    "feed": "https://www.heise.de/rss/heise-atom.xml"
+  },
+  "originalTitle": "Unbefugter Zugriff auf Mistral-Sandboxes: API-Schlüssel in Gefahr",
+  "originalUrl": "https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+  "author": "Stefan Krempl",
+  "region": "eu",
+  "lang": "de",
+  "publishedAt": "2026-12-28T16:04:00.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.468Z",
+  "readingMinutes": 1,
+  "wordCount": 22,
+  "sourceWordCount": 22,
+  "bodyHtml": "<p><a href=\"https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img alt=\"Smartphone mit Mistral-AI-Logo.\" title=\"\" src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/5/8/9/shutterstock_2450169659-e7a484f942afc684.jpeg\"></a></p><p>Unbefugte griffen unlängst auf Sandboxes von Mistral zu. Was genau erbeutet wurde, ist unklar. Darunter könnten aber brisante API-Schlüssel und Quellcode sein.</p>",
+  "summary": "Unbefugte griffen unlängst auf Sandboxes von Mistral zu. Was genau erbeutet wurde, ist unklar. Darunter könnten aber brisante API-Schlüssel und Quellcode sein.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "eu",
+    "de",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "de",
+    "sourceLangName": "tiếng Đức",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  }
+}

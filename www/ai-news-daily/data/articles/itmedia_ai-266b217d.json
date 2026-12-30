@@ -1,0 +1,51 @@
+{
+  "id": "itmedia_ai-266b217d",
+  "untranslated": true,
+  "status": "raw",
+  "title": "2026年、読者が気になったのはAIの「効果」と「置き場所」　ITmedia AI＋のヒット記事で振り返る",
+  "dek": "ITmedia AI＋で2026年に最も読まれた独自コンテンツは、セブンイレブンのAI生成掲示物を巡る記事だった。年間ランキングの上位50本からは、AIの「効果」と「置き場所」への関心が浮かび上がる。ヒット記事で1年を振り返る。",
+  "category": "products",
+  "source": {
+    "id": "itmedia_ai",
+    "name": "ITmedia AI+",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://www.itmedia.co.jp/aiplus/",
+    "tier": 1,
+    "feed": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"
+  },
+  "originalTitle": "2026年、読者が気になったのはAIの「効果」と「置き場所」　ITmedia AI＋のヒット記事で振り返る",
+  "originalUrl": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430",
+  "author": "",
+  "region": "jp",
+  "lang": "ja",
+  "publishedAt": "2026-12-28T23:00:00.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.414Z",
+  "readingMinutes": 1,
+  "wordCount": 2,
+  "sourceWordCount": 2,
+  "bodyHtml": "<p>ITmedia AI＋で2026年に最も読まれた独自コンテンツは、セブンイレブンのAI生成掲示物を巡る記事だった。年間ランキングの上位50本からは、AIの「効果」と「置き場所」への関心が浮かび上がる。ヒット記事で1年を振り返る。</p>",
+  "summary": "ITmedia AI＋で2026年に最も読まれた独自コンテンツは、セブンイレブンのAI生成掲示物を巡る記事だった。年間ランキングの上位50本からは、AIの「効果」と「置き場所」への関心が浮かび上がる。ヒット記事で1年を振り返る。",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

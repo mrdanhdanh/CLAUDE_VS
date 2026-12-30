@@ -1,0 +1,51 @@
+{
+  "id": "bloter-aad22096",
+  "untranslated": true,
+  "status": "raw",
+  "title": "한 달 새 8조 뛴 삼성SDS…AI·보안 기대감에 '실적 괴리' 경고등",
+  "dek": "인공지능(AI)과 보안 신사업 기대감에 삼성SDS 시가총액이 한 달여 만에 23조원을 넘어섰다. 주가는 치솟았지만 이익 체력이 뒷받침되지 않으면서 기업가치와 실적 사이의 괴리가 커진 분위기다. 시총 8조원 불었지만…매출 성장 이끈 건 물류30일 삼성SDS는 전 거래일 대비 0.85% 오른 29만8000원에 거래를 마쳤다. 11월26일 종가(19만3100원) 대비 54.3% 상승했다.",
+  "category": "bigtech",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "한 달 새 8조 뛴 삼성SDS…AI·보안 기대감에 '실적 괴리' 경고등",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682844",
+  "author": "강준혁 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T09:01:03.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.373Z",
+  "readingMinutes": 1,
+  "wordCount": 59,
+  "sourceWordCount": 59,
+  "bodyHtml": "<p>인공지능(AI)과 보안 신사업 기대감에 삼성SDS 시가총액이 한 달여 만에 23조원을 넘어섰다. 주가는 치솟았지만 이익 체력이 뒷받침되지 않으면서 기업가치와 실적 사이의 괴리가 커진 분위기다. 시총 8조원 불었지만…매출 성장 이끈 건 물류30일 삼성SDS는 전 거래일 대비 0.85% 오른 29만8000원에 거래를 마쳤다. 11월26일 종가(19만3100원) 대비 54.3% 상승했다. 같은 기간 시가총액은 14조9417억원에서 23조504억원으로 8조원 넘게 불어났다.삼성SDS가 벌어들이는 이익에 대한 시장의 평가도 달라졌다. 주가수</p>",
+  "summary": "인공지능(AI)과 보안 신사업 기대감에 삼성SDS 시가총액이 한 달여 만에 23조원을 넘어섰다. 주가는 치솟았지만 이익 체력이 뒷받침되지 않으면서 기업가치와 실적 사이의 괴리가 커진 분위기다. 시총 8조원 불었지만…매출 성장 이끈 건 물류30일 삼성SDS는 전 거래일 대비 0.85% 오른 29만8000원에 거래를 마쳤다. 11월26일 종가(19만3100원) 대비 54.3% 상승했다. 같은 기간 시가총액은 14조9417억원에서 23조504억원으로 8조원 넘게 불어났다.삼성SDS가 벌어들이는 이익에 대한 시장의 평가도 달라졌다. 주가수",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-54efa741",
+  "untranslated": true,
+  "status": "raw",
+  "title": "AI 비서 전화, 상담사 판단으로 종료...공공분야 긴급 가이드라인",
+  "dek": "앞으로 공공기관 상담사는 이용자 대신 전화를 건 AI 에이전트(비서)와 상담을 자신의 판단에 따라 제한하거나 종료할 수 있게 된다. AI임을 밝히지 않거나 같은 질문을 반복하며 통화를 끌면 상담사가 먼저 전화를 끊어도 된다는 공통 기준이 처음 마련됐다.정부는 30일 행정안전부·고용노동부·과학기술정보통신부·중소벤처기업부·개인정보보호위원회 등 관계부처합동으로 '공공분야 AI에이전트 전화상담 긴급 가이드라인'을…",
+  "category": "policy",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "AI 비서 전화, 상담사 판단으로 종료...공공분야 긴급 가이드라인",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=219001",
+  "author": "이정환 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T03:46:32.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.550Z",
+  "readingMinutes": 1,
+  "wordCount": 60,
+  "sourceWordCount": 60,
+  "bodyHtml": "<p>앞으로 공공기관 상담사는 이용자 대신 전화를 건 AI 에이전트(비서)와 상담을 자신의 판단에 따라 제한하거나 종료할 수 있게 된다. AI임을 밝히지 않거나 같은 질문을 반복하며 통화를 끌면 상담사가 먼저 전화를 끊어도 된다는 공통 기준이 처음 마련됐다.정부는 30일 행정안전부·고용노동부·과학기술정보통신부·중소벤처기업부·개인정보보호위원회 등 관계부처합동으로 '공공분야 AI에이전트 전화상담 긴급 가이드라인'을 마련했다고 밝혔다.가이드라인은 상담 노동자의 자율적 판단을 존중해 상담 상황과 유형에 따라 상담을 제한·종료할 수 있도록 했다.</p>",
+  "summary": "앞으로 공공기관 상담사는 이용자 대신 전화를 건 AI 에이전트(비서)와 상담을 자신의 판단에 따라 제한하거나 종료할 수 있게 된다. AI임을 밝히지 않거나 같은 질문을 반복하며 통화를 끌면 상담사가 먼저 전화를 끊어도 된다는 공통 기준이 처음 마련됐다.정부는 30일 행정안전부·고용노동부·과학기술정보통신부·중소벤처기업부·개인정보보호위원회 등 관계부처합동으로 '공공분야 AI에이전트 전화상담 긴급 가이드라인'을 마련했다고 밝혔다.가이드라인은 상담 노동자의 자율적 판단을 존중해 상담 상황과 유형에 따라 상담을 제한·종료할 수 있도록 했다.",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

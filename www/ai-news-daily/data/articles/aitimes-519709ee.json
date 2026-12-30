@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-519709ee",
+  "untranslated": true,
+  "status": "raw",
+  "title": "메타 AI 책임자 \"인간은 너무 어리석어...AI가 사업도 더 잘할 것\" 파문",
+  "dek": "알렉산더 왕 메타 최고 AI책임자(CAIO)가 비공개 행사에서 인간을 비하하고 AI가 인간의 경제 활동을 대체할 것이라고 전망한 녹취 내용이 공개됐다. AI가 창업 기회를 확대하고 일자리를 늘릴 것이라는 마크 저커버그 CEO의 공개 메시지와 대조되는 것으로, 왕 CAIO는 가상 시나리오를 논의하는 과정에서 나온 발언이라며 사과했다.뉴욕타임스(NYT)는 29일(현지시간) 지난여름 실리콘밸리 스타트업 창업자들이…",
+  "category": "society",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "메타 AI 책임자 \"인간은 너무 어리석어...AI가 사업도 더 잘할 것\" 파문",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=219006",
+  "author": "임대준 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T03:40:41.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.558Z",
+  "readingMinutes": 1,
+  "wordCount": 63,
+  "sourceWordCount": 63,
+  "bodyHtml": "<p>알렉산더 왕 메타 최고 AI책임자(CAIO)가 비공개 행사에서 인간을 비하하고 AI가 인간의 경제 활동을 대체할 것이라고 전망한 녹취 내용이 공개됐다. AI가 창업 기회를 확대하고 일자리를 늘릴 것이라는 마크 저커버그 CEO의 공개 메시지와 대조되는 것으로, 왕 CAIO는 가상 시나리오를 논의하는 과정에서 나온 발언이라며 사과했다.뉴욕타임스(NYT)는 29일(현지시간) 지난여름 실리콘밸리 스타트업 창업자들이 참석한 비공개 행사에서 왕 CAIO가 발언한 45분 분량의 녹음 파일을 입수, 진위를 확인했다고 보도했다.왕 CAIO는 당시</p>",
+  "summary": "알렉산더 왕 메타 최고 AI책임자(CAIO)가 비공개 행사에서 인간을 비하하고 AI가 인간의 경제 활동을 대체할 것이라고 전망한 녹취 내용이 공개됐다. AI가 창업 기회를 확대하고 일자리를 늘릴 것이라는 마크 저커버그 CEO의 공개 메시지와 대조되는 것으로, 왕 CAIO는 가상 시나리오를 논의하는 과정에서 나온 발언이라며 사과했다.뉴욕타임스(NYT)는 29일(현지시간) 지난여름 실리콘밸리 스타트업 창업자들이 참석한 비공개 행사에서 왕 CAIO가 발언한 45분 분량의 녹음 파일을 입수, 진위를 확인했다고 보도했다.왕 CAIO는 당시",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

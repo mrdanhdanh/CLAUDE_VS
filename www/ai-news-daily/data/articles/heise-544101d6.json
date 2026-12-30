@@ -1,0 +1,51 @@
+{
+  "id": "heise-544101d6",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Eigenleben von KI-Agenten: OpenAI gab offenbar massive Nachhilfe",
+  "dek": "Die Geschichte autonomer OpenAI-Agenten, die heirateten, entpuppt sich als PR-Story: Ein Mitarbeiter steuerte das Verhalten mit.",
+  "category": "products",
+  "source": {
+    "id": "heise",
+    "name": "heise online",
+    "region": "eu",
+    "lang": "de",
+    "langName": "tiếng Đức",
+    "homepage": "https://www.heise.de/",
+    "tier": 1,
+    "feed": "https://www.heise.de/rss/heise-atom.xml"
+  },
+  "originalTitle": "Eigenleben von KI-Agenten: OpenAI gab offenbar massive Nachhilfe",
+  "originalUrl": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+  "author": "Niklas Engelking",
+  "region": "eu",
+  "lang": "de",
+  "publishedAt": "2026-12-29T13:00:00.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.268Z",
+  "readingMinutes": 1,
+  "wordCount": 16,
+  "sourceWordCount": 16,
+  "bodyHtml": "<p><a href=\"https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img alt=\"OpenAI-Logo und -Schriftzug auf einer Visitenkarte\" title=\"\" src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/7/6/0/shutterstock_2719897265-9a00c5b6df474a73.jpeg\"></a></p><p>Die Geschichte autonomer OpenAI-Agenten, die heirateten, entpuppt sich als PR-Story: Ein Mitarbeiter steuerte das Verhalten mit.</p>",
+  "summary": "Die Geschichte autonomer OpenAI-Agenten, die heirateten, entpuppt sich als PR-Story: Ein Mitarbeiter steuerte das Verhalten mit.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "eu",
+    "de",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "de",
+    "sourceLangName": "tiếng Đức",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  }
+}

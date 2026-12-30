@@ -1,0 +1,51 @@
+{
+  "id": "itmedia_ai-51189141",
+  "untranslated": true,
+  "status": "raw",
+  "title": "【2027年の技術トレンド10選】　半導体、防衛、宇宙……日本の勝機は？　OpenAIに出資した米投資家が解説",
+  "dek": "2026年は「AI」が大きな話題となった。2027年は、どのようなテクノロジーが注目されるのか。OpenAIやSpaceXに出資してきた米投資家が「10のキーワード」を解説する。",
+  "category": "bigtech",
+  "source": {
+    "id": "itmedia_ai",
+    "name": "ITmedia AI+",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://www.itmedia.co.jp/aiplus/",
+    "tier": 1,
+    "feed": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"
+  },
+  "originalTitle": "【2027年の技術トレンド10選】　半導体、防衛、宇宙……日本の勝機は？　OpenAIに出資した米投資家が解説",
+  "originalUrl": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+  "author": "",
+  "region": "jp",
+  "lang": "ja",
+  "publishedAt": "2026-12-29T23:00:00.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.165Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>2026年は「AI」が大きな話題となった。2027年は、どのようなテクノロジーが注目されるのか。OpenAIやSpaceXに出資してきた米投資家が「10のキーワード」を解説する。</p>",
+  "summary": "2026年は「AI」が大きな話題となった。2027年は、どのようなテクノロジーが注目されるのか。OpenAIやSpaceXに出資してきた米投資家が「10のキーワード」を解説する。",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

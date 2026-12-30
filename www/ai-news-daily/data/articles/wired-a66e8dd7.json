@@ -1,0 +1,51 @@
+{
+  "id": "wired-a66e8dd7",
+  "untranslated": true,
+  "status": "raw",
+  "title": "The Worst Hacks of 2026",
+  "dek": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+  "category": "products",
+  "source": {
+    "id": "wired",
+    "name": "WIRED AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://www.wired.com/tag/artificial-intelligence/",
+    "tier": 1,
+    "feed": "https://www.wired.com/feed/tag/ai/latest/rss"
+  },
+  "originalTitle": "The Worst Hacks of 2026",
+  "originalUrl": "https://www.wired.com/story/the-worst-hacks-of-2026",
+  "author": "Lily Hay Newman, Matt Burgess",
+  "region": "us",
+  "lang": "en",
+  "publishedAt": "2026-12-29T10:00:00.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.298Z",
+  "readingMinutes": 1,
+  "wordCount": 20,
+  "sourceWordCount": 20,
+  "bodyHtml": "<p>Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.</p>",
+  "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

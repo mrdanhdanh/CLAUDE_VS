@@ -1,0 +1,51 @@
+{
+  "id": "qbitai-8e48c494",
+  "untranslated": true,
+  "status": "raw",
+  "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+  "dek": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+  "category": "products",
+  "source": {
+    "id": "qbitai",
+    "name": "量子位 QbitAI",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://www.qbitai.com/",
+    "tier": 1,
+    "feed": "https://www.qbitai.com/feed"
+  },
+  "originalTitle": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+  "originalUrl": "https://www.qbitai.com/2026/12/520106.html",
+  "author": "量子位的朋友们",
+  "region": "cn",
+  "lang": "zh",
+  "publishedAt": "2026-12-30T08:09:17.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.432Z",
+  "readingMinutes": 1,
+  "wordCount": 2,
+  "sourceWordCount": 2,
+  "bodyHtml": "<p>近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0</p>",
+  "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+  "contentSource": "summary",
+  "tags": [
+    "products",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "kr36-8f8eb679",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Sharon AI获9.2亿美元GPU订单",
+  "dek": "Sharon AI获9.2亿美元GPU订单，覆盖10.6兆瓦算力、合同期4.75年。（财联社）",
+  "category": "bigtech",
+  "source": {
+    "id": "kr36",
+    "name": "36Kr",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://36kr.com/",
+    "tier": 1,
+    "feed": "https://www.36kr.com/feed"
+  },
+  "originalTitle": "Sharon AI获9.2亿美元GPU订单",
+  "originalUrl": "https://36kr.com/newsflashes/4134695343957511?f=rss",
+  "author": "",
+  "region": "cn",
+  "lang": "zh",
+  "publishedAt": "2026-12-30T12:29:36.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.249Z",
+  "readingMinutes": 1,
+  "wordCount": 2,
+  "sourceWordCount": 2,
+  "bodyHtml": "<p>Sharon AI获9.2亿美元GPU订单，覆盖10.6兆瓦算力、合同期4.75年。（财联社）</p>",
+  "summary": "Sharon AI获9.2亿美元GPU订单，覆盖10.6兆瓦算力、合同期4.75年。（财联社）",
+  "contentSource": "summary",
+  "tags": [
+    "bigtech",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

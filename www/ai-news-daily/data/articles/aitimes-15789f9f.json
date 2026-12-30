@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-15789f9f",
+  "untranslated": true,
+  "status": "raw",
+  "title": "채널코퍼레이션, AI 비서 서비스 '모모' 출시",
+  "dek": "채널코퍼레이션(대표 최시원)은 내년 1월 개인용 AI 에이전트 '모모(MOMO)'를 선보인다고 30일 밝혔다.모모는 전화·예약·검색 등 기본 기능에 채널톡 25만여 고객사의 상담 경험을 기반으로 교환·환불과 예약 변경 등 후속 업무에 특화된 것이 특징이다.모모는 채널코퍼레이션의 기업용 상담 AI 에이전트 '알프(ALF)'와 에이전트 간(A2A) 통신으로 업무를 처리할 수 있다.",
+  "category": "products",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "채널코퍼레이션, AI 비서 서비스 '모모' 출시",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=219031",
+  "author": "김해원 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T08:21:09.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.421Z",
+  "readingMinutes": 1,
+  "wordCount": 66,
+  "sourceWordCount": 66,
+  "bodyHtml": "<p>채널코퍼레이션(대표 최시원)은 내년 1월 개인용 AI 에이전트 '모모(MOMO)'를 선보인다고 30일 밝혔다.모모는 전화·예약·검색 등 기본 기능에 채널톡 25만여 고객사의 상담 경험을 기반으로 교환·환불과 예약 변경 등 후속 업무에 특화된 것이 특징이다.모모는 채널코퍼레이션의 기업용 상담 AI 에이전트 '알프(ALF)'와 에이전트 간(A2A) 통신으로 업무를 처리할 수 있다. 에이전트의 신원과 승인 권한 등을 확인해 별도 통화나 채팅 없이 직접 소통하는 방식으로 이용자 대기 시간과 기업 응대 비용을 줄일 수 있다.글로벌 에이전트</p>",
+  "summary": "채널코퍼레이션(대표 최시원)은 내년 1월 개인용 AI 에이전트 '모모(MOMO)'를 선보인다고 30일 밝혔다.모모는 전화·예약·검색 등 기본 기능에 채널톡 25만여 고객사의 상담 경험을 기반으로 교환·환불과 예약 변경 등 후속 업무에 특화된 것이 특징이다.모모는 채널코퍼레이션의 기업용 상담 AI 에이전트 '알프(ALF)'와 에이전트 간(A2A) 통신으로 업무를 처리할 수 있다. 에이전트의 신원과 승인 권한 등을 확인해 별도 통화나 채팅 없이 직접 소통하는 방식으로 이용자 대기 시간과 기업 응대 비용을 줄일 수 있다.글로벌 에이전트",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

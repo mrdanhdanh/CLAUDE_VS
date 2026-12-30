@@ -1,0 +1,51 @@
+{
+  "id": "heise-92ed78ec",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Huawei setzt auf Ascend-Chips gegen Nvidia-Dominanz",
+  "dek": "Der chinesische Nvidia-Rivale Huawei rechnet mit einem Rekordumsatz. Doch bei der Herstellung moderner Chips sieht der Konzern auf längere Sicht Probleme.",
+  "category": "bigtech",
+  "source": {
+    "id": "heise",
+    "name": "heise online",
+    "region": "eu",
+    "lang": "de",
+    "langName": "tiếng Đức",
+    "homepage": "https://www.heise.de/",
+    "tier": 1,
+    "feed": "https://www.heise.de/rss/heise-atom.xml"
+  },
+  "originalTitle": "Huawei setzt auf Ascend-Chips gegen Nvidia-Dominanz",
+  "originalUrl": "https://www.heise.de/news/Huawei-warnt-vor-anhaltenden-Engpaessen-bei-der-Chipfertigung-11573417.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+  "author": "dpa",
+  "region": "eu",
+  "lang": "de",
+  "publishedAt": "2026-12-30T10:26:00.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.303Z",
+  "readingMinutes": 1,
+  "wordCount": 21,
+  "sourceWordCount": 21,
+  "bodyHtml": "<p><a href=\"https://www.heise.de/news/Huawei-warnt-vor-anhaltenden-Engpaessen-bei-der-Chipfertigung-11573417.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img alt=\"Das Huawei-Logo und Schriftzug an einem Gebäude\" title=\"\" src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/9/9/5/shutterstock_2483260411-06936941e1cad780.jpeg\"></a></p><p>Der chinesische Nvidia-Rivale Huawei rechnet mit einem Rekordumsatz. Doch bei der Herstellung moderner Chips sieht der Konzern auf längere Sicht Probleme.</p>",
+  "summary": "Der chinesische Nvidia-Rivale Huawei rechnet mit einem Rekordumsatz. Doch bei der Herstellung moderner Chips sieht der Konzern auf längere Sicht Probleme.",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "eu",
+    "de",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "de",
+    "sourceLangName": "tiếng Đức",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  }
+}

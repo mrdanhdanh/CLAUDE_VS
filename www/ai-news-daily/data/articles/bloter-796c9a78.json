@@ -1,0 +1,51 @@
+{
+  "id": "bloter-796c9a78",
+  "untranslated": true,
+  "status": "raw",
+  "title": "'AI 진상 전화'에 울던 상담사, 이제 끊어도 된다…정부, 첫 대안 마련",
+  "dek": "인공지능(AI)이 사람을 대신해 전화를 거는 시대가 열리면서 정부가 안전장치 마련에 나섰다. 반복·장시간 통화로 공공기관 상담사의 업무 부담이 커지자 상담 종료 자율권을 부여하고 AI 서비스 개발·운영사에는 심야·반복 발신 제한 등을 권고했다. AI 에이전트 이용자 두 달 새 50배…상담 종료 자율권 보장행정안전부·개인정보보호위원회·고용노동부·과학기술정보통신부·중소벤처기업부 등 관계 부처는 합동으로 '공공분야…",
+  "category": "policy",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "'AI 진상 전화'에 울던 상담사, 이제 끊어도 된다…정부, 첫 대안 마련",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682859",
+  "author": "이채연 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T08:24:44.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.418Z",
+  "readingMinutes": 1,
+  "wordCount": 60,
+  "sourceWordCount": 60,
+  "bodyHtml": "<p>인공지능(AI)이 사람을 대신해 전화를 거는 시대가 열리면서 정부가 안전장치 마련에 나섰다. 반복·장시간 통화로 공공기관 상담사의 업무 부담이 커지자 상담 종료 자율권을 부여하고 AI 서비스 개발·운영사에는 심야·반복 발신 제한 등을 권고했다. AI 에이전트 이용자 두 달 새 50배…상담 종료 자율권 보장행정안전부·개인정보보호위원회·고용노동부·과학기술정보통신부·중소벤처기업부 등 관계 부처는 합동으로 '공공분야 AI 에이전트 전화상담 긴급 가이드라인'을 마련했다고 30일 밝혔다.가이드라인 마련 배경에는 AI 에이전트 시장의 가파른 성</p>",
+  "summary": "인공지능(AI)이 사람을 대신해 전화를 거는 시대가 열리면서 정부가 안전장치 마련에 나섰다. 반복·장시간 통화로 공공기관 상담사의 업무 부담이 커지자 상담 종료 자율권을 부여하고 AI 서비스 개발·운영사에는 심야·반복 발신 제한 등을 권고했다. AI 에이전트 이용자 두 달 새 50배…상담 종료 자율권 보장행정안전부·개인정보보호위원회·고용노동부·과학기술정보통신부·중소벤처기업부 등 관계 부처는 합동으로 '공공분야 AI 에이전트 전화상담 긴급 가이드라인'을 마련했다고 30일 밝혔다.가이드라인 마련 배경에는 AI 에이전트 시장의 가파른 성",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

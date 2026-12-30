@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-79118775",
+  "untranslated": true,
+  "status": "raw",
+  "title": "래블업, 독자 개발한 디퓨전 언어 모델 '미르' 공개",
+  "dek": "래블업(대표 신정규)은 프롬 스크래치 방식으로 개발한 디퓨전 언어 모델(dLLM) '미르(mir)'를 공개했다고 30일 밝혔다.미르는 래블업이 독자 기술로 개발한 첫 언어 모델이다. 매개변수는 약 119억개로 엔비디아 B200 64장 환경에서 약 2880억 토큰을 사전 학습했다.디퓨전 언어 모델은 이미지 생성 AI의 확산 원리를 적용, 복수의 토큰을 동시에 생성하고 정제한다.",
+  "category": "models",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "래블업, 독자 개발한 디퓨전 언어 모델 '미르' 공개",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218991",
+  "author": "김해원 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T03:43:43.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.555Z",
+  "readingMinutes": 1,
+  "wordCount": 67,
+  "sourceWordCount": 67,
+  "bodyHtml": "<p>래블업(대표 신정규)은 프롬 스크래치 방식으로 개발한 디퓨전 언어 모델(dLLM) '미르(mir)'를 공개했다고 30일 밝혔다.미르는 래블업이 독자 기술로 개발한 첫 언어 모델이다. 매개변수는 약 119억개로 엔비디아 B200 64장 환경에서 약 2880억 토큰을 사전 학습했다.디퓨전 언어 모델은 이미지 생성 AI의 확산 원리를 적용, 복수의 토큰을 동시에 생성하고 정제한다. 토큰 하나를 생성할 때마다 모델을 실행하는 기존 방식 대비 동일한 결과를 유지하면서 속도를 높였다. 미르는 기존 방식과 디퓨전 방식을 모두 지원한다.자체 측정</p>",
+  "summary": "래블업(대표 신정규)은 프롬 스크래치 방식으로 개발한 디퓨전 언어 모델(dLLM) '미르(mir)'를 공개했다고 30일 밝혔다.미르는 래블업이 독자 기술로 개발한 첫 언어 모델이다. 매개변수는 약 119억개로 엔비디아 B200 64장 환경에서 약 2880억 토큰을 사전 학습했다.디퓨전 언어 모델은 이미지 생성 AI의 확산 원리를 적용, 복수의 토큰을 동시에 생성하고 정제한다. 토큰 하나를 생성할 때마다 모델을 실행하는 기존 방식 대비 동일한 결과를 유지하면서 속도를 높였다. 미르는 기존 방식과 디퓨전 방식을 모두 지원한다.자체 측정",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

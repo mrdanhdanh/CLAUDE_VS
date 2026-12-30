@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-e0540cd8",
+  "untranslated": true,
+  "status": "raw",
+  "title": "포스코DX·더존비즈온, 공장 데이터와 ERP 잇는 제조 AX 공조",
+  "dek": "포스코DX와 더존비즈온이 공장 데이터와 경영 정보를 하나로 잇는 제조기업용 AX 사업에 함께 나선다.두 회사는 30일 서울 중구 더존을지타워에서 '피지컬AI·ERP 결합 공동사업 추진'을 위한 업무협약(MOU)을 체결했다고 밝혔다. 협약식에는 심민석 포스코DX 사장과 이강수 더존비즈온 부회장 등이 참석했다.협력의 핵심은 통합 솔루션 개발이다.",
+  "category": "bigtech",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "포스코DX·더존비즈온, 공장 데이터와 ERP 잇는 제조 AX 공조",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=219032",
+  "author": "이정환 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T08:01:10.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.435Z",
+  "readingMinutes": 1,
+  "wordCount": 54,
+  "sourceWordCount": 54,
+  "bodyHtml": "<p>포스코DX와 더존비즈온이 공장 데이터와 경영 정보를 하나로 잇는 제조기업용 AX 사업에 함께 나선다.두 회사는 30일 서울 중구 더존을지타워에서 '피지컬AI·ERP 결합 공동사업 추진'을 위한 업무협약(MOU)을 체결했다고 밝혔다. 협약식에는 심민석 포스코DX 사장과 이강수 더존비즈온 부회장 등이 참석했다.협력의 핵심은 통합 솔루션 개발이다. 포스코DX의 피지컬 AI와 스마트팩토리, 제조실행시스템(MES)을 더존비즈온의 전사적자원관리(ERP) 시스템 '옴니이솔(OmniEsol)'에 접목한다.향후 공동 개발할 인터페이스는 생산 실적과</p>",
+  "summary": "포스코DX와 더존비즈온이 공장 데이터와 경영 정보를 하나로 잇는 제조기업용 AX 사업에 함께 나선다.두 회사는 30일 서울 중구 더존을지타워에서 '피지컬AI·ERP 결합 공동사업 추진'을 위한 업무협약(MOU)을 체결했다고 밝혔다. 협약식에는 심민석 포스코DX 사장과 이강수 더존비즈온 부회장 등이 참석했다.협력의 핵심은 통합 솔루션 개발이다. 포스코DX의 피지컬 AI와 스마트팩토리, 제조실행시스템(MES)을 더존비즈온의 전사적자원관리(ERP) 시스템 '옴니이솔(OmniEsol)'에 접목한다.향후 공동 개발할 인터페이스는 생산 실적과",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "techcrunch-1b541ee4",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+  "dek": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+  "category": "bigtech",
+  "source": {
+    "id": "techcrunch",
+    "name": "TechCrunch AI",
+    "region": "us",
+    "lang": "en",
+    "langName": "tiếng Anh",
+    "homepage": "https://techcrunch.com/category/artificial-intelligence/",
+    "tier": 1,
+    "feed": "https://techcrunch.com/category/artificial-intelligence/feed/"
+  },
+  "originalTitle": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+  "originalUrl": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+  "author": "Amanda Silberling",
+  "region": "us",
+  "lang": "en",
+  "publishedAt": "2026-12-29T16:05:00.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.202Z",
+  "readingMinutes": 1,
+  "wordCount": 26,
+  "sourceWordCount": 26,
+  "bodyHtml": "<p>Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.</p>",
+  "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "us",
+    "en",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "en",
+    "sourceLangName": "tiếng Anh",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

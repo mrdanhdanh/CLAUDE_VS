@@ -1,0 +1,51 @@
+{
+  "id": "kr36-ae6826be",
+  "untranslated": true,
+  "status": "raw",
+  "title": "RoboSense发布全球最小空间相机SC1，已进入硅谷多家AI企业供应链｜最前线",
+  "dek": "作者｜黄楠 \n 编辑｜袁斯来 \n 12月30日，RoboSense速腾聚创正式发布原生RGB-D空间相机SC1，产品具备5mm典型测深精度、30Hz原生RGB‑D输出能力，可以同步输出场景色彩、深度与运动真值数据，面向人形机器人、具身智能训练、物理空间数字化等场景。 \n \n 原生RGB-D空间相机SC1（图源/企业）…",
+  "category": "products",
+  "source": {
+    "id": "kr36",
+    "name": "36Kr",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://36kr.com/",
+    "tier": 1,
+    "feed": "https://www.36kr.com/feed"
+  },
+  "originalTitle": "RoboSense发布全球最小空间相机SC1，已进入硅谷多家AI企业供应链｜最前线",
+  "originalUrl": "https://36kr.com/p/4134662244574726?f=rss",
+  "author": "",
+  "region": "cn",
+  "lang": "zh",
+  "publishedAt": "2026-12-30T12:22:41.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.259Z",
+  "readingMinutes": 4,
+  "wordCount": 20,
+  "sourceWordCount": 20,
+  "bodyHtml": "<p>作者｜黄楠</p>\n <p>编辑｜袁斯来</p>\n <p>12月30日，RoboSense速腾聚创正式发布原生RGB-D空间相机SC1，产品具备5mm典型测深精度、30Hz原生RGB‑D输出能力，可以同步输出场景色彩、深度与运动真值数据，面向人形机器人、具身智能训练、物理空间数字化等场景。</p>\n <p><img alt=\"\" title=\"\" src=\"https://img.36krcdn.com/hsossms/20261230/v2_7a6898dddb7c43cb803c23b11831d849@6022551_oswg174557oswg832oswg468_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\"></p>\n <p>原生RGB-D空间相机SC1（图源/企业）</p>\n <p>物理AI落地长期面临一层深层约束。随着模型的空间理解与任务规划能力持续推进，但机器人在开放环境里的动态感知稳定性不足，高质量三维真值数据采集成本高、供给有限，一定程度上限制了仿真结论向真机作业迁移的节奏。SC1的定位，正是瞄准这一底层约束，提供一套统一的感知入口。</p>\n <p>SC1以速腾聚创自研的大面阵SPAD‑SoC芯片为核心，采用激光飞行时间法直接解算深度，搭配全局快门CMOS与内置IMU，在成像源头完成色彩、深度、惯性数据的时空对齐。它能够以30Hz持续输出原生RGB‑D真值，大范围无标记捕捉人体运动、人手操作与物体运动的动态细节，像拍摄视频一样，轻松采集三维世界。</p>\n <p><img alt=\"\" title=\"\" src=\"https://img.36krcdn.com/hsossms/20261230/v2_281fb3062c1346bdaf2d27aa108580a6@6022551_oswg350120oswg806oswg456_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\"></p>\n <p>以30Hz持续输出原生RGB‑D真值（图源/企业）</p>\n <p>对比现有感知方案，传统深度相机常存在远距离精度下滑、易受环境光干扰的短板，多数空间成像设备也仅服务静态场景建模。更本质的差异在于数据来源，常规方案中彩色图像是实测真值，深度信息却往往通过算法匹配、后端配准推算得出。</p>\n <p>SC1则实现深度与彩色图像同源采集、像素级对齐同步输出，不再需要主机额外做配准运算，减轻端侧算力压力，让稳定的高精度动态感知，成为具身设备可直接调用的基础能力。</p>\n <p>“物理AI的发展，既需要高质量的数据来训练模型，也需要高性能的感知硬件来支撑机器人在真实世界中工作。我们希望通过SC1，让人类操作数据的采集、三维场景的重建、模型的训练与验证，以及机器人本体的实时感知，都能建立在统一、精准的空间数据基础之上。这也是我们对下一代空间相机的理解。” RoboSense速腾聚创副总裁杨先声博士表示。</p>\n <p><img alt=\"\" title=\"\" src=\"https://img.36krcdn.com/hsossms/20261230/v2_90d7cae5f9ad459a9c9c7571672084e8@6022551_oswg553371oswg828oswg420_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\"></p>\n <p>直接输出像素级对齐的彩色、深度与IMU运动姿态真值数据（图源/企业）</p>\n <p>在硬件形态上，SC1的传感器尺寸仅72.7×35.9×41.6毫米，功耗控制在5W以内，体积小巧，可布置在机器人头部、头戴设备、各类移动平台上。采集、训练、真机部署使用同一硬件，数据同源同构，为行业长期聚焦的Real2Sim虚实迁移问题提供支撑。</p>\n <p>基于这套感知能力，SC1可以覆盖三类典型应用场景。 第一是具身数据采集，可突破传统光学动捕的限制，用2到8台设备即可搭建无标记全身动捕系统，也支持头戴第一视角采集，直接在作业现场产出带真实尺度的多模态训练数据。</p>\n <p><img alt=\"\" title=\"\" src=\"https://img.36krcdn.com/hsossms/20261230/v2_0f30996122da4f9cadcbcd9852775090@6022551_oswg398773oswg828oswg468_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\"></p>\n <p>具身数据采集（图源/企业）</p>\n <p>第二是机器人本体实时感知。单台SC1就可以同时完成移动避障、近距离精细操作感知，替代以往多相机、深度传感器、IMU组合融合的方案，节省机器人的内部空间与算力资源。</p>\n <p>第三是时空重建。单台设备既能毫米级复刻静态空间与物体，也支持动态4DGS重建，产出带真实尺度的场景数据，直接导入仿真平台，支撑作业预演、数字孪生与仿真训练。</p>\n <p>商业化层面，SC1现已进入硅谷多家顶尖AI企业供应链，并与北美头部大模型厂商、全球人形机器人企业推进合作验证；产品将在CES 2027展出演示。</p>",
+  "summary": "作者｜黄楠 \n 编辑｜袁斯来 \n 12月30日，RoboSense速腾聚创正式发布原生RGB-D空间相机SC1，产品具备5mm典型测深精度、30Hz原生RGB‑D输出能力，可以同步输出场景色彩、深度与运动真值数据，面向人形机器人、具身智能训练、物理空间数字化等场景。 \n \n 原生RGB-D空间相机SC1（图源/企业） \n 物理AI落地长期面临一层深层约束。随着模型的空间理解与任务规划能力持续推进，但机器人在开放环境里的动态感知稳定性不足，高质量三维真值数据采集成本高、供给有限，一定程度上限制了仿真结论向真机作业迁移的节奏。SC1的定位，正是瞄准这一底层约束，提供一套统一的感知入口。 \n SC1以速腾聚创自研的大面阵SPAD‑SoC芯片为核心，采用激光飞行时间法直接解算深度，搭配全局快门CMOS与内置IMU，在成像源头完成色彩、深度、惯性数据的时空对齐。它能够以30Hz持续输出原生RGB‑D真值，大范围无标记捕捉人体运动、人手操作与物体运动的动态细节，像拍摄视频一样，轻松采集三维世界。 \n \n 以30Hz持续输出原生RGB‑D真值（图源/企业） \n 对比现有感知方案，传统深度相机常存在远距离精度下滑、易受环境光干扰的短板，多数空间成像设备也仅服务静态场景建模。更本质的差异在于数据来源，常规方案中彩色图像是实测真值，深度信息却往往通过算法匹配、后端配准推算得出。 \n SC1则实现深度与",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 4
+  }
+}

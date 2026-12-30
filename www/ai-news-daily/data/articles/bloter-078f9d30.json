@@ -1,0 +1,51 @@
+{
+  "id": "bloter-078f9d30",
+  "untranslated": true,
+  "status": "raw",
+  "title": "한미반도체, TC본더 성장 성과 나눈다…임직원에 자사주 733억 지급",
+  "dek": "한미반도체가 HBM(고대역폭메모리)용 장비 사업에서 거둔 성과를 임직원과 공유한다. 3년 전 장기 근속을 조건으로 약속한 자사주 보상액은 주가 상승으로 300억원 규모에서 733억원까지 늘었다. HBM 장비 사업 성장에 보상 규모 2.4배30일 한미반도체에 따르면 이번 임직원 자사주 보상 규모는 당초 계획의 약 2.4배에 달한다. 전날 종가 기준 1인당 평균 지급액은 1억2870만원이다.",
+  "category": "bigtech",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "한미반도체, TC본더 성장 성과 나눈다…임직원에 자사주 733억 지급",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682864",
+  "author": "최민수 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T08:27:52.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.414Z",
+  "readingMinutes": 1,
+  "wordCount": 65,
+  "sourceWordCount": 65,
+  "bodyHtml": "<p>한미반도체가 HBM(고대역폭메모리)용 장비 사업에서 거둔 성과를 임직원과 공유한다. 3년 전 장기 근속을 조건으로 약속한 자사주 보상액은 주가 상승으로 300억원 규모에서 733억원까지 늘었다. HBM 장비 사업 성장에 보상 규모 2.4배30일 한미반도체에 따르면 이번 임직원 자사주 보상 규모는 당초 계획의 약 2.4배에 달한다. 전날 종가 기준 1인당 평균 지급액은 1억2870만원이다. 자사주는 이달 31일 지급한다.한미반도체는 HBM용 TC 본더(열압착 장비) 판매를 늘려 연결 기준 연간 매출을 2023년 1590억원에서 지난해</p>",
+  "summary": "한미반도체가 HBM(고대역폭메모리)용 장비 사업에서 거둔 성과를 임직원과 공유한다. 3년 전 장기 근속을 조건으로 약속한 자사주 보상액은 주가 상승으로 300억원 규모에서 733억원까지 늘었다. HBM 장비 사업 성장에 보상 규모 2.4배30일 한미반도체에 따르면 이번 임직원 자사주 보상 규모는 당초 계획의 약 2.4배에 달한다. 전날 종가 기준 1인당 평균 지급액은 1억2870만원이다. 자사주는 이달 31일 지급한다.한미반도체는 HBM용 TC 본더(열압착 장비) 판매를 늘려 연결 기준 연간 매출을 2023년 1590억원에서 지난해",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

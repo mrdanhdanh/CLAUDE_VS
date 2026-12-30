@@ -1,0 +1,51 @@
+{
+  "id": "qbitai-6b86a4fc",
+  "untranslated": true,
+  "status": "raw",
+  "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+  "dek": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
+  "category": "models",
+  "source": {
+    "id": "qbitai",
+    "name": "量子位 QbitAI",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://www.qbitai.com/",
+    "tier": 1,
+    "feed": "https://www.qbitai.com/feed"
+  },
+  "originalTitle": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+  "originalUrl": "https://www.qbitai.com/2026/12/520085.html",
+  "author": "量子位的朋友们",
+  "region": "cn",
+  "lang": "zh",
+  "publishedAt": "2026-12-30T06:06:28.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.501Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列</p>",
+  "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
+  "contentSource": "summary",
+  "tags": [
+    "models",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

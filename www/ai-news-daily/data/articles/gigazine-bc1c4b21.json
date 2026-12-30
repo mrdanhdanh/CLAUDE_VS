@@ -1,0 +1,51 @@
+{
+  "id": "gigazine-bc1c4b21",
+  "untranslated": true,
+  "status": "raw",
+  "title": "「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに",
+  "dek": "2026年12月、AnthropicはClaudeによって作成された222件の暗号および数学に関する研究ノートを公開しました。公開されたノートの多くはLean 4による形式証明を伴っており、内容は「Goldreichのone-way functionからの公開鍵暗号」や「NISTのML-DSA標準に対するマシンコードセキュリティ証明」など多岐に渡ります。しかしながらSymbolic…",
+  "category": "models",
+  "source": {
+    "id": "gigazine",
+    "name": "GIGAZINE",
+    "region": "jp",
+    "lang": "ja",
+    "langName": "tiếng Nhật",
+    "homepage": "https://gigazine.net/",
+    "tier": 2,
+    "feed": "https://gigazine.net/news/rss_2.0/"
+  },
+  "originalTitle": "「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに",
+  "originalUrl": "https://gigazine.net/news/20261230-anthropic-crypto-dump",
+  "author": "",
+  "region": "jp",
+  "lang": "ja",
+  "publishedAt": "2026-12-29T22:00:00.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.179Z",
+  "readingMinutes": 1,
+  "wordCount": 7,
+  "sourceWordCount": 7,
+  "bodyHtml": "2026年12月、AnthropicはClaudeによって作成された222件の暗号および数学に関する研究ノートを公開しました。公開されたノートの多くはLean 4による形式証明を伴っており、内容は「Goldreichのone-way functionからの公開鍵暗号」や「NISTのML-DSA標準に対するマシンコードセキュリティ証明」など多岐に渡ります。しかしながらSymbolic Softwareによる詳細な調査の結果、使われた形式証明の多くが実世界のセキュリティ保証とはかけ離れた「Verification Facade(証明の対象となるモデルと実際のコードが食い違い「形式検証済み」というラベルだけが先行してしまう状態)」や「Verification Theatre(検証や確認を行っているように見える仕組みがあるにもかかわらず実質的な安全性や正確性の担保になっていない状態)」と呼べる状態であることが明らかになりました。<p><b><a href=\"https://gigazine.net/news/20261230-anthropic-crypto-dump/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">続きを読む...</a></b></p>",
+  "summary": "2026年12月、AnthropicはClaudeによって作成された222件の暗号および数学に関する研究ノートを公開しました。公開されたノートの多くはLean 4による形式証明を伴っており、内容は「Goldreichのone-way functionからの公開鍵暗号」や「NISTのML-DSA標準に対するマシンコードセキュリティ証明」など多岐に渡ります。しかしながらSymbolic Softwareによる詳細な調査の結果、使われた形式証明の多くが実世界のセキュリティ保証とはかけ離れた「Verification Facade(証明の対象となるモデルと実際のコードが食い違い「形式検証済み」というラベルだけが先行してしまう状態)」や「Verification Theatre(検証や確認を行っているように見える仕組みがあるにもかかわらず実質的な安全性や正確性の担保になっていない状態)」と呼べる状態であることが明らかになりました。 続きを読む...",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "jp",
+    "ja",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ja",
+    "sourceLangName": "tiếng Nhật",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

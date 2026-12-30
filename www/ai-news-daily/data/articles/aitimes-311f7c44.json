@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-311f7c44",
+  "untranslated": true,
+  "status": "raw",
+  "title": "애지봇, 사람 닮은 '로봇 아이돌' 공개...춤 30종에 피아노까지",
+  "dek": "중국 로봇 기업 애지봇이 실제 여성과 닮은 외모에 춤과 노래, 악기 연주 능력을 갖춘 '로봇 아이돌'을 선보였다. 실제 사람과 비슷한 외형의 반려 휴머노이드에 이어 공연과 광고 등 엔터테인먼트 시장에 특화한 로봇까지 등장했다.애지봇은 29일 공식 홈페이지를 통해 휴머노이드 로봇 '노라(NORA)'의 콘셉트 모델을 공개했다. 내년 상용 제품 출시를 목표로 하고 있다.노라는 키 1m74, 무게 49kg으로 성인…",
+  "category": "products",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "애지봇, 사람 닮은 '로봇 아이돌' 공개...춤 30종에 피아노까지",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=219017",
+  "author": "박찬 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T08:50:13.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.383Z",
+  "readingMinutes": 1,
+  "wordCount": 71,
+  "sourceWordCount": 71,
+  "bodyHtml": "<p>중국 로봇 기업 애지봇이 실제 여성과 닮은 외모에 춤과 노래, 악기 연주 능력을 갖춘 '로봇 아이돌'을 선보였다. 실제 사람과 비슷한 외형의 반려 휴머노이드에 이어 공연과 광고 등 엔터테인먼트 시장에 특화한 로봇까지 등장했다.애지봇은 29일 공식 홈페이지를 통해 휴머노이드 로봇 '노라(NORA)'의 콘셉트 모델을 공개했다. 내년 상용 제품 출시를 목표로 하고 있다.노라는 키 1m74, 무게 49kg으로 성인 여성과 유사한 외형과 체형을 갖췄다. 사람과 비슷한 얼굴과 머리카락을 구현했으며, 일반 의류를 착용할 수 있도록 신체 구조도</p>",
+  "summary": "중국 로봇 기업 애지봇이 실제 여성과 닮은 외모에 춤과 노래, 악기 연주 능력을 갖춘 '로봇 아이돌'을 선보였다. 실제 사람과 비슷한 외형의 반려 휴머노이드에 이어 공연과 광고 등 엔터테인먼트 시장에 특화한 로봇까지 등장했다.애지봇은 29일 공식 홈페이지를 통해 휴머노이드 로봇 '노라(NORA)'의 콘셉트 모델을 공개했다. 내년 상용 제품 출시를 목표로 하고 있다.노라는 키 1m74, 무게 49kg으로 성인 여성과 유사한 외형과 체형을 갖췄다. 사람과 비슷한 얼굴과 머리카락을 구현했으며, 일반 의류를 착용할 수 있도록 신체 구조도",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

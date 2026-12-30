@@ -1,0 +1,51 @@
+{
+  "id": "bloter-b6c15947",
+  "untranslated": true,
+  "status": "raw",
+  "title": "SK하이닉스, 노광장비에 9조 추가 베팅…올해만 21조 발주",
+  "dek": "SK하이닉스가 9조원 규모의 반도체 노광장비를 추가로 도입한다. 3월 계약을 포함해 올해 ASML과 체결한 장비 구매 계약 규모만 21조원을 넘어섰다. 2029년까지 생산할 D램과 고대역폭메모리(HBM) 물량이 사실상 완판된 가운데 신규 생산시설 건설에 이어 장비 확보에도 속도를 내는 모습이다. EUV 이어 DUV까지…치열해지는 장비 확보 경쟁30일 금융감독원 전자공시시스템에 따르면 SK하이닉스는 네덜란드…",
+  "category": "bigtech",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "SK하이닉스, 노광장비에 9조 추가 베팅…올해만 21조 발주",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682870",
+  "author": "정유진 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T08:31:53.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.410Z",
+  "readingMinutes": 1,
+  "wordCount": 61,
+  "sourceWordCount": 61,
+  "bodyHtml": "<p>SK하이닉스가 9조원 규모의 반도체 노광장비를 추가로 도입한다. 3월 계약을 포함해 올해 ASML과 체결한 장비 구매 계약 규모만 21조원을 넘어섰다. 2029년까지 생산할 D램과 고대역폭메모리(HBM) 물량이 사실상 완판된 가운데 신규 생산시설 건설에 이어 장비 확보에도 속도를 내는 모습이다. EUV 이어 DUV까지…치열해지는 장비 확보 경쟁30일 금융감독원 전자공시시스템에 따르면 SK하이닉스는 네덜란드 반도체 장비업체 ASML과 9조3135억원 규모의 심자외선(DUV) 노광장비 구매 계약을 체결했다. 2028년 말까지 장비를 순</p>",
+  "summary": "SK하이닉스가 9조원 규모의 반도체 노광장비를 추가로 도입한다. 3월 계약을 포함해 올해 ASML과 체결한 장비 구매 계약 규모만 21조원을 넘어섰다. 2029년까지 생산할 D램과 고대역폭메모리(HBM) 물량이 사실상 완판된 가운데 신규 생산시설 건설에 이어 장비 확보에도 속도를 내는 모습이다. EUV 이어 DUV까지…치열해지는 장비 확보 경쟁30일 금융감독원 전자공시시스템에 따르면 SK하이닉스는 네덜란드 반도체 장비업체 ASML과 9조3135억원 규모의 심자외선(DUV) 노광장비 구매 계약을 체결했다. 2028년 말까지 장비를 순",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

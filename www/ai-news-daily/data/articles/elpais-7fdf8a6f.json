@@ -1,0 +1,51 @@
+{
+  "id": "elpais-7fdf8a6f",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad",
+  "dek": "La compañía asegura que los atacantes obtuvieron material de Gemini 4 Hydrogen y Carbon, que salieron en noviembre",
+  "category": "models",
+  "source": {
+    "id": "elpais",
+    "name": "El País Tecnología",
+    "region": "eu",
+    "lang": "es",
+    "langName": "tiếng Tây Ban Nha",
+    "homepage": "https://elpais.com/tecnologia/",
+    "tier": 1,
+    "feed": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada"
+  },
+  "originalTitle": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad",
+  "originalUrl": "https://elpais.com/tecnologia/2026-12-29/google-anuncia-que-unos-hackers-le-han-robado-codigo-de-sus-modelos-mas-recientes-de-ia-en-navidad.html",
+  "author": "jordi perez",
+  "region": "eu",
+  "lang": "es",
+  "publishedAt": "2026-12-29T17:20:33.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.194Z",
+  "readingMinutes": 1,
+  "wordCount": 54,
+  "sourceWordCount": 54,
+  "bodyHtml": "<p>Google ha anunciado este martes <a href=\"https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">en un comunicado</a> de cuatro párrafos que los días de Nochebuena y Navidad unos hackers atacaron servidores donde alojaban modelos Gemini. Los atacantes accedieron gracias a “una vulnerabilidad relacionada con una credencial de un empleado”, según la compañía. Los modelos afectados son Gemini 4 Hydrogen y Carbon. </p><p><a href=\"https://elpais.com/tecnologia/2026-12-29/google-anuncia-que-unos-hackers-le-han-robado-codigo-de-sus-modelos-mas-recientes-de-ia-en-navidad.html\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Seguir leyendo</a></p>",
+  "summary": "La compañía asegura que los atacantes obtuvieron material de Gemini 4 Hydrogen y Carbon, que salieron en noviembre",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "eu",
+    "es",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "es",
+    "sourceLangName": "tiếng Tây Ban Nha",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

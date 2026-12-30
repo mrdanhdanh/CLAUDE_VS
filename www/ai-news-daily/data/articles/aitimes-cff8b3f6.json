@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-cff8b3f6",
+  "untranslated": true,
+  "status": "raw",
+  "title": "유럽 기업들, 미국산 AI 의존 줄인다...\"언제든 접근 차단당할 수 있어\"",
+  "dek": "유럽의 일부 기업들이 미국산 AI 모델에 대한 의존도를 낮추고 프랑스 미스트랄 AI 등으로 눈을 돌리고 있다. 미국 정부의 결정에 따라 언제든 AI 서비스 이용이 중단될 수 있다는 사실을 경험하면서, 모델에 대한 접근권과 운영 통제권이 성능 및 비용에 못지않은 경쟁 요소로 떠올랐다.비즈니스 인사이더는 29일(현지시간) 미스트랄 등 비미국산 AI 모델 도입을 늘리고 있는 유럽 기업 6곳의 사례를 소개했다.계기가…",
+  "category": "models",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "유럽 기업들, 미국산 AI 의존 줄인다...\"언제든 접근 차단당할 수 있어\"",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218994",
+  "author": "박찬 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T07:31:43.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.452Z",
+  "readingMinutes": 1,
+  "wordCount": 73,
+  "sourceWordCount": 73,
+  "bodyHtml": "<p>유럽의 일부 기업들이 미국산 AI 모델에 대한 의존도를 낮추고 프랑스 미스트랄 AI 등으로 눈을 돌리고 있다. 미국 정부의 결정에 따라 언제든 AI 서비스 이용이 중단될 수 있다는 사실을 경험하면서, 모델에 대한 접근권과 운영 통제권이 성능 및 비용에 못지않은 경쟁 요소로 떠올랐다.비즈니스 인사이더는 29일(현지시간) 미스트랄 등 비미국산 AI 모델 도입을 늘리고 있는 유럽 기업 6곳의 사례를 소개했다.계기가 된 것은 지난 6월12일 미국 정부가 국가안보를 이유로 앤트로픽의 '페이블 5'와 '미소스 5'에 대한 외국인의 접근을 제한</p>",
+  "summary": "유럽의 일부 기업들이 미국산 AI 모델에 대한 의존도를 낮추고 프랑스 미스트랄 AI 등으로 눈을 돌리고 있다. 미국 정부의 결정에 따라 언제든 AI 서비스 이용이 중단될 수 있다는 사실을 경험하면서, 모델에 대한 접근권과 운영 통제권이 성능 및 비용에 못지않은 경쟁 요소로 떠올랐다.비즈니스 인사이더는 29일(현지시간) 미스트랄 등 비미국산 AI 모델 도입을 늘리고 있는 유럽 기업 6곳의 사례를 소개했다.계기가 된 것은 지난 6월12일 미국 정부가 국가안보를 이유로 앤트로픽의 '페이블 5'와 '미소스 5'에 대한 외국인의 접근을 제한",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

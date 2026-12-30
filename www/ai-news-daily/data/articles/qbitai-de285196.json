@@ -1,0 +1,51 @@
+{
+  "id": "qbitai-de285196",
+  "untranslated": true,
+  "status": "raw",
+  "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+  "dek": "鸡蛋大小，5毫米精度，30米测距不衰减",
+  "category": "products",
+  "source": {
+    "id": "qbitai",
+    "name": "量子位 QbitAI",
+    "region": "cn",
+    "lang": "zh",
+    "langName": "tiếng Trung",
+    "homepage": "https://www.qbitai.com/",
+    "tier": 1,
+    "feed": "https://www.qbitai.com/feed"
+  },
+  "originalTitle": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+  "originalUrl": "https://www.qbitai.com/2026/12/520243.html",
+  "author": "杰西卡",
+  "region": "cn",
+  "lang": "zh",
+  "publishedAt": "2026-12-30T13:32:06.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.196Z",
+  "readingMinutes": 1,
+  "wordCount": 1,
+  "sourceWordCount": 1,
+  "bodyHtml": "<p>鸡蛋大小，5毫米精度，30米测距不衰减</p>",
+  "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+  "contentSource": "summary",
+  "tags": [
+    "products",
+    "cn",
+    "zh",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "zh",
+    "sourceLangName": "tiếng Trung",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

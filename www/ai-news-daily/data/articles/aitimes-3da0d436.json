@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-3da0d436",
+  "untranslated": true,
+  "status": "raw",
+  "title": "미국·유럽 시민들 AI 기업 불신...과반 \"개발 속도 늦춰야\"",
+  "dek": "미국과 유럽 6개국 시민 10명 중 6명 이상이 AI 기업들이 기술을 책임 있게 개발할 것이라고 믿지 않는다는 조사 결과가 나왔다. 모든 조사 대상 국가에서 과반이 AI 개발 속도를 늦춰야 한다고 답했으며, AI를 자주 사용하는 사람들도 규제 강화와 속도 조절을 지지했다.영국 가디언은 26일(현지시간) 여론조사 기관 유거브(YouGov)가 덴마크, 프랑스, 독일, 이탈리아, 영국, 미국 등 6개국 시민을…",
+  "category": "policy",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "미국·유럽 시민들 AI 기업 불신...과반 \"개발 속도 늦춰야\"",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218986",
+  "author": "박찬 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-29T07:52:46.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.349Z",
+  "readingMinutes": 1,
+  "wordCount": 70,
+  "sourceWordCount": 70,
+  "bodyHtml": "<p>미국과 유럽 6개국 시민 10명 중 6명 이상이 AI 기업들이 기술을 책임 있게 개발할 것이라고 믿지 않는다는 조사 결과가 나왔다. 모든 조사 대상 국가에서 과반이 AI 개발 속도를 늦춰야 한다고 답했으며, AI를 자주 사용하는 사람들도 규제 강화와 속도 조절을 지지했다.영국 가디언은 26일(현지시간) 여론조사 기관 유거브(YouGov)가 덴마크, 프랑스, 독일, 이탈리아, 영국, 미국 등 6개국 시민을 대상으로 실시한 AI 인식 조사 결과를 공개했다.AI가 사회에 미칠 영향을 비관적으로 보는 응답자는 국가별로 39~53%로, 낙관</p>",
+  "summary": "미국과 유럽 6개국 시민 10명 중 6명 이상이 AI 기업들이 기술을 책임 있게 개발할 것이라고 믿지 않는다는 조사 결과가 나왔다. 모든 조사 대상 국가에서 과반이 AI 개발 속도를 늦춰야 한다고 답했으며, AI를 자주 사용하는 사람들도 규제 강화와 속도 조절을 지지했다.영국 가디언은 26일(현지시간) 여론조사 기관 유거브(YouGov)가 덴마크, 프랑스, 독일, 이탈리아, 영국, 미국 등 6개국 시민을 대상으로 실시한 AI 인식 조사 결과를 공개했다.AI가 사회에 미칠 영향을 비관적으로 보는 응답자는 국가별로 39~53%로, 낙관",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

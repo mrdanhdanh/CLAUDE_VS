@@ -1,0 +1,51 @@
+{
+  "id": "venturesquare-0b1ee8ea",
+  "untranslated": true,
+  "status": "raw",
+  "title": "엘리스그룹, 부산에 전국 첫 산업단지 엣지 AI 데이터센터 구축…제조기업 AI 도입 비용 낮춘다",
+  "dek": "엘리스그룹이 부산 명지녹산 국가산업단지에 전국 산업단지 최초의 엣지 AI 데이터센터를 구축했다. GPU H200 32장과 국산 NPU 144장을 활용해 AI 모델 학습부터 제조 현장의 실시간 추론까지 지원한다. 내년 2월부터 시중 클라우드 구독 비용 대비 50% 이상 ... \n The post 엘리스그룹, 부산에 전국 첫 산업단지 엣지 AI 데이터센터 구축…제조기업 AI 도입 비용 낮춘다 appeared…",
+  "category": "bigtech",
+  "source": {
+    "id": "venturesquare",
+    "name": "VentureSquare",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.venturesquare.net/",
+    "tier": 2,
+    "feed": "https://www.venturesquare.net/feed"
+  },
+  "originalTitle": "엘리스그룹, 부산에 전국 첫 산업단지 엣지 AI 데이터센터 구축…제조기업 AI 도입 비용 낮춘다",
+  "originalUrl": "https://www.venturesquare.net/1141104",
+  "author": "한 혜선",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T13:02:03.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.217Z",
+  "readingMinutes": 4,
+  "wordCount": 370,
+  "sourceWordCount": 370,
+  "bodyHtml": "<p>부산 명지녹산 국가산업단지에 중소·중견 제조기업들이 공동으로 활용할 수 있는 AI 인프라가 들어섰다. 개별 기업이 고가의 컴퓨팅 장비를 직접 구축해야 하는 부담을 줄이고, 제조 현장에서 국산 AI 반도체의 성능과 활용 가능성을 검증하는 거점으로 운영된다.</p>\n<p>AI 풀스택 기업 엘리스그룹(대표 김재원)이 부산 명지녹산 국가산업단지에 전국 산업단지 최초의 엣지 AI 데이터센터(AIDC) 구축을 완료했다. 지난 28일 열린 개소식에는 김정관 산업통상부 장관과 김재원 엘리스그룹 대표 등이 참석해 AI 인프라 구축 현황과 제조업의 AI 전환(AX)을 위한 활용 방안을 논의했다.</p>\n<p>이번 데이터센터는 산업통상부와 한국산업단지공단이 추진하는 ‘산업단지 엣지 AIDC 실증 시범사업’의 일환으로 조성됐다. 조선·해양·금속 등 지역 주력 산업을 중심으로 중소·중견 제조기업의 AI 활용을 지원하는 것이 목적이다.</p>\n<p>김정관 산업통상부 장관은 이날 개소식에서 AI 데이터센터를 중소·중견 제조기업의 생산성과 경쟁력을 높이는 핵심 인프라로 꼽고, 전국 산업단지로 구축 범위를 확대해 제조업의 AI 전환을 지원하겠다는 의지를 내비쳤다.</p>\n<figure><img alt=\"\" title=\"\" src=\"https://www.venturesquare.net/wp-content/uploads/2026/12/EL-789x512.jpg\"><figcaption>엘리스그룹이 전국 1호 산업단지에 엣지 AIDC 구축을 완료했다. (사진 제공: 엘리스그룹)</figcaption></figure>\n<h4><strong>GPU로 학습하고 국산 NPU로 실시간 추론…제조업 특화 AI 인프라 구현</strong></h4>\n<p>엘리스그룹은 자체 개발한 모듈형 AI 데이터센터 ‘엘리스 AI PMDC’와 AI 클라우드 최적화 솔루션 ‘ECI’를 통합 공급했다. 자체 AI 클라우드 운영 과정에서 검증한 두 솔루션을 외부에 통합 공급한 첫 사례다.</p>\n<p>데이터센터에는 그래픽처리장치(GPU) H200 32장과 국산 신경망처리장치(NPU) 144장이 도입됐다. 대규모 데이터 학습과 AI 모델 검증에는 GPU를 활용하고, 제조 현장에서 실시간으로 데이터를 분석하거나 상시 운영해야 하는 AI 서비스에는 국산 NPU를 활용하도록 설계했다.</p>\n<p>제조기업의 AI 활용을 지원하는 동시에 실제 산업 환경에서 국산 AI 반도체의 성능을 검증하고 적용 사례를 확보한다는 점에서도 의미가 있다.</p>\n<p>내년 2월 정식 서비스가 시작되면 산업단지 입주기업들은 별도의 설비 투자 없이 AI 컴퓨팅 자원과 소프트웨어를 이용할 수 있다. 한국산업단지공단은 시중 클라우드 구독 비용보다 50% 이상 낮은 가격으로 서비스를 제공할 예정이다.</p>\n<p>한국산업단지공단은 내년 전국 거점 산업단지에 엣지 AI 데이터센터 2개소를 추가로 구축한다. 엘리스그룹도 이번 부산 구축 사례를 토대로 지역별 산업 특성과 기업 수요에 맞춘 AI 클라우드 인프라 공급 사업을 확대할 방침이다.</p>\n<p>2015년 AI 교육 솔루션으로 출발한 엘리스그룹은 AI 인프라와 클라우드, 산업별 솔루션, 교육을 아우르는 기업으로 사업 영역을 넓혀 왔다. 현재 국내 주요 대기업과 대학, 정부·공공기관 등 1만3000여 개 기관이 엘리스의 AI 솔루션을 도입했으며, 스타트업과 대학, 연구기관 등 8000곳 이상에 AI 특화 클라우드 서비스를 제공하고 있다.</p>\n<p>김재원 엘리스그룹 대표는 “엣지 AIDC는 지역 기업의 AI 도입 부담을 낮추고 산업 경쟁력을 높이는 핵심 인프라”라며 “엘리스그룹이 자체 개발한 모듈형 AI 데이터센터와 클라우드 운영 기술을 바탕으로 지역과 산업별 수요에 맞는 AI 인프라를 신속하게 공급해 지역 산업의 AX와 균형 있는 AI 생태계 조성에 기여하겠다”고 말했다.</p>",
+  "summary": "엘리스그룹이 부산 명지녹산 국가산업단지에 전국 산업단지 최초의 엣지 AI 데이터센터를 구축했다. GPU H200 32장과 국산 NPU 144장을 활용해 AI 모델 학습부터 제조 현장의 실시간 추론까지 지원한다. 내년 2월부터 시중 클라우드 구독 비용 대비 50% 이상 ... \n The post 엘리스그룹, 부산에 전국 첫 산업단지 엣지 AI 데이터센터 구축…제조기업 AI 도입 비용 낮춘다 appeared first on 벤처스퀘어 .",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  }
+}

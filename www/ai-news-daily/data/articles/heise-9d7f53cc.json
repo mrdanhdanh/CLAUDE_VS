@@ -1,0 +1,51 @@
+{
+  "id": "heise-9d7f53cc",
+  "untranslated": true,
+  "status": "raw",
+  "title": "Google: Maßnahmen sollen Gemini-Modelle am Knacken von Verschlüsselung hindern",
+  "dek": "Google will nicht, dass man seine KI-Modelle gegen Verschlüsselung nutzt, und trifft technische Vorkehrungen.",
+  "category": "models",
+  "source": {
+    "id": "heise",
+    "name": "heise online",
+    "region": "eu",
+    "lang": "de",
+    "langName": "tiếng Đức",
+    "homepage": "https://www.heise.de/",
+    "tier": 1,
+    "feed": "https://www.heise.de/rss/heise-atom.xml"
+  },
+  "originalTitle": "Google: Maßnahmen sollen Gemini-Modelle am Knacken von Verschlüsselung hindern",
+  "originalUrl": "https://www.heise.de/news/Google-Massnahmen-sollen-Gemini-Modelle-am-Knacken-von-Verschluesselung-hindern-11572674.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+  "author": "Niklas Engelking",
+  "region": "eu",
+  "lang": "de",
+  "publishedAt": "2026-12-28T16:49:00.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.465Z",
+  "readingMinutes": 1,
+  "wordCount": 14,
+  "sourceWordCount": 14,
+  "bodyHtml": "<p><a href=\"https://www.heise.de/news/Google-Massnahmen-sollen-Gemini-Modelle-am-Knacken-von-Verschluesselung-hindern-11572674.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><img alt=\"Google Deepmind-Logo wird auf einem Bildschrim angezeigt.\" title=\"\" src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/6/2/4/shutterstock_2414542159-a9ff277df969bbe2.jpeg\"></a></p><p>Google will nicht, dass man seine KI-Modelle gegen Verschlüsselung nutzt, und trifft technische Vorkehrungen.</p>",
+  "summary": "Google will nicht, dass man seine KI-Modelle gegen Verschlüsselung nutzt, und trifft technische Vorkehrungen.",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "eu",
+    "de",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "de",
+    "sourceLangName": "tiếng Đức",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  }
+}

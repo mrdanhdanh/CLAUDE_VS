@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-df3b873f",
+  "untranslated": true,
+  "status": "raw",
+  "title": "샤오펑 CEO \"3~4년 내 휴머노이드 이익 자동차 추월할 것\"",
+  "dek": "중국 전기차 업체 샤오펑이 앞으로 3~4년 안에 휴머노이드 로봇 사업에서 자동차 사업보다 더 많은 이익을 낼 것으로 전망했다. 내년 1월 휴머노이드 로봇 '아이언(IRON)'의 양산을 앞두고 이달 초 제시한 전망을 앞당긴 것으로, 자동차 사업을 통해 확보한 AI 기술과 생산 능력을 경쟁력으로 내세웠다.허샤오펑 샤오펑 CEO는 29일(현지시간) 테크크런치와의 인터뷰에서 휴머노이드가 자동차와 해외 시장 진출에…",
+  "category": "products",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "샤오펑 CEO \"3~4년 내 휴머노이드 이익 자동차 추월할 것\"",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=219012",
+  "author": "박찬 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T05:16:01.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.510Z",
+  "readingMinutes": 1,
+  "wordCount": 69,
+  "sourceWordCount": 69,
+  "bodyHtml": "<p>중국 전기차 업체 샤오펑이 앞으로 3~4년 안에 휴머노이드 로봇 사업에서 자동차 사업보다 더 많은 이익을 낼 것으로 전망했다. 내년 1월 휴머노이드 로봇 '아이언(IRON)'의 양산을 앞두고 이달 초 제시한 전망을 앞당긴 것으로, 자동차 사업을 통해 확보한 AI 기술과 생산 능력을 경쟁력으로 내세웠다.허샤오펑 샤오펑 CEO는 29일(현지시간) 테크크런치와의 인터뷰에서 휴머노이드가 자동차와 해외 시장 진출에 이은 세 번째 성장 동력이 될 것이라고 밝혔다.앞서 허 CEO는 지난 1일 블룸버그와의 인터뷰에서 3~5년 안에 휴머노이드 사업</p>",
+  "summary": "중국 전기차 업체 샤오펑이 앞으로 3~4년 안에 휴머노이드 로봇 사업에서 자동차 사업보다 더 많은 이익을 낼 것으로 전망했다. 내년 1월 휴머노이드 로봇 '아이언(IRON)'의 양산을 앞두고 이달 초 제시한 전망을 앞당긴 것으로, 자동차 사업을 통해 확보한 AI 기술과 생산 능력을 경쟁력으로 내세웠다.허샤오펑 샤오펑 CEO는 29일(현지시간) 테크크런치와의 인터뷰에서 휴머노이드가 자동차와 해외 시장 진출에 이은 세 번째 성장 동력이 될 것이라고 밝혔다.앞서 허 CEO는 지난 1일 블룸버그와의 인터뷰에서 3~5년 안에 휴머노이드 사업",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

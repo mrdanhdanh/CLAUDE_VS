@@ -1,0 +1,51 @@
+{
+  "id": "ciokr-f6b52dba",
+  "untranslated": true,
+  "status": "raw",
+  "title": "IT jobs report: AI and ML skills still calling the shots",
+  "dek": "November saw a slight drop in tech job postings, with data from the Dice November 2026 Jobs Report showing a 24% month-over-month decline following a 4% increase in October’s reporting.",
+  "category": "society",
+  "source": {
+    "id": "ciokr",
+    "name": "CIO Korea",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.ciokorea.com/",
+    "tier": 2,
+    "feed": "https://www.ciokorea.com/rss/"
+  },
+  "originalTitle": "IT jobs report: AI and ML skills still calling the shots",
+  "originalUrl": "https://www.cio.com/article/4201347/information-technology-jobs-report.html",
+  "author": "",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T10:00:00.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.337Z",
+  "readingMinutes": 7,
+  "wordCount": 412,
+  "sourceWordCount": 412,
+  "bodyHtml": "<div>\n <div>\n <div>\n <div>\n\n<p>November saw a slight drop in tech job postings, with data from the <a href=\"https://www.dice.com/hiring/recruitment/reports/dice-tech-job-report\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Dice November 2026 Jobs Report</a> showing a 24% month-over-month decline following a 4% increase in October’s reporting. While this trend appears widespread, reflected across the top 10 states and metro areas, the report notes that this can also be attributed to typical slowdowns in hiring ahead of the holiday season.</p>\n\n<p>Even with the decrease, overall tech job postings remain 9% above November 2025 levels, according to Dice, as demand for AI and ML talent continues to drive hiring. The fastest growing skills on the market are largely AI-based, which is no surprise as AI and ML job postings grew 72% year-over-year — eight times the growth rate overall, says Dice. </p>\n\n<p>Technology was the only industry that showed month-over-month growth for tech job postings, up 20% while other industries saw drops. Yet the data showed that year-over-year, insurance, software, and consulting remained strong for tech job hiring.</p>\n\n<h2>Fastest growing skills</h2>\n\n<p>AI and ML skills dominate the market, reflecting the industry’s drive to realize and support AI investments. Many of the fastest growing skills, both month-over-month and year-over-year, demonstrate the workforce’s focus on AI and automation.</p>\n\n<p>While there are plenty of familiar AI resources on the list, such as Claude Code and GitHub Copilot, there’s also a growing focus on skills that include cybersecurity, governance, and compliance. Organizations have shift focus beyond the planning and implementation stage of AI and now look to the overall management and maintenance of automated systems.</p>\n\n<p>The highest growth in demand over the past year are skills involving:</p>\n\n<ul>\n<li>Claude Code (1,712%)</li>\n\n<li>Claude AI (693%)</li>\n\n<li>Agentic Workflow (643%)</li>\n\n<li>GitHub Copilot (332%)</li>\n\n<li>AI adoption (329%)</li>\n\n<li>Product family engineering (318%)</li>\n\n<li>Enterprise integration (310%)</li>\n\n<li>AI agents (302%)</li>\n\n<li>Decision support systems (276%)</li>\n\n<li>Telemetry (267%)</li>\n</ul>\n\n<p>Month over month, the Dice report’s list of fastest growing skills includes:</p>\n\n<ul>\n<li>Open Web Application Security Project (OWASP) (25%)</li>\n\n<li>Public trust clearance (22%)</li>\n\n<li>NIST Cybersecurity Framework (CSF) (16%)</li>\n\n<li>CPT coding (13%)</li>\n\n<li>Governance risk management and compliance (13%)</li>\n\n<li>Trustworthiness (12%)</li>\n\n<li>Certified information security manager (11%)</li>\n\n<li>ISO-IEC 27001 (10%)</li>\n\n<li>Relational database management systems (7%)</li>\n\n<li>Open-source technology (7%)</li>\n</ul>\n\n<h2>Hot hiring markets</h2>\n\n<p>The metro areas seeing the fastest increases of job postings remains the same, with the Washington-Arlington-Alexandria (DC-VA-MD-MW) region remaining the hottest for hiring in November’s report. The list largely remains the same as October, but the San Jose-Sunnyvale-Santa Clara, California, region has taken over the San Francisco-Oakland-Fremont, California, metro area, according to Dice.</p>\n\n<p><em>Credit: Dice November 2026 Jobs Report</em></p>\n</div></div></div></div>",
+  "summary": "November saw a slight drop in tech job postings, with data from the Dice November 2026 Jobs Report showing a 24% month-over-month decline following a 4% increase in October’s reporting. While this trend appears widespread, reflected across the top 10 states and metro areas, the report notes that this can also be attributed to typical slowdowns in hiring ahead of the holiday season. \n\n Even with the decrease, overall tech job postings remain 9% above November 2025 levels, according to Dice, as demand for AI and ML talent continues to drive hiring. The fastest growing skills on the market are la",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

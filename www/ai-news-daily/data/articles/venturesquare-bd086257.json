@@ -1,0 +1,51 @@
+{
+  "id": "venturesquare-bd086257",
+  "untranslated": true,
+  "status": "raw",
+  "title": "페블러스, 32억 원 브리지 투자 유치…피지컬 AI 합성데이터 시장 공략",
+  "dek": "AI 데이터 품질 관리 스타트업 페블러스가 32억 원 규모의 브리지 투자를 유치하며 누적 투자액 63억 원을 기록했다. AI 에이전트 기반 데이터 품질 관리와 디지털 트윈 기반 합성데이터 생성 기술을 보유하고 있으며 현대차·기아의 생산공정 최적화 프로젝트를 수행했다. ... \n The post 페블러스, 32억 원 브리지 투자 유치…피지컬 AI 합성데이터 시장 공략 appeared first on 벤처스퀘어 .",
+  "category": "bigtech",
+  "source": {
+    "id": "venturesquare",
+    "name": "VentureSquare",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.venturesquare.net/",
+    "tier": 2,
+    "feed": "https://www.venturesquare.net/feed"
+  },
+  "originalTitle": "페블러스, 32억 원 브리지 투자 유치…피지컬 AI 합성데이터 시장 공략",
+  "originalUrl": "https://www.venturesquare.net/1140966",
+  "author": "한 혜선",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T08:33:03.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.405Z",
+  "readingMinutes": 4,
+  "wordCount": 396,
+  "sourceWordCount": 396,
+  "bodyHtml": "<p><span>로봇과 자율주행차 등 피지컬 </span>AI<span>의 상용화가 확대되면서 실제 산업 환경을 반영한 학습데이터 확보가 주요 과제로 떠오르고 있다. 특히 현실에서 반복적으로 수집하기 어려운 데이터를 가상환경에서 생성하고 기존 데이터의 부족한 부분을 보완하는 합성데이터 기술의 활용 범위가 넓어지고 있다.</span></p>\n<p><span>AI 데이터 품질 관리 스타트업 페블러스</span>(<span>대표 이주행</span>)<span>가 </span>32<span>억 원 규모의 브리지 투자를 유치했다. 이번 투자로 누적 투자유치액은 약 </span>63<span>억 원으로 늘었다.</span></p>\n<p><span>딥테크 액셀러레이터</span><span>(AC) 블루포인트파트너스가 투자를 주도했으며 현대자동차그룹의 오픈이노베이션 플랫폼 제로원</span><span>(ZER01NE), 한국벤처투자 오픈이노베이션 벤처펀드, 신용보증기금, 로우파트너스가 참여했다.</span></p>\n<p><span>기존 투자사의 후속 투자도 이어졌다. 제로원은 </span>2022<span>년에 이어 두 번째 투자를 집행했으며, 로우파트너스는 </span>2021<span>년 시드 투자와 </span>2022<span>년 프리 시리즈</span>A<span>에 이어 세 번째로 투자에 참여했다.</span></p>\n<figure><img alt=\"\" title=\"\" src=\"https://www.venturesquare.net/wp-content/uploads/2026/12/unnamed-7-789x444.png\"><figcaption><span>AI 데이터 품질 관리 기업 페블러스가 블루포인트파트너스 주도로 </span>32<span>억 원 규모의 브리지 투자를 유치했다. </span>(자료 제공: <span>페블러스</span>)</figcaption></figure>\n<h4><strong>AI<span>가 데이터 품질 진단하고 디지털 트윈으로 부족한 데이터 생성</span></strong></h4>\n<p><span>페블러스는 </span><span>AI 학습데이터의 품질을 진단하고 개선하는 솔루션 </span>‘<span>데이터클리닉</span>(Data Clinic)’<span>으로 사업을 시작했다. 이후 </span><span>AI 에이전트가 데이터 상태를 관측하고 문제점을 진단해 개선하는 </span>‘<span>데이터 그린하우스</span>(Data Greenhouse)’<span>와 디지털 트윈 기반 산업용 합성데이터 생성 기술로 사업 영역을 확장했다.</span></p>\n<p><span>기존 학습데이터에서 부족하거나 보완이 필요한 영역을 파악한 뒤 가상환경에서 생성한 합성데이터로 이를 채우는 방식이다. 실제 물리적 환경에서 다양한 상황을 인식하고 대응해야 하는 로봇과 자율주행차 등의 </span><span>AI 학습에 활용할 수 있다.</span></p>\n<p><span>페블러스는 </span>2022<span>년 현대차그룹 제로원과의 기술검증</span>(PoC)<span>을 시작으로 현대자동차 울산공장의 도색 공정과 기아 광명공장의 조립 공정 최적화 프로젝트를 수행했다. 삼성</span>E&amp;A<span>와 </span>LG<span>전자, </span>LG<span>유플러스, 한국전력공사 등도 고객사로 확보했다.</span></p>\n<p><span>사업 실적도 개선됐다. </span>2025<span>년 매출은 전년 대비 </span>2.2<span>배로 증가했으며 순손실은 </span><span>81% 감소했다. 올해 </span>9<span>월에는 한국인정기구</span>(KOLAS)<span>로부터 데이터 품질 분야 공인시험기관으로 인정받았다.</span></p>\n<p><span>과학기술정보통신부의 </span>‘<span>에이전틱 </span><span>AI 데이터 사이언티스트 기술 개발</span><span>’ 과제 주관기관으로도 선정돼 </span>3<span>년간 약 </span>60<span>억 원 규모의 연구개발</span>(R&amp;D)<span>을 수행하고 있다.</span></p>\n<p><span>페블러스는 이번 투자금을 피지컬 </span>AI<span>용 합성데이터 생성 기술 고도화와 해외 시장 진출에 투입한다. 시뮬레이션과 로보틱스 분야의 연구개발 역량을 강화하고 현대차그룹과 자율주행 및 스마트팩토리 분야의 협력도 확대할 예정이다.</span></p>\n<p><span>차우진 블루포인트파트너스 책임심사역은 </span>“<span>피지컬</span><span>AI 시장이 본격적으로 성장하면서 고품질 데이터의 중요성도 더욱 커질 것</span>”<span>이라며 </span>“<span>페블러스가 보유한 차별화된 기술력과 산업 현장 경험을 바탕으로 글로벌 피지컬</span><span>AI 데이터 시장을 이끄는 선두주자로 성장할 것으로 기대한다</span>”<span>고 말했다.</span></p>\n<p><span>이주행 페블러스 대표는 </span>“AI<span>가 디지털 환경을 넘어 실제 산업과 물리 세계로 확장되면서 고품질 데이터의 중요성도 더욱 커지고 있다</span>”<span>며 </span>“<span>이번 투자를 계기로 피지컬</span>AI<span>를 위한 합성데이터와 데이터 품질 기술을 고도화하고 글로벌 시장 진출을 본격화하겠다</span>”<span>고 말했다.</span></p>",
+  "summary": "AI 데이터 품질 관리 스타트업 페블러스가 32억 원 규모의 브리지 투자를 유치하며 누적 투자액 63억 원을 기록했다. AI 에이전트 기반 데이터 품질 관리와 디지털 트윈 기반 합성데이터 생성 기술을 보유하고 있으며 현대차·기아의 생산공정 최적화 프로젝트를 수행했다. ... \n The post 페블러스, 32억 원 브리지 투자 유치…피지컬 AI 합성데이터 시장 공략 appeared first on 벤처스퀘어 .",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 1
+  }
+}

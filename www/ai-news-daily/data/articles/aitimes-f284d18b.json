@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-f284d18b",
+  "untranslated": true,
+  "status": "raw",
+  "title": "엘리스그룹, 부산 산업단지에 엣지 AI 데이터센터 구축",
+  "dek": "엘리스그룹(대표 김재원)은 부산 명지녹산 국가산업단지에 전국 산업단지 최초의 엣지 AI 데이터센터(AIDC)를 구축했다고 30일 밝혔다.이번 엣지 AIDC는 산업통상부와 한국산업단지공단의 실증 시범사업으로 추진됐다. 지난 28일 개소식이 열렸으며, 내년 2월 정식 서비스에 돌입한다.엘리스그룹은 자체 모듈형 AI 데이터센터 '엘리스 AI PMDC'와 AI 클라우드 최적화 솔루션 'ECI'를 공급했다.",
+  "category": "bigtech",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "엘리스그룹, 부산 산업단지에 엣지 AI 데이터센터 구축",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218997",
+  "author": "김해원 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T03:43:59.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.553Z",
+  "readingMinutes": 1,
+  "wordCount": 58,
+  "sourceWordCount": 58,
+  "bodyHtml": "<p>엘리스그룹(대표 김재원)은 부산 명지녹산 국가산업단지에 전국 산업단지 최초의 엣지 AI 데이터센터(AIDC)를 구축했다고 30일 밝혔다.이번 엣지 AIDC는 산업통상부와 한국산업단지공단의 실증 시범사업으로 추진됐다. 지난 28일 개소식이 열렸으며, 내년 2월 정식 서비스에 돌입한다.엘리스그룹은 자체 모듈형 AI 데이터센터 '엘리스 AI PMDC'와 AI 클라우드 최적화 솔루션 'ECI'를 공급했다. 학습과 모델 검증에는 H200 GPU 32장을, 실시간 추론과 상시 서비스에는 국산 NPU 144장을 활용하도록 설계했다.조선·해양·금</p>",
+  "summary": "엘리스그룹(대표 김재원)은 부산 명지녹산 국가산업단지에 전국 산업단지 최초의 엣지 AI 데이터센터(AIDC)를 구축했다고 30일 밝혔다.이번 엣지 AIDC는 산업통상부와 한국산업단지공단의 실증 시범사업으로 추진됐다. 지난 28일 개소식이 열렸으며, 내년 2월 정식 서비스에 돌입한다.엘리스그룹은 자체 모듈형 AI 데이터센터 '엘리스 AI PMDC'와 AI 클라우드 최적화 솔루션 'ECI'를 공급했다. 학습과 모델 검증에는 H200 GPU 32장을, 실시간 추론과 상시 서비스에는 국산 NPU 144장을 활용하도록 설계했다.조선·해양·금",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

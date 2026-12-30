@@ -1,0 +1,51 @@
+{
+  "id": "bloter-fe0bc406",
+  "untranslated": true,
+  "status": "raw",
+  "title": "우리금융, 제재 사례까지 AI 분석…142개 내부통제 기준 가동",
+  "dek": "우리금융그룹이 계열사의 잠재 위험을 식별하고 내부통제 활동을 점검하는 과정에 인공지능(AI)을 도입했다. 그룹 차원의 내부통제 기준을 마련하되 업권별 사업 특성을 반영하고 금융권에서 발생한 제재 사례를 활용해 계열사별 취약 영역을 찾는 방식이다.금융회사에 문제가 발생한 뒤 대응하는 데 그치지 않고 유사한 위험에 노출될 가능성을 사전에 점검하겠다는 전략이다.",
+  "category": "products",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "우리금융, 제재 사례까지 AI 분석…142개 내부통제 기준 가동",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682833",
+  "author": "이나리 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T06:32:01.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.492Z",
+  "readingMinutes": 1,
+  "wordCount": 69,
+  "sourceWordCount": 69,
+  "bodyHtml": "<p>우리금융그룹이 계열사의 잠재 위험을 식별하고 내부통제 활동을 점검하는 과정에 인공지능(AI)을 도입했다. 그룹 차원의 내부통제 기준을 마련하되 업권별 사업 특성을 반영하고 금융권에서 발생한 제재 사례를 활용해 계열사별 취약 영역을 찾는 방식이다.금융회사에 문제가 발생한 뒤 대응하는 데 그치지 않고 유사한 위험에 노출될 가능성을 사전에 점검하겠다는 전략이다. 지주와 계열사 간 내부통제 역량의 격차를 줄이고 개선 조치의 이행 여부까지 관리하는 데 초점을 맞췄다.30일 우리금융에 따르면 AI 기반 내부통제 통합 관리 플랫폼 '우리 WON</p>",
+  "summary": "우리금융그룹이 계열사의 잠재 위험을 식별하고 내부통제 활동을 점검하는 과정에 인공지능(AI)을 도입했다. 그룹 차원의 내부통제 기준을 마련하되 업권별 사업 특성을 반영하고 금융권에서 발생한 제재 사례를 활용해 계열사별 취약 영역을 찾는 방식이다.금융회사에 문제가 발생한 뒤 대응하는 데 그치지 않고 유사한 위험에 노출될 가능성을 사전에 점검하겠다는 전략이다. 지주와 계열사 간 내부통제 역량의 격차를 줄이고 개선 조치의 이행 여부까지 관리하는 데 초점을 맞췄다.30일 우리금융에 따르면 AI 기반 내부통제 통합 관리 플랫폼 '우리 WON",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-48870168",
+  "untranslated": true,
+  "status": "raw",
+  "title": "미국, 영농형 태양광 지원 제한 폐지…농업 생산성 영향 조사한다",
+  "dek": "미국이 새로운 농업법을 제정해 농지에 설치하는 태양광 발전시설에 대한 기존 연방정부 지원 제한 규정을 폐지했다. 농업과 발전을 병행하는 사업에 대한 차별적 지원 제한을 금지하고 작물별 태양광 발전시설의 적정 구조와 농업 생산성에 미치는 영향도 조사한다.미국 백악관은 도널드 트럼프 대통령이 지난 23일(현지시간) '2026년 농업·식량·국가안보법(Farm, Food, and National Security…",
+  "category": "policy",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "미국, 영농형 태양광 지원 제한 폐지…농업 생산성 영향 조사한다",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=219018",
+  "author": "신우준 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T02:10:00.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.077Z",
+  "readingMinutes": 1,
+  "wordCount": 63,
+  "sourceWordCount": 63,
+  "bodyHtml": "<p>미국이 새로운 농업법을 제정해 농지에 설치하는 태양광 발전시설에 대한 기존 연방정부 지원 제한 규정을 폐지했다. 농업과 발전을 병행하는 사업에 대한 차별적 지원 제한을 금지하고 작물별 태양광 발전시설의 적정 구조와 농업 생산성에 미치는 영향도 조사한다.미국 백악관은 도널드 트럼프 대통령이 지난 23일(현지시간) '2026년 농업·식량·국가안보법(Farm, Food, and National Security Act of 2026)'에 서명했다고 밝혔다. 이 법안은 지난 11일 하원에서 찬성 376표, 반대 43표로 통과됐으며 18일 상</p>",
+  "summary": "미국이 새로운 농업법을 제정해 농지에 설치하는 태양광 발전시설에 대한 기존 연방정부 지원 제한 규정을 폐지했다. 농업과 발전을 병행하는 사업에 대한 차별적 지원 제한을 금지하고 작물별 태양광 발전시설의 적정 구조와 농업 생산성에 미치는 영향도 조사한다.미국 백악관은 도널드 트럼프 대통령이 지난 23일(현지시간) '2026년 농업·식량·국가안보법(Farm, Food, and National Security Act of 2026)'에 서명했다고 밝혔다. 이 법안은 지난 11일 하원에서 찬성 376표, 반대 43표로 통과됐으며 18일 상",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

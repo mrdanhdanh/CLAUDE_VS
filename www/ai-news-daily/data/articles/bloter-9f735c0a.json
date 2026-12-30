@@ -1,0 +1,51 @@
+{
+  "id": "bloter-9f735c0a",
+  "untranslated": true,
+  "status": "raw",
+  "title": "[유미의 시선] \"속도 늦추자더니\"…민낯 드러낸 빅3 AI, 보안·신뢰는 '구멍'",
+  "dek": "글로벌 인공지능(AI) 산업을 이끄는 오픈AI, 앤트로픽, 구글 등 이른바 'AI 빅3'의 이중적 행보가 도마에 올랐다. 대외적으로는 안전성 우려를 앞세워 'AI 속도조절론'을 외치고 외부 연구에는 제동을 걸고 있지만, 정작 내부에서는 사상 유례없는 속도전을 벌이며 기초적인 보안과 사용자 신뢰 관리조차 놓치고 있다는 지적이 나온다.30일 업계에 따르면 올 들어 AI 선두 기업 3곳이 공식 공개한 AI 모델은…",
+  "category": "models",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "[유미의 시선] \"속도 늦추자더니\"…민낯 드러낸 빅3 AI, 보안·신뢰는 '구멍'",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682788",
+  "author": "장유미 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T04:05:42.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.548Z",
+  "readingMinutes": 1,
+  "wordCount": 74,
+  "sourceWordCount": 74,
+  "bodyHtml": "<p>글로벌 인공지능(AI) 산업을 이끄는 오픈AI, 앤트로픽, 구글 등 이른바 'AI 빅3'의 이중적 행보가 도마에 올랐다. 대외적으로는 안전성 우려를 앞세워 'AI 속도조절론'을 외치고 외부 연구에는 제동을 걸고 있지만, 정작 내부에서는 사상 유례없는 속도전을 벌이며 기초적인 보안과 사용자 신뢰 관리조차 놓치고 있다는 지적이 나온다.30일 업계에 따르면 올 들어 AI 선두 기업 3곳이 공식 공개한 AI 모델은 약 73개에 달한다. 평균 5일에 한 번꼴로 새 모델을 내놓은 셈이다. 성능과 크기, 용도를 달리한 세부 및 파생 모델까지 포</p>",
+  "summary": "글로벌 인공지능(AI) 산업을 이끄는 오픈AI, 앤트로픽, 구글 등 이른바 'AI 빅3'의 이중적 행보가 도마에 올랐다. 대외적으로는 안전성 우려를 앞세워 'AI 속도조절론'을 외치고 외부 연구에는 제동을 걸고 있지만, 정작 내부에서는 사상 유례없는 속도전을 벌이며 기초적인 보안과 사용자 신뢰 관리조차 놓치고 있다는 지적이 나온다.30일 업계에 따르면 올 들어 AI 선두 기업 3곳이 공식 공개한 AI 모델은 약 73개에 달한다. 평균 5일에 한 번꼴로 새 모델을 내놓은 셈이다. 성능과 크기, 용도를 달리한 세부 및 파생 모델까지 포",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

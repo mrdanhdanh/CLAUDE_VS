@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-e6d0dda0",
+  "untranslated": true,
+  "status": "raw",
+  "title": "트럼프 전 AI 고문 \"앤트로픽은 가장 위험한 AI 기업\"...견제 촉구",
+  "dek": "도널드 트럼프 미국 대통령의 AI 정책을 총괄했던 데이비드 색스가 앤트로픽을 가장 위험한 AI 기업으로 지목하며 정부의 견제를 촉구했다. AI 안전성을 강조해 온 앤트로픽이 정작 가장 위험한 기술 개발에 앞장서면서 규제를 통해 경쟁 업체의 성장을 막고 있다는 주장이다.색스는 27일(현지시간) X를 통해 \"어떤 객관적인 기준으로 봐도 앤트로픽은 가장 위험한 초지능 기업\"이라고 비판했다.실리콘밸리의 대표적인 벤처…",
+  "category": "policy",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "트럼프 전 AI 고문 \"앤트로픽은 가장 위험한 AI 기업\"...견제 촉구",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218988",
+  "author": "임대준 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-29T09:28:15.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.306Z",
+  "readingMinutes": 1,
+  "wordCount": 63,
+  "sourceWordCount": 63,
+  "bodyHtml": "<p>도널드 트럼프 미국 대통령의 AI 정책을 총괄했던 데이비드 색스가 앤트로픽을 가장 위험한 AI 기업으로 지목하며 정부의 견제를 촉구했다. AI 안전성을 강조해 온 앤트로픽이 정작 가장 위험한 기술 개발에 앞장서면서 규제를 통해 경쟁 업체의 성장을 막고 있다는 주장이다.색스는 27일(현지시간) X를 통해 \"어떤 객관적인 기준으로 봐도 앤트로픽은 가장 위험한 초지능 기업\"이라고 비판했다.실리콘밸리의 대표적인 벤처 투자자인 그는 트럼프 행정부의 AI·암호화폐 특별고문을 지냈으며, 현재는 대통령 과학기술자문위원회(PCAST) 공동위원장을</p>",
+  "summary": "도널드 트럼프 미국 대통령의 AI 정책을 총괄했던 데이비드 색스가 앤트로픽을 가장 위험한 AI 기업으로 지목하며 정부의 견제를 촉구했다. AI 안전성을 강조해 온 앤트로픽이 정작 가장 위험한 기술 개발에 앞장서면서 규제를 통해 경쟁 업체의 성장을 막고 있다는 주장이다.색스는 27일(현지시간) X를 통해 \"어떤 객관적인 기준으로 봐도 앤트로픽은 가장 위험한 초지능 기업\"이라고 비판했다.실리콘밸리의 대표적인 벤처 투자자인 그는 트럼프 행정부의 AI·암호화폐 특별고문을 지냈으며, 현재는 대통령 과학기술자문위원회(PCAST) 공동위원장을",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

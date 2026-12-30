@@ -1,0 +1,51 @@
+{
+  "id": "bloter-f4dc131f",
+  "untranslated": true,
+  "status": "raw",
+  "title": "[네이버·두나무 빅딜] 397일 심사 끝 좌절…K플랫폼 혁신동력 꺾이나",
+  "dek": "네이버와 두나무의 기업결합 과정에 따른 결제·가상자산 시장에 미치는 영향과 파장을 살펴봅니다.네이버가 두나무와의 기업결합을 통해 추진하려던 디지털금융 사업에 제동이 걸렸다. 공정거래위원회가 국내 시장에서 경쟁이 제한될 수 있다는 이유로 기업결합을 불허하면서다.해외 기업들이 인공지능(AI)과 결제, 디지털자산을 연계한 사업에 속도를 내는 가운데 국내 플랫폼 기업의 신사업 진출이 위축되고 글로벌 경쟁력 확보가…",
+  "category": "products",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "[네이버·두나무 빅딜] 397일 심사 끝 좌절…K플랫폼 혁신동력 꺾이나",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682795",
+  "author": "이채연 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T03:00:00.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.563Z",
+  "readingMinutes": 1,
+  "wordCount": 63,
+  "sourceWordCount": 63,
+  "bodyHtml": "<p>네이버와 두나무의 기업결합 과정에 따른 결제·가상자산 시장에 미치는 영향과 파장을 살펴봅니다.네이버가 두나무와의 기업결합을 통해 추진하려던 디지털금융 사업에 제동이 걸렸다. 공정거래위원회가 국내 시장에서 경쟁이 제한될 수 있다는 이유로 기업결합을 불허하면서다.해외 기업들이 인공지능(AI)과 결제, 디지털자산을 연계한 사업에 속도를 내는 가운데 국내 플랫폼 기업의 신사업 진출이 위축되고 글로벌 경쟁력 확보가 어려워질 수 있다는 우려도 나온다. 397일 만에 결합 불허…네이버 법적 절차 검토공정위는 30일 네이버파이낸셜이 포괄적 주식교</p>",
+  "summary": "네이버와 두나무의 기업결합 과정에 따른 결제·가상자산 시장에 미치는 영향과 파장을 살펴봅니다.네이버가 두나무와의 기업결합을 통해 추진하려던 디지털금융 사업에 제동이 걸렸다. 공정거래위원회가 국내 시장에서 경쟁이 제한될 수 있다는 이유로 기업결합을 불허하면서다.해외 기업들이 인공지능(AI)과 결제, 디지털자산을 연계한 사업에 속도를 내는 가운데 국내 플랫폼 기업의 신사업 진출이 위축되고 글로벌 경쟁력 확보가 어려워질 수 있다는 우려도 나온다. 397일 만에 결합 불허…네이버 법적 절차 검토공정위는 30일 네이버파이낸셜이 포괄적 주식교",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

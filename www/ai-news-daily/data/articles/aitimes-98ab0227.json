@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-98ab0227",
+  "untranslated": true,
+  "status": "raw",
+  "title": "차량·보행자 충돌 위험 AI로 미리 알린다…양주시, 생활도로 2곳 실증 완료",
+  "dek": "경기도 양주시가 차량과 보행자, 개인형 이동장치(PM)의 이동경로와 속도를 AI로 분석해 충돌 위험을 예측하고 현장에서 경고하는 교통안전 시스템의 실증을 마쳤다. 어린이 통학로와 골목길 등 운전자가 주변 상황을 파악하기 어려운 구간에서 교통사고를 예방하기 위한 기술이다.양주시는 덕정초등학교 통학로와 덕계동 생활도로 등 2곳에 구축한 '자율판단형 AI 기반 충돌예측 시스템'의 실증을 완료하고 국토교통부에 최종…",
+  "category": "policy",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "차량·보행자 충돌 위험 AI로 미리 알린다…양주시, 생활도로 2곳 실증 완료",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=219010",
+  "author": "신우준 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T06:54:45.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.479Z",
+  "readingMinutes": 1,
+  "wordCount": 63,
+  "sourceWordCount": 63,
+  "bodyHtml": "<p>경기도 양주시가 차량과 보행자, 개인형 이동장치(PM)의 이동경로와 속도를 AI로 분석해 충돌 위험을 예측하고 현장에서 경고하는 교통안전 시스템의 실증을 마쳤다. 어린이 통학로와 골목길 등 운전자가 주변 상황을 파악하기 어려운 구간에서 교통사고를 예방하기 위한 기술이다.양주시는 덕정초등학교 통학로와 덕계동 생활도로 등 2곳에 구축한 '자율판단형 AI 기반 충돌예측 시스템'의 실증을 완료하고 국토교통부에 최종 결과를 보고했다고 29일 밝혔다.이번 사업은 국토교통부의 '2026년 AI시티 혁신기술 발굴사업'에 선정돼 추진됐다. AI 영</p>",
+  "summary": "경기도 양주시가 차량과 보행자, 개인형 이동장치(PM)의 이동경로와 속도를 AI로 분석해 충돌 위험을 예측하고 현장에서 경고하는 교통안전 시스템의 실증을 마쳤다. 어린이 통학로와 골목길 등 운전자가 주변 상황을 파악하기 어려운 구간에서 교통사고를 예방하기 위한 기술이다.양주시는 덕정초등학교 통학로와 덕계동 생활도로 등 2곳에 구축한 '자율판단형 AI 기반 충돌예측 시스템'의 실증을 완료하고 국토교통부에 최종 결과를 보고했다고 29일 밝혔다.이번 사업은 국토교통부의 '2026년 AI시티 혁신기술 발굴사업'에 선정돼 추진됐다. AI 영",
+  "contentSource": "feed",
+  "tags": [
+    "policy",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

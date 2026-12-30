@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-a40ed574",
+  "untranslated": true,
+  "status": "raw",
+  "title": "전남광주 영농형 태양광 잠재용량 4.69GW…지구 지정 확대 시 8.18GW",
+  "dek": "전남광주 지역의 농업진흥지역 밖 영농형 태양광 발전설비 잠재용량이 약 4.69GW로 분석됐다. 설치 후보지 가운데 농업진흥지역과 겹치는 농지의 10%를 재생에너지지구로 지정해 추가 활용하면 설비 잠재용량은 8.18GW로 늘어나고 연간 발전 잠재량은 약 74% 증가할 것으로 추정됐다.전남연구원은 지난 21일 '영농형 태양광 활성화를 위한 전남광주 추진 방향'을 주제로 한 JNI 이슈리포트를 발간하고 지역별 발전…",
+  "category": "models",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "전남광주 영농형 태양광 잠재용량 4.69GW…지구 지정 확대 시 8.18GW",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=219011",
+  "author": "신우준 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T02:20:00.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.065Z",
+  "readingMinutes": 1,
+  "wordCount": 62,
+  "sourceWordCount": 62,
+  "bodyHtml": "<p>전남광주 지역의 농업진흥지역 밖 영농형 태양광 발전설비 잠재용량이 약 4.69GW로 분석됐다. 설치 후보지 가운데 농업진흥지역과 겹치는 농지의 10%를 재생에너지지구로 지정해 추가 활용하면 설비 잠재용량은 8.18GW로 늘어나고 연간 발전 잠재량은 약 74% 증가할 것으로 추정됐다.전남연구원은 지난 21일 '영농형 태양광 활성화를 위한 전남광주 추진 방향'을 주제로 한 JNI 이슈리포트를 발간하고 지역별 발전 잠재량과 재생에너지지구 지정 방안을 제시했다.연구진은 전남광주 27개 시·군·구의 논 1520.05km²를 대상으로 경사도와</p>",
+  "summary": "전남광주 지역의 농업진흥지역 밖 영농형 태양광 발전설비 잠재용량이 약 4.69GW로 분석됐다. 설치 후보지 가운데 농업진흥지역과 겹치는 농지의 10%를 재생에너지지구로 지정해 추가 활용하면 설비 잠재용량은 8.18GW로 늘어나고 연간 발전 잠재량은 약 74% 증가할 것으로 추정됐다.전남연구원은 지난 21일 '영농형 태양광 활성화를 위한 전남광주 추진 방향'을 주제로 한 JNI 이슈리포트를 발간하고 지역별 발전 잠재량과 재생에너지지구 지정 방안을 제시했다.연구진은 전남광주 27개 시·군·구의 논 1520.05km²를 대상으로 경사도와",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

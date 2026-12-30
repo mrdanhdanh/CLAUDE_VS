@@ -1,0 +1,51 @@
+{
+  "id": "ciokr-235b73f6",
+  "untranslated": true,
+  "status": "raw",
+  "title": "5 AI lessons to leverage in 2027",
+  "dek": "The main pursuits going into next year are fine-tuning how AI can see a job through from start to finish, which pilots are working well enough to expand, and achieving peace of mind with free-range agents.",
+  "category": "society",
+  "source": {
+    "id": "ciokr",
+    "name": "CIO Korea",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.ciokorea.com/",
+    "tier": 2,
+    "feed": "https://www.ciokorea.com/rss/"
+  },
+  "originalTitle": "5 AI lessons to leverage in 2027",
+  "originalUrl": "https://www.cio.com/article/4263832/5-ai-lessons-to-leverage-in-2027.html",
+  "author": "",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T10:02:29.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.329Z",
+  "readingMinutes": 17,
+  "wordCount": 1220,
+  "sourceWordCount": 1220,
+  "bodyHtml": "<div>\n <div>\n <div>\n <div>\n\n<p>The main pursuits going into next year are fine-tuning how AI can see a job through from start to finish, which pilots are working well enough to expand, and achieving peace of mind with free-range agents. Here, IT experts elaborate on five points to prioritize as business resumes following the holidays.</p>\n\n<h2>1. Find out what’s holding up the work</h2>\n\n<p>In 2026, healthcare collaboration platform TigerConnect used AI coding assistants and agents in an internal system called Atlas to help its engineers develop software faster. However, faster coding can add to a testing backlog if teams can’t test and release the code as quickly, says CTO Tim Goodwin.</p>\n\n<p>“We can generate code incredibly quickly now, but that doesn’t necessarily mean we can build, test, validate, and release it any faster,” he says. Next year, he wants engineers to share tools, and test and review AI-generated code the same way across teams. He also wants to know how long it takes to release a change, how often bugs show up, and how much work engineers have to redo.</p>\n\n<p>That will help TigerConnect see whether AI is getting software to customers sooner and where to invest if work is still getting held up, he says.</p>\n\n<p>Also this year, consulting firm OSF Digital used AI to help its teams plan, build, and test software.</p>\n\n<p>“A practical example is our business-analysis agent, which can transform workshop notes into user stories, check for duplication, and generate acceptance criteria,” says Gerard Szatvanyi, the firm’s CAIO. “However, it can’t simply invent requirements or modify existing project records without authorization. Human experts remain accountable for reviewing and approving consequential outputs.”</p>\n\n<p>Some tasks became about 30% more efficient, he adds, but teams still had to connect systems, wait for customer approvals, and check the work. That’s because in some situations, AI generates more material for people to review, which creates new bottlenecks.</p>\n\n<p>In 2027, OSF Digital plans to invest in tools its teams can use on more than one project. That includes automating some tests and giving AI agents access to the same project information. Szatvanyi says he’ll look at whether those investments help teams deliver the whole project faster, improve quality, or lower costs.</p>\n\n<p>“Instead of asking how many hours an AI tool saves a developer, we should ask whether the entire project can be delivered faster, at higher quality, and with better economics,” he says.</p>\n\n<h2>2. Give business teams a say in which AI pilots to expand</h2>\n\n<p>Financial services company Synchrony moved beyond testing AI in 2026 and began using it for everyday tasks, including handling disputes, bringing new merchants on board, and developing software. Productivity roughly doubled in early product development pilots, says Florin Arghirescu, the company’s EVP and CTO.</p>\n\n<p>“Teams need a process designed to use AI effectively and a clear owner for adoption,” he says. “We started with secure enterprise tools, added role-specific training, and built a network of AI champions and early adopters with the expertise to help colleagues across professions use AI in their work.”</p>\n\n<p>Synchrony also learned that how teams build AI into their work, and who takes responsibility for getting people to use it, matter more than which model they use.</p>\n\n<p>Next year, Synchrony’s business leaders will decide where AI could be useful, while the AI team will help test their ideas. If something works, engineering and IT will help other teams put it to use. “We plan to keep tracking benefits and monitoring solutions not only at launch but well after deployment,” Arghirescu says.</p>\n\n<h2>3. Start with a job you can define and measure</h2>\n\n<p>Before Iron Mountain started using AI in its mailrooms, employees manually processed more than 50,000 documents a month, including invoices, contracts, and checks. And it took an average of 10 days to do so, says Josh Langley, SVP and CIO.</p>\n\n<p>“We introduced AI in phases,” he says. “Machine learning models trained on our own document types now automate about 70% of initial document handling, routing mail to the right teams within hours rather than days. Exception-based workflows let employees focus on validating high-priority documents and managing outliers.”</p>\n\n<p>Iron Mountain uses its InSight DXP platform to pull information from contracts when it sets up new customers. Employees now check the information AI pulls instead of entering it by hand. The change saves more than 458 hours a month, Langley says.</p>\n\n<p>His takeaway from 2026 is to start with a job AI can handle and see how it does before giving it more work. In 2027, Iron Mountain plans to improve the data its AI agents use, limit what they can access, and keep track of what they do, he says.</p>\n\n<h2>4. Set limits before giving agents more access</h2>\n\n<p>In 2026, Bank of America found that bankers are more likely to adopt AI when they can access it through the software they already use, says Ganesh Krishnan, the bank’s CIO and head of global banking and enterprise customer relationship management technology.</p>\n\n<p>“Every time we’ve given our bankers another destination to visit, adoption has been modest,” he says. “Every time we meet them where the work already happens, adoption has accelerated.”</p>\n\n<p>Next year, the bank wants to use AI in more of the work that goes into finding new clients, getting them set up, and reviewing loan applications. But CIOs need to be vigilant with AI, including what each agent does, what it can access, and who’s responsible for it.</p>\n\n<p>Each one should have its own identity and access only to the information it needs, adds Langley, and the company should keep a record of what each agent does.</p>\n\n<p>“The test we apply is whether we can explain it, bound it, and undo it,” Langley says. “Initiatives that clear that bar earn a wider scope. Human sign-off on material decisions keeps agents in check as their scope grows, and auditability is built in from day one.”</p>\n\n<h2>5. Use results to decide which AI projects to expand</h2>\n\n<p>TigerConnect’s Goodwin says one lesson from 2026 is that AI can speed up one task without making the overall process any faster. That’s something he says he’s keeping in mind as the company decides which AI projects to expand next year.</p>\n\n<p>For AI features customers will use, he wants to see they solve a problem customers care about, and that they work reliably. For tools engineers use, he’ll look for evidence that such features remove delays getting software out the door.</p>\n\n<p>“Ultimately, I’d expand initiatives where there’s clear customer or engineering value, scale back those where the evidence doesn’t support the investment, and be prepared to abandon those that don’t deliver,” he says.</p>\n\n<p>OSF Digital’s Szatvanyi says that lesson of AI backfiring will influence where he spends money on AI in 2027. He wants to invest in tools that solve real problems, make sense for how employees work, and help teams do a better job throughout an entire project.</p>\n\n<p>Bank of America is taking a similar approach. Krishnan says one lesson from 2026 is the importance of setting clear goals for AI projects before starting them, then checking whether they actually save money or increase revenue once they’re in use.</p>\n\n<p>“We don’t confuse activity with value,” Krishnan says. “Instead of counting models, tokens, or pilots, we measure whether client outcomes have improved, employees are making better decisions, or the processes have become safer.”</p>\n</div></div></div></div>",
+  "summary": "The main pursuits going into next year are fine-tuning how AI can see a job through from start to finish, which pilots are working well enough to expand, and achieving peace of mind with free-range agents. Here, IT experts elaborate on five points to prioritize as business resumes following the holidays. \n\n 1. Find out what’s holding up the work \n\n In 2026, healthcare collaboration platform TigerConnect used AI coding assistants and agents in an internal system called Atlas to help its engineers develop software faster. However, faster coding can add to a testing backlog if teams can’t test an",
+  "contentSource": "feed",
+  "tags": [
+    "society",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

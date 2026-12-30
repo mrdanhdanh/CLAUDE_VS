@@ -1,0 +1,51 @@
+{
+  "id": "bloter-2b764a3d",
+  "untranslated": true,
+  "status": "raw",
+  "title": "[엘티씨 M&A]① 창원기전, 2000억에 엘티씨 인수…밸류체인 강화",
+  "dek": "반도체 팹(FAB) 전력 인프라 시공사 창원기전이 코스닥 상장사 엘티씨의 경영권을 2000억원에 인수한다. 세정장비 자회사 엘에스이(LSE)에 대한 지배력을 굳히고 반도체 소재 계열사 엘티씨에이엠과 상장사 지위를 함께 확보하는 거래다.비상장사인 창원기전은 본업의 18%대 영업이익률과 1700억원대 무담보 국채를 바탕으로 잔금 조달 여력을 갖췄다.",
+  "category": "bigtech",
+  "source": {
+    "id": "bloter",
+    "name": "Bloter",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.bloter.net/",
+    "tier": 2,
+    "feed": "https://www.bloter.net/rss/allArticle.xml"
+  },
+  "originalTitle": "[엘티씨 M&A]① 창원기전, 2000억에 엘티씨 인수…밸류체인 강화",
+  "originalUrl": "https://www.bloter.net/news/articleView.html?idxno=682829",
+  "author": "최종원 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T06:30:00.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.495Z",
+  "readingMinutes": 1,
+  "wordCount": 64,
+  "sourceWordCount": 64,
+  "bodyHtml": "<p>반도체 팹(FAB) 전력 인프라 시공사 창원기전이 코스닥 상장사 엘티씨의 경영권을 2000억원에 인수한다. 세정장비 자회사 엘에스이(LSE)에 대한 지배력을 굳히고 반도체 소재 계열사 엘티씨에이엠과 상장사 지위를 함께 확보하는 거래다.비상장사인 창원기전은 본업의 18%대 영업이익률과 1700억원대 무담보 국채를 바탕으로 잔금 조달 여력을 갖췄다. 다만 비주력 대여·사모채 투자에서 대규모 손실을 입은 뒤 단행하는 대형 인수·합병(M&amp;A)인 데다 창업주의 관계사 지분 되사기 등 선행조건 이행 여부가 거래 완결의 변수로 꼽힌다. ​엘티씨</p>",
+  "summary": "반도체 팹(FAB) 전력 인프라 시공사 창원기전이 코스닥 상장사 엘티씨의 경영권을 2000억원에 인수한다. 세정장비 자회사 엘에스이(LSE)에 대한 지배력을 굳히고 반도체 소재 계열사 엘티씨에이엠과 상장사 지위를 함께 확보하는 거래다.비상장사인 창원기전은 본업의 18%대 영업이익률과 1700억원대 무담보 국채를 바탕으로 잔금 조달 여력을 갖췄다. 다만 비주력 대여·사모채 투자에서 대규모 손실을 입은 뒤 단행하는 대형 인수·합병(M&A)인 데다 창업주의 관계사 지분 되사기 등 선행조건 이행 여부가 거래 완결의 변수로 꼽힌다. ​엘티씨",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

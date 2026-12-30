@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-d0936401",
+  "untranslated": true,
+  "status": "raw",
+  "title": "앤트로픽, 클로드로 PC·스마트폰 정보 수집...논란 일자 중단",
+  "dek": "앤트로픽이 '클로드' 앱에 사용자 기기 정보를 수집하는 비공개 기능을 탑재했다가 논란이 일자 시험을 중단하고 수집한 데이터를 삭제 중이다. 계정 대량 생성과 재판매를 막기 위한 것이었다는 설명이지만, PC뿐 아니라 스마트폰 앱에서도 유사한 시험을 진행한 것으로 드러났다.앤트로픽은 29일 공식 홈페이지를 통해 지난 15~27일 클로드 데스크톱 앱을 사용하는 무료·프로·맥스·울트라 계정의 10% 미만을 대상으로…",
+  "category": "products",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "앤트로픽, 클로드로 PC·스마트폰 정보 수집...논란 일자 중단",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218953",
+  "author": "박찬 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-29T09:00:04.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.319Z",
+  "readingMinutes": 1,
+  "wordCount": 66,
+  "sourceWordCount": 66,
+  "bodyHtml": "<p>앤트로픽이 '클로드' 앱에 사용자 기기 정보를 수집하는 비공개 기능을 탑재했다가 논란이 일자 시험을 중단하고 수집한 데이터를 삭제 중이다. 계정 대량 생성과 재판매를 막기 위한 것이었다는 설명이지만, PC뿐 아니라 스마트폰 앱에서도 유사한 시험을 진행한 것으로 드러났다.앤트로픽은 29일 공식 홈페이지를 통해 지난 15~27일 클로드 데스크톱 앱을 사용하는 무료·프로·맥스·울트라 계정의 10% 미만을 대상으로 부정 이용 방지 시험을 진행했다고 밝혔다. 팀과 엔터프라이즈 요금제 및 API 이용자는 대상에서 제외됐다.앞서 개발자 와일드</p>",
+  "summary": "앤트로픽이 '클로드' 앱에 사용자 기기 정보를 수집하는 비공개 기능을 탑재했다가 논란이 일자 시험을 중단하고 수집한 데이터를 삭제 중이다. 계정 대량 생성과 재판매를 막기 위한 것이었다는 설명이지만, PC뿐 아니라 스마트폰 앱에서도 유사한 시험을 진행한 것으로 드러났다.앤트로픽은 29일 공식 홈페이지를 통해 지난 15~27일 클로드 데스크톱 앱을 사용하는 무료·프로·맥스·울트라 계정의 10% 미만을 대상으로 부정 이용 방지 시험을 진행했다고 밝혔다. 팀과 엔터프라이즈 요금제 및 API 이용자는 대상에서 제외됐다.앞서 개발자 와일드",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

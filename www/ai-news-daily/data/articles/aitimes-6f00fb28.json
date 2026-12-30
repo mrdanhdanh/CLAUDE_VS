@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-6f00fb28",
+  "untranslated": true,
+  "status": "raw",
+  "title": "샤오미, 영상 속 3D 공간 실시간 이해하는 40억 매개변수 AI 공개",
+  "dek": "샤오미가 영상을 보면서 주변 환경을 3차원 공간으로 파악하고 물체의 거리와 방향을 실시간으로 추론하는 AI 모델을 공개했다. 별도의 3D 공간 재구성 시스템 없이 하나의 AI 모델로 초당 약 30프레임의 공간 정보를 처리할 수 있는 것이 특징이다.샤오미와 중국 화중과학기술대학교 공동 연구진은 24일 아카이브를 통해 영상 속 3D 공간 재구성과 공간 추론 기능을 통합한 멀티모달 모델…",
+  "category": "models",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "샤오미, 영상 속 3D 공간 실시간 이해하는 40억 매개변수 AI 공개",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218979",
+  "author": "박찬 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-29T08:06:37.000Z",
+  "ingestedAt": "2026-12-30T14:50:00.344Z",
+  "readingMinutes": 1,
+  "wordCount": 71,
+  "sourceWordCount": 71,
+  "bodyHtml": "<p>샤오미가 영상을 보면서 주변 환경을 3차원 공간으로 파악하고 물체의 거리와 방향을 실시간으로 추론하는 AI 모델을 공개했다. 별도의 3D 공간 재구성 시스템 없이 하나의 AI 모델로 초당 약 30프레임의 공간 정보를 처리할 수 있는 것이 특징이다.샤오미와 중국 화중과학기술대학교 공동 연구진은 24일 아카이브를 통해 영상 속 3D 공간 재구성과 공간 추론 기능을 통합한 멀티모달 모델 '유스페이스(Uspace)'를 공개했다.기존 멀티모달 AI는 영상 속 물체를 식별하고 상황을 설명할 수 있지만, 물체 사이의 정확한 거리나 위치, 카메라</p>",
+  "summary": "샤오미가 영상을 보면서 주변 환경을 3차원 공간으로 파악하고 물체의 거리와 방향을 실시간으로 추론하는 AI 모델을 공개했다. 별도의 3D 공간 재구성 시스템 없이 하나의 AI 모델로 초당 약 30프레임의 공간 정보를 처리할 수 있는 것이 특징이다.샤오미와 중국 화중과학기술대학교 공동 연구진은 24일 아카이브를 통해 영상 속 3D 공간 재구성과 공간 추론 기능을 통합한 멀티모달 모델 '유스페이스(Uspace)'를 공개했다.기존 멀티모달 AI는 영상 속 물체를 식별하고 상황을 설명할 수 있지만, 물체 사이의 정확한 거리나 위치, 카메라",
+  "contentSource": "feed",
+  "tags": [
+    "models",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

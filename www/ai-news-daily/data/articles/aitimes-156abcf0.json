@@ -1,0 +1,51 @@
+{
+  "id": "aitimes-156abcf0",
+  "untranslated": true,
+  "status": "raw",
+  "title": "미니맥스, AI 모의 공격에 내부망 뚫려...보안 체계 전면 개편",
+  "dek": "중국 미니맥스가 AI를 활용한 모의 공격에서 내부 보안망이 반복적으로 뚫리자, 사이버 보안 체계를 전면 개편했다. 기존 보안 체계만으로는 AI의 공격 능력을 감당하기 어렵다는 판단으로, 자체 대응 경험을 바탕으로 기업용 사이버 보안 솔루션까지 출시했다.미니맥스는 28일 위챗을 통해 최신 AI 모델의 능력을 활용해 자사 인프라를 대상으로 모의 공격과 보안 점검을 진행한 결과를 공개했다.첫 번째 시험 단계에서…",
+  "category": "products",
+  "source": {
+    "id": "aitimes",
+    "name": "AI Times",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.aitimes.com/",
+    "tier": 1,
+    "feed": "https://www.aitimes.com/rss/allArticle.xml"
+  },
+  "originalTitle": "미니맥스, AI 모의 공격에 내부망 뚫려...보안 체계 전면 개편",
+  "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=219004",
+  "author": "박찬 기자",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T04:45:12.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.540Z",
+  "readingMinutes": 1,
+  "wordCount": 71,
+  "sourceWordCount": 71,
+  "bodyHtml": "<p>중국 미니맥스가 AI를 활용한 모의 공격에서 내부 보안망이 반복적으로 뚫리자, 사이버 보안 체계를 전면 개편했다. 기존 보안 체계만으로는 AI의 공격 능력을 감당하기 어렵다는 판단으로, 자체 대응 경험을 바탕으로 기업용 사이버 보안 솔루션까지 출시했다.미니맥스는 28일 위챗을 통해 최신 AI 모델의 능력을 활용해 자사 인프라를 대상으로 모의 공격과 보안 점검을 진행한 결과를 공개했다.첫 번째 시험 단계에서 AI는 예상치를 크게 뛰어넘는 속도로 방어망을 뚫었다. 보안팀은 매일 내부 네트워크 깊숙이 침투한 다수의 모의 공격을 처리해야</p>",
+  "summary": "중국 미니맥스가 AI를 활용한 모의 공격에서 내부 보안망이 반복적으로 뚫리자, 사이버 보안 체계를 전면 개편했다. 기존 보안 체계만으로는 AI의 공격 능력을 감당하기 어렵다는 판단으로, 자체 대응 경험을 바탕으로 기업용 사이버 보안 솔루션까지 출시했다.미니맥스는 28일 위챗을 통해 최신 AI 모델의 능력을 활용해 자사 인프라를 대상으로 모의 공격과 보안 점검을 진행한 결과를 공개했다.첫 번째 시험 단계에서 AI는 예상치를 크게 뛰어넘는 속도로 방어망을 뚫었다. 보안팀은 매일 내부 네트워크 깊숙이 침투한 다수의 모의 공격을 처리해야",
+  "contentSource": "feed",
+  "tags": [
+    "products",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}

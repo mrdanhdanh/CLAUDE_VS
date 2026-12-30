@@ -1,0 +1,51 @@
+{
+  "id": "yonhap-a929c07a",
+  "untranslated": true,
+  "status": "raw",
+  "title": "반도체 노동특례 시장 발언 놓고 전남광주시·혁신당 설전",
+  "dek": "(전남광주=연합뉴스) 박철홍 기자 = 반도체 산업의 주 52시간 노동특례 도입에 대한 민형배 전남광주통합특별시장의 입장을 놓고 통합시와 조국혁신...",
+  "category": "bigtech",
+  "source": {
+    "id": "yonhap",
+    "name": "Yonhap News",
+    "region": "kr",
+    "lang": "ko",
+    "langName": "tiếng Hàn",
+    "homepage": "https://www.yna.co.kr/",
+    "tier": 1,
+    "feed": "https://www.yna.co.kr/rss/news.xml"
+  },
+  "originalTitle": "반도체 노동특례 시장 발언 놓고 전남광주시·혁신당 설전",
+  "originalUrl": "https://www.yna.co.kr/view/AKR20261230165800054",
+  "author": "박철홍",
+  "region": "kr",
+  "lang": "ko",
+  "publishedAt": "2026-12-30T09:07:45.000Z",
+  "ingestedAt": "2026-12-30T14:49:55.370Z",
+  "readingMinutes": 1,
+  "wordCount": 17,
+  "sourceWordCount": 17,
+  "bodyHtml": "<p>(전남광주=연합뉴스) 박철홍 기자 = 반도체 산업의 주 52시간 노동특례 도입에 대한 민형배 전남광주통합특별시장의 입장을 놓고 통합시와 조국혁신...</p>",
+  "summary": "(전남광주=연합뉴스) 박철홍 기자 = 반도체 산업의 주 52시간 노동특례 도입에 대한 민형배 전남광주통합특별시장의 입장을 놓고 통합시와 조국혁신...",
+  "contentSource": "feed",
+  "tags": [
+    "bigtech",
+    "kr",
+    "ko",
+    "raw"
+  ],
+  "translation": {
+    "status": "pending",
+    "engine": null,
+    "mode": "none",
+    "sourceLang": "ko",
+    "sourceLangName": "tiếng Hàn",
+    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+  },
+  "extraction": {
+    "source": "feed",
+    "usedFeedContent": true,
+    "localImages": 0,
+    "totalImages": 0
+  }
+}
