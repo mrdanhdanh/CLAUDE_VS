@@ -1,0 +1,383 @@
+{
+  "hover": {
+    "broadsheet": {
+      "base": {
+        "transform": "none",
+        "shadow": "none",
+        "bg": "rgb(255, 252, 246)",
+        "borderTop": "rgb(24, 21, 18)",
+        "link": {
+          "color": "rgb(24, 21, 18)",
+          "deco": "none"
+        }
+      },
+      "cardHover": {
+        "transform": "none",
+        "shadow": "none",
+        "bg": "rgb(255, 252, 246)",
+        "borderTop": "rgb(179, 38, 30)",
+        "link": {
+          "color": "rgb(24, 21, 18)",
+          "deco": "none"
+        }
+      },
+      "linkHover": {
+        "transform": "none",
+        "shadow": "none",
+        "bg": "rgb(255, 252, 246)",
+        "borderTop": "rgb(179, 38, 30)",
+        "link": {
+          "color": "rgb(179, 38, 30)",
+          "deco": "none"
+        }
+      },
+      "noLift": true,
+      "noShadow": true,
+      "cardHoverChangesBorder": true,
+      "linkHoverChanges": true
+    },
+    "midnight": {
+      "base": {
+        "transform": "none",
+        "shadow": "none",
+        "bg": "rgb(22, 34, 59)",
+        "borderTop": "rgb(226, 182, 95)",
+        "link": {
+          "color": "rgb(244, 236, 220)",
+          "deco": "none"
+        }
+      },
+      "cardHover": {
+        "transform": "none",
+        "shadow": "none",
+        "bg": "rgb(22, 34, 59)",
+        "borderTop": "rgb(226, 182, 95)",
+        "link": {
+          "color": "rgb(244, 236, 220)",
+          "deco": "none"
+        }
+      },
+      "linkHover": {
+        "transform": "none",
+        "shadow": "none",
+        "bg": "rgb(22, 34, 59)",
+        "borderTop": "rgb(226, 182, 95)",
+        "link": {
+          "color": "rgb(185, 212, 245)",
+          "deco": "none"
+        }
+      },
+      "noLift": true,
+      "noShadow": true,
+      "cardHoverChangesBorder": false,
+      "linkHoverChanges": true
+    },
+    "magazine": {
+      "base": {
+        "transform": "none",
+        "shadow": "none",
+        "bg": "rgb(255, 255, 255)",
+        "borderTop": "rgb(91, 69, 201)",
+        "link": {
+          "color": "rgb(25, 22, 34)",
+          "deco": "none"
+        }
+      },
+      "cardHover": {
+        "transform": "none",
+        "shadow": "none",
+        "bg": "rgb(255, 255, 255)",
+        "borderTop": "rgb(79, 70, 229)",
+        "link": {
+          "color": "rgb(25, 22, 34)",
+          "deco": "none"
+        }
+      },
+      "linkHover": {
+        "transform": "none",
+        "shadow": "none",
+        "bg": "rgb(255, 255, 255)",
+        "borderTop": "rgb(79, 70, 229)",
+        "link": {
+          "color": "rgb(79, 70, 229)",
+          "deco": "none"
+        }
+      },
+      "noLift": true,
+      "noShadow": true,
+      "cardHoverChangesBorder": true,
+      "linkHoverChanges": true
+    },
+    "terminal": {
+      "base": {
+        "transform": "none",
+        "shadow": "none",
+        "bg": "rgb(255, 255, 255)",
+        "borderTop": "rgb(11, 18, 32)",
+        "link": {
+          "color": "rgb(11, 18, 32)",
+          "deco": "none"
+        }
+      },
+      "cardHover": {
+        "transform": "none",
+        "shadow": "none",
+        "bg": "rgb(255, 255, 255)",
+        "borderTop": "rgb(29, 78, 216)",
+        "link": {
+          "color": "rgb(11, 18, 32)",
+          "deco": "none"
+        }
+      },
+      "linkHover": {
+        "transform": "none",
+        "shadow": "none",
+        "bg": "rgb(255, 255, 255)",
+        "borderTop": "rgb(29, 78, 216)",
+        "link": {
+          "color": "rgb(30, 58, 138)",
+          "deco": "none"
+        }
+      },
+      "noLift": true,
+      "noShadow": true,
+      "cardHoverChangesBorder": true,
+      "linkHoverChanges": true
+    },
+    "cosmos": {
+      "base": {
+        "transform": "none",
+        "shadow": "none",
+        "bg": "rgb(17, 26, 58)",
+        "borderTop": "rgb(242, 214, 138)",
+        "link": {
+          "color": "rgb(242, 237, 255)",
+          "deco": "none"
+        }
+      },
+      "cardHover": {
+        "transform": "none",
+        "shadow": "none",
+        "bg": "rgb(17, 26, 58)",
+        "borderTop": "rgb(201, 166, 255)",
+        "link": {
+          "color": "rgb(242, 237, 255)",
+          "deco": "none"
+        }
+      },
+      "linkHover": {
+        "transform": "none",
+        "shadow": "none",
+        "bg": "rgb(17, 26, 58)",
+        "borderTop": "rgb(201, 166, 255)",
+        "link": {
+          "color": "rgb(201, 166, 255)",
+          "deco": "none"
+        }
+      },
+      "noLift": true,
+      "noShadow": true,
+      "cardHoverChangesBorder": true,
+      "linkHoverChanges": true
+    }
+  },
+  "disabled": {
+    "broadsheet": [
+      {
+        "disabled": true,
+        "opacity": "0.32",
+        "cursor": "default",
+        "visible": false,
+        "display": "none"
+      },
+      {
+        "disabled": false,
+        "opacity": "1",
+        "cursor": "pointer",
+        "visible": false,
+        "display": "none"
+      }
+    ],
+    "midnight": [
+      {
+        "disabled": true,
+        "opacity": "0.32",
+        "cursor": "default",
+        "visible": false,
+        "display": "none"
+      },
+      {
+        "disabled": false,
+        "opacity": "1",
+        "cursor": "pointer",
+        "visible": false,
+        "display": "none"
+      }
+    ],
+    "magazine": [
+      {
+        "disabled": true,
+        "opacity": "0.32",
+        "cursor": "default",
+        "visible": false,
+        "display": "none"
+      },
+      {
+        "disabled": false,
+        "opacity": "1",
+        "cursor": "pointer",
+        "visible": false,
+        "display": "none"
+      }
+    ],
+    "terminal": [
+      {
+        "disabled": true,
+        "opacity": "0.32",
+        "cursor": "default",
+        "visible": false,
+        "display": "none"
+      },
+      {
+        "disabled": false,
+        "opacity": "1",
+        "cursor": "pointer",
+        "visible": false,
+        "display": "none"
+      }
+    ],
+    "cosmos": [
+      {
+        "disabled": true,
+        "opacity": "0.32",
+        "cursor": "default",
+        "visible": false,
+        "display": "none"
+      },
+      {
+        "disabled": false,
+        "opacity": "1",
+        "cursor": "pointer",
+        "visible": false,
+        "display": "none"
+      }
+    ]
+  },
+  "themePreservesFilter": {
+    "broadsheet": {
+      "chipLang": "en",
+      "target": "midnight",
+      "before": {
+        "hash": "",
+        "pressed": [
+          "en"
+        ],
+        "cards": 12,
+        "progress": "Đang hiển thị 12/529 bài",
+        "activeTab": "Trang nhất"
+      },
+      "after": {
+        "hash": "",
+        "pressed": [
+          "en"
+        ],
+        "cards": 12,
+        "progress": "Đang hiển thị 12/529 bài",
+        "activeTab": "Trang nhất"
+      },
+      "preserved": true
+    },
+    "midnight": {
+      "chipLang": "en",
+      "target": "broadsheet",
+      "before": {
+        "hash": "",
+        "pressed": [
+          "en"
+        ],
+        "cards": 12,
+        "progress": "Đang hiển thị 12/529 bài",
+        "activeTab": "Trang nhất"
+      },
+      "after": {
+        "hash": "",
+        "pressed": [
+          "en"
+        ],
+        "cards": 12,
+        "progress": "Đang hiển thị 12/529 bài",
+        "activeTab": "Trang nhất"
+      },
+      "preserved": true
+    },
+    "magazine": {
+      "chipLang": "en",
+      "target": "broadsheet",
+      "before": {
+        "hash": "",
+        "pressed": [
+          "en"
+        ],
+        "cards": 12,
+        "progress": "Đang hiển thị 12/529 bài",
+        "activeTab": "Trang nhất"
+      },
+      "after": {
+        "hash": "",
+        "pressed": [
+          "en"
+        ],
+        "cards": 12,
+        "progress": "Đang hiển thị 12/529 bài",
+        "activeTab": "Trang nhất"
+      },
+      "preserved": true
+    },
+    "terminal": {
+      "chipLang": "en",
+      "target": "broadsheet",
+      "before": {
+        "hash": "",
+        "pressed": [
+          "en"
+        ],
+        "cards": 12,
+        "progress": "Đang hiển thị 12/529 bài",
+        "activeTab": "Trang nhất"
+      },
+      "after": {
+        "hash": "",
+        "pressed": [
+          "en"
+        ],
+        "cards": 12,
+        "progress": "Đang hiển thị 12/529 bài",
+        "activeTab": "Trang nhất"
+      },
+      "preserved": true
+    },
+    "cosmos": {
+      "chipLang": "en",
+      "target": "broadsheet",
+      "before": {
+        "hash": "",
+        "pressed": [
+          "en"
+        ],
+        "cards": 12,
+        "progress": "Đang hiển thị 12/529 bài",
+        "activeTab": "Trang nhất"
+      },
+      "after": {
+        "hash": "",
+        "pressed": [
+          "en"
+        ],
+        "cards": 12,
+        "progress": "Đang hiển thị 12/529 bài",
+        "activeTab": "Trang nhất"
+      },
+      "preserved": true
+    }
+  }
+}

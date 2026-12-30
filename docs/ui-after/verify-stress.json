@@ -1,0 +1,2276 @@
+{
+  "generatedAt": "2026-12-29T15:52:27.794Z",
+  "contentStress": {
+    "broadsheet-390": {
+      "theme": "broadsheet",
+      "width": 390,
+      "overflowX": 0,
+      "unclipped": {
+        "worst": 0,
+        "who": ""
+      },
+      "brokenImgs": 0,
+      "fallbacks": 1,
+      "titlesClipped": [],
+      "titleSamples": [
+        {
+          "cls": "brand-name",
+          "overflowX": 0,
+          "w": 167,
+          "h": 32,
+          "fs": "31.8px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        },
+        {
+          "cls": "brand-tagline",
+          "overflowX": 0,
+          "w": 224,
+          "h": 28,
+          "fs": "9.5px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 2
+        },
+        {
+          "cls": "lead-title",
+          "overflowX": 0,
+          "w": 354,
+          "h": 243,
+          "fs": "28.62px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 8
+        },
+        {
+          "cls": "lead-dek",
+          "overflowX": 0,
+          "w": 354,
+          "h": 228,
+          "fs": "16.32px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 9
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 262,
+          "h": 345,
+          "fs": "16.64px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 17
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 262,
+          "h": 41,
+          "fs": "16.64px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 2
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 262,
+          "h": 81,
+          "fs": "16.64px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 4
+        },
+        {
+          "cls": "ticker-item",
+          "overflowX": 0,
+          "w": 105,
+          "h": 18,
+          "fs": "12px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        }
+      ],
+      "hasUndefinedText": false,
+      "leadTitle": {
+        "tag": "H1",
+        "fs": "28.62px",
+        "h": 243,
+        "w": 354,
+        "wrap": "anywhere",
+        "text": "Trung Quốc, Hoa Kỳ và Liên minh châu Âu đồng loạt công bố khung quản trị mới cho các mô hì"
+      },
+      "cardFallbacks": {
+        "leadFallback": false,
+        "sourceNullErrors": false
+      },
+      "media": [
+        {
+          "cls": "lead-media",
+          "w": 354,
+          "h": 199,
+          "ratio": 1.78,
+          "radius": "2px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 56,
+          "h": 68,
+          "ratio": 0.82,
+          "radius": "2px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 56,
+          "h": 68,
+          "ratio": 0.82,
+          "radius": "2px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 56,
+          "h": 68,
+          "ratio": 0.82,
+          "radius": "2px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "2px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "2px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "2px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "2px",
+          "overflow": "hidden"
+        }
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "articleWithTallHero": {
+        "overflowX": 0,
+        "heroW": 354,
+        "heroH": 199,
+        "ratio": 1.78,
+        "imgPresent": true,
+        "origin": "CN 中文 → VI · 36Kr"
+      }
+    },
+    "broadsheet-1280": {
+      "theme": "broadsheet",
+      "width": 1280,
+      "overflowX": 0,
+      "unclipped": {
+        "worst": 0,
+        "who": ""
+      },
+      "brokenImgs": 0,
+      "fallbacks": 1,
+      "titlesClipped": [],
+      "titleSamples": [
+        {
+          "cls": "brand-name",
+          "overflowX": 0,
+          "w": 236,
+          "h": 46,
+          "fs": "44px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        },
+        {
+          "cls": "brand-tagline",
+          "overflowX": 0,
+          "w": 430,
+          "h": 17,
+          "fs": "11px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 1
+        },
+        {
+          "cls": "lead-title",
+          "overflowX": 0,
+          "w": 619,
+          "h": 326,
+          "fs": "44px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 7
+        },
+        {
+          "cls": "lead-dek",
+          "overflowX": 0,
+          "w": 594,
+          "h": 167,
+          "fs": "18px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 6
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 211,
+          "h": 472,
+          "fs": "17.6px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 22
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 211,
+          "h": 64,
+          "fs": "17.6px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 3
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 211,
+          "h": 107,
+          "fs": "17.6px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 5
+        },
+        {
+          "cls": "ticker-item",
+          "overflowX": 0,
+          "w": 112,
+          "h": 19,
+          "fs": "12.5px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        }
+      ],
+      "hasUndefinedText": false,
+      "leadTitle": {
+        "tag": "H1",
+        "fs": "44px",
+        "h": 326,
+        "w": 619,
+        "wrap": "anywhere",
+        "text": "Trung Quốc, Hoa Kỳ và Liên minh châu Âu đồng loạt công bố khung quản trị mới cho các mô hì"
+      },
+      "cardFallbacks": {
+        "leadFallback": false,
+        "sourceNullErrors": false
+      },
+      "media": [
+        {
+          "cls": "lead-media",
+          "w": 840,
+          "h": 473,
+          "ratio": 1.78,
+          "radius": "2px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 72,
+          "h": 72,
+          "ratio": 1,
+          "radius": "2px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 72,
+          "h": 72,
+          "ratio": 1,
+          "radius": "2px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 72,
+          "h": 72,
+          "ratio": 1,
+          "radius": "2px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 378,
+          "h": 213,
+          "ratio": 1.78,
+          "radius": "2px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 378,
+          "h": 213,
+          "ratio": 1.78,
+          "radius": "2px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 378,
+          "h": 213,
+          "ratio": 1.78,
+          "radius": "2px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 378,
+          "h": 213,
+          "ratio": 1.78,
+          "radius": "2px",
+          "overflow": "hidden"
+        }
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "articleWithTallHero": {
+        "overflowX": 0,
+        "heroW": 760,
+        "heroH": 428,
+        "ratio": 1.78,
+        "imgPresent": true,
+        "origin": "CN 中文 → VI · 36Kr"
+      }
+    },
+    "midnight-390": {
+      "theme": "midnight",
+      "width": 390,
+      "overflowX": 0,
+      "unclipped": {
+        "worst": 0,
+        "who": ""
+      },
+      "brokenImgs": 0,
+      "fallbacks": 1,
+      "titlesClipped": [],
+      "titleSamples": [
+        {
+          "cls": "brand-name",
+          "overflowX": 0,
+          "w": 162,
+          "h": 32,
+          "fs": "31.8px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        },
+        {
+          "cls": "brand-tagline",
+          "overflowX": 0,
+          "w": 213,
+          "h": 28,
+          "fs": "9.5px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 2
+        },
+        {
+          "cls": "lead-title",
+          "overflowX": 0,
+          "w": 354,
+          "h": 238,
+          "fs": "28.62px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 8
+        },
+        {
+          "cls": "lead-dek",
+          "overflowX": 0,
+          "w": 354,
+          "h": 228,
+          "fs": "16.32px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 9
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 234,
+          "h": 378,
+          "fs": "16.32px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 19
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 234,
+          "h": 60,
+          "fs": "16.32px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 3
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 234,
+          "h": 80,
+          "fs": "16.32px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 4
+        },
+        {
+          "cls": "ticker-item",
+          "overflowX": 0,
+          "w": 105,
+          "h": 18,
+          "fs": "12px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        }
+      ],
+      "hasUndefinedText": false,
+      "leadTitle": {
+        "tag": "H1",
+        "fs": "28.62px",
+        "h": 238,
+        "w": 354,
+        "wrap": "anywhere",
+        "text": "Trung Quốc, Hoa Kỳ và Liên minh châu Âu đồng loạt công bố khung quản trị mới cho các mô hì"
+      },
+      "cardFallbacks": {
+        "leadFallback": false,
+        "sourceNullErrors": false
+      },
+      "media": [
+        {
+          "cls": "lead-media",
+          "w": 354,
+          "h": 199,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 84,
+          "h": 68,
+          "ratio": 1.24,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 84,
+          "h": 68,
+          "ratio": 1.24,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 84,
+          "h": 68,
+          "ratio": 1.24,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        }
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "articleWithTallHero": {
+        "overflowX": 0,
+        "heroW": 354,
+        "heroH": 199,
+        "ratio": 1.78,
+        "imgPresent": true,
+        "origin": "CN 中文 → VI · 36Kr"
+      }
+    },
+    "midnight-1280": {
+      "theme": "midnight",
+      "width": 1280,
+      "overflowX": 0,
+      "unclipped": {
+        "worst": 0,
+        "who": ""
+      },
+      "brokenImgs": 0,
+      "fallbacks": 1,
+      "titlesClipped": [],
+      "titleSamples": [
+        {
+          "cls": "brand-name",
+          "overflowX": 0,
+          "w": 224,
+          "h": 46,
+          "fs": "44px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        },
+        {
+          "cls": "brand-tagline",
+          "overflowX": 0,
+          "w": 424,
+          "h": 17,
+          "fs": "11px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 1
+        },
+        {
+          "cls": "lead-title",
+          "overflowX": 0,
+          "w": 755,
+          "h": 275,
+          "fs": "44px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 6
+        },
+        {
+          "cls": "lead-dek",
+          "overflowX": 0,
+          "w": 797,
+          "h": 139,
+          "fs": "18px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 5
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 374,
+          "h": 284,
+          "fs": "17.92px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 13
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 374,
+          "h": 44,
+          "fs": "17.92px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 2
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 374,
+          "h": 66,
+          "fs": "17.92px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 3
+        },
+        {
+          "cls": "ticker-item",
+          "overflowX": 0,
+          "w": 112,
+          "h": 19,
+          "fs": "12.5px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        }
+      ],
+      "hasUndefinedText": false,
+      "leadTitle": {
+        "tag": "H1",
+        "fs": "44px",
+        "h": 275,
+        "w": 755,
+        "wrap": "anywhere",
+        "text": "Trung Quốc, Hoa Kỳ và Liên minh châu Âu đồng loạt công bố khung quản trị mới cho các mô hì"
+      },
+      "cardFallbacks": {
+        "leadFallback": false,
+        "sourceNullErrors": false
+      },
+      "media": [
+        {
+          "cls": "lead-media",
+          "w": 1232,
+          "h": 693,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 374,
+          "h": 210,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 374,
+          "h": 210,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 374,
+          "h": 210,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 574,
+          "h": 323,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 574,
+          "h": 323,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 574,
+          "h": 323,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 574,
+          "h": 323,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        }
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "articleWithTallHero": {
+        "overflowX": 0,
+        "heroW": 760,
+        "heroH": 428,
+        "ratio": 1.78,
+        "imgPresent": true,
+        "origin": "CN 中文 → VI · 36Kr"
+      }
+    },
+    "magazine-390": {
+      "theme": "magazine",
+      "width": 390,
+      "overflowX": 0,
+      "unclipped": {
+        "worst": 0,
+        "who": ""
+      },
+      "brokenImgs": 0,
+      "fallbacks": 1,
+      "titlesClipped": [],
+      "titleSamples": [
+        {
+          "cls": "brand-name",
+          "overflowX": 0,
+          "w": 173,
+          "h": 32,
+          "fs": "31.8px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        },
+        {
+          "cls": "brand-tagline",
+          "overflowX": 0,
+          "w": 231,
+          "h": 28,
+          "fs": "9.5px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 2
+        },
+        {
+          "cls": "lead-title",
+          "overflowX": 0,
+          "w": 316,
+          "h": 298,
+          "fs": "28.62px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 10
+        },
+        {
+          "cls": "lead-dek",
+          "overflowX": 0,
+          "w": 316,
+          "h": 278,
+          "fs": "16.32px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 11
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 324,
+          "h": 340,
+          "fs": "18.56px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 15
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 324,
+          "h": 44,
+          "fs": "17.92px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 2
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 324,
+          "h": 87,
+          "fs": "17.92px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 4
+        },
+        {
+          "cls": "ticker-item",
+          "overflowX": 0,
+          "w": 104,
+          "h": 18,
+          "fs": "12px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        }
+      ],
+      "hasUndefinedText": false,
+      "leadTitle": {
+        "tag": "H1",
+        "fs": "28.62px",
+        "h": 298,
+        "w": 316,
+        "wrap": "anywhere",
+        "text": "Trung Quốc, Hoa Kỳ và Liên minh châu Âu đồng loạt công bố khung quản trị mới cho các mô hì"
+      },
+      "cardFallbacks": {
+        "leadFallback": false,
+        "sourceNullErrors": false
+      },
+      "media": [
+        {
+          "cls": "lead-media",
+          "w": 352,
+          "h": 198,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 324,
+          "h": 68,
+          "ratio": 4.76,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 324,
+          "h": 68,
+          "ratio": 4.76,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        }
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "articleWithTallHero": {
+        "overflowX": 0,
+        "heroW": 354,
+        "heroH": 199,
+        "ratio": 1.78,
+        "imgPresent": true,
+        "origin": "CN 中文 → VI · 36Kr"
+      }
+    },
+    "magazine-1280": {
+      "theme": "magazine",
+      "width": 1280,
+      "overflowX": 0,
+      "unclipped": {
+        "worst": 0,
+        "who": ""
+      },
+      "brokenImgs": 0,
+      "fallbacks": 1,
+      "titlesClipped": [],
+      "titleSamples": [
+        {
+          "cls": "brand-name",
+          "overflowX": 0,
+          "w": 237,
+          "h": 46,
+          "fs": "44px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        },
+        {
+          "cls": "brand-tagline",
+          "overflowX": 0,
+          "w": 411,
+          "h": 17,
+          "fs": "11px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 1
+        },
+        {
+          "cls": "lead-title",
+          "overflowX": 0,
+          "w": 730,
+          "h": 275,
+          "fs": "44px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 6
+        },
+        {
+          "cls": "lead-dek",
+          "overflowX": 0,
+          "w": 808,
+          "h": 139,
+          "fs": "18px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 5
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 622,
+          "h": 237,
+          "fs": "21.6px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 9
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 548,
+          "h": 22,
+          "fs": "17.92px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 1
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 578,
+          "h": 44,
+          "fs": "17.92px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 2
+        },
+        {
+          "cls": "ticker-item",
+          "overflowX": 0,
+          "w": 111,
+          "h": 19,
+          "fs": "12.5px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        }
+      ],
+      "hasUndefinedText": false,
+      "leadTitle": {
+        "tag": "H1",
+        "fs": "44px",
+        "h": 275,
+        "w": 730,
+        "wrap": "anywhere",
+        "text": "Trung Quốc, Hoa Kỳ và Liên minh châu Âu đồng loạt công bố khung quản trị mới cho các mô hì"
+      },
+      "cardFallbacks": {
+        "leadFallback": false,
+        "sourceNullErrors": false
+      },
+      "media": [
+        {
+          "cls": "lead-media",
+          "w": 1230,
+          "h": 527,
+          "ratio": 2.33,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 562,
+          "h": 351,
+          "ratio": 1.6,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 578,
+          "h": 325,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 578,
+          "h": 325,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 578,
+          "h": 325,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 578,
+          "h": 325,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 578,
+          "h": 325,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 578,
+          "h": 325,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        }
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "articleWithTallHero": {
+        "overflowX": 0,
+        "heroW": 760,
+        "heroH": 428,
+        "ratio": 1.78,
+        "imgPresent": true,
+        "origin": "CN 中文 → VI · 36Kr"
+      }
+    },
+    "terminal-390": {
+      "theme": "terminal",
+      "width": 390,
+      "overflowX": 0,
+      "unclipped": {
+        "worst": 0,
+        "who": ""
+      },
+      "brokenImgs": 0,
+      "fallbacks": 1,
+      "titlesClipped": [],
+      "titleSamples": [
+        {
+          "cls": "brand-name",
+          "overflowX": 0,
+          "w": 135,
+          "h": 29,
+          "fs": "28.23px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        },
+        {
+          "cls": "brand-tagline",
+          "overflowX": 0,
+          "w": 209,
+          "h": 28,
+          "fs": "9.5px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 2
+        },
+        {
+          "cls": "lead-title",
+          "overflowX": 0,
+          "w": 354,
+          "h": 239,
+          "fs": "28.23px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 8
+        },
+        {
+          "cls": "lead-dek",
+          "overflowX": 0,
+          "w": 354,
+          "h": 253,
+          "fs": "16.32px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 10
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 320,
+          "h": 287,
+          "fs": "16.8px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 14
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 320,
+          "h": 41,
+          "fs": "16.8px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 2
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 320,
+          "h": 82,
+          "fs": "16.8px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 4
+        },
+        {
+          "cls": "ticker-item",
+          "overflowX": 0,
+          "w": 103,
+          "h": 18,
+          "fs": "12px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        }
+      ],
+      "hasUndefinedText": false,
+      "leadTitle": {
+        "tag": "H1",
+        "fs": "28.23px",
+        "h": 239,
+        "w": 354,
+        "wrap": "anywhere",
+        "text": "Trung Quốc, Hoa Kỳ và Liên minh châu Âu đồng loạt công bố khung quản trị mới cho các mô hì"
+      },
+      "cardFallbacks": {
+        "leadFallback": false,
+        "sourceNullErrors": false
+      },
+      "media": [
+        {
+          "cls": "lead-media",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px",
+          "overflow": "hidden"
+        }
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "articleWithTallHero": {
+        "overflowX": 0,
+        "heroW": 354,
+        "heroH": 199,
+        "ratio": 1.78,
+        "imgPresent": true,
+        "origin": "CN 中文 → VI · 36Kr"
+      }
+    },
+    "terminal-1280": {
+      "theme": "terminal",
+      "width": 1280,
+      "overflowX": 0,
+      "unclipped": {
+        "worst": 0,
+        "who": ""
+      },
+      "brokenImgs": 0,
+      "fallbacks": 1,
+      "titlesClipped": [],
+      "titleSamples": [
+        {
+          "cls": "brand-name",
+          "overflowX": 0,
+          "w": 201,
+          "h": 44,
+          "fs": "42px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        },
+        {
+          "cls": "brand-tagline",
+          "overflowX": 0,
+          "w": 390,
+          "h": 17,
+          "fs": "11px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 1
+        },
+        {
+          "cls": "lead-title",
+          "overflowX": 0,
+          "w": 762,
+          "h": 267,
+          "fs": "42px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 6
+        },
+        {
+          "cls": "lead-dek",
+          "overflowX": 0,
+          "w": 646,
+          "h": 156,
+          "fs": "16.8px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 6
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 362,
+          "h": 266,
+          "fs": "16.8px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 13
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 362,
+          "h": 41,
+          "fs": "16.8px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 2
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 363,
+          "h": 61,
+          "fs": "16.8px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 3
+        },
+        {
+          "cls": "ticker-item",
+          "overflowX": 0,
+          "w": 109,
+          "h": 19,
+          "fs": "12.5px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        }
+      ],
+      "hasUndefinedText": false,
+      "leadTitle": {
+        "tag": "H1",
+        "fs": "42px",
+        "h": 267,
+        "w": 762,
+        "wrap": "anywhere",
+        "text": "Trung Quốc, Hoa Kỳ và Liên minh châu Âu đồng loạt công bố khung quản trị mới cho các mô hì"
+      },
+      "cardFallbacks": {
+        "leadFallback": false,
+        "sourceNullErrors": false
+      },
+      "media": [
+        {
+          "cls": "lead-media",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px",
+          "overflow": "hidden"
+        }
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "articleWithTallHero": {
+        "overflowX": 0,
+        "heroW": 760,
+        "heroH": 428,
+        "ratio": 1.78,
+        "imgPresent": true,
+        "origin": "CN 中文 → VI · 36Kr"
+      }
+    },
+    "cosmos-390": {
+      "theme": "cosmos",
+      "width": 390,
+      "overflowX": 0,
+      "unclipped": {
+        "worst": 0,
+        "who": ""
+      },
+      "brokenImgs": 0,
+      "fallbacks": 1,
+      "titlesClipped": [],
+      "titleSamples": [
+        {
+          "cls": "brand-name",
+          "overflowX": 0,
+          "w": 146,
+          "h": 32,
+          "fs": "31.8px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        },
+        {
+          "cls": "brand-tagline",
+          "overflowX": 0,
+          "w": 202,
+          "h": 28,
+          "fs": "9.5px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 2
+        },
+        {
+          "cls": "lead-title",
+          "overflowX": 0,
+          "w": 354,
+          "h": 255,
+          "fs": "31.2px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 8
+        },
+        {
+          "cls": "lead-dek",
+          "overflowX": 0,
+          "w": 354,
+          "h": 202,
+          "fs": "16.32px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 8
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 304,
+          "h": 323,
+          "fs": "18.56px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 15
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 304,
+          "h": 43,
+          "fs": "18.56px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 2
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 304,
+          "h": 86,
+          "fs": "18.56px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 4
+        },
+        {
+          "cls": "ticker-item",
+          "overflowX": 0,
+          "w": 105,
+          "h": 18,
+          "fs": "12px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        }
+      ],
+      "hasUndefinedText": false,
+      "leadTitle": {
+        "tag": "H1",
+        "fs": "31.2px",
+        "h": 255,
+        "w": 354,
+        "wrap": "anywhere",
+        "text": "Trung Quốc, Hoa Kỳ và Liên minh châu Âu đồng loạt công bố khung quản trị mới cho các mô hì"
+      },
+      "cardFallbacks": {
+        "leadFallback": false,
+        "sourceNullErrors": false
+      },
+      "media": [
+        {
+          "cls": "lead-media",
+          "w": 354,
+          "h": 199,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        }
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "articleWithTallHero": {
+        "overflowX": 0,
+        "heroW": 354,
+        "heroH": 199,
+        "ratio": 1.78,
+        "imgPresent": true,
+        "origin": "CN 中文 → VI · 36Kr"
+      }
+    },
+    "cosmos-1280": {
+      "theme": "cosmos",
+      "width": 1280,
+      "overflowX": 0,
+      "unclipped": {
+        "worst": 0,
+        "who": ""
+      },
+      "brokenImgs": 0,
+      "fallbacks": 1,
+      "titlesClipped": [],
+      "titleSamples": [
+        {
+          "cls": "brand-name",
+          "overflowX": 0,
+          "w": 216,
+          "h": 45,
+          "fs": "44px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        },
+        {
+          "cls": "brand-tagline",
+          "overflowX": 0,
+          "w": 413,
+          "h": 17,
+          "fs": "11px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 1
+        },
+        {
+          "cls": "lead-title",
+          "overflowX": 0,
+          "w": 546,
+          "h": 359,
+          "fs": "44px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 8
+        },
+        {
+          "cls": "lead-dek",
+          "overflowX": 0,
+          "w": 544,
+          "h": 171,
+          "fs": "18.4px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 6
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 344,
+          "h": 356,
+          "fs": "20.48px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 15
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 344,
+          "h": 48,
+          "fs": "20.48px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 2
+        },
+        {
+          "cls": "side-headline",
+          "overflowX": 0,
+          "w": 344,
+          "h": 95,
+          "fs": "20.48px",
+          "ws": "normal",
+          "ov": "visible",
+          "lines": 4
+        },
+        {
+          "cls": "ticker-item",
+          "overflowX": 0,
+          "w": 108,
+          "h": 18,
+          "fs": "12px",
+          "ws": "nowrap",
+          "ov": "visible",
+          "lines": 1
+        }
+      ],
+      "hasUndefinedText": false,
+      "leadTitle": {
+        "tag": "H1",
+        "fs": "44px",
+        "h": 359,
+        "w": 546,
+        "wrap": "anywhere",
+        "text": "Trung Quốc, Hoa Kỳ và Liên minh châu Âu đồng loạt công bố khung quản trị mới cho các mô hì"
+      },
+      "cardFallbacks": {
+        "leadFallback": false,
+        "sourceNullErrors": false
+      },
+      "media": [
+        {
+          "cls": "lead-media",
+          "w": 546,
+          "h": 307,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "side-thumb",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 262,
+          "h": 147,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 262,
+          "h": 147,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 262,
+          "h": 147,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        },
+        {
+          "cls": "card-media",
+          "w": 262,
+          "h": 147,
+          "ratio": 1.78,
+          "radius": "4px",
+          "overflow": "hidden"
+        }
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "articleWithTallHero": {
+        "overflowX": 0,
+        "heroW": 760,
+        "heroH": 428,
+        "ratio": 1.78,
+        "imgPresent": true,
+        "origin": "CN 中文 → VI · 36Kr"
+      }
+    }
+  },
+  "articleStress": {
+    "desktop1280": {
+      "overflowX": 0,
+      "pageHeight": 18927,
+      "paragraphs": 68,
+      "bodyW": 720,
+      "bodyScrollW": 720,
+      "tables": [
+        {
+          "scrollW": 759,
+          "clientW": 718,
+          "scrollable": true,
+          "tabindex": "0",
+          "radius": "2px"
+        }
+      ],
+      "imgs": [
+        {
+          "w": 720,
+          "h": 405,
+          "ratio": 1.78,
+          "naturalW": 1600,
+          "fit": "fill",
+          "maxW": "100%",
+          "radius": "2px"
+        },
+        {
+          "w": 720,
+          "h": 405,
+          "ratio": 1.78,
+          "naturalW": 1600,
+          "fit": "fill",
+          "maxW": "100%",
+          "radius": "2px"
+        },
+        {
+          "w": 720,
+          "h": 90,
+          "ratio": 8,
+          "naturalW": 0,
+          "fit": "fill",
+          "maxW": "100%",
+          "radius": "2px"
+        },
+        {
+          "w": 720,
+          "h": 6480,
+          "ratio": 0.11,
+          "naturalW": 0,
+          "fit": "fill",
+          "maxW": "100%",
+          "radius": "2px"
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "naturalW": 0,
+          "fit": "fill",
+          "maxW": "100%",
+          "radius": "2px"
+        }
+      ],
+      "bodyFallbacks": [],
+      "h2Count": 3
+    },
+    "mobile390": {
+      "overflowX": 0,
+      "bodyW": 354,
+      "bodyFont": "17px",
+      "bodyScrollW": 354,
+      "tables": [
+        {
+          "scrollW": 759,
+          "clientW": 352,
+          "scrollable": true
+        }
+      ],
+      "imgs": [
+        {
+          "w": 354,
+          "h": 199,
+          "ratio": 1.78
+        },
+        {
+          "w": 354,
+          "h": 199,
+          "ratio": 1.78
+        },
+        {
+          "w": 354,
+          "h": 44,
+          "ratio": 8
+        },
+        {
+          "w": 354,
+          "h": 3186,
+          "ratio": 0.11
+        },
+        {
+          "w": 0,
+          "h": 0,
+          "ratio": 0
+        }
+      ]
+    },
+    "consoleErrors": [],
+    "pageErrors": []
+  },
+  "states": {
+    "emptyCategory": {
+      "broadsheet390": {
+        "role": "status",
+        "title": "Chưa có bài trong mục này",
+        "crumbs": 4,
+        "overflowX": 0,
+        "borderLeft": "1px",
+        "bg": "rgb(255, 252, 246)",
+        "overflowX1280": 0
+      },
+      "cosmos1280": {
+        "theme": "cosmos",
+        "title": "Chưa có bài trong mục này",
+        "overflowX": 0,
+        "bg": "rgb(17, 26, 58)",
+        "radius": "2px"
+      },
+      "errors": []
+    },
+    "zeroRawArchive": {
+      "rawSectionPresent": false,
+      "homeRendered": true,
+      "leadVisible": true,
+      "overflowX": 0,
+      "footerPresent": true
+    },
+    "rawEmptyBody": {
+      "id": "#/bai/yonhap-bf38e227",
+      "present": true,
+      "text": "Bảng tin RSS của Yonhap News chỉ cung cấp tiêu đề cho bài này nên chưa có nội dung nguyên văn để hiển thị. Hãy",
+      "borderStyle": "dashed",
+      "radius": "0px",
+      "overflowX": 0,
+      "buttons": [
+        "Đọc bài gốc trên Yonhap News"
+      ],
+      "h1": 1
+    },
+    "manifestLoading": {
+      "skeletonCount": 19,
+      "note": "Đang dựng trang nhất…",
+      "overflowX": 0,
+      "skAnim": "none"
+    },
+    "manifestError": {
+      "role": "alert",
+      "title": "Chưa tải được bản tin",
+      "text": "Không đọc được data/manifest.json (HTTP 500). Nếu bạn vừa chạy quy trình bản tin",
+      "retry": true,
+      "borderLeft": "3px",
+      "borderLeftColor": "rgb(179, 38, 30)",
+      "overflowX": 0,
+      "h1": 1,
+      "retryRecovered": true,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+      ]
+    },
+    "articleLoading": {
+      "skeleton": 10,
+      "note": "Đang mở bài báo…",
+      "ariaBusy": "true",
+      "overflowX": 0,
+      "skAnim": "none",
+      "resolved": true
+    },
+    "articleError": {
+      "role": "alert",
+      "title": "Không tải được bài báo",
+      "text": "Bài Đá quý AI của Google Gemini đang trở thành kỹ năng — và chúng miễn phí cho mọi… chưa tải được từ",
+      "retry": true,
+      "overflowX": 0,
+      "borderLeft": "3px",
+      "borderLeftColor": "rgb(179, 38, 30)",
+      "bg": "rgb(255, 252, 246)",
+      "radius": "0px",
+      "w": 354,
+      "actions": [
+        "Thử lại",
+        "Chuyên mục Mô hình",
+        "Về trang nhất"
+      ],
+      "h1": 1,
+      "retryRecovered": true,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+      ]
+    }
+  },
+  "multilingual": {
+    "broadsheet": {
+      "overflowX": 0,
+      "cards": 12,
+      "langs": {
+        "en": 1,
+        "ko": 2,
+        "ja": 3,
+        "de": 2,
+        "zh": 4
+      },
+      "clippedTitles": 0,
+      "titleLangs": [
+        {
+          "lang": "en",
+          "dir": "auto",
+          "h": 47,
+          "text": "Brain-Like Computing Is Co"
+        },
+        {
+          "lang": "ko",
+          "dir": "auto",
+          "h": 47,
+          "text": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하"
+        },
+        {
+          "lang": "ko",
+          "dir": "auto",
+          "h": 47,
+          "text": "12 times attackers exploit"
+        },
+        {
+          "lang": "ja",
+          "dir": "auto",
+          "h": 95,
+          "text": "AIエージェントがMacの画面上に大きな矢印・四角・"
+        }
+      ],
+      "chips": [
+        "Tất cả 754",
+        "EN 512",
+        "한국어 114",
+        "日本語 70",
+        "中文 38",
+        "DE 15",
+        "ES 5"
+      ],
+      "gridCols": 1
+    },
+    "midnight": {
+      "overflowX": 0,
+      "cards": 12,
+      "langs": {
+        "en": 1,
+        "ko": 2,
+        "ja": 3,
+        "de": 2,
+        "zh": 4
+      },
+      "clippedTitles": 0,
+      "titleLangs": [
+        {
+          "lang": "en",
+          "dir": "auto",
+          "h": 47,
+          "text": "Brain-Like Computing Is Co"
+        },
+        {
+          "lang": "ko",
+          "dir": "auto",
+          "h": 47,
+          "text": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하"
+        },
+        {
+          "lang": "ko",
+          "dir": "auto",
+          "h": 47,
+          "text": "12 times attackers exploit"
+        },
+        {
+          "lang": "ja",
+          "dir": "auto",
+          "h": 95,
+          "text": "AIエージェントがMacの画面上に大きな矢印・四角・"
+        }
+      ],
+      "chips": [
+        "Tất cả 754",
+        "EN 512",
+        "한국어 114",
+        "日本語 70",
+        "中文 38",
+        "DE 15",
+        "ES 5"
+      ],
+      "gridCols": 1
+    },
+    "magazine": {
+      "overflowX": 0,
+      "cards": 12,
+      "langs": {
+        "en": 1,
+        "ko": 2,
+        "ja": 3,
+        "de": 2,
+        "zh": 4
+      },
+      "clippedTitles": 0,
+      "titleLangs": [
+        {
+          "lang": "en",
+          "dir": "auto",
+          "h": 47,
+          "text": "Brain-Like Computing Is Co"
+        },
+        {
+          "lang": "ko",
+          "dir": "auto",
+          "h": 47,
+          "text": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하"
+        },
+        {
+          "lang": "ko",
+          "dir": "auto",
+          "h": 47,
+          "text": "12 times attackers exploit"
+        },
+        {
+          "lang": "ja",
+          "dir": "auto",
+          "h": 95,
+          "text": "AIエージェントがMacの画面上に大きな矢印・四角・"
+        }
+      ],
+      "chips": [
+        "Tất cả 754",
+        "EN 512",
+        "한국어 114",
+        "日本語 70",
+        "中文 38",
+        "DE 15",
+        "ES 5"
+      ],
+      "gridCols": 1
+    },
+    "terminal": {
+      "overflowX": 0,
+      "cards": 12,
+      "langs": {
+        "en": 1,
+        "ko": 2,
+        "ja": 3,
+        "de": 2,
+        "zh": 4
+      },
+      "clippedTitles": 0,
+      "titleLangs": [
+        {
+          "lang": "en",
+          "dir": "auto",
+          "h": 47,
+          "text": "Brain-Like Computing Is Co"
+        },
+        {
+          "lang": "ko",
+          "dir": "auto",
+          "h": 47,
+          "text": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하"
+        },
+        {
+          "lang": "ko",
+          "dir": "auto",
+          "h": 47,
+          "text": "12 times attackers exploit"
+        },
+        {
+          "lang": "ja",
+          "dir": "auto",
+          "h": 95,
+          "text": "AIエージェントがMacの画面上に大きな矢印・四角・"
+        }
+      ],
+      "chips": [
+        "Tất cả 754",
+        "EN 512",
+        "한국어 114",
+        "日本語 70",
+        "中文 38",
+        "DE 15",
+        "ES 5"
+      ],
+      "gridCols": 1
+    },
+    "cosmos": {
+      "overflowX": 0,
+      "cards": 12,
+      "langs": {
+        "en": 1,
+        "ko": 2,
+        "ja": 3,
+        "de": 2,
+        "zh": 4
+      },
+      "clippedTitles": 0,
+      "titleLangs": [
+        {
+          "lang": "en",
+          "dir": "auto",
+          "h": 47,
+          "text": "Brain-Like Computing Is Co"
+        },
+        {
+          "lang": "ko",
+          "dir": "auto",
+          "h": 47,
+          "text": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하"
+        },
+        {
+          "lang": "ko",
+          "dir": "auto",
+          "h": 47,
+          "text": "12 times attackers exploit"
+        },
+        {
+          "lang": "ja",
+          "dir": "auto",
+          "h": 95,
+          "text": "AIエージェントがMacの画面上に大きな矢印・四角・"
+        }
+      ],
+      "chips": [
+        "Tất cả 754",
+        "EN 512",
+        "한국어 114",
+        "日本語 70",
+        "中文 38",
+        "DE 15",
+        "ES 5"
+      ],
+      "gridCols": 1
+    }
+  }
+}

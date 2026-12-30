@@ -1,0 +1,1457 @@
+{
+  "generatedAt": "2026-12-29T15:58:13.730Z",
+  "rows": [
+    {
+      "theme": "broadsheet",
+      "width": 390,
+      "scrollY": 15,
+      "overflowX": 0,
+      "utility": {
+        "top": -15,
+        "left": 0,
+        "w": 390,
+        "h": 42.9,
+        "bottom": 27.9,
+        "right": 390
+      },
+      "masthead": {
+        "top": 27.9,
+        "left": 0,
+        "w": 390,
+        "h": 97,
+        "bottom": 124.8,
+        "right": 390
+      },
+      "brand": {
+        "top": 43.9,
+        "left": 111.6,
+        "w": 166.9,
+        "h": 32.4,
+        "bottom": 76.3,
+        "right": 278.4
+      },
+      "tagline": {
+        "rect": {
+          "top": 81.3,
+          "left": 83.2,
+          "w": 223.5,
+          "h": 27.5,
+          "bottom": 108.8,
+          "right": 306.8
+        },
+        "fs": "9.5px",
+        "maxW": "223.516px",
+        "lh": "13.775px"
+      },
+      "topicbar": {
+        "top": 124.8,
+        "left": 18,
+        "w": 219,
+        "h": 44,
+        "bottom": 168.8,
+        "right": 237
+      },
+      "picker": {
+        "top": 127.7,
+        "left": 250,
+        "w": 122,
+        "h": 38.3,
+        "bottom": 166,
+        "right": 372
+      },
+      "pickerSelect": {
+        "top": 138,
+        "left": 250,
+        "w": 122,
+        "h": 28,
+        "bottom": 166,
+        "right": 372
+      },
+      "pickerLabel": {
+        "top": 127.7,
+        "left": 250,
+        "w": 52,
+        "h": 9.3,
+        "bottom": 137,
+        "right": 302
+      },
+      "ticker": {
+        "top": 1288.4,
+        "left": 18,
+        "w": 354,
+        "h": 38,
+        "bottom": 1326.4,
+        "right": 372
+      },
+      "leadTitle": {
+        "fs": "28.62px",
+        "top": 436.2,
+        "left": 18,
+        "w": 354,
+        "h": 151.6,
+        "bottom": 587.9,
+        "right": 372
+      },
+      "leadMedia": {
+        "radius": "2px",
+        "top": 189.8,
+        "left": 18,
+        "w": 354,
+        "h": 199.1,
+        "bottom": 389,
+        "right": 372
+      },
+      "sideThumbs": [
+        {
+          "display": "block",
+          "w": 56,
+          "h": 56,
+          "ratio": 1,
+          "radius": "2px"
+        },
+        {
+          "display": "block",
+          "w": 56,
+          "h": 56,
+          "ratio": 1,
+          "radius": "2px"
+        },
+        {
+          "display": "block",
+          "w": 56,
+          "h": 56,
+          "ratio": 1,
+          "radius": "2px"
+        }
+      ],
+      "leadGrid": {
+        "gridTemplateColumns": "354px"
+      },
+      "latestGrid": {
+        "gridTemplateColumns": "354px"
+      },
+      "homeSide": {
+        "gridTemplateColumns": "354px",
+        "display": "grid"
+      },
+      "sideList": {
+        "gridTemplateColumns": "354px",
+        "display": "grid"
+      },
+      "cardTitle": "18px",
+      "cardRadius": "0px"
+    },
+    {
+      "theme": "broadsheet",
+      "width": 390,
+      "route": "article",
+      "overflowX": 0,
+      "title": {
+        "fs": "32px",
+        "ff": "Newsreader",
+        "color": "rgb(24, 21, 18)",
+        "radius": "0px",
+        "lh": "33.92px"
+      },
+      "body": {
+        "fs": "17px",
+        "ff": "Newsreader",
+        "color": "rgb(31, 27, 23)",
+        "radius": "0px",
+        "lh": "28.56px"
+      },
+      "bodyWidth": 354,
+      "summary": {
+        "fs": "17.28px",
+        "ff": "Newsreader",
+        "color": "rgb(74, 66, 57)",
+        "radius": "0px",
+        "lh": "26.784px"
+      },
+      "heroRadius": "2px",
+      "briefRadius": "0px",
+      "briefBorderLeft": "3px",
+      "sideCols": 1,
+      "kicker": {
+        "fs": "10px",
+        "ff": "\"Be Vietnam Pro\"",
+        "color": "rgb(179, 38, 30)",
+        "radius": "2px",
+        "lh": "15px"
+      }
+    },
+    {
+      "theme": "broadsheet",
+      "width": 1280,
+      "route": "article",
+      "overflowX": 0,
+      "titleSize": "44px",
+      "titleFont": "Newsreader",
+      "bodySize": "18px",
+      "bodyFont": "Newsreader",
+      "bodyWidth": 720,
+      "mainWidth": 760,
+      "heroWidth": 760,
+      "heroRadius": "2px",
+      "sidePos": "sticky",
+      "sideDisplay": "flex",
+      "sideCols": 1,
+      "sideRect": {
+        "w": 290,
+        "h": 1088,
+        "top": 224.7,
+        "left": 966
+      },
+      "briefRadius": "0px",
+      "briefBorderLeft": "3px"
+    },
+    {
+      "theme": "broadsheet",
+      "width": 1280,
+      "route": "raw",
+      "overflowX": 0,
+      "noticeRadius": "0px",
+      "noticeLeft": "3px",
+      "noticeBgImage": "none",
+      "rawCardRadius": null,
+      "rawPillRadius": "3px",
+      "rawCols": null
+    },
+    {
+      "theme": "broadsheet",
+      "width": 1440,
+      "route": "home",
+      "overflowX": 0,
+      "container": {
+        "w": 1288,
+        "h": 34,
+        "top": 0,
+        "left": 76
+      },
+      "masthead": {
+        "w": 1288,
+        "h": 109.7,
+        "top": 34,
+        "left": 76
+      },
+      "brand": {
+        "w": 236.2,
+        "h": 46.2,
+        "top": 58,
+        "left": 601.9
+      },
+      "leadTitleFont": "44px",
+      "leadTitle": {
+        "w": 618.5,
+        "h": 233.1,
+        "top": 757.2,
+        "left": 100
+      },
+      "leadGrid": "845.594px 362.406px",
+      "leadSide": {
+        "w": 362.4,
+        "h": 500.7,
+        "top": 222.7,
+        "left": 977.6
+      },
+      "leadSidePos": "static",
+      "latestGrid": "414.797px 414.797px",
+      "homeSide": {
+        "w": 362.4,
+        "h": 1328.1,
+        "top": 1276.6,
+        "left": 977.6
+      },
+      "homeSideCols": "none",
+      "ticker": {
+        "w": 1240,
+        "h": 41.4,
+        "top": 1203.2,
+        "left": 100
+      },
+      "leadMediaRadius": "2px",
+      "leadMediaRatio": 1.78,
+      "cardRadius": "0px",
+      "homeBodyCols": "845.594px 362.406px",
+      "homeBodyOrder": "none"
+    },
+    {
+      "theme": "midnight",
+      "width": 390,
+      "scrollY": 15,
+      "overflowX": 0,
+      "utility": {
+        "top": -15,
+        "left": 0,
+        "w": 390,
+        "h": 42.9,
+        "bottom": 27.9,
+        "right": 390
+      },
+      "masthead": {
+        "top": 27.9,
+        "left": 0,
+        "w": 390,
+        "h": 95,
+        "bottom": 122.8,
+        "right": 390
+      },
+      "brand": {
+        "top": 43.9,
+        "left": 114.1,
+        "w": 161.8,
+        "h": 32.4,
+        "bottom": 76.3,
+        "right": 275.9
+      },
+      "tagline": {
+        "rect": {
+          "top": 81.3,
+          "left": 88.5,
+          "w": 213.1,
+          "h": 27.5,
+          "bottom": 108.8,
+          "right": 301.5
+        },
+        "fs": "9.5px",
+        "maxW": "213.073px",
+        "lh": "13.775px"
+      },
+      "topicbar": {
+        "top": 122.8,
+        "left": 18,
+        "w": 219,
+        "h": 44,
+        "bottom": 166.8,
+        "right": 237
+      },
+      "picker": {
+        "top": 125.7,
+        "left": 250,
+        "w": 122,
+        "h": 38.3,
+        "bottom": 164,
+        "right": 372
+      },
+      "pickerSelect": {
+        "top": 136,
+        "left": 250,
+        "w": 122,
+        "h": 28,
+        "bottom": 164,
+        "right": 372
+      },
+      "pickerLabel": {
+        "top": 125.7,
+        "left": 250,
+        "w": 52,
+        "h": 9.3,
+        "bottom": 135,
+        "right": 302
+      },
+      "ticker": {
+        "top": 1408.1,
+        "left": 18,
+        "w": 354,
+        "h": 38,
+        "bottom": 1446.1,
+        "right": 372
+      },
+      "leadTitle": {
+        "fs": "28.62px",
+        "top": 436.2,
+        "left": 18,
+        "w": 354,
+        "h": 178.6,
+        "bottom": 614.8,
+        "right": 372
+      },
+      "leadMedia": {
+        "radius": "4px",
+        "top": 187.8,
+        "left": 18,
+        "w": 354,
+        "h": 199.1,
+        "bottom": 387,
+        "right": 372
+      },
+      "sideThumbs": [
+        {
+          "display": "block",
+          "w": 84,
+          "h": 63,
+          "ratio": 1.33,
+          "radius": "4px"
+        },
+        {
+          "display": "block",
+          "w": 84,
+          "h": 63,
+          "ratio": 1.33,
+          "radius": "4px"
+        },
+        {
+          "display": "block",
+          "w": 84,
+          "h": 63,
+          "ratio": 1.33,
+          "radius": "4px"
+        }
+      ],
+      "leadGrid": {
+        "gridTemplateColumns": "354px"
+      },
+      "latestGrid": {
+        "gridTemplateColumns": "354px"
+      },
+      "homeSide": {
+        "gridTemplateColumns": "354px",
+        "display": "grid"
+      },
+      "sideList": {
+        "gridTemplateColumns": "354px",
+        "display": "grid"
+      },
+      "cardTitle": "18px",
+      "cardRadius": "2px"
+    },
+    {
+      "theme": "midnight",
+      "width": 390,
+      "route": "article",
+      "overflowX": 0,
+      "title": {
+        "fs": "32px",
+        "ff": "\"Playfair Display\"",
+        "color": "rgb(244, 236, 220)",
+        "radius": "0px",
+        "lh": "33.92px"
+      },
+      "body": {
+        "fs": "17px",
+        "ff": "\"Playfair Display\"",
+        "color": "rgb(233, 225, 209)",
+        "radius": "0px",
+        "lh": "28.56px"
+      },
+      "bodyWidth": 354,
+      "summary": {
+        "fs": "17.28px",
+        "ff": "\"Playfair Display\"",
+        "color": "rgb(207, 198, 180)",
+        "radius": "0px",
+        "lh": "26.784px"
+      },
+      "heroRadius": "4px",
+      "briefRadius": "2px",
+      "briefBorderLeft": "3px",
+      "sideCols": 1,
+      "kicker": {
+        "fs": "10px",
+        "ff": "Inter",
+        "color": "rgb(226, 182, 95)",
+        "radius": "2px",
+        "lh": "15px"
+      }
+    },
+    {
+      "theme": "midnight",
+      "width": 1280,
+      "route": "article",
+      "overflowX": 0,
+      "titleSize": "44px",
+      "titleFont": "\"Playfair Display\"",
+      "bodySize": "18px",
+      "bodyFont": "\"Playfair Display\"",
+      "bodyWidth": 720,
+      "mainWidth": 760,
+      "heroWidth": 760,
+      "heroRadius": "4px",
+      "sidePos": "static",
+      "sideDisplay": "grid",
+      "sideCols": 2,
+      "sideRect": {
+        "w": 760,
+        "h": 577,
+        "top": 5460,
+        "left": 260
+      },
+      "briefRadius": "2px",
+      "briefBorderLeft": "3px"
+    },
+    {
+      "theme": "midnight",
+      "width": 1280,
+      "route": "raw",
+      "overflowX": 0,
+      "noticeRadius": "2px",
+      "noticeLeft": "3px",
+      "noticeBgImage": "none",
+      "rawCardRadius": null,
+      "rawPillRadius": "3px",
+      "rawCols": null
+    },
+    {
+      "theme": "midnight",
+      "width": 1440,
+      "route": "home",
+      "overflowX": 0,
+      "container": {
+        "w": 1288,
+        "h": 34,
+        "top": 0,
+        "left": 76
+      },
+      "masthead": {
+        "w": 1288,
+        "h": 107.7,
+        "top": 34,
+        "left": 76
+      },
+      "brand": {
+        "w": 223.8,
+        "h": 46.2,
+        "top": 58,
+        "left": 608.1
+      },
+      "leadTitleFont": "44px",
+      "leadTitle": {
+        "w": 755,
+        "h": 183,
+        "top": 977,
+        "left": 100
+      },
+      "leadGrid": "1240px",
+      "leadSide": {
+        "w": 1240,
+        "h": 418.1,
+        "top": 1349.9,
+        "left": 100
+      },
+      "leadSidePos": "static",
+      "latestGrid": "612px 612px",
+      "homeSide": {
+        "w": 1240,
+        "h": 544.8,
+        "top": 4833.1,
+        "left": 100
+      },
+      "homeSideCols": "402.656px 402.672px 402.656px",
+      "ticker": {
+        "w": 1240,
+        "h": 41.4,
+        "top": 1809,
+        "left": 100
+      },
+      "leadMediaRadius": "4px",
+      "leadMediaRatio": 1.78,
+      "cardRadius": "2px",
+      "homeBodyCols": "1240px",
+      "homeBodyOrder": "none"
+    },
+    {
+      "theme": "magazine",
+      "width": 390,
+      "scrollY": 15,
+      "overflowX": 0,
+      "utility": {
+        "top": -15,
+        "left": 0,
+        "w": 390,
+        "h": 42.9,
+        "bottom": 27.9,
+        "right": 390
+      },
+      "masthead": {
+        "top": 27.9,
+        "left": 0,
+        "w": 390,
+        "h": 97,
+        "bottom": 124.8,
+        "right": 390
+      },
+      "brand": {
+        "top": 43.9,
+        "left": 108.4,
+        "w": 173.1,
+        "h": 32.4,
+        "bottom": 76.3,
+        "right": 281.5
+      },
+      "tagline": {
+        "rect": {
+          "top": 81.3,
+          "left": 79.4,
+          "w": 231.3,
+          "h": 27.5,
+          "bottom": 108.8,
+          "right": 310.6
+        },
+        "fs": "9.5px",
+        "maxW": "231.268px",
+        "lh": "13.775px"
+      },
+      "topicbar": {
+        "top": 124.8,
+        "left": 18,
+        "w": 219,
+        "h": 58,
+        "bottom": 182.8,
+        "right": 237
+      },
+      "picker": {
+        "top": 134.7,
+        "left": 250,
+        "w": 122,
+        "h": 38.3,
+        "bottom": 173,
+        "right": 372
+      },
+      "pickerSelect": {
+        "top": 145,
+        "left": 250,
+        "w": 122,
+        "h": 28,
+        "bottom": 173,
+        "right": 372
+      },
+      "pickerLabel": {
+        "top": 134.7,
+        "left": 250,
+        "w": 52,
+        "h": 9.3,
+        "bottom": 144,
+        "right": 302
+      },
+      "ticker": {
+        "top": 2041.1,
+        "left": 18,
+        "w": 354,
+        "h": 38,
+        "bottom": 2079.1,
+        "right": 372
+      },
+      "leadTitle": {
+        "fs": "28.62px",
+        "top": 453.1,
+        "left": 37,
+        "w": 316,
+        "h": 178.6,
+        "bottom": 631.7,
+        "right": 353
+      },
+      "leadMedia": {
+        "radius": "4px",
+        "top": 205.8,
+        "left": 19,
+        "w": 352,
+        "h": 198,
+        "bottom": 403.8,
+        "right": 371
+      },
+      "sideThumbs": [
+        {
+          "display": "block",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "4px"
+        },
+        {
+          "display": "block",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "4px"
+        },
+        {
+          "display": "block",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "radius": "4px"
+        }
+      ],
+      "leadGrid": {
+        "gridTemplateColumns": "354px"
+      },
+      "latestGrid": {
+        "gridTemplateColumns": "354px"
+      },
+      "homeSide": {
+        "gridTemplateColumns": "354px",
+        "display": "grid"
+      },
+      "sideList": {
+        "gridTemplateColumns": "354px",
+        "display": "grid"
+      },
+      "cardTitle": "18px",
+      "cardRadius": "4px"
+    },
+    {
+      "theme": "magazine",
+      "width": 390,
+      "route": "article",
+      "overflowX": 0,
+      "title": {
+        "fs": "32px",
+        "ff": "Fraunces",
+        "color": "rgb(25, 22, 34)",
+        "radius": "0px",
+        "lh": "33.28px"
+      },
+      "body": {
+        "fs": "17px",
+        "ff": "\"Plus Jakarta Sans\"",
+        "color": "rgb(34, 30, 48)",
+        "radius": "0px",
+        "lh": "28.56px"
+      },
+      "bodyWidth": 354,
+      "summary": {
+        "fs": "17.28px",
+        "ff": "Fraunces",
+        "color": "rgb(70, 65, 90)",
+        "radius": "0px",
+        "lh": "26.784px"
+      },
+      "heroRadius": "4px",
+      "briefRadius": "4px",
+      "briefBorderLeft": "3px",
+      "sideCols": 1,
+      "kicker": {
+        "fs": "10px",
+        "ff": "\"Plus Jakarta Sans\"",
+        "color": "rgb(79, 70, 229)",
+        "radius": "2px",
+        "lh": "15px"
+      }
+    },
+    {
+      "theme": "magazine",
+      "width": 1280,
+      "route": "article",
+      "overflowX": 0,
+      "titleSize": "44px",
+      "titleFont": "Fraunces",
+      "bodySize": "18px",
+      "bodyFont": "\"Plus Jakarta Sans\"",
+      "bodyWidth": 720,
+      "mainWidth": 760,
+      "heroWidth": 760,
+      "heroRadius": "4px",
+      "sidePos": "static",
+      "sideDisplay": "grid",
+      "sideCols": 2,
+      "sideRect": {
+        "w": 760,
+        "h": 597,
+        "top": 5560,
+        "left": 260
+      },
+      "briefRadius": "4px",
+      "briefBorderLeft": "3px"
+    },
+    {
+      "theme": "magazine",
+      "width": 1280,
+      "route": "raw",
+      "overflowX": 0,
+      "noticeRadius": "4px",
+      "noticeLeft": "3px",
+      "noticeBgImage": "none",
+      "rawCardRadius": null,
+      "rawPillRadius": "3px",
+      "rawCols": null
+    },
+    {
+      "theme": "magazine",
+      "width": 1440,
+      "route": "home",
+      "overflowX": 0,
+      "container": {
+        "w": 1288,
+        "h": 34,
+        "top": 0,
+        "left": 76
+      },
+      "masthead": {
+        "w": 1288,
+        "h": 109.7,
+        "top": 34,
+        "left": 76
+      },
+      "brand": {
+        "w": 236.9,
+        "h": 46.2,
+        "top": 58,
+        "left": 601.5
+      },
+      "leadTitleFont": "44px",
+      "leadTitle": {
+        "w": 730.2,
+        "h": 183,
+        "top": 826.1,
+        "left": 133
+      },
+      "leadGrid": "1240px",
+      "leadSide": {
+        "w": 1240,
+        "h": 922.1,
+        "top": 1222,
+        "left": 100
+      },
+      "leadSidePos": "static",
+      "latestGrid": "612px 612px",
+      "homeSide": {
+        "w": 1240,
+        "h": 509.6,
+        "top": 5203.6,
+        "left": 100
+      },
+      "homeSideCols": "402.656px 402.672px 402.656px",
+      "ticker": {
+        "w": 1240,
+        "h": 41.4,
+        "top": 2185.1,
+        "left": 100
+      },
+      "leadMediaRadius": "4px",
+      "leadMediaRatio": 2.33,
+      "cardRadius": "4px",
+      "homeBodyCols": "1240px",
+      "homeBodyOrder": "none"
+    },
+    {
+      "theme": "terminal",
+      "width": 390,
+      "scrollY": 15,
+      "overflowX": 0,
+      "utility": {
+        "top": -15,
+        "left": 0,
+        "w": 390,
+        "h": 42.9,
+        "bottom": 27.9,
+        "right": 390
+      },
+      "masthead": {
+        "top": 27.9,
+        "left": 0,
+        "w": 390,
+        "h": 93.3,
+        "bottom": 121.2,
+        "right": 390
+      },
+      "brand": {
+        "top": 43.9,
+        "left": 127.5,
+        "w": 134.9,
+        "h": 28.8,
+        "bottom": 72.7,
+        "right": 262.4
+      },
+      "tagline": {
+        "rect": {
+          "top": 77.7,
+          "left": 90.7,
+          "w": 208.7,
+          "h": 27.5,
+          "bottom": 105.2,
+          "right": 299.3
+        },
+        "fs": "9.5px",
+        "maxW": "208.658px",
+        "lh": "13.775px"
+      },
+      "topicbar": {
+        "top": 121.2,
+        "left": 18,
+        "w": 219,
+        "h": 44,
+        "bottom": 165.2,
+        "right": 237
+      },
+      "picker": {
+        "top": 124,
+        "left": 250,
+        "w": 122,
+        "h": 38.3,
+        "bottom": 162.4,
+        "right": 372
+      },
+      "pickerSelect": {
+        "top": 134.4,
+        "left": 250,
+        "w": 122,
+        "h": 28,
+        "bottom": 162.4,
+        "right": 372
+      },
+      "pickerLabel": {
+        "top": 124,
+        "left": 250,
+        "w": 52,
+        "h": 9.3,
+        "bottom": 133.4,
+        "right": 302
+      },
+      "ticker": {
+        "top": 1099.5,
+        "left": 18,
+        "w": 354,
+        "h": 38,
+        "bottom": 1137.5,
+        "right": 372
+      },
+      "leadTitle": {
+        "fs": "28.23px",
+        "top": 219.5,
+        "left": 18,
+        "w": 354,
+        "h": 179.5,
+        "bottom": 399,
+        "right": 372
+      },
+      "leadMedia": {
+        "radius": "0px",
+        "top": 0,
+        "left": 0,
+        "w": 0,
+        "h": 0,
+        "bottom": 0,
+        "right": 0
+      },
+      "sideThumbs": [
+        {
+          "display": "none",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px"
+        },
+        {
+          "display": "none",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px"
+        },
+        {
+          "display": "none",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "0px"
+        }
+      ],
+      "leadGrid": {
+        "gridTemplateColumns": "354px"
+      },
+      "latestGrid": {
+        "gridTemplateColumns": "354px"
+      },
+      "homeSide": {
+        "gridTemplateColumns": "354px",
+        "display": "grid"
+      },
+      "sideList": {
+        "gridTemplateColumns": "354px",
+        "display": "grid"
+      },
+      "cardTitle": "18px",
+      "cardRadius": "2px"
+    },
+    {
+      "theme": "terminal",
+      "width": 390,
+      "route": "article",
+      "overflowX": 0,
+      "title": {
+        "fs": "32px",
+        "ff": "\"Space Grotesk\"",
+        "color": "rgb(11, 18, 32)",
+        "radius": "0px",
+        "lh": "33.92px"
+      },
+      "body": {
+        "fs": "17px",
+        "ff": "\"Space Grotesk\"",
+        "color": "rgb(15, 23, 42)",
+        "radius": "0px",
+        "lh": "28.56px"
+      },
+      "bodyWidth": 354,
+      "summary": {
+        "fs": "17.28px",
+        "ff": "\"Space Grotesk\"",
+        "color": "rgb(51, 65, 85)",
+        "radius": "0px",
+        "lh": "26.784px"
+      },
+      "heroRadius": "0px",
+      "briefRadius": "0px",
+      "briefBorderLeft": "3px",
+      "sideCols": 1,
+      "kicker": {
+        "fs": "10px",
+        "ff": "\"Space Grotesk\"",
+        "color": "rgb(29, 78, 216)",
+        "radius": "2px",
+        "lh": "15px"
+      }
+    },
+    {
+      "theme": "terminal",
+      "width": 1280,
+      "route": "article",
+      "overflowX": 0,
+      "titleSize": "44px",
+      "titleFont": "\"Space Grotesk\"",
+      "bodySize": "18px",
+      "bodyFont": "\"Space Grotesk\"",
+      "bodyWidth": 720,
+      "mainWidth": 760,
+      "heroWidth": 760,
+      "heroRadius": "0px",
+      "sidePos": "static",
+      "sideDisplay": "grid",
+      "sideCols": 2,
+      "sideRect": {
+        "w": 760,
+        "h": 597,
+        "top": 5537.9,
+        "left": 24
+      },
+      "briefRadius": "0px",
+      "briefBorderLeft": "3px"
+    },
+    {
+      "theme": "terminal",
+      "width": 1280,
+      "route": "raw",
+      "overflowX": 0,
+      "noticeRadius": "2px",
+      "noticeLeft": "3px",
+      "noticeBgImage": "none",
+      "rawCardRadius": null,
+      "rawPillRadius": "3px",
+      "rawCols": null
+    },
+    {
+      "theme": "terminal",
+      "width": 1440,
+      "route": "home",
+      "overflowX": 0,
+      "container": {
+        "w": 1288,
+        "h": 34,
+        "top": 0,
+        "left": 76
+      },
+      "masthead": {
+        "w": 1288,
+        "h": 107.6,
+        "top": 34,
+        "left": 76
+      },
+      "brand": {
+        "w": 200.7,
+        "h": 44.1,
+        "top": 58,
+        "left": 619.6
+      },
+      "leadTitleFont": "42px",
+      "leadTitle": {
+        "w": 762,
+        "h": 178.1,
+        "top": 255.5,
+        "left": 100
+      },
+      "leadGrid": "1240px",
+      "leadSide": {
+        "w": 1240,
+        "h": 172.1,
+        "top": 611.8,
+        "left": 100
+      },
+      "leadSidePos": "static",
+      "latestGrid": "448px 448px",
+      "homeSide": {
+        "w": 300,
+        "h": 1396.3,
+        "top": 898.3,
+        "left": 100
+      },
+      "homeSideCols": "none",
+      "ticker": {
+        "w": 1240,
+        "h": 41.4,
+        "top": 825,
+        "left": 100
+      },
+      "leadMediaRadius": "0px",
+      "leadMediaRatio": 0,
+      "cardRadius": "2px",
+      "homeBodyCols": "300px 912px",
+      "homeBodyOrder": "\"side main\""
+    },
+    {
+      "theme": "cosmos",
+      "width": 390,
+      "scrollY": 15,
+      "overflowX": 0,
+      "utility": {
+        "top": -15,
+        "left": 0,
+        "w": 390,
+        "h": 42.9,
+        "bottom": 27.9,
+        "right": 390
+      },
+      "masthead": {
+        "top": 27.9,
+        "left": 0,
+        "w": 390,
+        "h": 95,
+        "bottom": 122.8,
+        "right": 390
+      },
+      "brand": {
+        "top": 43.9,
+        "left": 122.2,
+        "w": 145.7,
+        "h": 32.4,
+        "bottom": 76.3,
+        "right": 267.8
+      },
+      "tagline": {
+        "rect": {
+          "top": 81.3,
+          "left": 93.9,
+          "w": 202.2,
+          "h": 27.5,
+          "bottom": 108.8,
+          "right": 296.1
+        },
+        "fs": "9.5px",
+        "maxW": "202.198px",
+        "lh": "13.775px"
+      },
+      "topicbar": {
+        "top": 122.8,
+        "left": 18,
+        "w": 219,
+        "h": 44,
+        "bottom": 166.8,
+        "right": 237
+      },
+      "picker": {
+        "top": 125.7,
+        "left": 250,
+        "w": 122,
+        "h": 38.3,
+        "bottom": 164,
+        "right": 372
+      },
+      "pickerSelect": {
+        "top": 136,
+        "left": 250,
+        "w": 122,
+        "h": 28,
+        "bottom": 164,
+        "right": 372
+      },
+      "pickerLabel": {
+        "top": 125.7,
+        "left": 250,
+        "w": 52,
+        "h": 9.3,
+        "bottom": 135,
+        "right": 302
+      },
+      "ticker": {
+        "top": 1370.8,
+        "left": 18,
+        "w": 354,
+        "h": 38,
+        "bottom": 1408.8,
+        "right": 372
+      },
+      "leadTitle": {
+        "fs": "31.2px",
+        "top": 424.4,
+        "left": 18,
+        "w": 354,
+        "h": 190.9,
+        "bottom": 615.2,
+        "right": 372
+      },
+      "leadMedia": {
+        "radius": "4px",
+        "top": 187.8,
+        "left": 18,
+        "w": 354,
+        "h": 199.1,
+        "bottom": 387,
+        "right": 372
+      },
+      "sideThumbs": [
+        {
+          "display": "none",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "4px"
+        },
+        {
+          "display": "none",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "4px"
+        },
+        {
+          "display": "none",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "radius": "4px"
+        }
+      ],
+      "leadGrid": {
+        "gridTemplateColumns": "354px"
+      },
+      "latestGrid": {
+        "gridTemplateColumns": "354px"
+      },
+      "homeSide": {
+        "gridTemplateColumns": "354px",
+        "display": "grid"
+      },
+      "sideList": {
+        "gridTemplateColumns": "354px",
+        "display": "grid"
+      },
+      "cardTitle": "18px",
+      "cardRadius": "2px"
+    },
+    {
+      "theme": "cosmos",
+      "width": 390,
+      "route": "article",
+      "overflowX": 0,
+      "title": {
+        "fs": "31.2px",
+        "ff": "\"Cormorant Garamond\"",
+        "color": "rgb(242, 237, 255)",
+        "radius": "0px",
+        "lh": "33.072px"
+      },
+      "body": {
+        "fs": "17px",
+        "ff": "\"Cormorant Garamond\"",
+        "color": "rgb(231, 225, 251)",
+        "radius": "0px",
+        "lh": "28.56px"
+      },
+      "bodyWidth": 354,
+      "summary": {
+        "fs": "17.28px",
+        "ff": "\"Cormorant Garamond\"",
+        "color": "rgb(201, 194, 232)",
+        "radius": "0px",
+        "lh": "26.784px"
+      },
+      "heroRadius": "4px",
+      "briefRadius": "2px",
+      "briefBorderLeft": "3px",
+      "sideCols": 1,
+      "kicker": {
+        "fs": "10px",
+        "ff": "Manrope",
+        "color": "rgb(201, 166, 255)",
+        "radius": "2px",
+        "lh": "15px"
+      }
+    },
+    {
+      "theme": "cosmos",
+      "width": 1280,
+      "route": "article",
+      "overflowX": 0,
+      "titleSize": "44px",
+      "titleFont": "\"Cormorant Garamond\"",
+      "bodySize": "18px",
+      "bodyFont": "\"Cormorant Garamond\"",
+      "bodyWidth": 720,
+      "mainWidth": 760,
+      "heroWidth": 760,
+      "heroRadius": "4px",
+      "sidePos": "static",
+      "sideDisplay": "grid",
+      "sideCols": 2,
+      "sideRect": {
+        "w": 760,
+        "h": 555,
+        "top": 5577,
+        "left": 260
+      },
+      "briefRadius": "2px",
+      "briefBorderLeft": "3px"
+    },
+    {
+      "theme": "cosmos",
+      "width": 1280,
+      "route": "raw",
+      "overflowX": 0,
+      "noticeRadius": "2px",
+      "noticeLeft": "3px",
+      "noticeBgImage": "none",
+      "rawCardRadius": null,
+      "rawPillRadius": "3px",
+      "rawCols": null
+    },
+    {
+      "theme": "cosmos",
+      "width": 1440,
+      "route": "home",
+      "overflowX": 0,
+      "container": {
+        "w": 1288,
+        "h": 34,
+        "top": 0,
+        "left": 76
+      },
+      "masthead": {
+        "w": 1288,
+        "h": 106.4,
+        "top": 34,
+        "left": 76
+      },
+      "brand": {
+        "w": 216.1,
+        "h": 44.9,
+        "top": 58,
+        "left": 611.9
+      },
+      "leadTitleFont": "44px",
+      "leadTitle": {
+        "w": 545.7,
+        "h": 224.4,
+        "top": 833.3,
+        "left": 447.2
+      },
+      "leadGrid": "1240px",
+      "leadSide": {
+        "w": 1240,
+        "h": 195.4,
+        "top": 1285.9,
+        "left": 100
+      },
+      "leadSidePos": "static",
+      "latestGrid": "298px 298px 298px 298px",
+      "homeSide": {
+        "w": 1240,
+        "h": 508.6,
+        "top": 3741.6,
+        "left": 100
+      },
+      "homeSideCols": "402.656px 402.672px 402.656px",
+      "ticker": {
+        "w": 1240,
+        "h": 41.4,
+        "top": 1530.3,
+        "left": 100
+      },
+      "leadMediaRadius": "4px",
+      "leadMediaRatio": 1.78,
+      "cardRadius": "2px",
+      "homeBodyCols": "1240px",
+      "homeBodyOrder": "none"
+    }
+  ],
+  "rows768": [
+    {
+      "theme": "broadsheet",
+      "width": 768,
+      "overflowX": 0,
+      "utilityH": 34,
+      "picker": {
+        "w": 159,
+        "h": 32,
+        "right": 749
+      },
+      "leadGrid": "729.625px",
+      "latestGrid": "356.812px 356.812px",
+      "homeBody": "729.625px",
+      "homeSideCols": "352.812px 352.812px",
+      "leadMediaRadius": "2px"
+    },
+    {
+      "theme": "midnight",
+      "width": 768,
+      "overflowX": 0,
+      "utilityH": 34,
+      "picker": {
+        "w": 154,
+        "h": 32,
+        "right": 749
+      },
+      "leadGrid": "729.625px",
+      "latestGrid": "356.812px 356.812px",
+      "homeBody": "729.625px",
+      "homeSideCols": "356.812px 356.812px",
+      "leadMediaRadius": "4px"
+    },
+    {
+      "theme": "magazine",
+      "width": 768,
+      "overflowX": 0,
+      "utilityH": 34,
+      "picker": {
+        "w": 154,
+        "h": 32,
+        "right": 749
+      },
+      "leadGrid": "729.625px",
+      "latestGrid": "356.812px 356.812px",
+      "homeBody": "729.625px",
+      "homeSideCols": "356.812px 356.812px",
+      "leadMediaRadius": "4px"
+    },
+    {
+      "theme": "terminal",
+      "width": 768,
+      "overflowX": 0,
+      "utilityH": 34,
+      "picker": {
+        "w": 154,
+        "h": 32,
+        "right": 749
+      },
+      "leadGrid": "729.625px",
+      "latestGrid": "356.812px 356.812px",
+      "homeBody": "729.625px",
+      "homeSideCols": "357.812px 357.812px",
+      "leadMediaRadius": "0px"
+    },
+    {
+      "theme": "cosmos",
+      "width": 768,
+      "overflowX": 0,
+      "utilityH": 34,
+      "picker": {
+        "w": 151,
+        "h": 32,
+        "right": 749
+      },
+      "leadGrid": "729.625px",
+      "latestGrid": "356.812px 356.812px",
+      "homeBody": "729.625px",
+      "homeSideCols": "356.812px 356.812px",
+      "leadMediaRadius": "4px"
+    }
+  ]
+}

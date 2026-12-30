@@ -334,7 +334,7 @@ test.describe('AI Thời Đại — theme combobox', () => {
     expect(parseFloat(midnight!.card!['border-top-width'])).toBeGreaterThan(0);
     expect(midnight!.panel!['background-color']).not.toBe('rgba(0, 0, 0, 0)');
 
-    // 3. Magazine: warm white + indigo, Fraunces, 2-col mosaic side list, rounded cards with topic-coloured top border
+    // 3. Magazine: warm white + indigo, Fraunces, 2-col mosaic side list, editorial cards with topic-coloured top border
     await page.selectOption('#theme-select', 'magazine');
     const mag = await snapshot();
     expect(mag!.theme).toBe('magazine');
@@ -346,11 +346,11 @@ test.describe('AI Thời Đại — theme combobox', () => {
     expect(mag!.leadGrid!['grid-template-columns'].split(' ')).toHaveLength(1);
     expect(mag!.sideList!['display']).toBe('grid');
     expect(mag!.sideList!['grid-template-columns'].split(' ')).toHaveLength(2);
-    // Premium layer normalizes card geometry to 18px while keeping the 3px topic-coloured top border
-    expect(mag!.card!['border-radius']).toBe('18px');
+    // Technology Journal geometry: editorial 4px radius while keeping the 3px topic-coloured top border
+    expect(mag!.card!['border-radius']).toBe('4px');
     expect(parseFloat(mag!.card!['border-top-width'])).toBe(3);
     expect(mag!.card!['background-color']).not.toBe(midnight!.card!['background-color']);
-    expect(mag!.tab!['border-radius']).toBe('999px');
+    expect(mag!.tab!['border-radius']).toBe('4px');
 
     // 4. Terminal: blueprint grid, Space Grotesk, sidebar LEFT via grid-areas, text-first cards without media
     await page.selectOption('#theme-select', 'terminal');
@@ -365,9 +365,9 @@ test.describe('AI Thời Đại — theme combobox', () => {
     expect(term!.homeSide!['position']).toBe('sticky');
     expect(term!.cardMedia!['display']).toBe('none');
     expect(term!.rowMedia!['display']).toBe('none');
-    // Premium layer gives terminal components a crisp 8px corner (still flat, no shadow)
-    expect(term!.card!['border-radius']).toBe('8px');
-    expect(term!.panel!['border-radius']).toBe('8px');
+    // Technology Journal geometry: crisp 0–2px editorial corners (flat, no shadow)
+    expect(term!.card!['border-radius']).toBe('2px');
+    expect(term!.panel!['border-radius']).toBe('2px');
     // sidebar is visually on the left of the main column
     const boxes = await page.evaluate(() => {
       const side = document.querySelector('.home-side')!.getBoundingClientRect();
@@ -378,7 +378,7 @@ test.describe('AI Thời Đại — theme combobox', () => {
     expect(boxes.sideLeft).toBeLessThan(boxes.mainLeft);
 
     // 5. Cosmos — "Huyền bí · Vũ trụ": deep-space palette, Cormorant Garamond + Manrope,
-    // centered portal lead, text-only numbered constellation cards, 4-up card grid, glass panels
+    // centered portal lead, text-only numbered constellation cards, 4-up card grid, flat dark panels
     await page.selectOption('#theme-select', 'cosmos');
     const cosmos = await snapshot();
     expect(cosmos!.theme).toBe('cosmos');
@@ -396,7 +396,7 @@ test.describe('AI Thời Đại — theme combobox', () => {
     expect(cosmos!.leadMain!['text-align']).toBe('center');
     // Full 16:9 frame keeps the subject-aware illustration labels uncropped
     expect(cosmos!.leadMedia!['aspect-ratio']).toBe('16 / 9');
-    expect(cosmos!.leadMedia!['border-radius']).toBe('26px');
+    expect(cosmos!.leadMedia!['border-radius']).toBe('4px');
     expect(cosmos!.sideList!['display']).toBe('grid');
     expect(cosmos!.sideList!['grid-template-columns'].split(' ')).toHaveLength(3);
     expect(cosmos!.sideThumb!['display']).toBe('none');
@@ -404,12 +404,12 @@ test.describe('AI Thời Đại — theme combobox', () => {
     expect(cosmos!.homeBody!['grid-template-columns'].split(' ')).toHaveLength(1);
     expect(cosmos!.homeSide!['display']).toBe('grid');
     expect(cosmos!.homeSide!['grid-template-columns'].split(' ')).toHaveLength(3);
-    // Premium layer normalizes cosmos glass geometry to 18px while keeping the gradient surface
-    expect(cosmos!.card!['border-radius']).toBe('18px');
-    expect(cosmos!.card!['background-image']).toContain('linear-gradient');
+    // Technology Journal: cosmos is flat and dark — 2px editorial geometry, no gradient glass
+    expect(cosmos!.card!['border-radius']).toBe('2px');
+    expect(cosmos!.card!['background-image']).toBe('none');
     expect(cosmos!.card!['background-color']).not.toBe(midnight!.card!['background-color']);
-    expect(cosmos!.panel!['border-radius']).toBe('18px');
-    expect(cosmos!.panel!['background-image']).toContain('linear-gradient');
+    expect(cosmos!.panel!['border-radius']).toBe('2px');
+    expect(cosmos!.panel!['background-image']).toBe('none');
 
     // 6. Persistence after reload: cosmos stays, single fonts link, select in sync
     await page.reload({ waitUntil: 'domcontentloaded' });
@@ -454,14 +454,14 @@ test.describe('AI Thời Đại — theme combobox', () => {
     expect(styles.titleFont).toContain('Fraunces');
     expect(styles.sidePosition).toBe('static');
     expect(styles.sideDisplay).toBe('grid');
-    expect(styles.briefRadius).not.toBe('2px');
-    expect(styles.briefLeftWidth).toBe('0px');
+    expect(styles.briefRadius).toBe('4px');
+    expect(styles.briefLeftWidth).toBe('3px');
 
     // switch theme on article view → updates immediately and survives navigation back to home
     await page.selectOption('#theme-select', 'terminal');
     await expect.poll(() => page.evaluate(() => getComputedStyle(document.querySelector('.article-body')!).fontFamily)).toContain('Space Grotesk');
 
-    // Cosmos on the article view: centered head, Cormorant body + title, static 2-col side below, glass brief
+    // Cosmos on the article view: centered head, Cormorant body + title, static 2-col side below, flat brief
     await page.selectOption('#theme-select', 'cosmos');
     await expect.poll(() => page.evaluate(() => getComputedStyle(document.querySelector('.article-body')!).fontFamily)).toContain('Cormorant Garamond');
     const cosmicArticle = await page.evaluate(() => {
@@ -483,8 +483,8 @@ test.describe('AI Thời Đại — theme combobox', () => {
     expect(cosmicArticle.sidePosition).toBe('static');
     expect(cosmicArticle.sideDisplay).toBe('grid');
     expect(cosmicArticle.sideCols).toBe(2);
-    expect(cosmicArticle.briefRadius).toBe('20px');
-    expect(cosmicArticle.briefLeftWidth).toBe('1px');
+    expect(cosmicArticle.briefRadius).toBe('2px');
+    expect(cosmicArticle.briefLeftWidth).toBe('3px');
 
     await page.locator('.article-crumb a, .article-head a[href="#/"]').first().click();
     await expect(page.locator('#lead-title')).toBeVisible();

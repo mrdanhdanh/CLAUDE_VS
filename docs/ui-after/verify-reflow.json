@@ -1,0 +1,136 @@
+{
+  "zoom200": {
+    "broadsheet-1280": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "bodyOverflow": 0
+    },
+    "broadsheet-390": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "bodyOverflow": 0
+    },
+    "midnight-1280": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "bodyOverflow": 0
+    },
+    "midnight-390": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "bodyOverflow": 0
+    },
+    "magazine-1280": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "bodyOverflow": 0
+    },
+    "magazine-390": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "bodyOverflow": 0
+    },
+    "terminal-1280": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "bodyOverflow": 0
+    },
+    "terminal-390": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "bodyOverflow": 0
+    },
+    "cosmos-1280": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "bodyOverflow": 0
+    },
+    "cosmos-390": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "bodyOverflow": 0
+    }
+  },
+  "width320": {
+    "broadsheet-home": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "brandW": 159,
+      "pickerW": 122
+    },
+    "broadsheet-article": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "brandW": 166,
+      "pickerW": 122
+    },
+    "midnight-home": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "brandW": 166,
+      "pickerW": 122
+    },
+    "midnight-article": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "brandW": 166,
+      "pickerW": 122
+    },
+    "magazine-home": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "brandW": 166,
+      "pickerW": 122
+    },
+    "magazine-article": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "brandW": 166,
+      "pickerW": 122
+    },
+    "terminal-home": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "brandW": 159,
+      "pickerW": 122
+    },
+    "terminal-article": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "brandW": 165,
+      "pickerW": 122
+    },
+    "cosmos-home": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "brandW": 159,
+      "pickerW": 122
+    },
+    "cosmos-article": {
+      "overflowX": 0,
+      "worst": 0,
+      "who": "",
+      "brandW": 159,
+      "pickerW": 122
+    }
+  }
+}

@@ -699,7 +699,7 @@
         <article class="lead-main" ${topicStyle(leadCat.id)}>
           ${mediaLink(lead, 'lead-media', { eager: true })}
           ${kicker(lead)}
-          <h2 class="lead-title" id="lead-title"><a href="${articleHref(lead.id)}">${esc(lead.title)}</a></h2>
+          <h1 class="lead-title" id="lead-title"><a href="${articleHref(lead.id)}">${esc(lead.title)}</a></h1>
           ${lead.dek ? `<p class="lead-dek">${esc(lead.dek)}</p>` : ''}
           ${metaLine(lead, 'lead-meta')}
           <a class="read-more" href="${articleHref(lead.id)}">Đọc bài đầy đủ ${ICON.arrow}</a>

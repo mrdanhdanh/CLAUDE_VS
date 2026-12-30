@@ -1,0 +1,210 @@
+{
+  "sideThumbs": {
+    "broadsheet": {
+      "overflowX": 0,
+      "thumbs": [
+        {
+          "display": "block",
+          "w": 56,
+          "h": 56,
+          "ratio": 1,
+          "aspect": "1 / 1"
+        },
+        {
+          "display": "block",
+          "w": 56,
+          "h": 56,
+          "ratio": 1,
+          "aspect": "1 / 1"
+        },
+        {
+          "display": "block",
+          "w": 56,
+          "h": 56,
+          "ratio": 1,
+          "aspect": "1 / 1"
+        }
+      ]
+    },
+    "midnight": {
+      "overflowX": 0,
+      "thumbs": [
+        {
+          "display": "block",
+          "w": 84,
+          "h": 63,
+          "ratio": 1.33,
+          "aspect": "4 / 3"
+        },
+        {
+          "display": "block",
+          "w": 84,
+          "h": 63,
+          "ratio": 1.33,
+          "aspect": "4 / 3"
+        },
+        {
+          "display": "block",
+          "w": 84,
+          "h": 63,
+          "ratio": 1.33,
+          "aspect": "4 / 3"
+        }
+      ]
+    },
+    "magazine": {
+      "overflowX": 0,
+      "thumbs": [
+        {
+          "display": "block",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "aspect": "16 / 9"
+        },
+        {
+          "display": "block",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "aspect": "16 / 9"
+        },
+        {
+          "display": "block",
+          "w": 324,
+          "h": 182,
+          "ratio": 1.78,
+          "aspect": "16 / 9"
+        }
+      ]
+    },
+    "terminal": {
+      "overflowX": 0,
+      "thumbs": [
+        {
+          "display": "none",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "aspect": "1 / 1"
+        },
+        {
+          "display": "none",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "aspect": "1 / 1"
+        },
+        {
+          "display": "none",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "aspect": "1 / 1"
+        }
+      ]
+    },
+    "cosmos": {
+      "overflowX": 0,
+      "thumbs": [
+        {
+          "display": "none",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "aspect": "1 / 1"
+        },
+        {
+          "display": "none",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "aspect": "1 / 1"
+        },
+        {
+          "display": "none",
+          "w": 0,
+          "h": 0,
+          "ratio": 0,
+          "aspect": "1 / 1"
+        }
+      ]
+    }
+  },
+  "articleBody": {
+    "390": {
+      "overflowX": 0,
+      "bodyW": 354,
+      "vh": 900,
+      "lastFigures": [
+        {
+          "kind": "img",
+          "text": null,
+          "w": 354,
+          "h": 44,
+          "ratio": 8,
+          "naturalW": 3200
+        },
+        {
+          "kind": "img",
+          "text": null,
+          "w": 85,
+          "h": 765,
+          "ratio": 0.11,
+          "naturalW": 400
+        },
+        {
+          "kind": "fallback",
+          "text": "Không tải được ảnh",
+          "w": 354,
+          "h": 199,
+          "ratio": 1.78,
+          "naturalW": null
+        }
+      ],
+      "bodyFallbacks": [
+        "Không tải được ảnh"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    "1280": {
+      "overflowX": 0,
+      "bodyW": 720,
+      "vh": 900,
+      "lastFigures": [
+        {
+          "kind": "img",
+          "text": null,
+          "w": 720,
+          "h": 90,
+          "ratio": 8,
+          "naturalW": 3200
+        },
+        {
+          "kind": "img",
+          "text": null,
+          "w": 85,
+          "h": 765,
+          "ratio": 0.11,
+          "naturalW": 400
+        },
+        {
+          "kind": "fallback",
+          "text": "Không tải được ảnh",
+          "w": 720,
+          "h": 405,
+          "ratio": 1.78,
+          "naturalW": null
+        }
+      ],
+      "bodyFallbacks": [
+        "Không tải được ảnh"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    }
+  }
+}
