@@ -1,9 +1,7 @@
 {
   "id": "deepmind-08aa8115",
-  "untranslated": true,
-  "status": "raw",
-  "title": "Introducing SynthID Bio",
-  "dek": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
+  "title": "Giới thiệu SynthID Bio",
+  "dek": "Bằng chứng khái niệm cho việc gắn thủy vân lên các protein do AI tạo ra mà vẫn bảo toàn chức năng sinh học.",
   "category": "products",
   "source": {
     "id": "deepmind",
@@ -17,35 +15,50 @@
   },
   "originalTitle": "Introducing SynthID Bio",
   "originalUrl": "https://deepmind.google/blog/introducing-synthid-bio",
-  "author": "",
+  "author": "Pushmeet Kohli, David Stutz, Ali Cowen-Rivers and Jeremy Ratcliff",
   "publishedAt": "2026-09-30T15:03:07.000Z",
-  "ingestedAt": "2026-12-28T14:12:17.354Z",
-  "readingMinutes": 1,
-  "wordCount": 11,
-  "sourceWordCount": 11,
-  "bodyHtml": "<p>Proof of concept for watermarking AI-generated proteins while preserving biological function.</p>",
-  "summary": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:21:56.289Z",
+  "originalIngestedAt": "2026-12-28T14:12:17.354Z",
+  "readingMinutes": 10,
+  "wordCount": 2160,
+  "sourceWordCount": 1361,
+  "image": {
+    "src": "assets/illustrations/deepmind-08aa8115.svg",
+    "alt": "Minh họa cho bài: Giới thiệu SynthID Bio",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề an ninh mạng & quyền riêng tư."
+  },
+  "illustration": {
+    "scene": "security",
+    "label": "An ninh mạng & quyền riêng tư",
+    "keywords": [
+      "AN NINH MẠNG",
+      "BẢO MẬT"
+    ]
+  },
+  "bodyHtml": "<div><div><div><p><span>Ngày 30 tháng 9 năm 2026</span><span> Khoa học</span></p><h2>Giới thiệu SynthID Bio</h2><p>Pushmeet Kohli, David Stutz, Ali Cowen-Rivers và Jeremy Ratcliff</p></div><div><p>Bằng chứng khái niệm cho việc gắn thủy vân lên các protein do AI tạo ra mà vẫn bảo toàn chức năng sinh học.</p><p>Hôm nay, chúng tôi giới thiệu SynthID Bio để mang công nghệ gắn thủy vân đến sinh học tổng hợp. SynthID Bio nhúng một dấu hiệu khó nhận biết trực tiếp vào mã sinh học, đảm bảo thủy vân có thể xác minh được không chỉ trên mô hình kỹ thuật số mà cả trên chính protein vật lý đã được tổng hợp — tất cả trong khi vẫn bảo toàn chức năng sinh học của nó trong các thử nghiệm phòng thí nghiệm.</p><p>AI tạo sinh đang giúp các nhà khoa học giải quyết những thách thức sinh học quan trọng, từ dự đoán cấu trúc protein (<a href=\"https://deepmind.google/blog/alphafold-five-years-of-impact/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">AlphaFold</a>) đến thiết kế protein hoàn toàn mới (<a href=\"https://deepmind.google/blog/alphaproteo-generates-novel-proteins-for-biology-and-health-research/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">AlphaProteo</a>, và <a href=\"https://www.science.org/doi/10.1126/science.add2187\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">ProteinMPNN</a>), và gần đây hơn là phát triển các <a href=\"https://www.ncbi.nlm.nih.gov/books/NBK493185/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">thể thực khuẩn</a> mới, những virus lây nhiễm vi khuẩn. Tuy nhiên, các công cụ này cũng đặt ra những thách thức mới: các thiết kế AI mới lạ có thể vượt qua sàng lọc tổng hợp DNA truyền thống, trong khi các cấu trúc 3D tổng hợp bị dán nhãn sai có nguy cơ làm ô nhiễm các cơ sở dữ liệu công cộng và làm sai lệch nghiên cứu tiếp theo.</p><h2>Cách SynthID Bio hoạt động</h2><p>SynthID Bio là một họ phương pháp gắn thủy vân được phát triển riêng cho sinh học tổng hợp nhằm tăng cường an ninh sinh học và tính chính trực khoa học.</p><p>Nó điều chỉnh cách tiếp cận tùy theo loại dữ liệu, tinh tế dẫn dắt việc lựa chọn axit amin cho các trình tự và điều chỉnh tọa độ nguyên tử cho các cấu trúc 3D được dự đoán, tạo ra một tín hiệu đáng tin cậy để phát hiện.</p><p>Trong các thí nghiệm, những điều chỉnh này không làm tổn hại chức năng sinh học của protein, điều thiết yếu để điều trị bệnh hiệu quả và thúc đẩy nghiên cứu khoa học.</p></div><div><figure><figcaption><p>Hình ảnh trực quan hóa cấu trúc dự đoán của chất kết dính protein VEGF-A đã được gắn thủy vân của chúng tôi, với tín hiệu thủy vân được chỉ báo bằng màu cho từng axit amin.</p></figcaption></figure></div><div><p>Chúng tôi đã xác minh cách tiếp cận gắn thủy vân cho các chất kết dính protein, tức các phân tử được tạo ra để gắn chọn lọc vào các protein khác, bằng cách sử dụng phương pháp thiết kế chất kết dính AlphaProteo cùng với phiên bản ProteinMPNN được kích hoạt SynthID Bio, phương pháp tạo trình tự protein thường được sử dụng.</p><p>Trong thử nghiệm ướt trên ba protein đích (VEGF-A, protein đột biến RBD của SARS-CoV-2 và PD-L1), các thiết kế được gắn thủy vân của chúng tôi đạt tỷ lệ trúng, ái lực liên kết và độ đa dạng trình tự tự nhiên tương đương các phiên bản không gắn thủy vân, qua đó tạo ra những chất kết dính protein được gắn thủy vân và có chức năng sinh học đầu tiên từ trước đến nay.</p></div><div><figure><p><img src=\"https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/zaQ58vlIj8pZHdtS/Figure2_Light.svg\" alt=\"Biểu đồ violin so sánh ái lực liên kết (Kd) của các protein không gắn thủy vân (màu cam) và có gắn thủy vân (màu xanh dương) cho ba protein đích: PD-L1, SC2RBD và VEGF-A.\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"><img src=\"https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/zaQ58vlIj8pZHdtS/Figure2_Dark.svg\" alt=\"Biểu đồ violin so sánh ái lực liên kết (Kd) của các protein không gắn thủy vân (màu cam) và có gắn thủy vân (màu xanh dương) trên ba đích: PD-L1, SC2RBD và VEGF-A.\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p><figcaption><p>Ái lực liên kết, đo bằng KD, so sánh các thiết kế protein không gắn thủy vân và có gắn thủy vân trên ba đích. Giá trị càng thấp cho thấy chất kết dính càng mạnh.</p></figcaption></figure></div><div><p>Đối với gấp protein, SynthID Bio tinh chỉnh một phần nhỏ mạng khuếch tán của AlphaFold 3, xây dựng khả năng gắn thủy vân trực tiếp vào trọng số của mô hình. Điều này đảm bảo các tọa độ 3D được dự đoán vốn đã mang một dấu hiệu có thể phát hiện được bất kể ai chạy mô hình. SynthID Bio bảo toàn độ chính xác dự đoán của AlphaFold 3 trong khi mang lại khả năng phát hiện gần như hoàn hảo, duy trì phân phối các đặc trưng cấu trúc chính và chống chịu được nhiễu kỹ thuật số hoặc các thay đổi nhỏ về tọa độ.</p></div><div><figure><figcaption><p>Trên 7PPA, chúng tôi trình bày cấu trúc dự đoán bởi AF3 (trái), cấu trúc thực tế (giữa) và cấu trúc được gắn thủy vân (phải).</p></figcaption></figure></div><div><h2>Tăng cường an ninh sinh học và tính toàn vẹn thông tin</h2><p>An ninh sinh học dựa trên các lớp phòng thủ — hãy nghĩ về nó như mô hình phòng thủ “phô mai Thụy Sĩ”, nơi nhiều biện pháp an toàn độc lập phối hợp bù đắp điểm mù cho nhau. Các biện pháp bảo vệ như giảm thiểu ở cấp mô hình và thẩm định khách hàng đều là những lớp quan trọng có thể có khoảng trống. Trong tầm nhìn rộng hơn của chúng tôi về <a href=\"https://deepmind.google/blog/our-approach-to-bioresilience/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">khả năng phục hồi sinh học</a>, cách tiếp cận gắn thủy vân của SynthID Bio đóng vai trò như một lớp xác minh quan trọng, hữu hình được nhúng vào chính thiết kế sinh học.</p><p><em>“SynthID Bio là một mảnh ghép quan trọng để theo dõi xuất xứ của các thiết kế sinh học,” Sarah Carter, chuyên gia chính sách an ninh sinh học và là Hiệu trưởng tại Science Policy Consulting, người đã xem xét công trình, cho biết. “Bằng cách liên kết thiết kế với nhà phát triển mô hình, những thủy vân này trao quyền cho nhà phát triển dẫn đầu về an toàn và cho phép nhà cung cấp tổng hợp hợp lý hóa việc sàng lọc đối với khách hàng đã sử dụng các mô hình đó.”</em></p><p>Lớp đó đặc biệt quan trọng đối với sàng lọc tổng hợp DNA, vốn nằm tại tuyến đầu của an ninh sinh học. Việc chuyển thiết kế protein kỹ thuật số thành phân tử vật lý đòi hỏi phải đặt hàng với các nhà cung cấp tổng hợp DNA, những người sàng lọc yêu cầu dựa trên cơ sở dữ liệu các mối đe dọa đã biết. Ví dụ, trước đây, một trình tự lạ có thể được giả định một cách an toàn là sinh vật tự nhiên chưa được khám phá. Nhưng vì AI có thể tạo ra <a href=\"https://www.science.org/doi/10.1126/science.adu8578\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">những trình tự hoàn toàn mới gần như không giống các mối nguy đã biết,</a> các hệ thống sàng lọc không còn có thể đưa ra giả định đó. Việc xác minh một đơn hàng lạ không phải là mối đe dọa được kỹ thuật hóa đòi hỏi các rà soát thủ công toàn diện, có thể làm đình trệ nghiên cứu thiết yếu. Ở đây, SynthID Bio có thể cung cấp một tín hiệu xác minh tự động, chứng minh một đơn hàng có nguồn gốc từ một mô hình đáng tin cậy có các biện pháp bảo vệ tích hợp.</p><p><em>“AI đang mở rộng những gì các nhà khoa học có thể thiết kế, và các công ty tổng hợp DNA có vai trò quan trọng trong việc giúp đổi mới đó mở rộng một cách có trách nhiệm,” James Diggans, Phó Chủ tịch phụ trách Chính sách và An ninh sinh học tại Twist Bioscience, người đã đóng góp phản hồi sớm cho bài báo, cho biết. “Đối với Twist, gắn thủy vân mang đến một bổ sung mới đầy hứa hẹn cho hộp công cụ an ninh sinh học, có thể tăng cường sàng lọc, tập trung nguồn lực vào các trình tự cần xem xét kỹ hơn và giúp an ninh sinh học hiệu quả hơn khi sinh học do AI thiết kế tiếp tục tiến bộ.”</em></p><p>Tương tự, SynthID Bio có thể giúp duy trì tính toàn vẹn của các cơ sở dữ liệu như Protein Data Bank, UniProt và GenBank. Những cơ sở dữ liệu này, nhiều cơ sở mở cho công chúng đóng góp, đóng vai trò thiết yếu trong các tiến bộ khoa học — nhưng các mục bị dán nhãn sai có thể có <a href=\"https://www.nature.com/articles/s41598-023-32481-z\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">tác động tiêu cực vượt trội đến việc ra quyết định về an ninh sinh học</a>, một thách thức có thể chỉ gia tăng khi bổ sung dữ liệu sinh học do AI tạo ra. Là một phần của quy trình nộp dữ liệu, SynthID Bio có thể giúp đảm bảo các mục tổng hợp được dán nhãn đúng hoặc được gắn cờ để xem xét thêm.</p><h2>Hướng tới tương lai</h2><p>Dù không có một biện pháp can thiệp an ninh sinh học đơn lẻ nào là viên đạn bạc, SynthID Bio mang <a href=\"https://deepmind.google/models/synthid/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">SynthID</a>, công cụ gắn thủy vân đã được kiểm chứng của chúng tôi, đến với sinh học tổng hợp. Đây là bước đầu quan trọng hướng tới việc xác định và theo dõi đáng tin cậy các trình tự và cấu trúc sinh học do AI tạo ra.</p><p>Trong tương lai, những thách thức chính bao gồm làm cho thủy vân chống lại sự can thiệp có chủ đích một cách bền bỉ hơn. SynthID Bio cũng có thể được kết hợp với các cách tiếp cận <a href=\"https://www.nti.org/analysis/articles/white-paper-a-proposal-for-biodesign-metadata-exchange-for-use-in-biosecurity/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">siêu dữ liệu</a> xuất xứ — tương tự <a href=\"https://blog.google/innovation-and-ai/products/identifying-ai-generated-media-online/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">C2PA</a> cho phương tiện truyền thông kỹ thuật số — hoặc các <a href=\"https://www.science.org/doi/10.1126/science.ado1671\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">kho lưu trữ tập trung dữ liệu sinh học do AI tạo ra</a> để xác định và theo dõi tốt hơn các protein do AI tạo ra.</p><p>Để theo kịp năng lực ngày càng tăng của công nghệ AI tiên tiến, chúng tôi cũng đang nghiên cứu cách áp dụng gắn thủy vân cho các đối tượng sinh học phức tạp hơn. Trong công việc đang tiến hành với <a href=\"https://evodesign.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">phòng thí nghiệm Hie</a> tại Đại học Stanford và Arc Institute, chúng tôi đã tích hợp SynthID Bio vào Evo 2, một mô hình bộ gen tiên tiến, để gắn thủy vân lên bộ gen của một <a href=\"https://www.science.org/doi/10.1126/science.aec2657\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">thể thực khuẩn được thiết kế bằng Evo 2</a>. Thử nghiệm phòng thí nghiệm ban đầu trên môi trường nuôi cấy vi khuẩn đã xác nhận các thể thực khuẩn được gắn thủy vân này có chức năng. Chúng tôi tin rằng công trình này có tiềm năng giải quyết một số <a href=\"https://www.science.org/doi/10.1126/science.aej8512\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">rủi ro an ninh sinh học</a> liên quan đến thiết kế bộ gen và sẽ sớm chia sẻ thêm chi tiết trong một bản thảo kỹ thuật.</p><p>Hiện thực hóa đầy đủ lợi ích an ninh sinh học của công trình này sẽ cần sự hợp tác của cộng đồng và nghiên cứu thêm. Là một phần của cam kết đổi mới có trách nhiệm, chúng tôi đang công bố <a href=\"http://www.nature.com/articles/s41586-026-10965-y\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">bài báo phương pháp</a> của mình, mở mã nguồn mã và dữ liệu <em>in vitro</em>, đồng thời phát hành trọng số cho cộng đồng nghiên cứu để chúng ta có thể xây dựng tiếp trên công trình này. Bằng cách làm việc cởi mở với các đối tác trong an ninh sinh học, tổng hợp gen và chính sách, chúng ta có thể đảm bảo an toàn và trách nhiệm theo kịp phát minh do AI dẫn dắt.</p><p><em>Để liên hệ hợp tác với chúng tôi về chủ đề quan trọng này, vui lòng gửi đề xuất chi tiết tới</em> <a href=\"mailto:synthidbio@google.com\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><em>synthidbio@google.com</em></a><em>. Vui lòng không tiết lộ bất kỳ thông tin bí mật hoặc độc quyền nào.</em></p></div><div><h2>Lời cảm ơn</h2><p>Dự án này được khởi xướng bởi Pushmeet Kohli. Nghiên cứu và phát triển kỹ thuật được dẫn dắt bởi Alexander I. Cowen-Rivers và David Stutz, với sự cố vấn của Pushmeet Kohli. Các đóng góp kỹ thuật và nghiên cứu chính được thực hiện bởi Guillermo Ortiz-Jimenez, Jeremy Ratcliff, Vinicius Zambaldi, Lindsay Willmore, Josh Abramson, Harshnira Patani, Christina Kouridi, Florian Stimberg, Mel Vecerik, Alex Chu, Sukhdeep Singh, Sumanth Dathathri, Eliseo Papa, Valentin De Bortoli, Arnaud Doucet, Jue Wang và Sven Gowal. Chúng tôi cảm ơn <a href=\"https://www.adaptyvbio.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Adaptyv Bio</a> đã hỗ trợ xác thực <em>in vitro</em>.</p><p>Việc mở rộng công trình này để gắn thủy vân DNA của thể thực khuẩn là sự hợp tác giữa Google DeepMind và phòng thí nghiệm Hie tại Stanford và Arc Institute, với các đóng góp chính từ Jeremy Ratcliff, Aleks Petrov, Alexander I. Cowen-Rivers, David Stutz, Elisa L. H. Wong, Victor Martin Palacios, Francesca Pietra, Alfred Piccioni, Tristan Oliver Kwan, Tor Lattimore, Sumanth Dathathri và Pushmeet Kohli từ Google DeepMind và Brian Hie, Samuel King và Aditi Merchant từ Arc Institute và Stanford.</p><p>Chúng tôi xin cảm ơn thêm Rudy Bunel, Anna Cupani, Rob Fergus, Thomas Frerix, Sahra Ghalebikesabi, John Jumper, Jacob Kelly, David La, Victor Martin, Sebastian Nowozin, Stig Petersen, Aleks Petrov, Uchechi Okereke, Sylvestre-Alvise Rebuffi, Rosalia Schneider, Armin Senoner, Richard Shuai, Ashok Thillaisundaram, Elisa L. H. Wong, Zachary Wu và Augustin Žídek vì những đóng góp cho bài báo nghiên cứu, và Julien Bergeron vì những đóng góp cho bản dựng 3D. Cuối cùng, chúng tôi cảm ơn Demis Hassabis vì sự động viên và ủng hộ dành cho dự án này.</p></div></div></div>",
   "tags": [
     "products",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-006-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 36,
+    "totalBlocks": 36,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:21:56.289Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
-    "totalImages": 0
-  },
-  "region": "us",
-  "lang": "en"
+    "totalImages": 2
+  }
 }

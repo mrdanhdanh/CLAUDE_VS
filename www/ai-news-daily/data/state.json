@@ -7319,30 +7319,36 @@
       "titleKey": "gemini4argonournexteraoffrontierintelligence",
       "sourceId": "deepmind",
       "firstSeenAt": "2026-12-28T14:12:17.352Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "deepmind-b49099cd",
       "publishedAt": "2026-09-30T20:01:45.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:15:47.118Z",
+      "promotedAt": "2026-12-30T15:21:56.289Z",
+      "promotedBatch": "batch-006-next-oldest-10"
     },
     "https://deepmind.google/blog/introducing-synthid-bio": {
       "url": "https://deepmind.google/blog/introducing-synthid-bio",
       "titleKey": "introducingsynthidbio",
       "sourceId": "deepmind",
       "firstSeenAt": "2026-12-28T14:12:17.354Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "deepmind-08aa8115",
       "publishedAt": "2026-09-30T15:03:07.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:15:47.118Z",
+      "promotedAt": "2026-12-30T15:21:56.289Z",
+      "promotedBatch": "batch-006-next-oldest-10"
     },
     "https://huggingface.co/blog/open-tts-leaderboard": {
       "url": "https://huggingface.co/blog/open-tts-leaderboard",
       "titleKey": "openttsleaderboardscalableevaluationformultilingualtexttospeechandvoicecloning",
       "sourceId": "huggingface",
       "firstSeenAt": "2026-12-28T14:12:17.356Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "huggingface-74c2ff7e",
       "publishedAt": "2026-09-30T00:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:15:47.118Z",
+      "promotedAt": "2026-12-30T15:21:56.289Z",
+      "promotedBatch": "batch-006-next-oldest-10"
     },
     "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source": {
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
@@ -7625,70 +7631,84 @@
       "titleKey": "chathamscalesitscapitalmarketsexpertisewithopenai",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.501Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-882596cb",
       "publishedAt": "2026-10-02T00:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:15:47.118Z",
+      "promotedAt": "2026-12-30T15:21:56.289Z",
+      "promotedBatch": "batch-006-next-oldest-10"
     },
     "https://openai.com/index/the-eternal-complement": {
       "url": "https://openai.com/index/the-eternal-complement",
       "titleKey": "theeternalcomplement",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.505Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-b8087b88",
       "publishedAt": "2026-10-01T17:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:15:47.118Z",
+      "promotedAt": "2026-12-30T15:21:56.289Z",
+      "promotedBatch": "batch-006-next-oldest-10"
     },
     "https://openai.com/index/albertsons-reimagining-retail": {
       "url": "https://openai.com/index/albertsons-reimagining-retail",
       "titleKey": "howalbertsonscompaniesisreimaginingretailfromtheinsideout",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.509Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-637d3dfa",
       "publishedAt": "2026-10-01T16:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:15:47.118Z",
+      "promotedAt": "2026-12-30T15:21:56.289Z",
+      "promotedBatch": "batch-006-next-oldest-10"
     },
     "https://openai.com/index/the-den-family-social": {
       "url": "https://openai.com/index/the-den-family-social",
       "titleKey": "thedenfreesup1015hoursaweektogrowwithchatgptwork",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.514Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-2167384f",
       "publishedAt": "2026-10-01T00:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:15:47.118Z",
+      "promotedAt": "2026-12-30T15:21:56.289Z",
+      "promotedBatch": "batch-006-next-oldest-10"
     },
     "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign": {
       "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
       "titleKey": "disruptingacoordinatedmodeldistillationcampaign",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.518Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-90249c2a",
       "publishedAt": "2026-09-30T10:30:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:15:47.118Z",
+      "promotedAt": "2026-12-30T15:21:56.289Z",
+      "promotedBatch": "batch-006-next-oldest-10"
     },
     "https://openai.com/index/helping-small-businesses-put-ai-to-work": {
       "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work",
       "titleKey": "helpingsmallbusinessesputaitowork",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.522Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-061338e6",
       "publishedAt": "2026-09-30T10:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:15:47.118Z",
+      "promotedAt": "2026-12-30T15:21:56.289Z",
+      "promotedBatch": "batch-006-next-oldest-10"
     },
     "https://openai.com/index/introducing-gpt-6-1-sol": {
       "url": "https://openai.com/index/introducing-gpt-6-1-sol",
       "titleKey": "introducinggpt61sol",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.526Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-d6b9f5e6",
       "publishedAt": "2026-09-29T17:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:15:47.118Z",
+      "promotedAt": "2026-12-30T15:21:56.289Z",
+      "promotedBatch": "batch-006-next-oldest-10"
     },
     "https://openai.com/index/devday-2026-recap": {
       "url": "https://openai.com/index/devday-2026-recap",

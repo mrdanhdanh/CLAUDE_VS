@@ -4,7 +4,7 @@
     "name": "AI Thời Đại",
     "tagline": "Nhật báo trí tuệ nhân tạo · Đọc AI bằng tiếng Việt"
   },
-  "generatedAt": "2026-12-30T15:12:36.917Z",
+  "generatedAt": "2026-12-30T15:21:56.289Z",
   "lastScanAt": "2026-12-27T04:41:24.874Z",
   "edition": {
     "number": 2,
@@ -1079,6 +1079,446 @@
       }
     },
     {
+      "id": "openai-882596cb",
+      "title": "Chatham mở rộng chuyên môn thị trường vốn cùng OpenAI",
+      "dek": "Chatham Financial sử dụng Codex và GPT-5.6 để xây dựng công nghệ và thiết kế lại quy trình, rút ngắn xác thực giao dịch từ 30 phút xuống dưới 4 phút.",
+      "category": "models",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "Chatham scales its capital markets expertise with OpenAI",
+      "originalUrl": "https://openai.com/index/chatham-financial",
+      "author": "",
+      "publishedAt": "2026-10-02T00:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:21:56.289Z",
+      "readingMinutes": 6,
+      "wordCount": 1302,
+      "image": {
+        "src": "assets/illustrations/openai-882596cb.svg",
+        "alt": "Minh họa cho bài: Chatham mở rộng chuyên môn thị trường vốn cùng OpenAI",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+      },
+      "illustration": {
+        "scene": "chat",
+        "label": "Trợ lý AI & hội thoại",
+        "keywords": [
+          "TRỢ LÝ AI",
+          "HỘI THOẠI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-b8087b88",
+      "title": "Sự bổ trợ vĩnh cửu",
+      "dek": "AI tiên tiến có thể quan trọng nhất đối với công việc thường ngày đằng sau những ý tưởng đột phá. Khám phá vì sao khả năng thực thi có thể định hình nền kinh tế tiếp theo và nhịp độ tiến bộ.",
+      "category": "society",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "The eternal complement",
+      "originalUrl": "https://openai.com/index/the-eternal-complement",
+      "author": "",
+      "publishedAt": "2026-10-01T17:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:21:56.289Z",
+      "readingMinutes": 22,
+      "wordCount": 4657,
+      "image": {
+        "src": "assets/illustrations/openai-b8087b88.svg",
+        "alt": "Minh họa cho bài: Sự bổ trợ vĩnh cửu",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề mô hình & nghiên cứu."
+      },
+      "illustration": {
+        "scene": "models",
+        "label": "Mô hình & nghiên cứu",
+        "keywords": [
+          "MÔ HÌNH AI",
+          "NGHIÊN CỨU"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-637d3dfa",
+      "title": "Albertsons Companies đang tái tưởng tượng bán lẻ từ trong ra ngoài",
+      "dek": "Albertsons Cos. đang dùng ChatGPT Enterprise và OpenAI API để giúp các nhóm làm việc nhanh hơn và làm cho việc mua sắm tạp hóa dễ dàng hơn cho hàng triệu khách hàng.",
+      "category": "products",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "How Albertsons Companies is reimagining retail from the inside out",
+      "originalUrl": "https://openai.com/index/albertsons-reimagining-retail",
+      "author": "",
+      "publishedAt": "2026-10-01T16:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:21:56.289Z",
+      "readingMinutes": 5,
+      "wordCount": 994,
+      "image": {
+        "src": "assets/illustrations/openai-637d3dfa.svg",
+        "alt": "Minh họa cho bài: Albertsons Companies đang tái tưởng tượng bán lẻ từ trong ra ngoài",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+      },
+      "illustration": {
+        "scene": "chat",
+        "label": "Trợ lý AI & hội thoại",
+        "keywords": [
+          "TRỢ LÝ AI",
+          "HỘI THOẠI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-2167384f",
+      "title": "The Den tiết kiệm 10-15 giờ mỗi tuần để phát triển cùng ChatGPT Work",
+      "dek": "Khi khai trương địa điểm mới, câu lạc bộ xã hội chuẩn bị hồ sơ xin tài trợ trong 2 giờ thay vì 3 ngày và hồ sơ giấy phép bán rượu trong 3 giờ thay vì 4 ngày.",
+      "category": "society",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "The Den frees up 10-15 hours a week to grow with ChatGPT Work",
+      "originalUrl": "https://openai.com/index/the-den-family-social",
+      "author": "",
+      "publishedAt": "2026-10-01T00:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:21:56.289Z",
+      "readingMinutes": 5,
+      "wordCount": 921,
+      "image": {
+        "src": "assets/illustrations/openai-2167384f.svg",
+        "alt": "Minh họa cho bài: The Den tiết kiệm 10-15 giờ mỗi tuần để phát triển cùng ChatGPT Work",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề xã hội & con người."
+      },
+      "illustration": {
+        "scene": "society",
+        "label": "Xã hội & con người",
+        "keywords": [
+          "XÃ HỘI",
+          "CON NGƯỜI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "deepmind-b49099cd",
+      "title": "Gemini 4 Argon: kỷ nguyên trí tuệ tiên tiến tiếp theo của chúng tôi",
+      "dek": "Công bố Gemini 4 Argon, mô hình tiên tiến của chúng tôi cho lập trình thực tế, công việc tri thức doanh nghiệp và phòng thủ an ninh mạng, sớm được triển khai.",
+      "category": "models",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://deepmind.google/discover/blog/",
+        "tier": 1,
+        "feed": "https://deepmind.google/blog/rss.xml"
+      },
+      "originalTitle": "Gemini 4 Argon: our next era of frontier intelligence",
+      "originalUrl": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence",
+      "author": "Koray Kavukcuoglu",
+      "publishedAt": "2026-09-30T20:01:45.000Z",
+      "ingestedAt": "2026-12-30T15:21:56.289Z",
+      "readingMinutes": 11,
+      "wordCount": 2216,
+      "image": {
+        "src": "assets/illustrations/deepmind-b49099cd.svg",
+        "alt": "Minh họa cho bài: Gemini 4 Argon: kỷ nguyên trí tuệ tiên tiến tiếp theo của chúng tôi",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+      },
+      "illustration": {
+        "scene": "chat",
+        "label": "Trợ lý AI & hội thoại",
+        "keywords": [
+          "TRỢ LÝ AI",
+          "HỘI THOẠI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "deepmind-08aa8115",
+      "title": "Giới thiệu SynthID Bio",
+      "dek": "Bằng chứng khái niệm cho việc gắn thủy vân lên các protein do AI tạo ra mà vẫn bảo toàn chức năng sinh học.",
+      "category": "products",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://deepmind.google/discover/blog/",
+        "tier": 1,
+        "feed": "https://deepmind.google/blog/rss.xml"
+      },
+      "originalTitle": "Introducing SynthID Bio",
+      "originalUrl": "https://deepmind.google/blog/introducing-synthid-bio",
+      "author": "Pushmeet Kohli, David Stutz, Ali Cowen-Rivers and Jeremy Ratcliff",
+      "publishedAt": "2026-09-30T15:03:07.000Z",
+      "ingestedAt": "2026-12-30T15:21:56.289Z",
+      "readingMinutes": 10,
+      "wordCount": 2160,
+      "image": {
+        "src": "assets/illustrations/deepmind-08aa8115.svg",
+        "alt": "Minh họa cho bài: Giới thiệu SynthID Bio",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề an ninh mạng & quyền riêng tư."
+      },
+      "illustration": {
+        "scene": "security",
+        "label": "An ninh mạng & quyền riêng tư",
+        "keywords": [
+          "AN NINH MẠNG",
+          "BẢO MẬT"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-90249c2a",
+      "title": "Ngăn chặn chiến dịch chưng cất mô hình có tổ chức",
+      "dek": "Tìm hiểu cách OpenAI ngăn chặn một chiến dịch trích xuất nội dung suy luận được bảo vệ của mô hình và đang tăng cường phòng thủ trước chưng cất đối kháng.",
+      "category": "models",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "Disrupting a coordinated model-distillation campaign",
+      "originalUrl": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
+      "author": "",
+      "publishedAt": "2026-09-30T10:30:00.000Z",
+      "ingestedAt": "2026-12-30T15:21:56.289Z",
+      "readingMinutes": 7,
+      "wordCount": 1372,
+      "image": {
+        "src": "assets/illustrations/openai-90249c2a.svg",
+        "alt": "Minh họa cho bài: Ngăn chặn chiến dịch chưng cất mô hình có tổ chức",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề mô hình & nghiên cứu."
+      },
+      "illustration": {
+        "scene": "models",
+        "label": "Mô hình & nghiên cứu",
+        "keywords": [
+          "MÔ HÌNH AI",
+          "NGHIÊN CỨU"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-061338e6",
+      "title": "Giúp doanh nghiệp nhỏ đưa AI vào công việc",
+      "dek": "OpenAI hợp tác với America’s SBDC để mở rộng đào tạo AI thực hành và hỗ trợ địa phương cho doanh nghiệp nhỏ, cùng một báo cáo mới về cách các nhóm nhỏ đang dùng AI.",
+      "category": "society",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "Helping small businesses put AI to work",
+      "originalUrl": "https://openai.com/index/helping-small-businesses-put-ai-to-work",
+      "author": "",
+      "publishedAt": "2026-09-30T10:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:21:56.289Z",
+      "readingMinutes": 7,
+      "wordCount": 1458,
+      "image": {
+        "src": "assets/illustrations/openai-061338e6.svg",
+        "alt": "Minh họa cho bài: Giúp doanh nghiệp nhỏ đưa AI vào công việc",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề xã hội & con người."
+      },
+      "illustration": {
+        "scene": "society",
+        "label": "Xã hội & con người",
+        "keywords": [
+          "XÃ HỘI",
+          "CON NGƯỜI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "huggingface-74c2ff7e",
+      "title": "Open TTS Leaderboard: Đánh giá có thể mở rộng cho chuyển văn bản thành giọng nói đa ngôn ngữ và nhân bản giọng nói",
+      "dek": "Chúng tôi đang trên hành trình thúc đẩy và dân chủ hóa trí tuệ nhân tạo thông qua mã nguồn mở và khoa học mở.",
+      "category": "society",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face Blog",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://huggingface.co/blog",
+        "tier": 2,
+        "feed": "https://huggingface.co/blog/feed.xml"
+      },
+      "originalTitle": "Open TTS Leaderboard: Scalable Evaluation for Multilingual Text-to-Speech and Voice Cloning",
+      "originalUrl": "https://huggingface.co/blog/open-tts-leaderboard",
+      "author": "",
+      "publishedAt": "2026-09-30T00:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:21:56.289Z",
+      "readingMinutes": 8,
+      "wordCount": 1596,
+      "image": {
+        "src": "assets/illustrations/huggingface-74c2ff7e.svg",
+        "alt": "Minh họa cho bài: Open TTS Leaderboard: Đánh giá có thể mở rộng cho chuyển văn bản thành giọng nói đa ngôn ngữ và nhân bản giọng nói",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề nội dung số & sáng tạo."
+      },
+      "illustration": {
+        "scene": "media",
+        "label": "Nội dung số & sáng tạo",
+        "keywords": [
+          "SÁNG TẠO",
+          "HÌNH ẢNH"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-d6b9f5e6",
+      "title": "Giới thiệu GPT-6.1 Sol",
+      "dek": "Gặp gỡ GPT-6.1 Sol: trí tuệ gần bằng Astra cho lập trình, sử dụng máy tính và công việc chuyên môn với mức giá token đầu vào và đầu ra tiêu chuẩn bằng một phần năm của Astra.",
+      "category": "models",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "Introducing GPT-6.1 Sol",
+      "originalUrl": "https://openai.com/index/introducing-gpt-6-1-sol",
+      "author": "",
+      "publishedAt": "2026-09-29T17:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:21:56.289Z",
+      "readingMinutes": 7,
+      "wordCount": 1352,
+      "image": {
+        "src": "assets/illustrations/openai-d6b9f5e6.svg",
+        "alt": "Minh họa cho bài: Giới thiệu GPT-6.1 Sol",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+      },
+      "illustration": {
+        "scene": "chat",
+        "label": "Trợ lý AI & hội thoại",
+        "keywords": [
+          "TRỢ LÝ AI",
+          "HỘI THOẠI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
       "id": "huggingface-afa8c33f",
       "title": "Xác định đúng nguồn, không chỉ đúng sự thật: Xác minh nhận thức nguồn cho các tác nhân MCP",
       "dek": "Một bài đăng trên blog của Multiverse Computing trên Hugging Face",
@@ -1520,7 +1960,7 @@
     }
   ],
   "stats": {
-    "totalArticles": 27,
+    "totalArticles": 37,
     "totalSources": 28,
     "activeSources": 28,
     "languages": [
@@ -1540,7 +1980,7 @@
     "newArticlesLastRun": 4,
     "lastRunId": "run-20261227044110",
     "translationEngine": "Google Translate (miễn phí)",
-    "rawArticles": 930,
+    "rawArticles": 920,
     "totalItems": 957,
     "rawLanguages": [
       "de",
@@ -30079,324 +30519,14 @@
         "sourceLang": "en",
         "sourceLangName": "tiếng Anh"
       }
-    },
-    {
-      "id": "openai-882596cb",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Chatham scales its capital markets expertise with OpenAI",
-      "dek": "Chatham Financial uses Codex and GPT-5.6 to build technology and redesign workflows, cutting trade validation from 30 minutes to under 4.",
-      "category": "models",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/chatham-financial",
-      "publishedAt": "2026-10-02T00:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.501Z",
-      "readingMinutes": 1,
-      "wordCount": 21,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-b8087b88",
-      "untranslated": true,
-      "status": "raw",
-      "title": "The eternal complement",
-      "dek": "Advanced AI may matter most for the routine work behind breakthrough ideas. Explore why execution could shape the next economy and the pace of progress.",
-      "category": "society",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/the-eternal-complement",
-      "publishedAt": "2026-10-01T17:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.505Z",
-      "readingMinutes": 1,
-      "wordCount": 25,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-637d3dfa",
-      "untranslated": true,
-      "status": "raw",
-      "title": "How Albertsons Companies is reimagining retail from the inside out",
-      "dek": "Albertsons Cos. is using ChatGPT Enterprise and the OpenAI API to help teams work faster and make grocery shopping easier for millions of customers.",
-      "category": "products",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/albertsons-reimagining-retail",
-      "publishedAt": "2026-10-01T16:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.509Z",
-      "readingMinutes": 1,
-      "wordCount": 24,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-2167384f",
-      "untranslated": true,
-      "status": "raw",
-      "title": "The Den frees up 10-15 hours a week to grow with ChatGPT Work",
-      "dek": "As it opens a new location, the social club prepares grant applications in 2 hours instead of 3 days and liquor-license materials in 3 hours instead of 4 days.",
-      "category": "society",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/the-den-family-social",
-      "publishedAt": "2026-10-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.514Z",
-      "readingMinutes": 1,
-      "wordCount": 29,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "deepmind-b49099cd",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Gemini 4 Argon: our next era of frontier intelligence",
-      "dek": "",
-      "category": "models",
-      "source": {
-        "id": "deepmind",
-        "name": "Google DeepMind",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence",
-      "publishedAt": "2026-09-30T20:01:45.000Z",
-      "ingestedAt": "2026-12-28T14:12:17.352Z",
-      "readingMinutes": 1,
-      "wordCount": 0,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "none",
-      "hasBody": false,
-      "hasSummary": false,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "deepmind-08aa8115",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Introducing SynthID Bio",
-      "dek": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
-      "category": "products",
-      "source": {
-        "id": "deepmind",
-        "name": "Google DeepMind",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://deepmind.google/blog/introducing-synthid-bio",
-      "publishedAt": "2026-09-30T15:03:07.000Z",
-      "ingestedAt": "2026-12-28T14:12:17.354Z",
-      "readingMinutes": 1,
-      "wordCount": 11,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-90249c2a",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Disrupting a coordinated model-distillation campaign",
-      "dek": "Learn how OpenAI disrupted a campaign to extract protected model reasoning and is strengthening defenses against adversarial distillation.",
-      "category": "models",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
-      "publishedAt": "2026-09-30T10:30:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.518Z",
-      "readingMinutes": 1,
-      "wordCount": 18,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-061338e6",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Helping small businesses put AI to work",
-      "dek": "OpenAI is partnering with America’s SBDC to expand hands-on AI training and local support for small businesses, alongside a new report on how small teams are using AI.",
-      "category": "society",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/helping-small-businesses-put-ai-to-work",
-      "publishedAt": "2026-09-30T10:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.522Z",
-      "readingMinutes": 1,
-      "wordCount": 28,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "huggingface-74c2ff7e",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Open TTS Leaderboard: Scalable Evaluation for Multilingual Text-to-Speech and Voice Cloning",
-      "dek": "",
-      "category": "society",
-      "source": {
-        "id": "huggingface",
-        "name": "Hugging Face Blog",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://huggingface.co/blog/open-tts-leaderboard",
-      "publishedAt": "2026-09-30T00:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:12:17.356Z",
-      "readingMinutes": 1,
-      "wordCount": 0,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "none",
-      "hasBody": false,
-      "hasSummary": false,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-d6b9f5e6",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Introducing GPT-6.1 Sol",
-      "dek": "Meet GPT-6.1 Sol: near-Astra intelligence for coding, computer use, and professional work at one-fifth of Astra’s standard API input and output token prices.",
-      "category": "models",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/introducing-gpt-6-1-sol",
-      "publishedAt": "2026-09-29T17:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.526Z",
-      "readingMinutes": 1,
-      "wordCount": 23,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
     }
   ],
   "raw": {
     "windowDays": 90,
     "cutoff": "2026-09-27T17:00:00.000Z",
-    "from": "2026-09-29T17:00:00.000Z",
+    "from": "2026-10-02T04:01:31.000Z",
     "to": "2026-12-30T14:48:19.000Z",
-    "count": 930,
+    "count": 920,
     "languages": [
       "de",
       "en",
@@ -30413,9 +30543,9 @@
       "us"
     ],
     "sources": 28,
-    "withBody": 792,
+    "withBody": 784,
     "summaryOnly": 31,
-    "noContent": 107,
+    "noContent": 105,
     "untranslated": true,
     "disclaimer": "Toàn bộ bài trong kho gốc được lưu nguyên văn, chưa qua dịch máy.",
     "backfilledAt": "2026-12-30T14:50:00.480Z",
@@ -30467,8 +30597,8 @@
       "kr",
       "us"
     ],
-    "translatedCount": 14,
-    "lastTranslatedAt": "2026-12-30T15:12:36.917Z",
+    "translatedCount": 24,
+    "lastTranslatedAt": "2026-12-30T15:21:56.289Z",
     "errorCount": 0
   },
   "errorArticles": []

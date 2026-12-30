@@ -1,9 +1,7 @@
 {
   "id": "openai-882596cb",
-  "untranslated": true,
-  "status": "raw",
-  "title": "Chatham scales its capital markets expertise with OpenAI",
-  "dek": "Chatham Financial uses Codex and GPT-5.6 to build technology and redesign workflows, cutting trade validation from 30 minutes to under 4.",
+  "title": "Chatham mở rộng chuyên môn thị trường vốn cùng OpenAI",
+  "dek": "Chatham Financial sử dụng Codex và GPT-5.6 để xây dựng công nghệ và thiết kế lại quy trình, rút ngắn xác thực giao dịch từ 30 phút xuống dưới 4 phút.",
   "category": "models",
   "source": {
     "id": "openai",
@@ -18,34 +16,49 @@
   "originalTitle": "Chatham scales its capital markets expertise with OpenAI",
   "originalUrl": "https://openai.com/index/chatham-financial",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-10-02T00:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.501Z",
-  "readingMinutes": 1,
-  "wordCount": 21,
-  "sourceWordCount": 21,
-  "bodyHtml": "<p>Chatham Financial uses Codex and GPT-5.6 to build technology and redesign workflows, cutting trade validation from 30 minutes to under 4.</p>",
-  "summary": "Chatham Financial uses Codex and GPT-5.6 to build technology and redesign workflows, cutting trade validation from 30 minutes to under 4.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:21:56.289Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.501Z",
+  "readingMinutes": 6,
+  "wordCount": 1302,
+  "sourceWordCount": 788,
+  "image": {
+    "src": "assets/illustrations/openai-882596cb.svg",
+    "alt": "Minh họa cho bài: Chatham mở rộng chuyên môn thị trường vốn cùng OpenAI",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+  },
+  "illustration": {
+    "scene": "chat",
+    "label": "Trợ lý AI & hội thoại",
+    "keywords": [
+      "TRỢ LÝ AI",
+      "HỘI THOẠI"
+    ]
+  },
+  "bodyHtml": "<div><div><p><a href=\"https://cf.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>Chatham Financial</span>⁠<span>(mở trong cửa sổ mới)</span></a><span> tư vấn cho khách hàng về các quyết định thị trường vốn phức tạp, nơi tính chính xác và khả năng kiểm toán là tối quan trọng. Khi năng lực AI tiến bộ, công ty nhận thấy cơ hội biến các quy trình đã được kiểm chứng thành những quy trình và phần mềm có quản trị, có thể lặp lại, giảm thời gian dành cho việc thực thi thường ngày để các chuyên gia của mình tập trung hơn vào nhu cầu của khách hàng.</span></p><p><span>Ngày nay, Chatham dùng Codex để xây dựng các công cụ nội bộ và hướng tới khách hàng, và dùng GPT‑5.6 để vận hành các tính năng AI. Công việc này trải rộng từ các ứng dụng do nhân viên xây dựng, hệ điều hành thị trường vốn thế hệ mới Chatham Onyx, đến dịch vụ tư vấn tái thiết kế quy trình Process Zero của công ty, vốn đã rút ngắn việc xác thực giao dịch từ 30 phút xuống dưới 4 phút.</span></p><div><blockquote>“Chúng tôi không tiếp cận AI đơn giản như một cách nhanh hơn để chạy mọi quy trình. Với OpenAI, chúng tôi có thể bắt đầu từ kết quả chúng tôi muốn, xác định nơi phán đoán con người quan trọng và thiết kế cách tốt nhất để đạt được kết quả đó bằng những năng lực hiện có.”</blockquote><p>—Matt Henry, Giám đốc điều hành, Chatham Financial</p></div><p><span>Thông qua Process Zero, Chatham tái thiết kế các quy trình xoay quanh kết quả. Với mỗi quy trình, công ty xác định đầu vào và bằng chứng tối thiểu cần thiết, xác định nơi phán đoán con người là thiết yếu và quyết định cách AI cùng các công cụ do AI xây dựng nên hỗ trợ công việc.</span></p><p><span>Xác thực giao dịch là một ví dụ ban đầu. Đội Kiểm soát và Toàn vẹn Dữ liệu của Chatham bảo vệ tính chính xác của dữ liệu giao dịch bằng cách xác thực rằng mỗi bản ghi hệ thống phản ánh đúng những gì khách hàng đã ủy quyền và những gì đã được thực hiện.</span></p><p><span>Sử dụng Codex, Chatham đã phát triển một ứng dụng xác thực giao dịch thu thập bằng chứng hỗ trợ giao dịch, so sánh các điều khoản chính và gắn cờ những điểm khác biệt để xem xét. Chatham đang so sánh kết quả của ứng dụng với kết quả từ những người rà soát có kinh nghiệm.</span></p><div><blockquote>“Trong đo lường ban đầu, ứng dụng đã giảm thời gian rà soát từ khoảng 30 phút xuống dưới 4 phút. Quan trọng không kém, chúng tôi đang xác thực hiệu năng của nó trên các giao dịch thực tế và với những người rà soát có kinh nghiệm trước khi mở rộng tự động hóa. Cuối cùng, chúng tôi sẽ có thể tạo ra kết quả dễ kiểm toán hơn, chính xác hơn và nhanh hơn.”</blockquote><p>—Alex Nordlinger, Đồng trưởng thực hành Tư vấn AI của Chatham</p></div><p><span>Chatham dự định mở rộng ứng dụng sang các loại giao dịch bổ sung và tự động hóa thêm quy trình trong khi vẫn duy trì các kiểm soát phù hợp và sự giám sát chuyên môn.</span></p><p><span>Công việc AI hướng tới khách hàng của Chatham bắt nguồn từ kinh nghiệm vận hành của chính công ty. Nhân viên Chatham dùng ChatGPT và Codex trong nghiên cứu, phân tích, soạn thảo, phát triển phần mềm và các hoạt động hằng ngày khác. AI đã trở thành một công cụ thực tiễn được áp dụng rộng rãi trong toàn công ty.</span></p><p><span>Nhân viên cũng đã trở thành những người xây dựng thông qua Chatham Vibes, một nền tảng nội bộ để tạo các ứng dụng phù hợp với công việc của họ. Nhân viên xây dựng với nhiều mô hình khác nhau, và các tính năng AI bên trong ứng dụng Vibes chạy trên GPT‑5.6 Terra theo mặc định, với GPT‑5.6 Sol là tùy chọn nâng cấp dựa trên cấu hình của từng ứng dụng.</span></p><p><span>Những ứng dụng này ngày càng hỗ trợ các quy trình hướng tới khách hàng. Một ứng dụng giúp các nhóm rà soát các giao dịch sắp đáo hạn và chuẩn bị sổ tính giá cùng thư từ gửi khách hàng. Những ứng dụng khác hỗ trợ các quy trình như tạo bảng lãi suất trái phiếu, chuẩn bị bảng điều khiển phòng ngừa rủi ro và rà soát xác nhận giao dịch. Các chuyên gia của Chatham mang đến bối cảnh thị trường, sự hiểu biết về khách hàng và phán đoán để đánh giá công việc, tinh chỉnh khi cần và quyết định điều gì đến tay khách hàng.</span></p><p><span>Chatham Onyx đưa tài sản, nợ và công cụ phái sinh vào một môi trường nơi khách hàng và cố vấn có thể làm việc từ dữ liệu được kết nối, có quản trị và sử dụng AI mà không mất khả năng truy xuất nguồn gốc ban đầu.</span></p><p><span>Chatham sử dụng Codex xuyên suốt vòng đời phát triển của Onyx. Các nhóm dùng nó để giúp lập kế hoạch, xây dựng, kiểm thử, tài liệu hóa và rà soát phần mềm, rút ngắn con đường từ ý tưởng đến một năng lực sản phẩm bền vững.</span></p><div><blockquote>“Codex đang giúp các nhóm của chúng tôi chuyển tầm nhìn sản phẩm thành những năng lực hoạt động được nhanh hơn, trong khi các tiêu chuẩn về tính chính xác, bảo mật và trách nhiệm giải trình của chúng tôi vẫn giữ nguyên.”</blockquote><p>—John DeGuenther, Giám đốc Công nghệ, Chatham Financial</p></div><p><span>Nền tảng Onyx sử dụng GPT‑5.6 Sol, GPT‑5.6 Terra, GPT‑5.4 và GPT‑4.1. Các tác vụ như phân tích đơn giản và kiểm thử phi sản xuất được định tuyến tới những mô hình tiết kiệm chi phí nhất, trong khi GPT‑5.6 được dùng cho các tác vụ phức tạp cần tối đa hóa độ chính xác và giá trị.</span></p><p><span>Một ví dụ là ChatFIN, công cụ tóm tắt các khuôn mẫu trong dữ liệu thị trường lịch sử, giúp người dùng hiểu danh mục đầu tư của họ, đồng thời định vị và liên kết tới các tài liệu pháp lý về các điều khoản nợ, phái sinh và thuê tài sản.</span></p><div><figure><div><p><img src=\"assets/originals/openai-882596cb/img-01.webp\" alt=\"Giao diện ChatFIN trên nền kết cấu tối, hiển thị các lời nhắc thông tin thị trường cho Chatham Financial.\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p></div></figure></div><p><span>Những năng lực này giúp khách hàng và cố vấn truy cập thông tin và hiểu biết, trong khi các cố vấn của Chatham mang đến chuyên môn chủ đề cần thiết để diễn giải thông tin đó và áp dụng cho từng khách hàng.</span></p><p><span>Chatham đang dùng OpenAI để thực hiện các so sánh có cấu trúc, tổ chức bằng chứng, xác định các ngoại lệ và giúp các nhóm khám phá thông tin hiệu quả hơn. Kết quả là các cố vấn có thể dành ít thời gian hơn để tập hợp thông tin và nhiều thời gian hơn để diễn giải, xử lý các trường hợp khó và tư vấn cho khách hàng.</span></p><p><span>Tiếp theo, Chatham dự định mở rộng xác thực giao dịch sang các sản phẩm bổ sung, tiếp tục tinh chỉnh các ứng dụng do nhân viên xây dựng và dùng Codex để giúp phát triển các năng lực mới cho Onyx.</span></p><div><blockquote>“Rào cản của chúng tôi chưa bao giờ là chuyên môn. Đó là số giờ các chuyên gia của chúng tôi phải bỏ ra để đi đến điểm có thể áp dụng chuyên môn đó. OpenAI đang giúp chúng tôi lấy lại những giờ đó, và càng tiến xa, các chuyên gia của chúng tôi càng có thể dành nhiều thời gian hơn để áp dụng phán đoán của mình ở nơi tạo ra giá trị lớn nhất cho khách hàng.”</blockquote><p>—Mike Noonan, Đồng Giám đốc Vận hành, Chatham Financial</p></div></div></div>",
   "tags": [
     "models",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-006-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 25,
+    "totalBlocks": 25,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:21:56.289Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
-    "localImages": 0,
-    "totalImages": 0
+    "source": "raw-feed",
+    "usedFeedContent": false,
+    "localImages": 1,
+    "totalImages": 1
   }
 }

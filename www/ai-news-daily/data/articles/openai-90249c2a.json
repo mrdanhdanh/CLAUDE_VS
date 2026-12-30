@@ -1,9 +1,7 @@
 {
   "id": "openai-90249c2a",
-  "untranslated": true,
-  "status": "raw",
-  "title": "Disrupting a coordinated model-distillation campaign",
-  "dek": "Learn how OpenAI disrupted a campaign to extract protected model reasoning and is strengthening defenses against adversarial distillation.",
+  "title": "Ngăn chặn chiến dịch chưng cất mô hình có tổ chức",
+  "dek": "Tìm hiểu cách OpenAI ngăn chặn một chiến dịch trích xuất nội dung suy luận được bảo vệ của mô hình và đang tăng cường phòng thủ trước chưng cất đối kháng.",
   "category": "models",
   "source": {
     "id": "openai",
@@ -18,33 +16,48 @@
   "originalTitle": "Disrupting a coordinated model-distillation campaign",
   "originalUrl": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-09-30T10:30:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.518Z",
-  "readingMinutes": 1,
-  "wordCount": 18,
-  "sourceWordCount": 18,
-  "bodyHtml": "<p>Learn how OpenAI disrupted a campaign to extract protected model reasoning and is strengthening defenses against adversarial distillation.</p>",
-  "summary": "Learn how OpenAI disrupted a campaign to extract protected model reasoning and is strengthening defenses against adversarial distillation.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:21:56.289Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.518Z",
+  "readingMinutes": 7,
+  "wordCount": 1372,
+  "sourceWordCount": 757,
+  "image": {
+    "src": "assets/illustrations/openai-90249c2a.svg",
+    "alt": "Minh họa cho bài: Ngăn chặn chiến dịch chưng cất mô hình có tổ chức",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề mô hình & nghiên cứu."
+  },
+  "illustration": {
+    "scene": "models",
+    "label": "Mô hình & nghiên cứu",
+    "keywords": [
+      "MÔ HÌNH AI",
+      "NGHIÊN CỨU"
+    ]
+  },
+  "bodyHtml": "<div><div><p><span>Gần đây, chúng tôi đã phát hiện và ngăn chặn một chiến dịch có tổ chức nhằm trích xuất nội dung suy luận được bảo vệ khỏi các mô hình của chúng tôi, với hoạt động sớm nhất được ghi nhận vào tuần đầu tiên của tháng 7. Hoạt động này phù hợp với mô hình chưng cất đối kháng (adversarial distillation): việc sử dụng đầu ra hoặc nội dung suy luận của một mô hình một cách có hệ thống và trái phép để giúp huấn luyện, tái tạo hoặc cải thiện một mô hình khác. Nội dung suy luận được bảo vệ là bản ghi nội bộ của mô hình về quá trình xử lý một tác vụ; trích xuất nó có thể tiết lộ thông tin bị giữ kín khỏi câu trả lời cuối cùng và giúp người khác tái tạo năng lực của mô hình.</span></p><p><span>Các đối tượng vận hành không phá được mã hóa của chúng tôi, không xâm nhập cơ sở dữ liệu và không truy cập trực tiếp vào các cuộc trò chuyện đã lưu của người dùng. Thay vào đó, họ thao túng các tương tác với mô hình để nội dung suy luận được bảo vệ có thể được tái tạo dưới dạng người yêu cầu nhìn thấy được, theo cách có tổ chức và quy mô lớn, vi phạm điều khoản sử dụng của chúng tôi. Thủ đoạn thao túng này không phải là lỗ hổng riêng của các mô hình OpenAI, và chúng tôi đã chia sẻ thông tin về nó với các đối tác trong ngành thông qua Frontier Model Forum nhằm củng cố khả năng phòng thủ tập thể trước chưng cất đối kháng.</span></p><p><span>Trước khi công bố, chúng tôi đã điều tra phạm vi và tác động tiềm tàng, triển khai các biện pháp giảm thiểu của riêng mình, đồng thời chia sẻ và lắng nghe phản hồi từ các nhà nghiên cứu và đối tác trong ngành để đảm bảo các biện pháp bảo vệ trước kiểu tấn công này đã được áp dụng. Công việc giảm thiểu và điều tra bổ sung vẫn đang tiếp tục. Chúng tôi tin rằng chia sẻ những gì đã học được sẽ giúp hệ sinh thái rộng lớn hơn củng cố khả năng phòng thủ của mình.</span></p><p><span>Chúng tôi đã thấy các đối tượng vận hành cố gắng trích xuất nội dung suy luận được bảo vệ bằng những cách mới lạ, bao gồm việc sao chép nội dung suy luận đã mã hóa từ một cuộc trò chuyện rồi yêu cầu một mô hình trong cuộc trò chuyện khác giải mã và chép lại nội dung suy luận ẩn đó.</span></p><p><a href=\"https://arxiv.org/abs/2608.09867\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>Các nhà nghiên cứu bảo mật độc lập</span></u>⁠<span>(mở trong cửa sổ mới)</span></a><span> cũng đã báo cho chúng tôi về các lỗ hổng liên quan đến việc chuyển đổi giữa các mô hình và nén gọn cuộc trò chuyện thông qua công bố có trách nhiệm. Chúng tôi đã điều tra phát hiện của họ và xác nhận rằng các đường tấn công họ chỉ ra là có thật. Công trình của họ giúp chúng tôi hiểu được nhóm tấn công rộng hơn và đẩy nhanh các biện pháp giảm thiểu.</span></p><p><span>Hoạt động bắt đầu vào ngày 1 tháng 7, ban đầu với khối lượng thấp cho đến khi chúng tôi ghi nhận các đợt tăng đột biến khối lượng cao vào ngày 24 và 25 tháng 7 với 16.000 yêu cầu</span><sup><span><a href=\"https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign#citation-bottom-1\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">1</a></span></sup><span> sử dụng một mẫu trích xuất liên quan từ hơn 4.000 người dùng. Điều tra thêm đã xác định hoạt động với mẫu lời nhắc tương tự trên một cụm hơn 15.000 người dùng, mà chúng tôi đã ngăn chặn hoàn toàn vào ngày 28 tháng 7.</span></p><p><span>Hoạt động đã diễn biến theo thời gian, càng khẳng định rằng chưng cất đối kháng là một thách thức bảo mật rộng hơn, đòi hỏi các biện pháp phòng thủ theo lớp, có khả năng thích ứng.</span></p><p><span>Chưa rõ liệu tất cả các đối tượng vận hành mà chúng tôi quan sát được trong khoảng thời gian liên quan có xuất phát từ một tác nhân duy nhất hay không. Tuy nhiên, chúng tôi quy một cụm hoạt động cốt lõi cho những cá nhân liên quan đến Moonshot AI, nhà phát triển của Kimi.</span></p><p><span>Chưng cất đối kháng mang lại rủi ro về an toàn và an ninh quốc gia. Nội dung suy luận bị trích xuất có thể được dùng để huấn luyện một mô hình khác mà không giữ lại các biện pháp bảo vệ áp dụng cho đầu ra hướng tới người dùng của mô hình gốc. Ở quy mô lớn, chưng cất cũng có thể đẩy nhanh việc chuyển giao các năng lực tiên tiến mà không cần đầu tư tương đương vào an toàn. Những lo ngại này càng tăng khi các mô hình có thêm năng lực trong các lĩnh vực sử dụng kép.</span></p><p><span>Rủi ro này không phải riêng của OpenAI. Như đã nêu ở trên, các kỹ thuật tương tự có thể ảnh hưởng đến các hệ thống AI tiên tiến khác, khiến đây trở thành thách thức bảo mật chung cần sự phối hợp trong toàn ngành.</span></p><p><span>Chúng tôi đã giảm thiểu chiến dịch chưng cất gần đây này thông qua sự kết hợp giữa thực thi quy định với tài khoản, các kiểm soát kỹ thuật và phối hợp với đối tác. Chúng tôi đã cấm hoặc hạn chế các tài khoản gian lận, tăng cường kiểm soát việc đăng ký và hạ tầng, đồng thời mở rộng giám sát các mạng lưới liên quan.</span></p><p><span>Chúng tôi cũng tăng cường bảo vệ nội dung suy luận ẩn trên tất cả người dùng, không gian làm việc, tổ chức và họ mô hình. Chúng tôi đã đóng một đường dẫn cho phép kẻ đã sở hữu nội dung suy luận đã mã hóa của người dùng khác phát lại nó và khôi phục nội dung, đồng thời bổ sung các kiểm tra để phát hiện và giữ lại đầu ra truyền theo luồng có thể làm lộ nội dung suy luận. Khi hoạt động liên quan chuyển qua các dịch vụ của bên thứ ba, chúng tôi đã phối hợp với các nhà cung cấp đó để xác định và chặn các tài khoản liên quan.</span></p><p><span>Cuối cùng, chúng tôi đã chia sẻ các phát hiện liên quan qua Frontier Model Forum và các kênh chia sẻ thông tin phù hợp của chính phủ để các nhà phát triển mô hình tiên tiến khác và đối tác khu vực công có thể tìm kiếm hoạt động tương tự và củng cố khả năng phòng thủ của họ. Các hệ thống hỗ trợ các tạo phẩm suy luận có thể di chuyển hoặc phát lại được có thể đối mặt với rủi ro liên quan.</span></p><p><span>Chúng tôi dự kiến các nỗ lực chưng cất đối kháng sẽ ngày càng tinh vi hơn khi các mô hình tiên tiến được cải thiện và khi các tác nhân tìm cách rẻ hơn để bắt chước năng lực của chúng. Phòng thủ trước hoạt động này đòi hỏi các kiểm soát theo lớp và sự thích ứng liên tục.</span></p><p><span>Công việc này chưa kết thúc. Các triển khai do đối tác lưu trữ cần được bảo vệ như dịch vụ của bên thứ nhất, và các cuộc tấn công qua đầu ra của công cụ đòi hỏi các biện pháp bảo vệ xem xét nhiều hơn chỉ văn bản hiển thị thông thường. Chúng tôi đang tiếp tục cải thiện hàng rào bảo vệ công cụ, phạm vi của bộ phân loại, khả năng từ chối của mô hình và lan tỏa các kiểm soát liên quan tới các đối tác đám mây.</span></p><p><span>Phản ứng của chúng tôi sẽ tiếp tục tập trung vào ba lĩnh vực: các biện pháp bảo vệ kỹ thuật mạnh hơn trước trích xuất, phát hiện và thực thi tốt hơn trước các chiến dịch có tổ chức, và chia sẻ thông tin tình báo về mối đe dọa sâu hơn giữa ngành và chính phủ.</span></p></div></div>",
   "tags": [
     "models",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-006-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 16,
+    "totalBlocks": 16,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:21:56.289Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
     "totalImages": 0
   }

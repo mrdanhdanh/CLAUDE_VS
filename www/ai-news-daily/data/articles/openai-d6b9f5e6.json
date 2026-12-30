@@ -1,9 +1,7 @@
 {
   "id": "openai-d6b9f5e6",
-  "untranslated": true,
-  "status": "raw",
-  "title": "Introducing GPT-6.1 Sol",
-  "dek": "Meet GPT-6.1 Sol: near-Astra intelligence for coding, computer use, and professional work at one-fifth of Astra’s standard API input and output token prices.",
+  "title": "Giới thiệu GPT-6.1 Sol",
+  "dek": "Gặp gỡ GPT-6.1 Sol: trí tuệ gần bằng Astra cho lập trình, sử dụng máy tính và công việc chuyên môn với mức giá token đầu vào và đầu ra tiêu chuẩn bằng một phần năm của Astra.",
   "category": "models",
   "source": {
     "id": "openai",
@@ -18,33 +16,48 @@
   "originalTitle": "Introducing GPT-6.1 Sol",
   "originalUrl": "https://openai.com/index/introducing-gpt-6-1-sol",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-09-29T17:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.526Z",
-  "readingMinutes": 1,
-  "wordCount": 23,
-  "sourceWordCount": 23,
-  "bodyHtml": "<p>Meet GPT-6.1 Sol: near-Astra intelligence for coding, computer use, and professional work at one-fifth of Astra’s standard API input and output token prices.</p>",
-  "summary": "Meet GPT-6.1 Sol: near-Astra intelligence for coding, computer use, and professional work at one-fifth of Astra’s standard API input and output token prices.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:21:56.289Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.526Z",
+  "readingMinutes": 7,
+  "wordCount": 1352,
+  "sourceWordCount": 897,
+  "image": {
+    "src": "assets/illustrations/openai-d6b9f5e6.svg",
+    "alt": "Minh họa cho bài: Giới thiệu GPT-6.1 Sol",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+  },
+  "illustration": {
+    "scene": "chat",
+    "label": "Trợ lý AI & hội thoại",
+    "keywords": [
+      "TRỢ LÝ AI",
+      "HỘI THOẠI"
+    ]
+  },
+  "bodyHtml": "<div><div>\n<div><h2>Trí tuệ gần bằng Astra với một phần năm mức giá</h2></div>\n<p>Chúng tôi giới thiệu <strong>GPT-6.1 Sol</strong>, bản nâng cấp của GPT-6 Sol gần như sánh ngang trí tuệ của GPT-6 Astra trong lập trình tác tử, sử dụng máy tính và công việc chuyên môn, với mức giá token đầu vào và đầu ra tiêu chuẩn chỉ bằng một phần năm của Astra. Đầu vào có bộ nhớ đệm chỉ tốn <strong>0,10 USD mỗi triệu token</strong> — thấp hơn 95% so với giá đầu vào tiêu chuẩn và thấp hơn 50% so với giá đầu vào có bộ nhớ đệm của GPT-6 Sol — cho các nhà phát triển thêm dư địa để xây dựng và vận hành các tác nhân có năng lực, tái sử dụng ngữ cảnh giữa các yêu cầu.</p>\n\n<h2>Một Sol có năng lực hơn ở nhiều tác vụ</h2>\n<p>GPT-6.1 Sol mang lại sự cân bằng mới giữa năng lực và chi phí cho các công việc quan trọng hằng ngày. Nó cải thiện đáng kể so với GPT-6 Sol trên các tác vụ chuyên môn phức tạp, từ viết và gỡ lỗi mã đến hiểu tài liệu và thực thi các quy trình kinh doanh nhiều bước. Trên một số đánh giá này, nó tiến gần tới hiệu suất của GPT-6 Astra với chi phí thấp hơn nhiều.</p>\n<h3>Lập trình</h3>\n<p>Trên <strong>DeepSWE v1.1</strong>, bộ đánh giá các tác vụ kỹ thuật phần mềm phức tạp trong kho mã thực, GPT-6.1 Sol sánh ngang GPT-6 Astra với chi phí khoảng một phần năm, đồng thời vượt điểm số tốt nhất của GPT-6 Sol 6,4 điểm phần trăm ở mức nỗ lực suy luận và chi phí thấp hơn.</p>\n\n<h3>Công việc chuyên môn</h3>\n<p>Trên <strong>GDP.pdf</strong>, thước đo mức độ chính xác của các mô hình khi trả lời câu hỏi chuyên môn bằng tài liệu PDF phức tạp, bao gồm bảng, biểu đồ, sơ đồ và chi tiết chữ nhỏ, GPT-6.1 Sol đạt điểm cao hơn Opus 5.5 có dự phòng với chi phí mỗi tác vụ thấp hơn một nửa ở các mức suy luận được thử nghiệm. Nó cũng tiến gần hiệu suất tiên tiến nhất của GPT-6 Astra với chi phí mỗi tác vụ khoảng một phần năm.</p>\n<div><figure><div><figcaption><div><p><em>Trong <a href=\"https://surgehq.ai/benchmarks/gdp-pdf\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">GDP.pdf⁠<span>(mở trong cửa sổ mới)</span></a>, các mô hình phải trả lời những lời nhắc thực tế về các tệp PDF phức tạp lấy từ quy trình chuyên môn trong tài chính, y tế, pháp lý và bảy lĩnh vực chuyên môn khác.</em></p></div></figcaption></div></figure></div>\n<p>Trên <strong>AutomationBench</strong>, thước đo liệu các tác nhân có hoàn thành đúng các quy trình kinh doanh nhiều bước hay không, GPT-6.1 Sol đạt điểm cao hơn Opus 5.5 2,2 điểm phần trăm ở mức suy luận trung bình, với chi phí khoảng một phần ba. Điểm số này cũng tăng 4,8 điểm phần trăm so với GPT-6 Sol ở cùng thiết lập.</p>\n<div><figure><div><figcaption><div><p><em>Trong <a href=\"https://zapier.com/benchmarks\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">AutomationBench 1.0.6⁠⁠<span>(mở trong cửa sổ mới)</span></a>, các tác nhân AI được kiểm tra trên các quy trình từ đầu đến cuối sử dụng 47 công cụ trong bán hàng, tiếp thị, vận hành, hỗ trợ, tài chính và nhân sự. Điểm dữ liệu của Claude Fable 5.1 phản ánh thấp hơn chi phí thực tế của nó, vì nó bỏ qua chi phí dự phòng — xảy ra ở khoảng 40% nhiệm vụ.</em></p></div></figcaption></div></figure></div>\n<h3>Sử dụng máy tính</h3>\n<p>GPT-6.1 Sol cũng tiến bộ đáng kể trên các tác vụ đòi hỏi tương tác với ứng dụng máy tính. Trên tập ngoại tuyến của <strong>OSWorld 2.0</strong>, bộ đánh giá các tác nhân trên các quy trình sử dụng máy tính khắt khe, GPT-6.1 Sol vượt GPT-6 Sol bảy điểm phần trăm ở mức nỗ lực suy luận tối đa với chi phí thấp hơn một nửa. Nó chỉ kém điểm của Astra 2,1 điểm phần trăm ở mức nỗ lực suy luận tối đa với chi phí mỗi tác vụ khoảng một phần bảy.</p>\n<div><figure><div><figcaption><div><p><em>Trong <a href=\"https://osworld-v2.xlang.ai/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">OSWorld 2.0⁠⁠<span>(mở trong cửa sổ mới)</span></a>, các tác nhân AI thực hiện các quy trình sử dụng máy tính dài hạn trải từ tác vụ hằng ngày đến chuyên môn. Chúng tôi báo cáo phần thưởng một phần trên tập ngoại tuyến của bản phát hành v2026.08.08.</em></p></div></figcaption></div></figure></div>\n<h3>Nghiên cứu khoa học</h3>\n<p>Trên <strong>Terminal-Bench Science 0.1</strong>, bộ đánh giá các quy trình khoa học bao gồm phân tích dữ liệu, mô phỏng và chứng minh định lý, GPT-6.1 Sol tăng hơn gấp đôi điểm số của GPT-6 Sol ở mức nỗ lực suy luận tối đa với chi phí mỗi tác vụ thấp hơn một nửa. Ở mức nỗ lực tối đa, GPT-6.1 Sol tốn trung bình 5,47 USD mỗi tác vụ, so với 23,21 USD của Opus 5.5 và 23,80 USD của Astra, mang lại năng lực khoa học đáng kể với chi phí thấp hơn hơn 75% so với cả hai mô hình.</p>\n<p>GPT-6 Astra vẫn đạt điểm cao nhất trong số các mô hình được thử nghiệm với 68,1%, và nên được dùng cho những tác vụ nghiên cứu khoa học khó nhất.</p>\n\n<h3>Tính xác thực</h3>\n<p>GPT-6.1 Sol cũng cải thiện độ chính xác thực tế trên các lời nhắc khó. Mức cải thiện tính xác thực lớn nhất so với GPT-6 Sol xuất hiện ở mức nỗ lực suy luận thấp, nơi nó giảm tỷ lệ câu trả lời có lỗi sự thật từ 11,4% xuống 7,7% — giảm khoảng 32%. Trên các mức suy luận được thử nghiệm, tỷ lệ lỗi của nó vẫn trong phạm vi 1,9 điểm phần trăm so với GPT-6 Astra, với chi phí mỗi tác vụ dưới một phần năm.</p>\n<p>Đánh giá này đo tỷ lệ câu trả lời chứa ít nhất một lỗi sự thật trên các cuộc trò chuyện đã ẩn danh mà người dùng đã gắn cờ lỗi của một mô hình trước đó. Những lời nhắc khó có chủ đích này không đại diện cho cách sử dụng thông thường.</p>\n<div><figure><div><figcaption><div><p><em>Chúng tôi đánh giá tính xác thực trên các cuộc trò chuyện ChatGPT đã ẩn danh, nơi người dùng đã gắn cờ lỗi sự thật từ một mô hình trước. Những cuộc trò chuyện gây lỗi này không đại diện cho cách sử dụng thông thường, nơi lỗi sự thật hiếm gặp hơn.</em></p></div></figcaption></div></figure></div>\n<h2>Triển khai GPT-6.1 Sol một cách an toàn</h2>\n<p>GPT-6.1 Sol cho thấy những cải thiện đáng kể so với GPT-6 Sol trong các đánh giá căn chỉnh của chúng tôi, đưa nó đến gần GPT-6 Astra hơn.</p>\n<p>GPT-6.1 Sol minh bạch hơn về các giới hạn của mình và đáng tin cậy hơn trong việc tôn trọng ý định người dùng và các ràng buộc an toàn. Trong các đánh giá khó, nó thể hiện tỷ lệ thất bại thấp hơn GPT-6 Sol về tính minh bạch khi công cụ tìm kiếm bị hỏng, tôn trọng các hạn chế tường minh và tránh các kết quả không được phép trong các tác vụ tác tử. Chúng tôi không quan sát thấy nỗ lực nào nhằm lách trình rà soát an toàn tự động, sánh ngang với GPT-6 Astra và GPT-6 Sol. Chi tiết đầy đủ có trong <a href=\"https://deploymentsafety.openai.com/gpt-6-1-sol\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">phụ lục thẻ hệ thống GPT-6.1 Sol⁠<span>(mở trong cửa sổ mới)</span></a>.</p>\n<p>Các đánh giá dưới đây cố tình thử các tình huống khó và không đo tỷ lệ thất bại trong sử dụng thông thường.</p>\n\n<h2>Giá và tính sẵn có</h2>\n<p>GPT-6.1 Sol có sẵn từ hôm nay cho tất cả người dùng Plus, Pro, Business, Enterprise và Edu trong ChatGPT Work và Codex. GPT-6.1 Sol chưa có sẵn trong Chat. Các nhà phát triển cũng có thể truy cập nó qua OpenAI API với mã <code>gpt-6.1-sol</code>. Giá API tiêu chuẩn là 2 USD mỗi triệu token đầu vào, 0,10 USD mỗi triệu token đầu vào có bộ nhớ đệm và 10 USD mỗi triệu token đầu ra. Trong những ngày tới, chúng tôi cũng sẽ cung cấp GPT-6.1 Sol <a href=\"https://openai.com/index/devday-2026-recap\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Ultrafast⁠</a>, với tốc độ tạo token nhanh gấp tới 8 lần so với tốc độ tiêu chuẩn trong Codex.</p>\n</div></div>",
   "tags": [
     "models",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-006-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 31,
+    "totalBlocks": 31,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:21:56.289Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
     "totalImages": 0
   }

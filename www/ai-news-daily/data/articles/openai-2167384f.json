@@ -1,9 +1,7 @@
 {
   "id": "openai-2167384f",
-  "untranslated": true,
-  "status": "raw",
-  "title": "The Den frees up 10-15 hours a week to grow with ChatGPT Work",
-  "dek": "As it opens a new location, the social club prepares grant applications in 2 hours instead of 3 days and liquor-license materials in 3 hours instead of 4 days.",
+  "title": "The Den tiết kiệm 10-15 giờ mỗi tuần để phát triển cùng ChatGPT Work",
+  "dek": "Khi khai trương địa điểm mới, câu lạc bộ xã hội chuẩn bị hồ sơ xin tài trợ trong 2 giờ thay vì 3 ngày và hồ sơ giấy phép bán rượu trong 3 giờ thay vì 4 ngày.",
   "category": "society",
   "source": {
     "id": "openai",
@@ -18,34 +16,49 @@
   "originalTitle": "The Den frees up 10-15 hours a week to grow with ChatGPT Work",
   "originalUrl": "https://openai.com/index/the-den-family-social",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-10-01T00:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.514Z",
-  "readingMinutes": 1,
-  "wordCount": 29,
-  "sourceWordCount": 29,
-  "bodyHtml": "<p>As it opens a new location, the social club prepares grant applications in 2 hours instead of 3 days and liquor-license materials in 3 hours instead of 4 days.</p>",
-  "summary": "As it opens a new location, the social club prepares grant applications in 2 hours instead of 3 days and liquor-license materials in 3 hours instead of 4 days.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:21:56.289Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.514Z",
+  "readingMinutes": 5,
+  "wordCount": 921,
+  "sourceWordCount": 613,
+  "image": {
+    "src": "assets/illustrations/openai-2167384f.svg",
+    "alt": "Minh họa cho bài: The Den tiết kiệm 10-15 giờ mỗi tuần để phát triển cùng ChatGPT Work",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề xã hội & con người."
+  },
+  "illustration": {
+    "scene": "society",
+    "label": "Xã hội & con người",
+    "keywords": [
+      "XÃ HỘI",
+      "CON NGƯỜI"
+    ]
+  },
+  "bodyHtml": "<div><div><p><a href=\"https://www.thedendenver.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>The Den Family Social</span>⁠<span>(mở trong cửa sổ mới)</span></a><span> là một câu lạc bộ xã hội tại Denver kết hợp không gian hiếu khách, cộng đồng, công việc và vui chơi để mang đến cho các bậc cha mẹ một nơi mà họ có thể cảm thấy là chính mình và con cái họ cũng được chào đón. Doanh nghiệp này nảy nở từ chính bước chuyển của người sáng lập Chandler Lipe sang làm cha mẹ và niềm tin của cô rằng các bậc cha mẹ xứng đáng có những không gian cao cấp, truyền cảm hứng được xây dựng với sự quan tâm đến sức khỏe tinh thần của họ.</span></p><p><span>Khi The Den khởi công và chuẩn bị khai trương địa điểm thứ hai, Chandler đã chuyển sang dùng ChatGPT Work để giúp quản lý khối lượng công việc hành chính ngày càng tăng. Nhóm nhỏ của cô giờ tiết kiệm 10-15 giờ mỗi tuần và chuẩn bị hồ sơ cấp phép và xin tài trợ trong vài giờ thay vì vài ngày, cho họ thêm năng lực để phát triển trong khi vẫn tập trung vào các gia đình mà họ phục vụ.</span></p><div><blockquote>“ChatGPT Work cho phép chúng tôi xây dựng công ty mà chúng tôi cần trước khi có quy mô hoặc nguồn lực của một công ty như vậy.”</blockquote><p>—Chandler Lipe, Nhà sáng lập kiêm Giám đốc điều hành, The Den</p></div><div><figure><div><p><img src=\"assets/originals/openai-2167384f/img-01.webp\" alt=\"Khách và nhân viên tại quầy cà phê bên trong The Den Family Social.\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p></div></figure></div><p><span>Để mở địa điểm thứ hai, nhóm The Den phải vận hành hóa kiến thức và bối cảnh của họ từ địa điểm đầu tiên. Sử dụng plugin Gmail, Slack và Google Drive, họ yêu cầu ChatGPT Work thu thập và phân tích thông tin trên toàn doanh nghiệp và đề xuất các bước tiếp theo.</span></p><p><span>Việc lập kế hoạch giờ được tổ chức tốt hơn, có thể lặp lại và nhanh hơn, trong khi nhóm vẫn xem xét đầu ra của ChatGPT Work để đảm bảo tính chính xác và đưa ra quyết định cuối cùng.</span></p><p><span>Một ví dụ là đơn xin giấy phép bán rượu thứ hai của The Den. Khi một suất phiên điều trần trước đó bỗng trở nên trống, The Den đã dùng ChatGPT Work để nhanh chóng tập hợp tài liệu, xác định những gì còn thiếu và chuyển đổi tệp sang các định dạng được yêu cầu.</span></p><div><blockquote>“Công việc mà trước đây sẽ mất bốn ngày tìm kiếm, sắp xếp, định dạng và lắp ghép đã được rút gọn còn ba giờ để cả nhóm xem xét và hoàn thiện với ChatGPT Work.”</blockquote><p>—Chandler Lipe, Nhà sáng lập kiêm Giám đốc điều hành, The Den</p></div><p><span>The Den dùng cùng quy trình đó để ứng phó với các cơ hội tài trợ gấp về thời gian. Việc xin tài trợ giờ chỉ mất hai giờ, giảm từ ba ngày, và điều đó có nghĩa là thêm nhiều cơ hội để hỗ trợ sự phát triển của The Den.</span></p><p><span>Các lãnh đạo của The Den cũng dùng ChatGPT để suy nghĩ thấu đáo các câu hỏi và phát triển đề xuất trước khi đưa vấn đề ra với cả nhóm. Chandler ước tính điều này giúp cô tiết kiệm khoảng 7 giờ các cuộc trao đổi khám phá mỗi tuần để cô có thể tập trung vào việc ra quyết định.</span></p><p><span>Ví dụ, Brooke, Trưởng bộ phận Chương trình và Đối tác của The Den, muốn có cách tiếp cận nhất quán hơn với quan hệ đối tác khi doanh nghiệp phát triển. Cô đã trao đổi vấn đề với ChatGPT, chia sẻ những gì cô biết về loại đối tác nào hiệu quả, loại nào không và vì sao. Kết quả là một cấu trúc đối tác đề xuất để đội lãnh đạo xem xét.</span></p><p><span>The Den mở rộng cách tiếp cận này sang phân tích tài chính và lập kế hoạch vận hành. Maia, Tổng giám đốc, đã thu thập báo cáo tài chính từ kế toán cùng dữ liệu bán hàng và hàng tồn kho từ hệ thống điểm bán hàng. Sau đó, cô dùng ChatGPT để sắp xếp thông tin đó thành một cái nhìn dễ nắm bắt về doanh nghiệp, giúp dự báo nhu cầu hàng tồn kho và quyết định cách mua hàng và hệ thống nên vận hành trên cả hai địa điểm dễ dàng hơn.</span></p><div><figure><div><p><img src=\"assets/originals/openai-2167384f/img-02.webp\" alt=\"Ảnh chân dung cả nhóm ngồi với người lớn và một đứa trẻ bên trong The Den Family Social.\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p></div></figure></div><p><span>Khi câu lạc bộ mở rộng, Chandler dành nhiều thời gian di chuyển giữa các địa điểm và các cuộc họp. Cô bắt đầu dùng ChatGPT Voice để biến thời gian di chuyển thành công việc hiệu quả: trao đổi về một email và để ChatGPT soạn thảo, ghi lại các việc cần theo dõi từ một cuộc họp, hoặc sắp xếp một ý tưởng khi nó còn mới. Sau đó, cô có thể xem xét công việc và gửi đi khi sẵn sàng, thay vì trở về bàn làm việc với một danh sách ngày càng dài những việc phải xử lý.</span></p><p><span>The Den cũng dự định khám phá Codex để xây dựng các hệ thống tùy chỉnh hơn, bao gồm ứng dụng dành cho thành viên để điểm danh và đăng ký lớp học, kết nối tốt hơn giữa các hệ thống điểm bán hàng, và cảnh báo Slack kết nối nhóm giữa các địa điểm.</span></p><p><span>Tất cả công việc này quay về lý do Chandler sáng lập The Den: mang đến cho các bậc cha mẹ một nơi để cảm thấy là chính mình, với con cái họ được chào đón bên cạnh.</span></p><div><figure><div><p><img src=\"assets/originals/openai-2167384f/img-03.webp\" alt=\"Bức tường tranh có khung và khu vui chơi trẻ em bên trong The Den Family Social.\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p></div></figure></div></div></div>",
   "tags": [
     "society",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-006-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 19,
+    "totalBlocks": 19,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:21:56.289Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
-    "localImages": 0,
-    "totalImages": 0
+    "source": "raw-feed",
+    "usedFeedContent": false,
+    "localImages": 3,
+    "totalImages": 3
   }
 }

@@ -1,9 +1,7 @@
 {
   "id": "openai-061338e6",
-  "untranslated": true,
-  "status": "raw",
-  "title": "Helping small businesses put AI to work",
-  "dek": "OpenAI is partnering with America’s SBDC to expand hands-on AI training and local support for small businesses, alongside a new report on how small teams are using AI.",
+  "title": "Giúp doanh nghiệp nhỏ đưa AI vào công việc",
+  "dek": "OpenAI hợp tác với America’s SBDC để mở rộng đào tạo AI thực hành và hỗ trợ địa phương cho doanh nghiệp nhỏ, cùng một báo cáo mới về cách các nhóm nhỏ đang dùng AI.",
   "category": "society",
   "source": {
     "id": "openai",
@@ -18,33 +16,48 @@
   "originalTitle": "Helping small businesses put AI to work",
   "originalUrl": "https://openai.com/index/helping-small-businesses-put-ai-to-work",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-09-30T10:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.522Z",
-  "readingMinutes": 1,
-  "wordCount": 28,
-  "sourceWordCount": 28,
-  "bodyHtml": "<p>OpenAI is partnering with America’s SBDC to expand hands-on AI training and local support for small businesses, alongside a new report on how small teams are using AI.</p>",
-  "summary": "OpenAI is partnering with America’s SBDC to expand hands-on AI training and local support for small businesses, alongside a new report on how small teams are using AI.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:21:56.289Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.522Z",
+  "readingMinutes": 7,
+  "wordCount": 1458,
+  "sourceWordCount": 951,
+  "image": {
+    "src": "assets/illustrations/openai-061338e6.svg",
+    "alt": "Minh họa cho bài: Giúp doanh nghiệp nhỏ đưa AI vào công việc",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề xã hội & con người."
+  },
+  "illustration": {
+    "scene": "society",
+    "label": "Xã hội & con người",
+    "keywords": [
+      "XÃ HỘI",
+      "CON NGƯỜI"
+    ]
+  },
+  "bodyHtml": "<div><div><p><span>Doanh nghiệp nhỏ được xây dựng trên tham vọng: một nghề thủ công bạn đã hoàn thiện, một kỹ năng để chia sẻ, một cách phục vụ cộng đồng tốt hơn. Nhưng biến tham vọng và chuyên môn đó thành doanh nghiệp cũng có nghĩa là phải tìm khách hàng, quản lý tài chính và xử lý tiếp thị, thường với một nhóm nhỏ và rất ít thời gian dư. AI có thể mở rộng năng lực của một nhóm, nhưng tìm ra nơi bắt đầu cũng mất thời gian. Một cố vấn đáng tin cậy có thể làm bước đầu tiên dễ dàng hơn.</span></p><p><span>Hôm nay, OpenAI công bố quan hệ đối tác với </span><a href=\"https://americassbdc.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>America’s SBDC</span></u>⁠<span>(mở trong cửa sổ mới)</span></a><span> — mạng lưới quốc gia gồm các trung tâm phát triển doanh nghiệp nhỏ phục vụ 1 triệu doanh nhân mỗi năm — để giúp nhiều doanh nghiệp nhỏ hơn dùng AI trong công việc. Trong giai đoạn đầu này, thông qua </span><a href=\"https://openai.com/index/two-years-of-openai-academy/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>Chương trình Huấn luyện viên Cộng đồng của OpenAI Academy</span></u></a><span>, chúng tôi dự định đào tạo khoảng 150 cố vấn của Trung tâm Phát triển Doanh nghiệp Nhỏ và mang các buổi hội thảo thực hành đến mạng lưới SBDC trên toàn quốc, với mục tiêu tiếp cận ít nhất 1.000 doanh nghiệp nhỏ thông qua đào tạo trực tiếp và nhiều hơn nữa qua cố vấn một kèm một cùng các tài nguyên chúng tôi phát triển chung.</span></p><p><span>Cùng với quan hệ đối tác mới này, chúng tôi cũng phát hành </span><i><span>Small Businesses, Bigger Capabilities</span></i><span>, một </span><a href=\"https://cdn.openai.com/pdf/66991d3b-5dac-48b5-aa3d-f40ccc5d6d0f/small-businesses-bigger-capabilities-september-2026.pdf\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>báo cáo</span>⁠<span>(mở trong cửa sổ mới)</span></a><span> mới xem xét cách các chủ doanh nghiệp và nhóm nhỏ đang dùng AI để mở rộng những gì họ có thể xây dựng và đạt được. Báo cáo cho thấy chỉ trong một tuần gần đây, từ ngày 9 đến 15 tháng 9, </span><span>khoảng 4 triệu nhân viên doanh nghiệp nhỏ trên toàn thế giới đã sử dụng các công cụ của OpenAI</span><span>. </span><span>Thông qua quan hệ đối tác SBDC, chúng tôi muốn giúp nhiều chủ doanh nghiệp hơn nữa xây dựng kỹ năng và sự tự tin để khám phá những gì AI có thể mở ra cho doanh nghiệp của họ.</span></p><p><span>Chương trình thí điểm sẽ kết hợp đào tạo cho các cố vấn địa phương với cơ hội để chủ doanh nghiệp học hỏi, thực hành và nhận hỗ trợ liên tục:</span></p><div><ul><li><p><b><span>Đào tạo và cấp chứng chỉ cho cố vấn. </span></b><span>America’s SBDC dự định chọn các cố vấn doanh nghiệp nhỏ cho một lộ trình đào tạo và cấp chứng chỉ của OpenAI Academy tập trung vào việc giúp doanh nghiệp nhỏ áp dụng AI. Thông qua đào tạo này, chúng tôi kết hợp chuyên môn cộng đồng và quan hệ cố vấn đáng tin cậy của SBDC với các công cụ AI, giúp cố vấn trang bị cho chủ doanh nghiệp cách chọn điểm khởi đầu hữu ích, sử dụng AI có trách nhiệm và đánh giá xem nó có giúp ích cho doanh nghiệp của họ hay không. Cố vấn và nhân viên cũng sẽ chuẩn bị để dẫn các buổi nhóm thông qua một lộ trình điều phối viên riêng và mô-đun hội thảo doanh nghiệp nhỏ.</span></p></li><li><p><b><span>Hội thảo thực hành tại địa phương.</span></b><span> Chúng tôi dự định làm việc với các mạng lưới SBDC để tổ chức Hội thảo Academy, với ít nhất một buổi tại mỗi mạng lưới tham gia. Theo mô hình ba giờ thực hành của OpenAI Academy, các buổi này sẽ giúp chủ doanh nghiệp xây dựng và thử nghiệm cách dùng ChatGPT cho các tác vụ kinh doanh thực tế và rời đi với một kế hoạch đưa các công cụ đó vào thực tiễn. Cố vấn SBDC sẽ theo dõi sau đó để giúp chủ doanh nghiệp giải đáp thắc mắc và xem điều gì đang tỏ ra hữu ích.</span></p></li><li><p><b><span>Tài nguyên được định hình theo nhu cầu doanh nghiệp. </span></b><span>Cùng với America’s SBDC, chúng tôi sẽ tạo các hướng dẫn thiết thực để đưa AI vào công việc và một hướng dẫn đồng hành tập trung vào các ngành cụ thể</span><span>, được chia sẻ trên các kênh của OpenAI Academy và America’s SBDC</span><span>. Các chủ đề tiềm năng bao gồm tiếp thị, vận hành, sản xuất, xuất khẩu và hợp đồng chính phủ. Các hướng dẫn sẽ phản ánh những gì chúng tôi học được từ hội thảo và cố vấn.</span></p></li></ul></div><p><span>Báo cáo </span><a href=\"https://cdn.openai.com/pdf/66991d3b-5dac-48b5-aa3d-f40ccc5d6d0f/small-businesses-bigger-capabilities-september-2026.pdf\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>mới</span>⁠<span>(mở trong cửa sổ mới)</span></a><span> của chúng tôi, </span><i><span>Small Businesses, Bigger Capabilities</span></i><span>, kết hợp dữ liệu sử dụng và trải nghiệm của chủ doanh nghiệp để xem xét cách các doanh nghiệp nhỏ đang sử dụng công cụ của OpenAI. Báo cáo cho thấy trong một tuần gần đây vào tháng 9, khoảng 4 triệu nhân viên tại các công ty có dưới 500 người đã sử dụng sản phẩm của chúng tôi. Gần một trong năm người dùng đó làm việc tại doanh nghiệp có dưới 10 nhân viên. Và vào tháng 8, token đầu ra tác tử cho các sản phẩm như ChatGPT Work và Codex — đơn vị mà các mô hình AI xử lý và tạo ra — chiếm hai phần ba tổng số token đầu ra của doanh nghiệp nhỏ, tăng từ chỉ một phần ba vào tháng 4 năm 2026.</span></p><p><span>Báo cáo cũng xem xét công việc mà các doanh nghiệp nhỏ đang chuyển sang dùng AI để xử lý. Trong mẫu, tài chính và kế toán, chuỗi cung ứng, pháp lý và tuân thủ, và tiếp thị mỗi lĩnh vực chiếm tỷ trọng tương tác của người dùng doanh nghiệp nhỏ với tác tử AI lớn ít nhất gấp ba lần so với người dùng doanh nghiệp lớn hơn. Đây là những lĩnh vực mà một nhóm nhỏ có thể cần hỗ trợ mà không có chuyên gia riêng trong biên chế.</span></p><p><span>Với một số chủ doanh nghiệp, sự hỗ trợ đó giúp họ giải quyết công việc mà nếu không thì họ đã bỏ dở. Ted và Tami Taylor, chủ ba nhà hàng ở New Mexico, đã dùng ChatGPT Work để so sánh giá thực đơn của đối thủ trước khi cập nhật thực đơn của mình. Phân tích giúp họ tránh việc tăng giá khiến một số món trở nên kém cạnh tranh. Ted nói rằng nếu không có nó, họ đã bỏ qua việc so sánh.</span></p><p><span>Những chủ doanh nghiệp khác đang dùng AI để theo đuổi việc kinh doanh mới. Teri Moten đã dùng ChatGPT Work để nghiên cứu các khu học chính ở Nam Texas và soạn các thư tiếp cận được cá nhân hóa mà cô đã xem xét và gửi đi. Cô cho biết đã đặt được một buổi đào tạo có trả phí trong vòng mười ngày kể từ khi bắt đầu tiếp cận. Những trải nghiệm này mang lại điểm khởi đầu cụ thể cho các chủ doanh nghiệp đang cân nhắc cách AI có thể phù hợp với công việc của chính họ.</span></p><p><span>Quan hệ đối tác này kết hợp công việc của OpenAI nhằm giúp chủ doanh nghiệp và nhóm nhỏ sử dụng AI với chuyên môn kinh doanh và quan hệ đáng tin cậy của America’s SBDC với chủ doanh nghiệp trong cộng đồng của họ. </span><span>Tháng 11 năm ngoái, OpenAI Academy đã hợp tác với DoorDash, SCORE và các tổ chức doanh nghiệp địa phương cho </span><a href=\"https://openai.com/index/small-business-ai-jam/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>các sự kiện Small Business AI Jams</span></u></a><span> tại năm thành phố của Hoa Kỳ, mang đến hỗ trợ thực hành cho chủ doanh nghiệp với các tác vụ như tiếp thị, giao tiếp khách hàng và vận hành hằng ngày. </span><a href=\"https://openai.com/index/introducing-chatgpt-small-business-program/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>Chương trình ChatGPT cho doanh nghiệp nhỏ</span></u></a><span> của chúng tôi, ra mắt vào tháng 7 năm 2026, bổ sung đào tạo và tài nguyên để giúp chủ doanh nghiệp sử dụng AI trong công việc.</span></p><p><span>Quan hệ đối tác của chúng tôi với America’s SBDC mở rộng công việc đó thông qua những cố vấn đã hỗ trợ chủ doanh nghiệp trong cộng đồng của họ. Trong suốt chương trình thí điểm, chúng tôi sẽ theo dõi chủ doanh nghiệp để hiểu điều gì đang giúp ích, họ còn dùng gì và họ cần hỗ trợ thêm ở đâu. Những gì chúng tôi học được sẽ định hình đào tạo và tài nguyên chúng tôi phát triển chung.</span></p><div><p><span>Khám phá </span><a href=\"https://openai.com/business/why-openai/small-business/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>công cụ và tài nguyên cho doanh nghiệp nhỏ</span></u></a><span>, hoặc tham gia một </span><a href=\"https://webinar.openai.com/small-business/?utm_source=chatgpt.com\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>hội thảo trực tuyến sắp tới</span></u>⁠<span>(mở trong cửa sổ mới)</span></a><span> để nghe trực tiếp từ khách hàng về cách họ đang dùng ChatGPT Work trong công việc hằng ngày.</span></p></div></div></div>",
   "tags": [
     "society",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-006-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 17,
+    "totalBlocks": 17,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:21:56.289Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
     "totalImages": 0
   }

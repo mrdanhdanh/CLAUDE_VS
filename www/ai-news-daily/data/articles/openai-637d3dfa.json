@@ -1,9 +1,7 @@
 {
   "id": "openai-637d3dfa",
-  "untranslated": true,
-  "status": "raw",
-  "title": "How Albertsons Companies is reimagining retail from the inside out",
-  "dek": "Albertsons Cos. is using ChatGPT Enterprise and the OpenAI API to help teams work faster and make grocery shopping easier for millions of customers.",
+  "title": "Albertsons Companies đang tái tưởng tượng bán lẻ từ trong ra ngoài",
+  "dek": "Albertsons Cos. đang dùng ChatGPT Enterprise và OpenAI API để giúp các nhóm làm việc nhanh hơn và làm cho việc mua sắm tạp hóa dễ dàng hơn cho hàng triệu khách hàng.",
   "category": "products",
   "source": {
     "id": "openai",
@@ -18,33 +16,48 @@
   "originalTitle": "How Albertsons Companies is reimagining retail from the inside out",
   "originalUrl": "https://openai.com/index/albertsons-reimagining-retail",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-10-01T16:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.509Z",
-  "readingMinutes": 1,
-  "wordCount": 24,
-  "sourceWordCount": 24,
-  "bodyHtml": "<p>Albertsons Cos. is using ChatGPT Enterprise and the OpenAI API to help teams work faster and make grocery shopping easier for millions of customers.</p>",
-  "summary": "Albertsons Cos. is using ChatGPT Enterprise and the OpenAI API to help teams work faster and make grocery shopping easier for millions of customers.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:21:56.289Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.509Z",
+  "readingMinutes": 5,
+  "wordCount": 994,
+  "sourceWordCount": 644,
+  "image": {
+    "src": "assets/illustrations/openai-637d3dfa.svg",
+    "alt": "Minh họa cho bài: Albertsons Companies đang tái tưởng tượng bán lẻ từ trong ra ngoài",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+  },
+  "illustration": {
+    "scene": "chat",
+    "label": "Trợ lý AI & hội thoại",
+    "keywords": [
+      "TRỢ LÝ AI",
+      "HỘI THOẠI"
+    ]
+  },
+  "bodyHtml": "<div><div><p><span>Bán lẻ vận hành dựa trên những quyết định nhỏ được thực hiện ở quy mô khổng lồ: sản phẩm nào cần khuyến mại, cách hỗ trợ một nhân viên, nhà phát triển nên xây gì tiếp theo — và gần gũi hơn, bữa tối nay ăn gì. Mua sắm tạp hóa là một trong những cách đời thường nhất để chúng ta chăm sóc bản thân và những người quanh mình. Tại Albertsons Cos., những quyết định này diễn ra trên hơn 2.200 cửa hàng, bao gồm Albertsons<sup>®</sup>, Safeway<sup>®</sup>, Vons<sup>®</sup>, Jewel-Osco<sup>®</sup>, Shaw’s<sup>®</sup>, ACME<sup>®</sup> và Tom Thumb<sup>®</sup>, phục vụ hơn 36 triệu khách hàng mỗi tuần.</span></p><p><span>OpenAI đang làm việc với Albertsons Cos. khi nhà bán lẻ tiếp tục đưa AI vào các quy trình hằng ngày, bao gồm ChatGPT Enterprise, cũng như các trải nghiệm được hỗ trợ bởi AI tùy chỉnh cho khách hàng, các đề xuất dựa trên dữ liệu và thông tin chi tiết khuyến mại được xây dựng bằng OpenAI API. </span><a href=\"https://www.albertsonscompanies.com/newsroom/press-releases/news-details/2026/Albertsons-Companies-Expands-AI-Powered-Grocery-Shopping-with-New-Safeway-Plugin-in-ChatGPT/default.aspx\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>Trải nghiệm Safeway mới trong ChatGPT</span></u>⁠<span>(mở trong cửa sổ mới)</span></a><span> mang sự đổi mới đó đến hàng triệu người mua sắm, giúp họ đi từ ý tưởng bữa tối đến thanh toán ngay trong ChatGPT.</span></p><p><span>Mua sắm kỹ thuật số, vận hành cửa hàng, hoàn tất đơn hàng, trưng bày sản phẩm và trải nghiệm khách hàng đều phụ thuộc vào các hệ thống mà những nhóm liên tục xây dựng, thử nghiệm và cải thiện. Albertsons Cos. đang mở rộng việc sử dụng AI trong toàn tổ chức để giúp các nhóm xử lý sự phức tạp, tăng tốc quy trình và đưa những ý tưởng đầy hứa hẹn vào sản phẩm thực tế nhanh hơn. Công việc này kết nối công nghệ đằng sau một chuyến mua sắm với những quyết định thiết thực: sản phẩm nào cần khuyến mại, cách giải thích một đề xuất và cách giúp khách hàng tìm nguyên liệu cho bữa tối.</span></p><p><span>Việc triển khai đó là một phần trong khoản đầu tư rộng hơn vào cách công việc được thực hiện. Thông qua ChatGPT Enterprise và các công cụ được hỗ trợ AI khác, một số nhóm đang khám phá những cách mới để tinh gọn công việc, cải thiện việc ra quyết định và xác định các thực hành có thể nhân rộng trong tổ chức.</span></p><p><span>ChatGPT Enterprise và các ứng dụng được OpenAI hỗ trợ đang được các nhóm xây dựng công nghệ bán lẻ cũng như các chức năng kinh doanh nơi AI có thể tạo ra tác động có ý nghĩa sử dụng. Bằng cách phát triển năng lực ở những lĩnh vực trọng tâm trước tiên, Albertsons Cos. có thể đánh giá điều gì hiệu quả, xây dựng các thực hành lặp lại được và tạo nền tảng vững chắc cho đổi mới rộng hơn qua thời gian.</span></p><div><p><span>Khách hàng cởi mở hơn với việc dùng AI để mua tạp hóa so với các loại hình mua sắm khác, theo </span><a href=\"https://www.dunnhumby.com/reports/united-states-consumer-trends-tracker-wave-12/?asset=50635\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>Báo cáo Theo dõi Xu hướng Người tiêu dùng Hoa Kỳ tháng 2 năm 2026 của dunnhumby</span></u>⁠<span>(mở trong cửa sổ mới)</span></a><span>.</span></p></div><p><span>Trải nghiệm Safeway mới trong ChatGPT là một ví dụ về cách AI có thể giúp việc mua sắm tạp hóa dễ dàng hơn. Khách hàng có thể bắt đầu từ một công thức, ảnh chụp, danh sách kỹ thuật số hoặc một yêu cầu đơn giản: “Lên kế hoạch cho tối pizza bốn người,” “Chuẩn bị bữa tối nhanh từ quầy đồ nguội,” hoặc “Bổ sung đồ ăn sáng và đồ ăn vặt bằng nhãn hàng riêng của cửa hàng.” ChatGPT giới thiệu các sản phẩm phù hợp và các khoản tiết kiệm, giúp tạo giỏ hàng và dẫn khách đến Safeway để thanh toán.</span></p><p><span>“Đây là một cách thiết thực khác chúng tôi đang dùng AI để giảm ma sát và làm cho việc mua sắm hằng ngày dễ dàng hơn,” Jill Pavlovich, Phó Chủ tịch cấp cao phụ trách Trải nghiệm Khách hàng Kỹ thuật số tại Albertsons Companies, cho biết.</span></p><p><span>Trải nghiệm Safeway mới trong ChatGPT mở rộng trên trợ lý mua sắm AI và các khả năng Ask AI của Albertsons và được lên kế hoạch mở rộng ra ngoài Safeway sang các thương hiệu tạp hóa khác, bao gồm Albertsons, Vons, Jewel-Osco, Shaw’s, ACME và Tom Thumb.</span></p><p><span>Albertsons Cos. đang mở rộng quan hệ đối tác với OpenAI để giúp các nhóm làm việc hiệu quả hơn và làm cho việc mua sắm tạp hóa dễ dàng hơn cho khách hàng. Thông qua </span><a href=\"https://openai.com/api/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>OpenAI API</span></u></a><span>, Albertsons Cos. tiếp tục khám phá cách AI có thể tạo giá trị ở cả hai phía của bán lẻ. Đối với khách hàng, điều đó có nghĩa là hỗ trợ cá nhân hóa hơn khi xây giỏ hàng, mua lại các mặt hàng quen thuộc và lên kế hoạch công thức và bữa ăn được điều chỉnh theo sở thích và thông tin do khách hàng cung cấp.</span></p><p><span>Ở hậu trường, Albertsons Cos. đang kết hợp các mô hình dự đoán với AI tạo sinh để đưa ra các đề xuất và thông tin chi tiết khuyến mại có thể giải thích được, dựa trên dữ liệu, giúp các thương nhân đánh giá các cân nhắc kinh doanh và đưa ra quyết định sáng suốt hơn. Tiến bộ đó được hỗ trợ bởi một tập hợp rộng hơn các năng lực do OpenAI vận hành, từ công cụ nhân viên đến ứng dụng thương mại và giải pháp quảng cáo có thể mở rộng trong toàn doanh nghiệp.</span></p><p><span>Trên hơn 2.200 cửa hàng phục vụ hơn 36 triệu khách hàng mỗi tuần, những cải thiện đó kết nối lại: các nhóm xây dựng nhanh hơn, quyết định tốt hơn và việc đặt thức ăn lên bàn trở nên dễ dàng hơn một chút.</span></p></div></div>",
   "tags": [
     "products",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-006-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 12,
+    "totalBlocks": 12,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:21:56.289Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
     "totalImages": 0
   }
