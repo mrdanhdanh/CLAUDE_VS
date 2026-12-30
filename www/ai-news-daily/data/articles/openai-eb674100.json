@@ -1,9 +1,7 @@
 {
   "id": "openai-eb674100",
-  "untranslated": true,
-  "status": "raw",
-  "title": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
-  "dek": "GPT-6 Astra completed a 50-tab tax workbook twice as fast as GPT-5.6 Sol, and its stronger understanding of user intent gives Basis more confidence in real-world use.",
+  "title": "Basis hoàn thành bảng tính thuế nhanh gấp 2 lần với GPT-6 Astra",
+  "dek": "GPT-6 Astra hoàn thành bảng tính thuế 50 tab nhanh gấp đôi GPT-5.6 Sol, và khả năng thấu hiểu ý định người dùng tốt hơn giúp Basis tự tin hơn khi ứng dụng vào thực tế.",
   "category": "models",
   "source": {
     "id": "openai",
@@ -18,33 +16,48 @@
   "originalTitle": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
   "originalUrl": "https://openai.com/index/basis-tax-workbook-with-astra",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-09-28T00:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.549Z",
-  "readingMinutes": 1,
-  "wordCount": 27,
-  "sourceWordCount": 27,
-  "bodyHtml": "<p>GPT-6 Astra completed a 50-tab tax workbook twice as fast as GPT-5.6 Sol, and its stronger understanding of user intent gives Basis more confidence in real-world use.</p>",
-  "summary": "GPT-6 Astra completed a 50-tab tax workbook twice as fast as GPT-5.6 Sol, and its stronger understanding of user intent gives Basis more confidence in real-world use.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:12:36.917Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.549Z",
+  "readingMinutes": 3,
+  "wordCount": 481,
+  "sourceWordCount": 342,
+  "image": {
+    "src": "assets/illustrations/openai-eb674100.svg",
+    "alt": "Minh họa cho bài: Basis hoàn thành bảng tính thuế nhanh gấp 2 lần với GPT-6 Astra",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+  },
+  "illustration": {
+    "scene": "chat",
+    "label": "Trợ lý AI & hội thoại",
+    "keywords": [
+      "TRỢ LÝ AI",
+      "HỘI THOẠI"
+    ]
+  },
+  "bodyHtml": "<div><div><p><a href=\"https://www.getbasis.ai/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>Basis</span>⁠<span>(mở trong cửa sổ mới)</span></a><span> xây dựng các tác nhân AI để tự động hóa phần lớn công việc thủ công mà kế toán viên phải làm mỗi ngày, giúp họ chuyển thời gian từ những tác vụ lặp đi lặp lại sang công việc chiến lược. Nghiên cứu của công ty tập trung vào các tác nhân có thể hoàn thành các tác vụ dài một cách đáng tin cậy, và với GPT‑6 Astra, công ty đang thấy khả năng thấu hiểu tốt hơn về những gì kế toán viên muốn đạt được.</span></p><div><blockquote>“GPT-6 Astra thực sự hiểu ý định của người dùng và vấn đề tốt hơn.”</blockquote><p>—Mitch Troyanovsky, Đồng sáng lập, Basis</p></div><p><span>Basis đã so sánh GPT‑6 Astra với GPT‑5.6 Sol trên một bảng tính thuế phức tạp gồm 50 tab. Nhiệm vụ là hoàn thành bảng tính một cách chính xác và đáng tin cậy, và GPT‑6 Astra nhanh hơn rõ rệt.</span></p><div><blockquote>“GPT-6 Astra có thể hoàn thành bảng tính đó trong thời gian bằng một nửa so với GPT-5.6 Sol.”</blockquote><p>—Mitch Troyanovsky, Đồng sáng lập, Basis</p></div><p><span>Basis cũng nhận thấy GPT‑6 Astra đưa ra quyết định tốt hơn ngay từ đầu tác vụ, giúp các tác nhân của Basis đi theo con đường trực tiếp hơn và dành ít thời gian hơn cho việc sửa lỗi. Troyanovsky cho biết điều đó cũng khiến mô hình sử dụng token hiệu quả hơn.</span></p><p><span>Basis còn để GPT‑6 Astra tự điều chỉnh mức độ suy luận khi tác vụ tiến triển, tăng tính toán khi một bước khó và dùng ít hơn khi một bước dễ hơn. Mô hình có thể thực hiện những điều chỉnh này mà vẫn giữ nguyên bộ nhớ đệm. Troyanovsky nói điều này giúp giảm chi phí và thời gian phản hồi, khiến các tác vụ chạy dài trở nên tiết kiệm hơn đối với Basis và khách hàng của công ty.</span></p><p><span>Basis ghi nhận điểm đánh giá nội bộ cải thiện khoảng 20% với GPT‑6 Astra, nhờ khả năng hiểu ý định người dùng tốt hơn, bao gồm cả việc khi nào nên đặt câu hỏi, nêu giả định và tuân theo hướng dẫn.</span></p><p><span>Basis đánh giá cách các tác nhân làm việc và câu trả lời cuối cùng của chúng, bao gồm việc chúng có tuân theo mẫu hay không, có tra cứu nguồn gốc cho các câu hỏi về thuế không và có tự kiểm tra công việc của mình không. GPT‑6 Astra có thể suy ra những kỳ vọng này từ bối cảnh rộng hơn, với ít chỉ dẫn tường minh hơn.</span></p><p><span>Điều đó làm giảm nhu cầu Basis phải viết quy tắc cho từng tình huống riêng lẻ và giúp đội ngũ tự tin hơn rằng các tác nhân của mình có thể xử lý những tình huống ngoài phạm vi các bài kiểm tra nội bộ.</span></p></div></div>",
   "tags": [
     "models",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-005-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 11,
+    "totalBlocks": 11,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:12:36.917Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
     "totalImages": 0
   }

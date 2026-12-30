@@ -4,7 +4,7 @@
     "name": "AI Thời Đại",
     "tagline": "Nhật báo trí tuệ nhân tạo · Đọc AI bằng tiếng Việt"
   },
-  "generatedAt": "2026-12-30T14:50:00.478Z",
+  "generatedAt": "2026-12-30T15:12:36.917Z",
   "lastScanAt": "2026-12-27T04:41:24.874Z",
   "edition": {
     "number": 2,
@@ -1077,10 +1077,450 @@
           "LUẬT CHƠI"
         ]
       }
+    },
+    {
+      "id": "huggingface-afa8c33f",
+      "title": "Xác định đúng nguồn, không chỉ đúng sự thật: Xác minh nhận thức nguồn cho các tác nhân MCP",
+      "dek": "Một bài đăng trên blog của Multiverse Computing trên Hugging Face",
+      "category": "products",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face Blog",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://huggingface.co/blog",
+        "tier": 2,
+        "feed": "https://huggingface.co/blog/feed.xml"
+      },
+      "originalTitle": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
+      "originalUrl": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
+      "author": "",
+      "publishedAt": "2026-09-29T13:07:00.000Z",
+      "ingestedAt": "2026-12-30T15:12:36.917Z",
+      "readingMinutes": 11,
+      "wordCount": 2208,
+      "image": {
+        "src": "assets/illustrations/huggingface-afa8c33f.svg",
+        "alt": "Minh họa cho bài: Xác định đúng nguồn, không chỉ đúng sự thật: Xác minh nhận thức nguồn cho các tác nhân MCP",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+      },
+      "illustration": {
+        "scene": "chat",
+        "label": "Trợ lý AI & hội thoại",
+        "keywords": [
+          "TRỢ LÝ AI",
+          "HỘI THOẠI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-6071f63e",
+      "title": "Tổng kết DevDay 2026",
+      "dek": "Khám phá hơn 20 thông báo từ OpenAI DevDay 2026, bao gồm GPT-6 Astra, ChatGPT, Codex, API, bảo mật và các công cụ mới cho nhà xây dựng.",
+      "category": "policy",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "DevDay 2026 Recap",
+      "originalUrl": "https://openai.com/index/devday-2026-recap",
+      "author": "",
+      "publishedAt": "2026-09-29T10:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:12:36.917Z",
+      "readingMinutes": 1,
+      "wordCount": 216,
+      "image": {
+        "src": "assets/illustrations/openai-6071f63e.svg",
+        "alt": "Minh họa cho bài: Tổng kết DevDay 2026",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+      },
+      "illustration": {
+        "scene": "chat",
+        "label": "Trợ lý AI & hội thoại",
+        "keywords": [
+          "TRỢ LÝ AI",
+          "HỘI THOẠI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-dec620cb",
+      "title": "Giới thiệu dots",
+      "dek": "Dots của OpenAI là những trợ lý chủ động có thể tiếp tục làm việc xuyên suốt các dự án phức tạp và công việc hằng ngày. Hãy tìm hiểu cách dots giúp bạn giữ quyền kiểm soát trong khi công việc vẫn tiến triển.",
+      "category": "society",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "Introducing dots",
+      "originalUrl": "https://openai.com/index/introducing-dots",
+      "author": "",
+      "publishedAt": "2026-09-29T00:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:12:36.917Z",
+      "readingMinutes": 11,
+      "wordCount": 2370,
+      "image": {
+        "src": "assets/illustrations/openai-dec620cb.svg",
+        "alt": "Minh họa cho bài: Giới thiệu dots",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề xã hội & con người."
+      },
+      "illustration": {
+        "scene": "society",
+        "label": "Xã hội & con người",
+        "keywords": [
+          "XÃ HỘI",
+          "CON NGƯỜI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-50d71cd5",
+      "title": "Cách chúng tôi sẽ làm tốt hơn đối với Úc",
+      "dek": "OpenAI xin lỗi về các sự cố liên quan đến trang web của chính phủ Úc và trình bày các biện pháp bảo vệ cùng hỗ trợ mạnh hơn để tăng cường phòng thủ mạng của Úc.",
+      "category": "policy",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "How we will do better for Australia",
+      "originalUrl": "https://openai.com/index/how-we-will-do-better-for-australia",
+      "author": "",
+      "publishedAt": "2026-09-28T19:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:12:36.917Z",
+      "readingMinutes": 13,
+      "wordCount": 2705,
+      "image": {
+        "src": "assets/illustrations/openai-50d71cd5.svg",
+        "alt": "Minh họa cho bài: Cách chúng tôi sẽ làm tốt hơn đối với Úc",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề chính sách & pháp lý."
+      },
+      "illustration": {
+        "scene": "law",
+        "label": "Chính sách & pháp lý",
+        "keywords": [
+          "QUY ĐỊNH",
+          "LUẬT CHƠI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-2fc54b69",
+      "title": "Hướng tới hồ sơ an toàn cho huấn luyện AI tiên tiến",
+      "dek": "Các hướng dẫn ban đầu của chúng tôi về hồ sơ an toàn cho huấn luyện AI tiên tiến bao gồm biện pháp bảo vệ kỹ thuật, thực hành vận hành và điều tra các sự cố lệch chuẩn",
+      "category": "models",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "Towards safety cases for frontier AI training",
+      "originalUrl": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training",
+      "author": "",
+      "publishedAt": "2026-09-28T19:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:12:36.917Z",
+      "readingMinutes": 12,
+      "wordCount": 2505,
+      "image": {
+        "src": "assets/illustrations/openai-2fc54b69.svg",
+        "alt": "Minh họa cho bài: Hướng tới hồ sơ an toàn cho huấn luyện AI tiên tiến",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề mô hình & nghiên cứu."
+      },
+      "illustration": {
+        "scene": "models",
+        "label": "Mô hình & nghiên cứu",
+        "keywords": [
+          "MÔ HÌNH AI",
+          "NGHIÊN CỨU"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "huggingface-09d1d26f",
+      "title": "Holo4: vận hành các tác nhân sử dụng máy tính đa năng",
+      "dek": "Một bài đăng trên blog của H company trên Hugging Face",
+      "category": "products",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face Blog",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://huggingface.co/blog",
+        "tier": 2,
+        "feed": "https://huggingface.co/blog/feed.xml"
+      },
+      "originalTitle": "Holo4: powering generalist computer-use agents",
+      "originalUrl": "https://huggingface.co/blog/Hcompany/holo4",
+      "author": "",
+      "publishedAt": "2026-09-28T09:44:05.000Z",
+      "ingestedAt": "2026-12-30T15:12:36.917Z",
+      "readingMinutes": 10,
+      "wordCount": 2003,
+      "image": {
+        "src": "assets/illustrations/huggingface-09d1d26f.svg",
+        "alt": "Minh họa cho bài: Holo4: vận hành các tác nhân sử dụng máy tính đa năng",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+      },
+      "illustration": {
+        "scene": "chat",
+        "label": "Trợ lý AI & hội thoại",
+        "keywords": [
+          "TRỢ LÝ AI",
+          "HỘI THOẠI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-0adf5bb2",
+      "title": "Viện Lenfest mở rộng chương trình mang tính bước ngoặt với sự hỗ trợ mở rộng từ OpenAI",
+      "dek": "OpenAI đang mở rộng Chương trình Cộng tác và Học bổng AI Lenfest với 5 triệu USD tài trợ cùng tối đa 5 triệu USD tín dụng phần mềm và hỗ trợ kỹ thuật.",
+      "category": "bigtech",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "The Lenfest Institute grows landmark program with expanded OpenAI support",
+      "originalUrl": "https://openai.com/index/lenfest-ai-collaborative-expansion",
+      "author": "",
+      "publishedAt": "2026-09-28T07:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:12:36.917Z",
+      "readingMinutes": 10,
+      "wordCount": 2185,
+      "image": {
+        "src": "assets/illustrations/openai-0adf5bb2.svg",
+        "alt": "Minh họa cho bài: Viện Lenfest mở rộng chương trình mang tính bước ngoặt với sự hỗ trợ mở rộng từ OpenAI",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề chính sách & pháp lý."
+      },
+      "illustration": {
+        "scene": "law",
+        "label": "Chính sách & pháp lý",
+        "keywords": [
+          "QUY ĐỊNH",
+          "LUẬT CHƠI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "huggingface-eb916b51",
+      "title": "Chào mừng Môi trường RL đến với Hub",
+      "dek": "Chúng tôi đang trên hành trình thúc đẩy và dân chủ hóa trí tuệ nhân tạo thông qua mã nguồn mở và khoa học mở.",
+      "category": "products",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face Blog",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://huggingface.co/blog",
+        "tier": 2,
+        "feed": "https://huggingface.co/blog/feed.xml"
+      },
+      "originalTitle": "Welcome RL Environments to the hub",
+      "originalUrl": "https://huggingface.co/blog/rl-environments",
+      "author": "",
+      "publishedAt": "2026-09-28T00:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:12:36.917Z",
+      "readingMinutes": 10,
+      "wordCount": 2009,
+      "image": {
+        "src": "assets/illustrations/huggingface-eb916b51.svg",
+        "alt": "Minh họa cho bài: Chào mừng Môi trường RL đến với Hub",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+      },
+      "illustration": {
+        "scene": "chat",
+        "label": "Trợ lý AI & hội thoại",
+        "keywords": [
+          "TRỢ LÝ AI",
+          "HỘI THOẠI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-833e9419",
+      "title": "Bạn có phải là Codex Original?",
+      "dek": "Chúng tôi đang thu thập những câu chuyện có thật của các nhà xây dựng, những người mày mò sáng tạo, nhà nghiên cứu và người sáng tạo đang dùng Codex để làm những điều phi thường.",
+      "category": "society",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "Are you a Codex Original?",
+      "originalUrl": "https://openai.com/form/codex-originals",
+      "author": "",
+      "publishedAt": "2026-09-28T00:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:12:36.917Z",
+      "readingMinutes": 1,
+      "wordCount": 72,
+      "image": {
+        "src": "assets/illustrations/openai-833e9419.svg",
+        "alt": "Minh họa cho bài: Bạn có phải là Codex Original?",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề nội dung số & sáng tạo."
+      },
+      "illustration": {
+        "scene": "media",
+        "label": "Nội dung số & sáng tạo",
+        "keywords": [
+          "SÁNG TẠO",
+          "HÌNH ẢNH"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-eb674100",
+      "title": "Basis hoàn thành bảng tính thuế nhanh gấp 2 lần với GPT-6 Astra",
+      "dek": "GPT-6 Astra hoàn thành bảng tính thuế 50 tab nhanh gấp đôi GPT-5.6 Sol, và khả năng thấu hiểu ý định người dùng tốt hơn giúp Basis tự tin hơn khi ứng dụng vào thực tế.",
+      "category": "models",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
+      "originalUrl": "https://openai.com/index/basis-tax-workbook-with-astra",
+      "author": "",
+      "publishedAt": "2026-09-28T00:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:12:36.917Z",
+      "readingMinutes": 3,
+      "wordCount": 481,
+      "image": {
+        "src": "assets/illustrations/openai-eb674100.svg",
+        "alt": "Minh họa cho bài: Basis hoàn thành bảng tính thuế nhanh gấp 2 lần với GPT-6 Astra",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+      },
+      "illustration": {
+        "scene": "chat",
+        "label": "Trợ lý AI & hội thoại",
+        "keywords": [
+          "TRỢ LÝ AI",
+          "HỘI THOẠI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
     }
   ],
   "stats": {
-    "totalArticles": 17,
+    "totalArticles": 27,
     "totalSources": 28,
     "activeSources": 28,
     "languages": [
@@ -1100,7 +1540,7 @@
     "newArticlesLastRun": 4,
     "lastRunId": "run-20261227044110",
     "translationEngine": "Google Translate (miễn phí)",
-    "rawArticles": 940,
+    "rawArticles": 930,
     "totalItems": 957,
     "rawLanguages": [
       "de",
@@ -1116,7 +1556,8 @@
       "jp",
       "kr",
       "us"
-    ]
+    ],
+    "errorArticles": 0
   },
   "rawArticles": [
     {
@@ -29948,324 +30389,14 @@
         "sourceLang": "en",
         "sourceLangName": "tiếng Anh"
       }
-    },
-    {
-      "id": "huggingface-afa8c33f",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
-      "dek": "",
-      "category": "products",
-      "source": {
-        "id": "huggingface",
-        "name": "Hugging Face Blog",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
-      "publishedAt": "2026-09-29T13:07:00.000Z",
-      "ingestedAt": "2026-12-28T14:12:17.357Z",
-      "readingMinutes": 1,
-      "wordCount": 0,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "none",
-      "hasBody": false,
-      "hasSummary": false,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-6071f63e",
-      "untranslated": true,
-      "status": "raw",
-      "title": "DevDay 2026 Recap",
-      "dek": "Explore more than 20 announcements from OpenAI DevDay 2026, including GPT-6 Astra, ChatGPT, Codex, APIs, security, and new tools for builders.",
-      "category": "policy",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/devday-2026-recap",
-      "publishedAt": "2026-09-29T10:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.530Z",
-      "readingMinutes": 1,
-      "wordCount": 21,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-dec620cb",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Introducing dots",
-      "dek": "Dots by OpenAI are proactive assistants that can keep working across complex projects and everyday tasks. Learn how dots help you stay in control while work moves forward.",
-      "category": "society",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/introducing-dots",
-      "publishedAt": "2026-09-29T00:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.533Z",
-      "readingMinutes": 1,
-      "wordCount": 28,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-2fc54b69",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Towards safety cases for frontier AI training",
-      "dek": "Our early guidelines for safety cases in frontier AI training cover technical safeguards, operational practices, and investigating misalignment incidents",
-      "category": "models",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training",
-      "publishedAt": "2026-09-28T19:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.540Z",
-      "readingMinutes": 1,
-      "wordCount": 19,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-50d71cd5",
-      "untranslated": true,
-      "status": "raw",
-      "title": "How we will do better for Australia",
-      "dek": "OpenAI apologises for incidents involving Australian government websites and outlines stronger safeguards and support to strengthen Australia’s cyber defences.",
-      "category": "policy",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/how-we-will-do-better-for-australia",
-      "publishedAt": "2026-09-28T19:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.536Z",
-      "readingMinutes": 1,
-      "wordCount": 19,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "huggingface-09d1d26f",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Holo4: powering generalist computer-use agents",
-      "dek": "",
-      "category": "products",
-      "source": {
-        "id": "huggingface",
-        "name": "Hugging Face Blog",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://huggingface.co/blog/Hcompany/holo4",
-      "publishedAt": "2026-09-28T09:44:05.000Z",
-      "ingestedAt": "2026-12-28T14:12:17.359Z",
-      "readingMinutes": 1,
-      "wordCount": 0,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "none",
-      "hasBody": false,
-      "hasSummary": false,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-0adf5bb2",
-      "untranslated": true,
-      "status": "raw",
-      "title": "The Lenfest Institute grows landmark program with expanded OpenAI support",
-      "dek": "OpenAI is expanding the Lenfest AI Collaborative and Fellowship Program with $5 million in funding and up to $5 million in software credits and engineering support.",
-      "category": "bigtech",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/lenfest-ai-collaborative-expansion",
-      "publishedAt": "2026-09-28T07:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.543Z",
-      "readingMinutes": 1,
-      "wordCount": 26,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-eb674100",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
-      "dek": "GPT-6 Astra completed a 50-tab tax workbook twice as fast as GPT-5.6 Sol, and its stronger understanding of user intent gives Basis more confidence in real-world use.",
-      "category": "models",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/basis-tax-workbook-with-astra",
-      "publishedAt": "2026-09-28T00:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.549Z",
-      "readingMinutes": 1,
-      "wordCount": 27,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-833e9419",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Are you a Codex Original?",
-      "dek": "We’re collecting real stories of builders, tinkerers, researchers, and creators who are using Codex to do incredible things. If you want to be a part of the next chapter of the Codex Originals program, tell us more about your…",
-      "category": "society",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/form/codex-originals",
-      "publishedAt": "2026-09-28T00:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.547Z",
-      "readingMinutes": 1,
-      "wordCount": 43,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "huggingface-eb916b51",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Welcome RL Environments to the hub",
-      "dek": "",
-      "category": "products",
-      "source": {
-        "id": "huggingface",
-        "name": "Hugging Face Blog",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://huggingface.co/blog/rl-environments",
-      "publishedAt": "2026-09-28T00:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:12:17.360Z",
-      "readingMinutes": 1,
-      "wordCount": 0,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "none",
-      "hasBody": false,
-      "hasSummary": false,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
     }
   ],
   "raw": {
     "windowDays": 90,
     "cutoff": "2026-09-27T17:00:00.000Z",
-    "from": "2026-09-28T00:00:00.000Z",
+    "from": "2026-09-29T17:00:00.000Z",
     "to": "2026-12-30T14:48:19.000Z",
-    "count": 940,
+    "count": 930,
     "languages": [
       "de",
       "en",
@@ -30282,9 +30413,9 @@
       "us"
     ],
     "sources": 28,
-    "withBody": 799,
+    "withBody": 792,
     "summaryOnly": 31,
-    "noContent": 110,
+    "noContent": 107,
     "untranslated": true,
     "disclaimer": "Toàn bộ bài trong kho gốc được lưu nguyên văn, chưa qua dịch máy.",
     "backfilledAt": "2026-12-30T14:50:00.480Z",
@@ -30336,7 +30467,9 @@
       "kr",
       "us"
     ],
-    "translatedCount": 4,
-    "lastTranslatedAt": "2026-12-28T14:58:58.997Z"
-  }
+    "translatedCount": 14,
+    "lastTranslatedAt": "2026-12-30T15:12:36.917Z",
+    "errorCount": 0
+  },
+  "errorArticles": []
 }

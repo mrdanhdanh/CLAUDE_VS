@@ -1,9 +1,7 @@
 {
   "id": "openai-6071f63e",
-  "untranslated": true,
-  "status": "raw",
-  "title": "DevDay 2026 Recap",
-  "dek": "Explore more than 20 announcements from OpenAI DevDay 2026, including GPT-6 Astra, ChatGPT, Codex, APIs, security, and new tools for builders.",
+  "title": "Tổng kết DevDay 2026",
+  "dek": "Khám phá hơn 20 thông báo từ OpenAI DevDay 2026, bao gồm GPT-6 Astra, ChatGPT, Codex, API, bảo mật và các công cụ mới cho nhà xây dựng.",
   "category": "policy",
   "source": {
     "id": "openai",
@@ -18,33 +16,48 @@
   "originalTitle": "DevDay 2026 Recap",
   "originalUrl": "https://openai.com/index/devday-2026-recap",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-09-29T10:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.530Z",
+  "ingestedAt": "2026-12-30T15:12:36.917Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.530Z",
   "readingMinutes": 1,
-  "wordCount": 21,
-  "sourceWordCount": 21,
-  "bodyHtml": "<p>Explore more than 20 announcements from OpenAI DevDay 2026, including GPT-6 Astra, ChatGPT, Codex, APIs, security, and new tools for builders.</p>",
-  "summary": "Explore more than 20 announcements from OpenAI DevDay 2026, including GPT-6 Astra, ChatGPT, Codex, APIs, security, and new tools for builders.",
-  "contentSource": "feed",
+  "wordCount": 216,
+  "sourceWordCount": 137,
+  "image": {
+    "src": "assets/illustrations/openai-6071f63e.svg",
+    "alt": "Minh họa cho bài: Tổng kết DevDay 2026",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+  },
+  "illustration": {
+    "scene": "chat",
+    "label": "Trợ lý AI & hội thoại",
+    "keywords": [
+      "TRỢ LÝ AI",
+      "HỘI THOẠI"
+    ]
+  },
+  "bodyHtml": "<div><div><p><span>DevDay 2026 là kỳ DevDay lớn nhất từ trước đến nay của chúng tôi, với hơn 20 thông báo quan trọng về ChatGPT, Codex, các mô hình của chúng tôi và những hình thức làm việc hoàn toàn mới với AI.</span></p><p><span>Chúng tôi tin rằng AI có thể giúp mang lại một thời kỳ Phục hưng mới của sự sáng tạo và khám phá. Nó nên mang lại cho mọi người nhiều thời gian hơn cho những điều quan trọng với họ, nhiều tự do hơn để theo đuổi ý tưởng của mình, và khả năng làm những điều họ tưởng chừng không thể.</span></p><p><span>Hôm nay, chúng tôi đã giới thiệu các tác nhân có thể đảm nhận trách nhiệm liên tục và những cách mới để con người và AI làm việc cùng nhau. Chúng tôi cũng mở rộng cam kết với một hệ sinh thái mở bằng cách mở ChatGPT như một bề mặt chung nơi con người và tác tử có thể cộng tác, và nơi các nhà phát triển có thể trực tiếp ra mắt những trải nghiệm gốc mới cho 1,2 tỷ người dùng hằng tuần của chúng tôi.&nbsp;</span></p><p><a href=\"https://openai.com/devday/2026/#sessions\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>Xem các bản ghi phiên DevDay 2026 hiện có</span>⁠</a></p><p><span>Dưới đây là tất cả những gì chúng tôi đã công bố.</span></p></div></div>",
   "tags": [
     "policy",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-005-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 5,
+    "totalBlocks": 5,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:12:36.917Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
     "totalImages": 0
   }

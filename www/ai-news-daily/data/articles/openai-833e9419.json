@@ -1,9 +1,7 @@
 {
   "id": "openai-833e9419",
-  "untranslated": true,
-  "status": "raw",
-  "title": "Are you a Codex Original?",
-  "dek": "We’re collecting real stories of builders, tinkerers, researchers, and creators who are using Codex to do incredible things. If you want to be a part of the next chapter of the Codex Originals program, tell us more about your…",
+  "title": "Bạn có phải là Codex Original?",
+  "dek": "Chúng tôi đang thu thập những câu chuyện có thật của các nhà xây dựng, những người mày mò sáng tạo, nhà nghiên cứu và người sáng tạo đang dùng Codex để làm những điều phi thường.",
   "category": "society",
   "source": {
     "id": "openai",
@@ -18,33 +16,48 @@
   "originalTitle": "Are you a Codex Original?",
   "originalUrl": "https://openai.com/form/codex-originals",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-09-28T00:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.547Z",
+  "ingestedAt": "2026-12-30T15:12:36.917Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.547Z",
   "readingMinutes": 1,
-  "wordCount": 43,
+  "wordCount": 72,
   "sourceWordCount": 43,
-  "bodyHtml": "<p>We’re collecting real stories of builders, tinkerers, researchers, and creators who are using Codex to do incredible things. If you want to be a part of the next chapter of the Codex Originals program, tell us more about your story and project below.</p>",
-  "summary": "We’re collecting real stories of builders, tinkerers, researchers, and creators who are using Codex to do incredible things. If you want to be a part of the next chapter of the Codex Originals program, tell us more about your story and project below.",
-  "contentSource": "feed",
+  "image": {
+    "src": "assets/illustrations/openai-833e9419.svg",
+    "alt": "Minh họa cho bài: Bạn có phải là Codex Original?",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề nội dung số & sáng tạo."
+  },
+  "illustration": {
+    "scene": "media",
+    "label": "Nội dung số & sáng tạo",
+    "keywords": [
+      "SÁNG TẠO",
+      "HÌNH ẢNH"
+    ]
+  },
+  "bodyHtml": "<div><div><p><span>Chúng tôi đang thu thập những câu chuyện có thật của các nhà xây dựng, những người mày mò sáng tạo, nhà nghiên cứu và người sáng tạo đang dùng Codex để làm những điều phi thường. Nếu bạn muốn trở thành một phần của chương tiếp theo trong chương trình </span><a href=\"https://openai.com/codex-originals/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>Codex Originals</span></a><span>, hãy kể cho chúng tôi nghe thêm về câu chuyện và dự án của bạn ở bên dưới.</span></p></div></div>",
   "tags": [
     "society",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-005-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 1,
+    "totalBlocks": 1,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:12:36.917Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
     "totalImages": 0
   }

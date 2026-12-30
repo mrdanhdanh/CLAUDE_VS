@@ -7349,30 +7349,36 @@
       "titleKey": "gettingthesourcerightnotjustthefactsourceawareverificationformcpagents",
       "sourceId": "huggingface",
       "firstSeenAt": "2026-12-28T14:12:17.357Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "huggingface-afa8c33f",
       "publishedAt": "2026-09-29T13:07:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:07:39.848Z",
+      "promotedAt": "2026-12-30T15:12:36.917Z",
+      "promotedBatch": "batch-005-oldest-10"
     },
     "https://huggingface.co/blog/Hcompany/holo4": {
       "url": "https://huggingface.co/blog/Hcompany/holo4",
       "titleKey": "holo4poweringgeneralistcomputeruseagents",
       "sourceId": "huggingface",
       "firstSeenAt": "2026-12-28T14:12:17.359Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "huggingface-09d1d26f",
       "publishedAt": "2026-09-28T09:44:05.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:07:39.848Z",
+      "promotedAt": "2026-12-30T15:12:36.917Z",
+      "promotedBatch": "batch-005-oldest-10"
     },
     "https://huggingface.co/blog/rl-environments": {
       "url": "https://huggingface.co/blog/rl-environments",
       "titleKey": "welcomerlenvironmentstothehub",
       "sourceId": "huggingface",
       "firstSeenAt": "2026-12-28T14:12:17.360Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "huggingface-eb916b51",
       "publishedAt": "2026-09-28T00:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:07:39.848Z",
+      "promotedAt": "2026-12-30T15:12:36.917Z",
+      "promotedBatch": "batch-005-oldest-10"
     },
     "https://www.cio.com/article/4265405/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-3.html": {
       "url": "https://www.cio.com/article/4265405/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-3.html",
@@ -7689,70 +7695,84 @@
       "titleKey": "devday2026recap",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.530Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-6071f63e",
       "publishedAt": "2026-09-29T10:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:07:39.848Z",
+      "promotedAt": "2026-12-30T15:12:36.917Z",
+      "promotedBatch": "batch-005-oldest-10"
     },
     "https://openai.com/index/introducing-dots": {
       "url": "https://openai.com/index/introducing-dots",
       "titleKey": "introducingdots",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.533Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-dec620cb",
       "publishedAt": "2026-09-29T00:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:07:39.848Z",
+      "promotedAt": "2026-12-30T15:12:36.917Z",
+      "promotedBatch": "batch-005-oldest-10"
     },
     "https://openai.com/index/how-we-will-do-better-for-australia": {
       "url": "https://openai.com/index/how-we-will-do-better-for-australia",
       "titleKey": "howwewilldobetterforaustralia",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.536Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-50d71cd5",
       "publishedAt": "2026-09-28T19:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:07:39.848Z",
+      "promotedAt": "2026-12-30T15:12:36.917Z",
+      "promotedBatch": "batch-005-oldest-10"
     },
     "https://openai.com/index/towards-safety-cases-for-frontier-ai-training": {
       "url": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training",
       "titleKey": "towardssafetycasesforfrontieraitraining",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.540Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-2fc54b69",
       "publishedAt": "2026-09-28T19:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:07:39.848Z",
+      "promotedAt": "2026-12-30T15:12:36.917Z",
+      "promotedBatch": "batch-005-oldest-10"
     },
     "https://openai.com/index/lenfest-ai-collaborative-expansion": {
       "url": "https://openai.com/index/lenfest-ai-collaborative-expansion",
       "titleKey": "thelenfestinstitutegrowslandmarkprogramwithexpandedopenaisupport",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.543Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-0adf5bb2",
       "publishedAt": "2026-09-28T07:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:07:39.848Z",
+      "promotedAt": "2026-12-30T15:12:36.917Z",
+      "promotedBatch": "batch-005-oldest-10"
     },
     "https://openai.com/form/codex-originals": {
       "url": "https://openai.com/form/codex-originals",
       "titleKey": "areyouacodexoriginal",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.547Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-833e9419",
       "publishedAt": "2026-09-28T00:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:07:39.848Z",
+      "promotedAt": "2026-12-30T15:12:36.917Z",
+      "promotedBatch": "batch-005-oldest-10"
     },
     "https://openai.com/index/basis-tax-workbook-with-astra": {
       "url": "https://openai.com/index/basis-tax-workbook-with-astra",
       "titleKey": "basiscompletesataxworkbook2xfasterwithgpt6astra",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.549Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-eb674100",
       "publishedAt": "2026-09-28T00:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:07:39.848Z",
+      "promotedAt": "2026-12-30T15:12:36.917Z",
+      "promotedBatch": "batch-005-oldest-10"
     },
     "https://spectrum.ieee.org/neuromorphic-gadgets": {
       "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
