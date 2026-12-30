@@ -4,7 +4,7 @@
     "name": "AI Thời Đại",
     "tagline": "Nhật báo trí tuệ nhân tạo · Đọc AI bằng tiếng Việt"
   },
-  "generatedAt": "2026-12-30T15:21:56.289Z",
+  "generatedAt": "2026-12-30T15:31:57.253Z",
   "lastScanAt": "2026-12-27T04:41:24.874Z",
   "edition": {
     "number": 2,
@@ -1079,6 +1079,446 @@
       }
     },
     {
+      "id": "deepmind-2ee55c89",
+      "title": "EmbeddingGemma 2: mô hình nhúng đa phương thức mở, nhẹ",
+      "dek": "Giới thiệu EmbeddingGemma 2, mô hình nhúng đa phương thức mở được tối ưu cho các trường hợp sử dụng ưu tiên quyền riêng tư",
+      "category": "models",
+      "source": {
+        "id": "deepmind",
+        "name": "Google DeepMind",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://deepmind.google/discover/blog/",
+        "tier": 1,
+        "feed": "https://deepmind.google/blog/rss.xml"
+      },
+      "originalTitle": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
+      "originalUrl": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model",
+      "author": "Sahil Dua\n \n \n Research Engineer, Google DeepMind",
+      "publishedAt": "2026-10-06T19:57:04.000Z",
+      "ingestedAt": "2026-12-30T15:31:57.253Z",
+      "readingMinutes": 6,
+      "wordCount": 1105,
+      "image": {
+        "src": "assets/illustrations/deepmind-2ee55c89.svg",
+        "alt": "Minh họa cho bài: EmbeddingGemma 2: mô hình nhúng đa phương thức mở, nhẹ",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề mô hình & nghiên cứu."
+      },
+      "illustration": {
+        "scene": "models",
+        "label": "Mô hình & nghiên cứu",
+        "keywords": [
+          "MÔ HÌNH AI",
+          "NGHIÊN CỨU"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-28967582",
+      "title": "Atlassian và OpenAI mở rộng quan hệ đối tác để biến tri thức doanh nghiệp thành hành động",
+      "dek": "Atlassian và OpenAI đang mở rộng quan hệ đối tác để kết nối các mô hình tiên tiến với tri thức doanh nghiệp và giúp các nhóm lập kế hoạch, xây dựng và bàn giao công việc.",
+      "category": "bigtech",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "Atlassian and OpenAI expand partnership to turn enterprise knowledge into action",
+      "originalUrl": "https://openai.com/index/atlassian-partnership",
+      "author": "",
+      "publishedAt": "2026-10-06T16:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:31:57.253Z",
+      "readingMinutes": 5,
+      "wordCount": 925,
+      "image": {
+        "src": "assets/illustrations/openai-28967582.svg",
+        "alt": "Minh họa cho bài: Atlassian và OpenAI mở rộng quan hệ đối tác để biến tri thức doanh nghiệp thành hành động",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề mô hình & nghiên cứu."
+      },
+      "illustration": {
+        "scene": "models",
+        "label": "Mô hình & nghiên cứu",
+        "keywords": [
+          "MÔ HÌNH AI",
+          "NGHIÊN CỨU"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-ebb413cc",
+      "title": "Jump Trading mở rộng nghiên cứu định lượng với ChatGPT",
+      "dek": "Jump Trading sử dụng OpenAI để mở rộng nghiên cứu định lượng. Xem cách các quy trình AI chạy dài kết hợp nhiều nguồn dữ liệu với rà soát của con người.",
+      "category": "models",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "How Jump Trading is scaling quant research with ChatGPT",
+      "originalUrl": "https://openai.com/index/jump-trading",
+      "author": "",
+      "publishedAt": "2026-10-06T12:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:31:57.253Z",
+      "readingMinutes": 7,
+      "wordCount": 1338,
+      "image": {
+        "src": "assets/illustrations/openai-ebb413cc.svg",
+        "alt": "Minh họa cho bài: Jump Trading mở rộng nghiên cứu định lượng với ChatGPT",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề mô hình & nghiên cứu."
+      },
+      "illustration": {
+        "scene": "models",
+        "label": "Mô hình & nghiên cứu",
+        "keywords": [
+          "MÔ HÌNH AI",
+          "NGHIÊN CỨU"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-00427e47",
+      "title": "Chia sẻ tiến bộ AI trong toán học",
+      "dek": "OpenAI công bố kết quả mới về các bài toán mở trong toán học từ một mô hình tiên tiến nội bộ và chia sẻ các hình thức hóa chứng minh bằng Lean cùng chi tiết nghiên cứu trên GitHub.",
+      "category": "models",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "Sharing AI progress in mathematics",
+      "originalUrl": "https://openai.com/index/sharing-ai-progress-in-mathematics",
+      "author": "",
+      "publishedAt": "2026-10-06T12:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:31:57.253Z",
+      "readingMinutes": 4,
+      "wordCount": 679,
+      "image": {
+        "src": "assets/illustrations/openai-00427e47.svg",
+        "alt": "Minh họa cho bài: Chia sẻ tiến bộ AI trong toán học",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề mô hình & nghiên cứu."
+      },
+      "illustration": {
+        "scene": "models",
+        "label": "Mô hình & nghiên cứu",
+        "keywords": [
+          "MÔ HÌNH AI",
+          "NGHIÊN CỨU"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-f57eff9c",
+      "title": "Thúc đẩy sử dụng máy tính cùng Ironclad",
+      "dek": "Tìm hiểu cách OpenAI và Ironclad huấn luyện và đánh giá tác nhân AI trên các quy trình hợp đồng phức tạp để thúc đẩy sử dụng máy tính cho công việc chuyên môn.",
+      "category": "models",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "Advancing computer use with Ironclad",
+      "originalUrl": "https://openai.com/index/advancing-computer-use-with-ironclad",
+      "author": "",
+      "publishedAt": "2026-10-06T10:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:31:57.253Z",
+      "readingMinutes": 7,
+      "wordCount": 1401,
+      "image": {
+        "src": "assets/illustrations/openai-f57eff9c.svg",
+        "alt": "Minh họa cho bài: Thúc đẩy sử dụng máy tính cùng Ironclad",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+      },
+      "illustration": {
+        "scene": "chat",
+        "label": "Trợ lý AI & hội thoại",
+        "keywords": [
+          "TRỢ LÝ AI",
+          "HỘI THOẠI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-d2b5b29b",
+      "title": "Cách tiếp cận của chúng tôi với quy định nguồn gốc văn bản của EU",
+      "dek": "Cách OpenAI tiếp cận gắn thủy vân văn bản theo quy định của EU. Tìm hiểu nơi thủy vân được áp dụng, cách nhận diện hoạt động và vì sao quyền truy cập bắt đầu với các nhà nghiên cứu.",
+      "category": "products",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "Our approach to EU text provenance rules",
+      "originalUrl": "https://openai.com/index/eu-text-provenance",
+      "author": "",
+      "publishedAt": "2026-10-05T15:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:31:57.253Z",
+      "readingMinutes": 10,
+      "wordCount": 2112,
+      "image": {
+        "src": "assets/illustrations/openai-d2b5b29b.svg",
+        "alt": "Minh họa cho bài: Cách tiếp cận của chúng tôi với quy định nguồn gốc văn bản của EU",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề chính sách & pháp lý."
+      },
+      "illustration": {
+        "scene": "law",
+        "label": "Chính sách & pháp lý",
+        "keywords": [
+          "QUY ĐỊNH",
+          "LUẬT CHƠI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-2d8e70fb",
+      "title": "Xây dựng quảng cáo cho cách mọi người dùng AI",
+      "dek": "OpenAI giới thiệu định dạng quảng cáo hình ảnh mới trong ChatGPT và mở rộng công cụ đo lường, quan hệ đối tác quy kết và mức độ phù hợp thương hiệu cho nhà quảng cáo.",
+      "category": "society",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "Building advertising for the way people use AI",
+      "originalUrl": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
+      "author": "",
+      "publishedAt": "2026-10-05T10:00:00.000Z",
+      "ingestedAt": "2026-12-30T15:31:57.253Z",
+      "readingMinutes": 7,
+      "wordCount": 1517,
+      "image": {
+        "src": "assets/illustrations/openai-2d8e70fb.svg",
+        "alt": "Minh họa cho bài: Xây dựng quảng cáo cho cách mọi người dùng AI",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề nội dung số & sáng tạo."
+      },
+      "illustration": {
+        "scene": "media",
+        "label": "Nội dung số & sáng tạo",
+        "keywords": [
+          "SÁNG TẠO",
+          "HÌNH ẢNH"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "huggingface-bd1136d0",
+      "title": "Tác nhân nói đã xong. Cơ sở dữ liệu không đồng ý.",
+      "dek": "Bài viết blog của Microsoft trên Hugging Face",
+      "category": "products",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face Blog",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://huggingface.co/blog",
+        "tier": 2,
+        "feed": "https://huggingface.co/blog/feed.xml"
+      },
+      "originalTitle": "The Agent Said It Was Done. The Database Disagreed.",
+      "originalUrl": "https://huggingface.co/blog/microsoft/thinkingbox",
+      "author": "",
+      "publishedAt": "2026-10-03T22:56:48.000Z",
+      "ingestedAt": "2026-12-30T15:31:57.253Z",
+      "readingMinutes": 21,
+      "wordCount": 4450,
+      "image": {
+        "src": "assets/illustrations/huggingface-bd1136d0.svg",
+        "alt": "Minh họa cho bài: Tác nhân nói đã xong. Cơ sở dữ liệu không đồng ý.",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+      },
+      "illustration": {
+        "scene": "chat",
+        "label": "Trợ lý AI & hội thoại",
+        "keywords": [
+          "TRỢ LÝ AI",
+          "HỘI THOẠI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "openai-c38af6e5",
+      "title": "Hướng dẫn chọn mô hình cho dòng GPT‑6",
+      "dek": "Tìm hiểu cách các startup chọn mô hình GPT‑6, điều chỉnh mức nỗ lực suy luận, cải thiện prompt và kỹ năng, phối hợp công cụ và chuẩn bị quy trình cho môi trường sản xuất.",
+      "category": "models",
+      "source": {
+        "id": "openai",
+        "name": "OpenAI News",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://openai.com/news/",
+        "tier": 1,
+        "feed": "https://openai.com/news/rss.xml"
+      },
+      "originalTitle": "A model guide for the GPT-6 family",
+      "originalUrl": "https://openai.com/index/practical-guide-building-gpt-6",
+      "author": "",
+      "publishedAt": "2026-10-02T16:15:00.000Z",
+      "ingestedAt": "2026-12-30T15:31:57.253Z",
+      "readingMinutes": 10,
+      "wordCount": 2123,
+      "image": {
+        "src": "assets/illustrations/openai-c38af6e5.svg",
+        "alt": "Minh họa cho bài: Hướng dẫn chọn mô hình cho dòng GPT‑6",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề mô hình & nghiên cứu."
+      },
+      "illustration": {
+        "scene": "models",
+        "label": "Mô hình & nghiên cứu",
+        "keywords": [
+          "MÔ HÌNH AI",
+          "NGHIÊN CỨU"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
+      "id": "huggingface-56c490db",
+      "title": "AutoSynthData: Tạo dữ liệu huấn luyện cho tác nhân doanh nghiệp",
+      "dek": "Bài viết blog của ServiceNow-AI trên Hugging Face",
+      "category": "models",
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face Blog",
+        "region": "us",
+        "lang": "en",
+        "langName": "tiếng Anh",
+        "homepage": "https://huggingface.co/blog",
+        "tier": 2,
+        "feed": "https://huggingface.co/blog/feed.xml"
+      },
+      "originalTitle": "AutoSynthData: Generating Training Data for Enterprise Agents",
+      "originalUrl": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
+      "author": "",
+      "publishedAt": "2026-10-02T04:01:31.000Z",
+      "ingestedAt": "2026-12-30T15:31:57.253Z",
+      "readingMinutes": 15,
+      "wordCount": 3237,
+      "image": {
+        "src": "assets/illustrations/huggingface-56c490db.svg",
+        "alt": "Minh họa cho bài: AutoSynthData: Tạo dữ liệu huấn luyện cho tác nhân doanh nghiệp",
+        "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+      },
+      "illustration": {
+        "scene": "chat",
+        "label": "Trợ lý AI & hội thoại",
+        "keywords": [
+          "TRỢ LÝ AI",
+          "HỘI THOẠI"
+        ]
+      },
+      "region": "us",
+      "lang": "en",
+      "translation": {
+        "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+        "mode": "chat",
+        "sourceLang": "en",
+        "sourceLangName": "tiếng Anh"
+      }
+    },
+    {
       "id": "openai-882596cb",
       "title": "Chatham mở rộng chuyên môn thị trường vốn cùng OpenAI",
       "dek": "Chatham Financial sử dụng Codex và GPT-5.6 để xây dựng công nghệ và thiết kế lại quy trình, rút ngắn xác thực giao dịch từ 30 phút xuống dưới 4 phút.",
@@ -1960,7 +2400,7 @@
     }
   ],
   "stats": {
-    "totalArticles": 37,
+    "totalArticles": 47,
     "totalSources": 28,
     "activeSources": 28,
     "languages": [
@@ -1980,7 +2420,7 @@
     "newArticlesLastRun": 4,
     "lastRunId": "run-20261227044110",
     "translationEngine": "Google Translate (miễn phí)",
-    "rawArticles": 920,
+    "rawArticles": 910,
     "totalItems": 957,
     "rawLanguages": [
       "de",
@@ -30209,324 +30649,14 @@
         "sourceLang": "en",
         "sourceLangName": "tiếng Anh"
       }
-    },
-    {
-      "id": "deepmind-2ee55c89",
-      "untranslated": true,
-      "status": "raw",
-      "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
-      "dek": "",
-      "category": "models",
-      "source": {
-        "id": "deepmind",
-        "name": "Google DeepMind",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model",
-      "publishedAt": "2026-10-06T19:57:04.000Z",
-      "ingestedAt": "2026-12-28T14:12:17.347Z",
-      "readingMinutes": 1,
-      "wordCount": 0,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "none",
-      "hasBody": false,
-      "hasSummary": false,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-28967582",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Atlassian and OpenAI expand partnership to turn enterprise knowledge into action",
-      "dek": "Atlassian and OpenAI are expanding their partnership to connect frontier models with enterprise knowledge and help teams plan, build, and deliver work.",
-      "category": "bigtech",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/atlassian-partnership",
-      "publishedAt": "2026-10-06T16:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.470Z",
-      "readingMinutes": 1,
-      "wordCount": 22,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-00427e47",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Sharing AI progress in mathematics",
-      "dek": "OpenAI publishes new results on open problems in mathematics from an internal frontier model and shares Lean proof formalizations and research details on GitHub.",
-      "category": "models",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/sharing-ai-progress-in-mathematics",
-      "publishedAt": "2026-10-06T12:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.480Z",
-      "readingMinutes": 1,
-      "wordCount": 24,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-ebb413cc",
-      "untranslated": true,
-      "status": "raw",
-      "title": "How Jump Trading is scaling quant research with ChatGPT",
-      "dek": "Jump Trading uses OpenAI to expand quantitative research. See how longer-running AI workflows combine multiple data sources with human review.",
-      "category": "models",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/jump-trading",
-      "publishedAt": "2026-10-06T12:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.474Z",
-      "readingMinutes": 1,
-      "wordCount": 20,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-f57eff9c",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Advancing computer use with Ironclad",
-      "dek": "Learn how OpenAI and Ironclad are training and evaluating AI agents on complex contracting workflows to advance computer use for professional work.",
-      "category": "models",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/advancing-computer-use-with-ironclad",
-      "publishedAt": "2026-10-06T10:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.483Z",
-      "readingMinutes": 1,
-      "wordCount": 22,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-d2b5b29b",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Our approach to EU text provenance rules",
-      "dek": "How OpenAI is approaching text watermarking under EU rules. Learn where watermarks apply, how detection works, and why access starts with researchers.",
-      "category": "products",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/eu-text-provenance",
-      "publishedAt": "2026-10-05T15:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.486Z",
-      "readingMinutes": 1,
-      "wordCount": 22,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-2d8e70fb",
-      "untranslated": true,
-      "status": "raw",
-      "title": "Building advertising for the way people use AI",
-      "dek": "OpenAI introduces a new visual ad format in ChatGPT and expands measurement tools, attribution partnerships, and brand suitability for advertisers.",
-      "category": "society",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
-      "publishedAt": "2026-10-05T10:00:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.492Z",
-      "readingMinutes": 1,
-      "wordCount": 20,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "huggingface-bd1136d0",
-      "untranslated": true,
-      "status": "raw",
-      "title": "The Agent Said It Was Done. The Database Disagreed.",
-      "dek": "",
-      "category": "products",
-      "source": {
-        "id": "huggingface",
-        "name": "Hugging Face Blog",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://huggingface.co/blog/microsoft/thinkingbox",
-      "publishedAt": "2026-10-03T22:56:48.000Z",
-      "ingestedAt": "2026-12-28T14:12:17.349Z",
-      "readingMinutes": 1,
-      "wordCount": 0,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "none",
-      "hasBody": false,
-      "hasSummary": false,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "openai-c38af6e5",
-      "untranslated": true,
-      "status": "raw",
-      "title": "A model guide for the GPT-6 family",
-      "dek": "Learn how startups can choose GPT-6 models, tune reasoning effort, improve prompts and skills, coordinate tools, and prepare workflows for production.",
-      "category": "models",
-      "source": {
-        "id": "openai",
-        "name": "OpenAI News",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://openai.com/index/practical-guide-building-gpt-6",
-      "publishedAt": "2026-10-02T16:15:00.000Z",
-      "ingestedAt": "2026-12-28T14:18:25.496Z",
-      "readingMinutes": 1,
-      "wordCount": 21,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "feed",
-      "hasBody": true,
-      "hasSummary": true,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
-    },
-    {
-      "id": "huggingface-56c490db",
-      "untranslated": true,
-      "status": "raw",
-      "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
-      "dek": "",
-      "category": "models",
-      "source": {
-        "id": "huggingface",
-        "name": "Hugging Face Blog",
-        "region": "us",
-        "lang": "en",
-        "langName": "tiếng Anh"
-      },
-      "originalUrl": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
-      "publishedAt": "2026-10-02T04:01:31.000Z",
-      "ingestedAt": "2026-12-28T14:12:17.350Z",
-      "readingMinutes": 1,
-      "wordCount": 0,
-      "region": "us",
-      "lang": "en",
-      "contentSource": "none",
-      "hasBody": false,
-      "hasSummary": false,
-      "translation": {
-        "status": "pending",
-        "engine": null,
-        "sourceLang": "en",
-        "sourceLangName": "tiếng Anh"
-      }
     }
   ],
   "raw": {
     "windowDays": 90,
     "cutoff": "2026-09-27T17:00:00.000Z",
-    "from": "2026-10-02T04:01:31.000Z",
+    "from": "2026-10-07T00:00:00.000Z",
     "to": "2026-12-30T14:48:19.000Z",
-    "count": 920,
+    "count": 910,
     "languages": [
       "de",
       "en",
@@ -30543,9 +30673,9 @@
       "us"
     ],
     "sources": 28,
-    "withBody": 784,
+    "withBody": 777,
     "summaryOnly": 31,
-    "noContent": 105,
+    "noContent": 102,
     "untranslated": true,
     "disclaimer": "Toàn bộ bài trong kho gốc được lưu nguyên văn, chưa qua dịch máy.",
     "backfilledAt": "2026-12-30T14:50:00.480Z",
@@ -30597,8 +30727,8 @@
       "kr",
       "us"
     ],
-    "translatedCount": 24,
-    "lastTranslatedAt": "2026-12-30T15:21:56.289Z",
+    "translatedCount": 34,
+    "lastTranslatedAt": "2026-12-30T15:31:57.253Z",
     "errorCount": 0
   },
   "errorArticles": []

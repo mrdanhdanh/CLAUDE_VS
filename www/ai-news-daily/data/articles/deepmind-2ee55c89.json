@@ -1,9 +1,7 @@
 {
   "id": "deepmind-2ee55c89",
-  "untranslated": true,
-  "status": "raw",
-  "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
-  "dek": "",
+  "title": "EmbeddingGemma 2: mô hình nhúng đa phương thức mở, nhẹ",
+  "dek": "Giới thiệu EmbeddingGemma 2, mô hình nhúng đa phương thức mở được tối ưu cho các trường hợp sử dụng ưu tiên quyền riêng tư",
   "category": "models",
   "source": {
     "id": "deepmind",
@@ -17,35 +15,50 @@
   },
   "originalTitle": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
   "originalUrl": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model",
-  "author": "",
+  "author": "Sahil Dua\n \n \n Research Engineer, Google DeepMind",
   "publishedAt": "2026-10-06T19:57:04.000Z",
-  "ingestedAt": "2026-12-28T14:12:17.347Z",
-  "readingMinutes": 1,
-  "wordCount": 0,
-  "sourceWordCount": 0,
-  "bodyHtml": "",
-  "summary": "",
-  "contentSource": "none",
+  "ingestedAt": "2026-12-30T15:31:57.253Z",
+  "originalIngestedAt": "2026-12-28T14:12:17.347Z",
+  "readingMinutes": 6,
+  "wordCount": 1105,
+  "sourceWordCount": 734,
+  "image": {
+    "src": "assets/illustrations/deepmind-2ee55c89.svg",
+    "alt": "Minh họa cho bài: EmbeddingGemma 2: mô hình nhúng đa phương thức mở, nhẹ",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề mô hình & nghiên cứu."
+  },
+  "illustration": {
+    "scene": "models",
+    "label": "Mô hình & nghiên cứu",
+    "keywords": [
+      "MÔ HÌNH AI",
+      "NGHIÊN CỨU"
+    ]
+  },
+  "bodyHtml": "<div>\n<div><div>\n<div><div>\n<p>06 tháng 10, 2026</p>\n<p><span>|</span></p>\n</div>\n<div><p>EmbeddingGemma 2 là mô hình có năng lực nhất cho nhúng đa phương thức trên thiết bị, ánh xạ một cách gốc gác các tổ hợp văn bản, hình ảnh, âm thanh và video vào một không gian nhúng thống nhất.</p></div>\n</div>\n\n<div>\n<p>Henrique Schechter Vera</p>\n<p>Kỹ sư Nghiên cứu, Google DeepMind</p>\n</div>\n\n</div>\n<div><p><img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/embeddinggemma2-banner_169.width-200.format-webp.webp\" alt=\"EmbeddingGemma 2\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p></div>\n</div>\n<div>\n<p>Trình duyệt của bạn không hỗ trợ phần tử âm thanh.</p>\n<div><p><span>Nghe bài viết</span></p><p>[[duration]] phút</p><p>Nội dung này được tạo bởi Google AI. AI tạo sinh vẫn đang trong giai đoạn thử nghiệm</p></div>\n</div>\n<div><div>\n<p>Chúng tôi đã giới thiệu <a href=\"https://developers.googleblog.com/en/introducing-embeddinggemma/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">EmbeddingGemma</a> vào năm ngoái để cung cấp một lựa chọn nhẹ cho nhúng văn bản chất lượng cao, giúp ứng dụng của bạn sắp xếp, tìm kiếm và kết nối thông tin trực tiếp trên phần cứng tiêu dùng. Phản hồi từ cộng đồng nhà phát triển đã vượt xa mong đợi của chúng tôi. Với hơn 20 triệu lượt tải xuống, các nhà xây dựng đã dùng nó để vận hành các công cụ tìm kiếm trên thiết bị thông minh hơn và các quy trình RAG (truy xuất tăng cường sinh) ưu tiên quyền riêng tư.</p>\n<p>Hôm nay, chúng tôi ra mắt EmbeddingGemma 2<b>,</b> mở rộng vượt ra ngoài văn bản để hợp nhất mã, hình ảnh, video và âm thanh trong một không gian nhúng chung. Được xây dựng trên kiến trúc Gemma 4 và phát hành theo giấy phép Apache 2.0 cho phép thương mại, EmbeddingGemma 2 có 740 triệu tham số, khiến nó tối ưu cho suy luận trên thiết bị. Nó có thể giúp tìm một đoạn video cụ thể từ một ghi chú thoại, hoặc tìm kiếm qua hàng giờ ghi âm dựa trên truy vấn văn bản, tất cả được xử lý bởi một mô hình đa phương thức gốc duy nhất.</p>\n</div>\n<div>\n<p>Được xây dựng từ cùng công nghệ như các mô hình Gemini Embedding, EmbeddingGemma 2:</p>\n<ul>\n<li><b>Dẫn đầu trong phân khúc kích thước:</b> Đạt điểm số hàng đầu trong số các mô hình nhúng đa phương thức dưới 1B tham số cùng kích thước trên các điểm chuẩn như MTEB (Massive Text Embedding Benchmark) Code và MAEB (Massive Audio Embedding Benchmark), đồng thời ngang bằng hoặc vượt nhiều mô hình lớn hơn trên các tác vụ văn bản, thị giác và âm thanh.</li>\n<li><b>Thiết kế mô-đun:</b> Chỉ cần 270 triệu tham số cho khối lượng công việc chỉ văn bản, với bộ mã hóa thị giác (170 triệu) và âm thanh (300 triệu) tùy chọn để hỗ trợ đa phương thức đầy đủ.</li>\n<li><b>Tiết kiệm lưu trữ:</b> Sử dụng Matryoshka Representation Learning (MRL), nhà phát triển có thể cắt tỉa động vectơ đầu ra từ 768 chiều xuống còn 512, 256 hoặc 128 chiều. Điều này mang lại mức giảm lưu trữ và sử dụng bộ nhớ tới 6 lần cho các cơ sở dữ liệu vectơ cục bộ.</li>\n<li><b>Tối ưu cho hiệu năng trên thiết bị:</b> Chạy hiệu quả trong những ràng buộc tài nguyên chặt chẽ. Với lượng tử hóa, trên Google Pixel 11 Pro, EmbeddingGemma 2 chỉ cần khoảng ~191MB RAM hoạt động cho trọng số chỉ văn bản và ~567MB cho mô hình đa phương thức đầy đủ.</li>\n<li><b>Sẵn sàng cho ngữ cảnh mở rộng:</b> Có cửa sổ ngữ cảnh 8K token (gấp 4 lần EmbeddingGemma 1), cho phép xử lý tới 5,5 phút âm thanh, 29 hình ảnh, 58 khung video hoặc các tổ hợp xen kẽ của chúng trực tiếp trên phần cứng cục bộ.</li>\n</ul>\n</div>\n<div>\n<h2>Đạt chất lượng hàng đầu cho mã, thị giác và âm thanh</h2>\n<p>EmbeddingGemma 2 ngang bằng hiệu năng văn bản đa ngôn ngữ mạnh mẽ của EmbeddingGemma trong khi mang lại cải thiện đáng kể 9,92 điểm trên hiệu năng mã (trong MTEB Code, từ 68,76 lên 78,68), khiến nó phù hợp cho lập chỉ mục cơ sở mã cục bộ, tìm kiếm mã ngữ nghĩa và truy xuất cho tác nhân lập trình. Trên hình ảnh, video, tài liệu và âm thanh, nó đặt ra tiêu chuẩn mới về chất lượng trên mỗi tham số cho các mô hình dưới 1B tham số và thậm chí vượt một số mô hình chuyên biệt lớn hơn gấp đôi.</p>\n</div>\n<div><p><img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Massive_Text_Embedding_Benchmark.width-1200.format-webp.webp\" alt=\"Massive Text Embedding Benchmark (Code)\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p></div>\n<div><p><img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Massive_Image_Embedding_Benchmar.width-1200.format-webp.webp\" alt=\"Massive Image Embedding Benchmark (Lite)\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p></div>\n<div><p><img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Massive_Audio_Embedding_Benchmar.width-1200.format-webp.webp\" alt=\"Massive Audio Embedding Benchmark\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p></div>\n<div><p>Xem đầy đủ các chỉ số đánh giá và thông tin mô hình trong <a href=\"https://ai.google.dev/gemma/docs/embeddinggemma/model_card_2\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">thẻ mô hình EmbeddingGemma 2</a>.</p></div>\n<div>\n<h2>Cho phép tìm kiếm ngữ nghĩa, định tuyến và truy xuất hoàn toàn trên thiết bị</h2>\n<p>EmbeddingGemma 2 mang những năng lực vững chắc trực tiếp đến phần cứng biên. Việc tạo nhúng cục bộ giúp đảm bảo quyền riêng tư dữ liệu, giảm độ trễ quy trình và trao quyền cho nhà phát triển xây dựng tìm kiếm và truy xuất xuyên phương thức hoạt động hoàn toàn ngoại tuyến.</p>\n<p>Khi kết hợp với các mô hình sinh như Gemma 4, EmbeddingGemma 2 cho phép các quy trình RAG trên thiết bị hiểu dữ liệu đa phương thức phức tạp. Vì EmbeddingGemma 2 được xây dựng trên Gemma 4 và dùng chung bộ tách từ văn bản và bộ mã hóa âm thanh, nhà phát triển có thể chạy cả hai mô hình cùng nhau trong một quy trình thống nhất với tổng dấu chân bộ nhớ kết hợp thấp hơn.</p>\n</div>\n<p>Để tìm hiểu cách xây dựng hệ thống tìm kiếm và RAG trên thiết bị với LiteRT, hãy đọc <a href=\"http://developers.googleblog.com/google-ai-edge-with-embeddinggemma-2\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">bài viết blog Google AI Edge</a>.</p>\n<div>\n<h2>Bắt đầu với EmbeddingGemma 2</h2>\n<p>Chúng tôi đã làm việc chặt chẽ với các đối tác sau để đảm bảo EmbeddingGemma 2 hoạt động ngay tại nơi bạn xây dựng:</p>\n<ul>\n<li><b>Tải mô hình:</b> Tìm trọng số mô hình trên <a href=\"https://huggingface.co/google/embeddinggemma-2\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Hugging Face</a> và <a href=\"https://www.kaggle.com/models/google/embeddinggemma-2\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Kaggle</a>, với Gemini Enterprise Agent Platform Model Garden sẽ sớm có. Truy cập <a href=\"https://huggingface.co/litert-community\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">LiteRT Community trên Hugging Face</a> để tìm các mô hình được tối ưu cho thiết bị.</li>\n<li><b>Triển khai trên thiết bị:</b> Phát triển ứng dụng đa nền tảng với Google AI Edge <a href=\"https://developers.google.com/edge/mediapipe/solutions/decision/decision_maker\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">MediaPipe</a> cho các tác vụ nhúng, truy xuất &amp; quyết định sẵn dùng hoặc <a href=\"https://developers.google.com/edge/litert-lm\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">LiteRT</a> để tích hợp mô hình tùy chỉnh. Xây dựng cho trình duyệt với transformers.js hoặc <a href=\"https://huggingface.co/spaces/webml-community/embeddinggemma-2-webgpu\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">WebGPU</a>.</li>\n<li><b>Sử dụng công cụ phát triển yêu thích của bạn</b>: Phục vụ mô hình hiệu quả bằng transformers, sentence-transformers, <a href=\"https://github.com/Blaizzy/mlx-vlm\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">MLX</a>, vLLM, <a href=\"https://huggingface.co/ggml-org/embeddinggemma-2-GGUF\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">llama.cpp</a>, SGLang, <a href=\"http://ollama.com/library/embeddinggemma-2\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Ollama</a> và LMStudio. Lưu trữ vectơ nhúng của bạn với <a href=\"https://qdrant.tech/blog/embeddinggemma-2/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Qdrant</a>.</li>\n<li><b>Tinh chỉnh:</b> Làm theo hướng dẫn của <a href=\"https://unsloth.ai/docs/models/embeddinggemma-2\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Unsloth</a> về cách tinh chỉnh EmbeddingGemma 2 cho trường hợp sử dụng của bạn.</li>\n</ul>\n<p>Khám phá <a href=\"https://developers.googleblog.com/en/embeddinggemma-2-the-developer-guide/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">hướng dẫn dành cho nhà phát triển</a>, <a href=\"https://ai.google.dev/gemma/docs/embeddinggemma\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">tài liệu</a> và các hướng dẫn về <a href=\"https://ai.google.dev/gemma/docs/embeddinggemma/inference-embeddinggemma-with-sentence-transformers\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">suy luận</a> và <a href=\"https://ai.google.dev/gemma/docs/embeddinggemma/fine-tuning-embeddinggemma-with-sentence-transformers\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">tinh chỉnh</a> của chúng tôi.</p>\n</div>\n</div></div>",
   "tags": [
     "models",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-007-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 35,
+    "totalBlocks": 35,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:31:57.253Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
-    "totalImages": 0
-  },
-  "region": "us",
-  "lang": "en"
+    "totalImages": 4
+  }
 }

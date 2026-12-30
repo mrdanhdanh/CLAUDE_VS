@@ -1,9 +1,7 @@
 {
   "id": "openai-f57eff9c",
-  "untranslated": true,
-  "status": "raw",
-  "title": "Advancing computer use with Ironclad",
-  "dek": "Learn how OpenAI and Ironclad are training and evaluating AI agents on complex contracting workflows to advance computer use for professional work.",
+  "title": "Thúc đẩy sử dụng máy tính cùng Ironclad",
+  "dek": "Tìm hiểu cách OpenAI và Ironclad huấn luyện và đánh giá tác nhân AI trên các quy trình hợp đồng phức tạp để thúc đẩy sử dụng máy tính cho công việc chuyên môn.",
   "category": "models",
   "source": {
     "id": "openai",
@@ -18,33 +16,48 @@
   "originalTitle": "Advancing computer use with Ironclad",
   "originalUrl": "https://openai.com/index/advancing-computer-use-with-ironclad",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-10-06T10:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.483Z",
-  "readingMinutes": 1,
-  "wordCount": 22,
-  "sourceWordCount": 22,
-  "bodyHtml": "<p>Learn how OpenAI and Ironclad are training and evaluating AI agents on complex contracting workflows to advance computer use for professional work.</p>",
-  "summary": "Learn how OpenAI and Ironclad are training and evaluating AI agents on complex contracting workflows to advance computer use for professional work.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:31:57.253Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.483Z",
+  "readingMinutes": 7,
+  "wordCount": 1401,
+  "sourceWordCount": 928,
+  "image": {
+    "src": "assets/illustrations/openai-f57eff9c.svg",
+    "alt": "Minh họa cho bài: Thúc đẩy sử dụng máy tính cùng Ironclad",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+  },
+  "illustration": {
+    "scene": "chat",
+    "label": "Trợ lý AI & hội thoại",
+    "keywords": [
+      "TRỢ LÝ AI",
+      "HỘI THOẠI"
+    ]
+  },
+  "bodyHtml": "<div><div>\n<p><span>Khi chúng tôi giới thiệu</span> <a href=\"https://openai.com/index/gpt-6-astra/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>GPT‑6 Astra</span></a><span>, chúng tôi đã trình bày các mô hình của mình đã tiến xa đến đâu trong việc sử dụng máy tính cho công việc chuyên môn, từ soạn tài liệu tới kiểm thử trang web. Mục tiêu tiếp theo của chúng tôi là làm cho tác nhân có năng lực hơn và hiệu quả hơn trong việc sử dụng phần mềm chuyên dụng để giải quyết các bài toán kinh doanh phức tạp. Chúng tôi đang khám phá cách huấn luyện mô hình hiểu quy tắc kinh doanh của một công ty, thực hiện quy trình nhiều bước và xác minh rằng công việc của chúng đáp ứng các yêu cầu ban đầu.</span></p>\n<p><span>Để đẩy nhanh nghiên cứu này, chúng tôi hợp tác trực tiếp với một số ít công ty phần mềm hiểu rõ nhất những quy trình đó. Cùng nhau, chúng tôi xác định các tác vụ khó và có giá trị cao rồi biến chúng thành các bài toán nghiên cứu để huấn luyện và đánh giá mô hình, cuối cùng giúp mô hình có năng lực hơn và hữu ích hơn trong các ứng dụng kinh doanh thực tế.</span></p>\n<p><span>Đối tác đầu tiên của chúng tôi là </span><span>Ironclad</span><span>, công ty dẫn đầu về hợp đồng AI. Làm việc chặt chẽ với nhóm Ironclad, chúng tôi đã phát triển các tác vụ yêu cầu tác nhân cấu hình thỏa thuận, phê duyệt và điều khoản pháp lý có thể tái sử dụng, đồng thời chứng minh tiến bộ trên các quy trình phức tạp này. Chuyên môn của Ironclad đã đóng vai trò quan trọng trong việc xác định thế nào là thành công và đưa nhu cầu thực tế của khách hàng trực tiếp vào quá trình phát triển mô hình tiên tiến. Chúng tôi biết ơn sự hợp tác của họ và rất vui mừng được chia sẻ những gì chúng tôi đã đạt được cùng nhau.</span></p>\n<p><span>GPT‑6 Astra là mô hình tiên tiến đầu tiên của chúng tôi được huấn luyện trên các tác vụ Ironclad. Trên đánh giá nghiên cứu của chúng tôi, điểm trung bình của nó cao hơn GPT‑5.6 Sol 32%, trong khi thời gian ước tính mỗi lần thử thấp hơn 48%.</span><sup><span><a href=\"https://openai.com/index/advancing-computer-use-with-ironclad#citation-bottom-1\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">1</a></span></sup></p>\n<p><span>Hãy hình dung một nhóm vận hành pháp lý đang thiết lập quy trình mua phần mềm. Bộ phận tài chính có thể cần phê duyệt các giao dịch mua trên một ngưỡng nhất định, Bộ phận an ninh có thể cần xem xét một số yêu cầu, và Bộ phận pháp lý có thể cần xem xét các điều khoản không tiêu chuẩn. Người thiết lập quy trình phải biến danh sách ngắn đó thành biểu mẫu tiếp nhận, mẫu tài liệu, quy tắc phê duyệt và hồ sơ của thỏa thuận cuối cùng.</span></p>\n<p><span>Một tác nhân AI làm cùng công việc đó phải luôn ghi nhớ các yêu cầu này khi di chuyển trong phần mềm. Ví dụ, nó phải cấu hình phê duyệt Tài chính trên ngưỡng chi tiêu và kiểm tra rằng các yêu cầu trên và dưới ngưỡng đó đi theo đúng luồng. Làm đúng từng bước riêng lẻ là chưa đủ: quy trình hoàn chỉnh phải hoạt động trên mọi tình huống mà nó được thiết kế để xử lý.</span></p>\n<p><span>Nhân viên Ironclad và những người sử dụng Ironclad tại OpenAI đã giúp các nhà nghiên cứu của chúng tôi xác định 11 tác vụ thuộc công việc pháp lý, thương mại và mua sắm. </span><span>Chúng bao gồm các tác vụ như thiết lập</span> <span>thỏa thuận bảo mật, tạo quy trình phê duyệt mua sắm và cập nhật một điều khoản pháp lý có thể tái sử dụng để phản ánh quyền tài phán mà người yêu cầu chọn. Chúng tôi ước tính công việc này sẽ mất trung bình khoảng 30 đến 40 phút mỗi tác vụ đối với một người dùng giàu kinh nghiệm.</span></p>\n<p><span>Chúng tôi đánh giá từng tác vụ theo 8 đến 50 tiêu chí, tùy theo độ phức tạp. Điều này cho phép chúng tôi thấy mô hình làm đúng phần nào và hổng ở đâu. Ironclad cũng cung cấp môi trường phần mềm lưu trữ của sản phẩm họ để mô hình có thể thực hành những tác vụ này. Các nhà nghiên cứu của chúng tôi đã phát triển các tác vụ huấn luyện tổng hợp</span><sup><span><a href=\"https://openai.com/index/advancing-computer-use-with-ironclad#citation-bottom-2\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">2</a></span></sup> <span>xung quanh các quy trình đại diện và dùng học tăng cường để giúp mô hình cải thiện qua thực hành và phản hồi. Sự kết hợp này — các tác vụ được chọn cùng những người hiểu công việc, tiêu chí chi tiết và nơi để mô hình thực hành — </span><span>đảm bảo chúng tôi đang cải thiện trên các tác vụ thực tế quan trọng nhất đối với khách hàng.</span></p>\n<p><span>Chúng tôi so sánh Astra và GPT‑5.6 Sol với mức suy luận Max cho Astra và mức Cao cho Sol, là những thiết lập mà mỗi mô hình đạt điểm cao nhất. Trên 11 tác vụ nghiên cứu, điểm trung bình của Astra là 55,0%, so với 41,6% của GPT‑5.6 Sol, trong khi thời gian trung bình ước tính mỗi lần thử giảm từ 37,0 phút cho Sol xuống 19,2 phút cho Astra.</span><sup><span><a href=\"https://openai.com/index/advancing-computer-use-with-ironclad#citation-bottom-3\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">3</a></span></sup> <span>Một mô hình nội bộ được dùng trong quá trình phát triển Astra đạt tới 63,7% trên các tác vụ này, và chúng tôi hướng đến việc mang những bước tiến xa hơn đó vào các mô hình tương lai.</span></p>\n<p><span>Astra đáp ứng nhiều yêu cầu của tác vụ hơn với ít thời gian mô phỏng hơn cho mỗi lần thử. Hai đoạn clip dưới đây cho thấy cách các mô hình xử lý cùng một tác vụ nghiên cứu. Astra (đầu tiên) đáp ứng khoảng 94% tiêu chí tác vụ trong ước tính 20 phút; GPT‑5.6 Sol (thứ hai) đáp ứng khoảng 85% trong ước tính 32 phút.</span></p>\n<div><div>\n<p><b><span>GPT‑6 Astra</span></b> <span>đáp ứng khoảng 94% tiêu chí tác vụ trong ước tính 20 phút.</span></p>\n</div><div>\n<p><b><span>GPT‑5.6 Sol</span></b> <span>đáp ứng khoảng 85% tiêu chí tác vụ trong ước tính 32 phút.</span></p>\n</div></div>\n<p><span>Vai trò của Ironclad trong công việc này phản ánh một thách thức mà khách hàng của họ hiểu rõ: một quy trình hợp đồng phải xử lý các ngoại lệ trong khi vẫn giữ các quy tắc mà doanh nghiệp phụ thuộc vào. Nếu một tác nhân mất dấu một trong những quy tắc đó giữa chừng, điều đó giới hạn những gì một công ty phần mềm có thể tự tin yêu cầu nó làm. Điều này nhấn mạnh vì sao giám sát của con người vẫn quan trọng khi tác nhân ngày càng giỏi các tác vụ hợp đồng phức tạp, và vì sao một nền tảng hợp đồng hoàn chỉnh vẫn thiết yếu. Làm việc với các nhà nghiên cứu của chúng tôi cho Ironclad một cách đưa những bài toán này vào quá trình phát triển mô hình nền tảng, nơi chúng tôi có thể cùng nhau nghiên cứu chúng.</span></p>\n<p><span>Khi mô hình ngày càng có năng lực hơn, Ironclad có cơ hội sử dụng chúng trong nhiều sản phẩm hơn của mình. Với các nhóm pháp lý và kinh doanh, điều đó có thể có nghĩa là AI đảm nhận nhiều hơn phần công sức trong việc lập hợp đồng phức tạp trong khi vẫn bảo toàn các cơ chế kiểm soát mà các nhóm đó dựa vào.</span></p>\n<p><span>Chúng tôi đang mời một số ít công ty phần mềm làm việc trực tiếp với các nhóm nghiên cứu và kỹ thuật của chúng tôi về những tác vụ chuyên môn quan trọng mà tác nhân hiện nay vẫn chưa thể hoàn thành một cách đáng tin cậy. Nếu nhóm của bạn có một tác vụ như vậy, chúng tôi muốn thấy một ví dụ cụ thể: bạn đang yêu cầu tác nhân làm gì, bằng chứng về nơi nó thất bại và cách bạn đánh giá một kết quả thành công. Đối tác cũng nên có những người hiểu sâu về công việc, một môi trường an toàn để kiểm thử và dữ liệu có thể được sử dụng an toàn cho nghiên cứu. Điều này cho chúng tôi điểm khởi đầu để điều tra thất bại và đo lường xem mô hình có cải thiện hay không.</span></p>\n</div></div>",
   "tags": [
     "models",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-007-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 15,
+    "totalBlocks": 15,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:31:57.253Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
     "totalImages": 0
   }

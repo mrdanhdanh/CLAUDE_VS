@@ -1,9 +1,7 @@
 {
   "id": "openai-00427e47",
-  "untranslated": true,
-  "status": "raw",
-  "title": "Sharing AI progress in mathematics",
-  "dek": "OpenAI publishes new results on open problems in mathematics from an internal frontier model and shares Lean proof formalizations and research details on GitHub.",
+  "title": "Chia sẻ tiến bộ AI trong toán học",
+  "dek": "OpenAI công bố kết quả mới về các bài toán mở trong toán học từ một mô hình tiên tiến nội bộ và chia sẻ các hình thức hóa chứng minh bằng Lean cùng chi tiết nghiên cứu trên GitHub.",
   "category": "models",
   "source": {
     "id": "openai",
@@ -18,33 +16,48 @@
   "originalTitle": "Sharing AI progress in mathematics",
   "originalUrl": "https://openai.com/index/sharing-ai-progress-in-mathematics",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-10-06T12:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.480Z",
-  "readingMinutes": 1,
-  "wordCount": 24,
-  "sourceWordCount": 24,
-  "bodyHtml": "<p>OpenAI publishes new results on open problems in mathematics from an internal frontier model and shares Lean proof formalizations and research details on GitHub.</p>",
-  "summary": "OpenAI publishes new results on open problems in mathematics from an internal frontier model and shares Lean proof formalizations and research details on GitHub.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:31:57.253Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.480Z",
+  "readingMinutes": 4,
+  "wordCount": 679,
+  "sourceWordCount": 458,
+  "image": {
+    "src": "assets/illustrations/openai-00427e47.svg",
+    "alt": "Minh họa cho bài: Chia sẻ tiến bộ AI trong toán học",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề mô hình & nghiên cứu."
+  },
+  "illustration": {
+    "scene": "models",
+    "label": "Mô hình & nghiên cứu",
+    "keywords": [
+      "MÔ HÌNH AI",
+      "NGHIÊN CỨU"
+    ]
+  },
+  "bodyHtml": "<div><div>\n<p><b><i><span>Cập nhật, ngày 15 tháng 10 năm 2026:</span></i></b><i><span> Chúng tôi muốn hỗ trợ cộng đồng toán học biến tiến bộ trong AI thành hiểu biết sâu sắc hơn của con người và những khám phá mới. Để hỗ trợ mục tiêu đó, chúng tôi đóng góp 5 triệu đô la cho một </span></i><a href=\"https://www.simonsfoundation.org/news/simons-foundation-launches-15m-effort-to-help-mathematicians-navigate-ai-era/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><i><span>sáng kiến</span></i>⁠<span>(mở trong cửa sổ mới)</span></a><i><span> mới của Quỹ Simons nhằm giúp các nhà toán học xem xét, hiểu và xây dựng tiếp trên các kết quả do AI tạo ra, bao gồm những kết quả được chia sẻ trong bài viết này. Khoản tài trợ, do Quỹ Simons quản lý và trao tặng, sẽ hỗ trợ các hội thảo, hội nghị và chương trình đặc biệt. Chúng tôi cũng sẽ cung cấp quyền truy cập vào các mô hình và tài nguyên tính toán của mình cho các nhà nghiên cứu được Quỹ Simons hỗ trợ.</span></i></p>\n<p><span>Chúng tôi đang công bố một loạt kết quả toán học mới do một </span><a href=\"https://openai.com/index/navier-stokes-solution/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>mô hình tiên tiến nội bộ</span></a><span> tạo ra.</span></p>\n<div><p><span>Khi tìm cách cải thiện việc chia sẻ kết quả với cộng đồng toán học, chúng tôi đã tham vấn </span><a href=\"https://agmai.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>Nhóm Cố vấn độc lập về Toán học và Trí tuệ nhân tạo tại Viện Nghiên cứu Cấp cao</span>⁠<span>(mở trong cửa sổ mới)</span></a><span> để xây dựng các thực hành tốt nhất, và chúng tôi đã dựa vào lời khuyên của họ cùng </span><a href=\"https://agmai.org/general-sep29/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><span>khuyến nghị công khai</span>⁠<span>(mở trong cửa sổ mới)</span></a><span> để định hình cách chúng tôi công bố những kết quả này.</span></p></div>\n<p><span>Đối với lần công bố này, chúng tôi xuất bản kết quả trong một kho GitHub, kèm quy trình cho việc sửa đổi và trích dẫn bài báo. Chúng tôi tiếp tục khám phá các lựa chọn thay thế do cộng đồng lưu trữ cho lần công bố này đáp ứng hướng dẫn của ủy ban. Với các lần công bố trong tương lai, chúng tôi cam kết tiếp tục cải thiện chất lượng bài báo thông qua trích dẫn, trình bày toán học và cách trình bày kết quả để dễ hiểu hơn.</span></p>\n<p><span>Trong kho GitHub của mình, chúng tôi chia sẻ các hình thức hóa của nhiều chứng minh bằng Lean, một ngôn ngữ lập trình cho phép máy tính kiểm tra chứng minh toán học. Chúng tôi sẽ cập nhật kho với nhiều hình thức hóa hơn khi có được chúng.</span></p>\n<p><span>Để thúc đẩy tính minh bạch và cởi mở khoa học, chúng tôi cũng công bố thêm chi tiết về cách chúng tôi thu được các kết quả trong kho. Những nội dung này gồm 10 bản tóm tắt lập luận của mô hình, ước tính lượng tính toán đã dùng theo mức sử dụng Pro trên ChatGPT, và thống kê về số bài toán đã thử. Kết quả trung bình sử dụng lượng tính toán tương đương khoảng ba giờ suy nghĩ của ChatGPT Pro.</span></p>\n<p><span>Chúng tôi muốn tiến bộ này đẩy biên giới tri thức của nhân loại và tạo điều kiện cho tiến bộ hơn nữa trong toán học. Chúng tôi sẽ tài trợ một loạt hội thảo, hội nghị và chương trình đặc biệt xoay quanh việc hiểu những kết quả lớn do AI tạo ra — chúng tôi sẽ chia sẻ thêm về điều này trong tương lai gần.</span></p>\n<p><span>Chúng tôi muốn trao quyền trực tiếp cho các nhà khoa học bằng những năng lực tiên tiến nhất và đang nỗ lực công bố mô hình đã tạo ra những kết quả này một cách có trách nhiệm. Đây là lý do vì sao việc tiếp tục đánh giá các mô hình tiên tiến nội bộ của chúng tôi trên toán học và các ngành khoa học khác là quan trọng, để chúng tôi có thể đẩy nhanh phát triển các công cụ thúc đẩy những lĩnh vực đó. Chúng tôi sẽ tiếp tục hành động dựa trên phản hồi từ cộng đồng và cập nhật tiêu chuẩn cho các lần công bố thành tựu khoa học lớn trong tương lai.</span></p>\n</div></div>",
   "tags": [
     "models",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-007-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 8,
+    "totalBlocks": 8,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:31:57.253Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
     "totalImages": 0
   }

@@ -1,9 +1,7 @@
 {
   "id": "openai-2d8e70fb",
-  "untranslated": true,
-  "status": "raw",
-  "title": "Building advertising for the way people use AI",
-  "dek": "OpenAI introduces a new visual ad format in ChatGPT and expands measurement tools, attribution partnerships, and brand suitability for advertisers.",
+  "title": "Xây dựng quảng cáo cho cách mọi người dùng AI",
+  "dek": "OpenAI giới thiệu định dạng quảng cáo hình ảnh mới trong ChatGPT và mở rộng công cụ đo lường, quan hệ đối tác quy kết và mức độ phù hợp thương hiệu cho nhà quảng cáo.",
   "category": "society",
   "source": {
     "id": "openai",
@@ -18,33 +16,48 @@
   "originalTitle": "Building advertising for the way people use AI",
   "originalUrl": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-10-05T10:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.492Z",
-  "readingMinutes": 1,
-  "wordCount": 20,
-  "sourceWordCount": 20,
-  "bodyHtml": "<p>OpenAI introduces a new visual ad format in ChatGPT and expands measurement tools, attribution partnerships, and brand suitability for advertisers.</p>",
-  "summary": "OpenAI introduces a new visual ad format in ChatGPT and expands measurement tools, attribution partnerships, and brand suitability for advertisers.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:31:57.253Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.492Z",
+  "readingMinutes": 7,
+  "wordCount": 1517,
+  "sourceWordCount": 901,
+  "image": {
+    "src": "assets/illustrations/openai-2d8e70fb.svg",
+    "alt": "Minh họa cho bài: Xây dựng quảng cáo cho cách mọi người dùng AI",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề nội dung số & sáng tạo."
+  },
+  "illustration": {
+    "scene": "media",
+    "label": "Nội dung số & sáng tạo",
+    "keywords": [
+      "SÁNG TẠO",
+      "HÌNH ẢNH"
+    ]
+  },
+  "bodyHtml": "<div><div>\n<p><span>Chúng tôi đang giới thiệu một định dạng quảng cáo hình ảnh mới trong ChatGPT, mở rộng các công cụ đo lường và quan hệ đối tác, đồng thời phát triển những cách mới để hiểu mức độ phù hợp thương hiệu.</span></p>\n<p><span>ChatGPT tiếp cận 1,2 tỷ người mỗi tuần, trở thành nền tảng tiêu dùng gốc AI lớn nhất thế giới. Quảng cáo giúp chúng tôi mang lợi ích của AI đến nhiều người hơn. Khả năng tiếp cận rộng rãi đó là trọng tâm trong sứ mệnh của chúng tôi và là một điểm mạnh trong hoạt động kinh doanh của chúng tôi. Nó cho phép chúng tôi phục vụ một thị trường lớn hơn nhiều so với chỉ thu phí đăng ký, đồng thời mang lại cho doanh nghiệp một cách mới để tiếp cận mọi người khi họ khám phá ý tưởng, đưa ra quyết định và tìm hiểu các sản phẩm, dịch vụ liên quan tới điều họ đang cố gắng hoàn thành.</span></p>\n<p><span>Định dạng quảng cáo hình ảnh mới của chúng tôi giúp mọi người hình dung sản phẩm và dịch vụ có thể phù hợp với cuộc sống của họ như thế nào. Thông qua hình ảnh thể hiện nguồn cảm hứng sản phẩm, cách sử dụng sản phẩm hoặc những trải nghiệm mà chúng có thể mang lại, mọi người có thể khám phá thương hiệu mới, hiểu điều làm nên sự khác biệt của một sản phẩm và quyết định mua gì. Với nhà quảng cáo, điều này tạo ra cơ hội mới để kể câu chuyện của họ bằng hình ảnh.</span></p>\n<p><span>Ban đầu, chúng tôi sẽ thử nghiệm định dạng quảng cáo mới này trong quá trình tạo ảnh trên ChatGPT đối với người dùng ở gói Miễn phí và Go. Quảng cáo sẽ được dán nhãn rõ ràng và tách biệt khỏi hình ảnh đang được tạo. Giống như các định dạng quảng cáo khác của chúng tôi, quảng cáo không ảnh hưởng đến câu trả lời mà ChatGPT cung cấp.</span></p>\n<p><span>Việc thử nghiệm sẽ bắt đầu vào cuối tháng này tại Mỹ với một nhóm nhà quảng cáo ban đầu.</span></p>\n<p><span>Triết lý đo lường của chúng tôi đối với ChatGPT Ads tập trung vào việc hỗ trợ cả các giải pháp đo lường nội bộ lẫn đối tác. Hôm nay, chúng tôi đang mở rộng các công cụ đo lường và hệ sinh thái đối tác để giúp nhà quảng cáo hiểu cách ChatGPT Ads đóng góp vào kết quả kinh doanh của họ bằng chính những hệ thống họ đã quen dùng.</span></p>\n<p><span>Tích hợp với Hightouch, Tealium và LiveRamp giúp nhà quảng cáo gửi dữ liệu chuyển đổi từ hệ thống hiện có sang ChatGPT Ads dễ dàng hơn.</span></p>\n<p><span>Giờ đây chúng tôi hỗ trợ các đối tác quy kết hàng đầu trên web và ứng dụng, cho phép các giải pháp Conversions API, báo cáo và quy kết lượt nhấp với các công ty gồm AppsFlyer, Triple Whale, Adjust, DV Rockerbox, Northbeam, Branch, Singular, Kochava, Airbridge và Tenjin. Chúng tôi cũng có quan hệ đối tác với các đối tác đo lường phễu đầy đủ và đo lường nâng cao, gồm Fospha và INCRMNTAL.</span></p>\n<p><span>Đo lường tính gia tăng đóng vai trò quan trọng trong việc xây dựng hiểu biết đầy đủ hơn về tác động kinh doanh của quảng cáo. Dù công việc của chúng tôi về tính gia tăng còn ở giai đoạn đầu, chúng tôi đang hợp tác với Haus, Measured và WorkMagic để khám phá các thử nghiệm dựa trên khu vực địa lý nhằm giúp nhà quảng cáo hiểu tác động nhân quả của ChatGPT Ads.</span></p>\n<p><span>Các phát hiện ban đầu từ đối tác cho thấy hiệu suất mạnh trên nhiều cách tiếp cận đo lường khác nhau. Theo DV Rockerbox, chi phí trên mỗi hành động được quy kết của WeightWatchers trên ChatGPT Ads thấp hơn 15,3% so với chuẩn đối sánh tìm kiếm trả phí tổng hợp của họ. WorkMagic báo cáo mức tăng có ý nghĩa thống kê cho thương hiệu chăm sóc sức khỏe Dose, với 67% lượt mua hàng gia tăng đến từ khách hàng hoàn toàn mới. Và theo Triple Whale, 93% khách truy cập của Portland Leather từ ChatGPT Ads là khách mới.</span></p>\n<p><span>Sự tin tưởng vào quảng cáo cũng phụ thuộc vào việc hiểu môi trường nơi quảng cáo có thể xuất hiện. </span><a href=\"https://openai.com/policies/ad-policies/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>Chính sách quảng cáo</span></u></a><span> và các rào chắn của OpenAI được thiết kế để bảo vệ người dùng, duy trì sự tin cậy và mang lại cho thương hiệu sự an tâm về vị trí quảng cáo của họ. Các rào chắn vị trí của chúng tôi đánh giá xem một cuộc hội thoại có phù hợp với quảng cáo hay không, giúp tránh đặt quảng cáo trong những bối cảnh dễ bị tổn thương về cảm xúc, nhạy cảm hoặc không phù hợp.</span></p>\n<p><span>Rà soát tự động, giám sát của con người và theo dõi liên tục giúp chúng tôi xác định và xử lý các vi phạm chính sách và cải thiện các biện pháp bảo vệ theo thời gian. Đối với các yêu cầu vị trí hẹp đặc thù theo chính sách của chính một thương hiệu, cụm từ phủ định (Negative Phrases) giờ đây đã có sẵn cho các nhà quảng cáo đủ điều kiện.</span></p>\n<p><span>Chúng tôi cũng đang phát triển các thử nghiệm đánh giá mức độ phù hợp thương hiệu với DoubleVerify (DV) và Integral Ad Science (IAS) để giúp nhà quảng cáo hiểu rõ hơn về môi trường quảng cáo. Cách tiếp cận này cho phép các đối tác độc lập đánh giá cách các tiêu chuẩn an toàn thương hiệu của chúng tôi được áp dụng trong một môi trường kiểm thử có kiểm soát, mà không truy cập các cuộc hội thoại riêng tư của người dùng. Mục tiêu của chúng tôi là mang lại cho nhà quảng cáo sự minh bạch hơn về cách các biện pháp bảo vệ đó vận hành trong khi vẫn bảo vệ quyền riêng tư của cuộc hội thoại.</span></p>\n<div><div>\n<figure><blockquote><i><span>“Khi quảng cáo mở rộng sang các môi trường gốc AI, các nhà tiếp thị cần sự an tâm rằng các biện pháp bảo vệ an toàn thương hiệu là bền vững, nhất quán và được xây dựng để vận hành ở quy mô lớn. Đánh giá độc lập của IAS sẽ đánh giá cách các biện pháp bảo vệ của OpenAI hoạt động trên một loạt kịch bản rộng và đang phát triển, mang lại cho nhà quảng cáo sự minh bạch hơn về an toàn và phù hợp thương hiệu, trong khi bảo vệ quyền riêng tư của các cuộc hội thoại thực tế của người dùng.”</span></i></blockquote><figcaption><i><span>— Lidiane Jones, Giám đốc điều hành Integral Ad Science</span></i></figcaption></figure>\n</div><div>\n<figure><blockquote><i><span>“ChatGPT đang tạo ra một môi trường quảng cáo khác biệt về bản chất, nơi ngữ cảnh được xác định bởi chính cuộc hội thoại thay vì một trang hay video. Khi quảng cáo trong những môi trường này mở rộng quy mô, việc phân phối quảng cáo bên cạnh các cuộc hội thoại phù hợp với mục tiêu về mức độ phù hợp của nhà quảng cáo trở nên thiết yếu. Chúng tôi rất vui mừng được hợp tác với OpenAI với mục tiêu mang đo lường độc lập vào môi trường năng động này trong khi tôn trọng quyền riêng tư người dùng, giúp mang lại cho nhà quảng cáo sự tin cậy hơn khi họ khám phá kênh mới nổi và đầy hứa hẹn này.”</span></i></blockquote><figcaption><i><span>— Mark Zagorski, Giám đốc điều hành DoubleVerify</span></i></figcaption></figure>\n</div></div>\n<p><span>Định dạng quảng cáo hình ảnh mới giúp mọi người khám phá sản phẩm, dịch vụ và hình dung chúng có thể phù hợp với cuộc sống của họ như thế nào, đồng thời mang lại cho nhà quảng cáo cách mới để kể câu chuyện của họ trực quan hơn. Trên toàn bộ ChatGPT Ads, các nỗ lực mở rộng đo lường và mức độ phù hợp thương hiệu giúp doanh nghiệp hiểu tác động của chiến dịch và tạo niềm tin vào bối cảnh nơi quảng cáo xuất hiện. Những tính năng này nhất quán với các nguyên tắc quảng cáo của chúng tôi: câu trả lời của ChatGPT luôn độc lập, cuộc hội thoại luôn riêng tư và người dùng luôn nắm quyền kiểm soát trải nghiệm của họ.</span></p>\n<p><span>Các cập nhật hôm nay là một phần trong tham vọng lớn hơn của chúng tôi nhằm giúp mọi người khám phá sản phẩm, dịch vụ, đánh giá các lựa chọn và đưa ra quyết định trong ChatGPT. Chúng tôi sẽ tiếp tục phát triển nền tảng quảng cáo của mình với các định dạng và năng lực mới để giúp doanh nghiệp tiếp cận khách hàng theo cách hữu ích và phù hợp, đồng thời tạo cơ hội để doanh nghiệp ở mọi quy mô phát triển và thịnh vượng.</span></p>\n<div><p><span>Doanh nghiệp có thể đăng ký quảng cáo ngay hôm nay tại </span><a href=\"https://openai.com/ads/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>openai.com/ads</span></u>⁠</a><span>⁠⁠.</span></p></div>\n</div></div>",
   "tags": [
     "society",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-007-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 20,
+    "totalBlocks": 20,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:31:57.253Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
     "totalImages": 0
   }

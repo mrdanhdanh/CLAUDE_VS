@@ -1,9 +1,7 @@
 {
   "id": "openai-28967582",
-  "untranslated": true,
-  "status": "raw",
-  "title": "Atlassian and OpenAI expand partnership to turn enterprise knowledge into action",
-  "dek": "Atlassian and OpenAI are expanding their partnership to connect frontier models with enterprise knowledge and help teams plan, build, and deliver work.",
+  "title": "Atlassian và OpenAI mở rộng quan hệ đối tác để biến tri thức doanh nghiệp thành hành động",
+  "dek": "Atlassian và OpenAI đang mở rộng quan hệ đối tác để kết nối các mô hình tiên tiến với tri thức doanh nghiệp và giúp các nhóm lập kế hoạch, xây dựng và bàn giao công việc.",
   "category": "bigtech",
   "source": {
     "id": "openai",
@@ -18,33 +16,48 @@
   "originalTitle": "Atlassian and OpenAI expand partnership to turn enterprise knowledge into action",
   "originalUrl": "https://openai.com/index/atlassian-partnership",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-10-06T16:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.470Z",
-  "readingMinutes": 1,
-  "wordCount": 22,
-  "sourceWordCount": 22,
-  "bodyHtml": "<p>Atlassian and OpenAI are expanding their partnership to connect frontier models with enterprise knowledge and help teams plan, build, and deliver work.</p>",
-  "summary": "Atlassian and OpenAI are expanding their partnership to connect frontier models with enterprise knowledge and help teams plan, build, and deliver work.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:31:57.253Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.470Z",
+  "readingMinutes": 5,
+  "wordCount": 925,
+  "sourceWordCount": 590,
+  "image": {
+    "src": "assets/illustrations/openai-28967582.svg",
+    "alt": "Minh họa cho bài: Atlassian và OpenAI mở rộng quan hệ đối tác để biến tri thức doanh nghiệp thành hành động",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề mô hình & nghiên cứu."
+  },
+  "illustration": {
+    "scene": "models",
+    "label": "Mô hình & nghiên cứu",
+    "keywords": [
+      "MÔ HÌNH AI",
+      "NGHIÊN CỨU"
+    ]
+  },
+  "bodyHtml": "<div><div>\n<p><span>Atlassian và OpenAI đang mở rộng quan hệ đối tác, đưa các mô hình tiên tiến thuộc dòng GPT‑6 lên khắp nền tảng Atlassian để vận hành các trải nghiệm AI giúp các nhóm lập kế hoạch, xây dựng và bàn giao công việc. Sự kết hợp năng lực của cả hai công ty sẽ mang lại cho khách hàng chung nhiều cách hơn để làm việc với các sản phẩm Atlassian và OpenAI.</span></p>\n<p><span>Theo một thỏa thuận mới, các mô hình tiên tiến của OpenAI sẽ vận hành các tác nhân trên khắp nền tảng Atlassian và Rovo. Rovo kết hợp trí tuệ OpenAI với Teamwork Graph của Atlassian, một lớp ngữ cảnh doanh nghiệp kết nối con người, dự án, tài liệu và quyết định, mang lại cho AI sự hiểu biết sâu sắc về cách một công ty vận hành.</span></p>\n<p><span>Quan hệ đối tác mở rộng được xây dựng trên sự hợp tác bắt đầu từ năm 2023 và xuất hiện đúng lúc Atlassian đang mở rộng việc áp dụng Codex và ChatGPT Enterprise của chính mình. Hơn 3.000 nhà phát triển của Atlassian sử dụng Codex trong terminal, IDE và quy trình rà soát mã của họ. Thông qua các plugin Atlassian vận hành bởi Teamwork Graph, người dùng Codex có thể truy cập các hạng mục công việc và tài liệu kỹ thuật liên quan, giúp nhà phát triển viết, kiểm thử và phát hành phần mềm.</span></p>\n<p><span>Thỏa thuận mang lại cho Atlassian quyền truy cập mở rộng vào các mô hình tiên tiến mới nhất của OpenAI, bao gồm GPT‑6 Astra và dòng GPT‑5.6, trong khi OpenAI tiếp tục nâng cao năng lực, hiệu quả và hiệu suất giá của mô hình.</span></p>\n<div><div>\n<figure><blockquote><span>“</span><i><span>Kết hợp năng lực tiên tiến của OpenAI với Teamwork Graph của Atlassian mang lại ngữ cảnh tổ chức sâu sắc cho công việc doanh nghiệp. Khi chúng tôi xây dựng nền tảng mở của mình, quan hệ đối tác mở rộng này mang lại cho khách hàng một cách liền mạch để đưa những mô hình hàng đầu thế giới bám trực tiếp vào công việc hằng ngày của họ.</span></i>”</blockquote><figcaption><i><span>—Jamil Valliani, Trưởng bộ phận Sản phẩm, AI tại Atlassian</span></i></figcaption></figure>\n</div><div>\n<figure><blockquote><span>“</span><i><span>Kết hợp các mô hình tiên tiến của OpenAI với Atlassian đưa những năng lực tác tử mạnh mẽ vào ngữ cảnh cách doanh nghiệp thực sự vận hành. Thông qua quan hệ đối tác của mình, chúng tôi giúp các nhóm dễ dàng hơn trong việc chuyển từ hiểu công việc của họ sang hành động.</span></i>”</blockquote><figcaption><i><span>—Nikunj Handa, Trưởng bộ phận Sản phẩm, API tại OpenAI</span></i></figcaption></figure>\n</div></div>\n<p><span>Khi quan hệ đối tác phát triển, OpenAI sẽ tiếp tục dựa vào Jira để quản lý các quy trình quan trọng trên toàn công ty. Cùng nhau, hai công ty hướng tới đưa trí tuệ tiên tiến vào những công cụ doanh nghiệp đã sử dụng, biến tác nhân AI thành một phần tự nhiên trong cách các nhóm hoàn thành công việc.</span></p>\n<p><span>Thông qua API của OpenAI, Atlassian có thể đưa các năng lực suy luận mới trực tiếp vào Rovo khi mô hình phát triển, mang lại cho khách hàng quyền truy cập vào AI ngày càng có năng lực hơn ngay trong những công cụ họ đã dùng.</span></p>\n<p><span>Ví dụ, một giám đốc sản phẩm đang chuẩn bị ra mắt sản phẩm có thể hỏi Rovo xem nhóm có đúng tiến độ không. Dựa vào Teamwork Graph, Rovo có thể kết nối các phiếu Jira, tài liệu Confluence và những thảo luận liên quan để xác định các nút thắt kỹ thuật, đánh dấu các cột mốc bị lỡ và làm nổi bật những quyết định cần chú ý. Các mô hình OpenAI giúp biến thông tin đó thành một đánh giá rõ ràng về mức độ sẵn sàng ra mắt và các bước tiếp theo được đề xuất, để các nhóm dành ít thời gian hơn cho việc ghép nối thông tin và nhiều thời gian hơn cho việc thúc đẩy công việc tiến triển.</span></p>\n<p><span>Sự hợp tác cũng vượt ra ngoài các sản phẩm của chính Atlassian. Thông qua các plugin CLI Atlassian và Teamwork Graph cho ChatGPT và Codex, khách hàng có thể kết nối ChatGPT và Codex với quy trình hiện có của họ, cho AI quyền truy cập thông tin dự án, tài liệu và ngữ cảnh phát triển liên quan, theo các quyền thích hợp.</span></p>\n<p><span>Gần đây hơn, Atlassian đã ra mắt </span><a href=\"https://community.atlassian.com/forums/discussion/3288784/bring-your-atlassian-work-into-chatgpt-and-codex\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>tiện ích mở rộng plugin</span></u>⁠<span>(mở trong cửa sổ mới)</span></a> <span>đưa các hạng mục công việc Jira, nội dung Confluence và con người trực tiếp vào prompt của ChatGPT và Codex. Atlassian Home được ghim của nó cũng hiển thị công việc được giao, các Loom gần đây, dự án và yêu cầu kéo Bitbucket, giúp các nhóm truy cập ngữ cảnh liên quan và hành động.</span></p>\n<p><span>Hai công ty đang khám phá những tích hợp sâu hơn với Jira để giúp các nhóm dễ dàng hơn trong việc giao công việc cho tác nhân AI, theo dõi tiến độ, ghi lại quyết định và xem xét kết quả. Kết hợp với DX, nền tảng của Atlassian để đo lường năng suất nhà phát triển và hiệu suất kỹ thuật, những năng lực này có thể giúp các nhà lãnh đạo kỹ thuật đo lường tác động của AI đến tốc độ phát triển, thời gian chu kỳ và trải nghiệm nhà phát triển trong khi vẫn giữ con người kiểm soát.</span></p>\n</div></div>",
   "tags": [
     "bigtech",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-007-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 14,
+    "totalBlocks": 14,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:31:57.253Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
     "totalImages": 0
   }

@@ -7289,30 +7289,36 @@
       "titleKey": "embeddinggemma2anopenlightweightmultimodalembeddingmodel",
       "sourceId": "deepmind",
       "firstSeenAt": "2026-12-28T14:12:17.347Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "deepmind-2ee55c89",
       "publishedAt": "2026-10-06T19:57:04.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:25:20.653Z",
+      "promotedAt": "2026-12-30T15:31:57.253Z",
+      "promotedBatch": "batch-007-next-oldest-10"
     },
     "https://huggingface.co/blog/microsoft/thinkingbox": {
       "url": "https://huggingface.co/blog/microsoft/thinkingbox",
       "titleKey": "theagentsaiditwasdonethedatabasedisagreed",
       "sourceId": "huggingface",
       "firstSeenAt": "2026-12-28T14:12:17.349Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "huggingface-bd1136d0",
       "publishedAt": "2026-10-03T22:56:48.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:25:20.653Z",
+      "promotedAt": "2026-12-30T15:31:57.253Z",
+      "promotedBatch": "batch-007-next-oldest-10"
     },
     "https://huggingface.co/blog/ServiceNow-AI/autosynthdata": {
       "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
       "titleKey": "autosynthdatageneratingtrainingdataforenterpriseagents",
       "sourceId": "huggingface",
       "firstSeenAt": "2026-12-28T14:12:17.350Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "huggingface-56c490db",
       "publishedAt": "2026-10-02T04:01:31.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:25:20.653Z",
+      "promotedAt": "2026-12-30T15:31:57.253Z",
+      "promotedBatch": "batch-007-next-oldest-10"
     },
     "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence": {
       "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence",
@@ -7561,70 +7567,84 @@
       "titleKey": "atlassianandopenaiexpandpartnershiptoturnenterpriseknowledgeintoaction",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.470Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-28967582",
       "publishedAt": "2026-10-06T16:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:25:20.653Z",
+      "promotedAt": "2026-12-30T15:31:57.253Z",
+      "promotedBatch": "batch-007-next-oldest-10"
     },
     "https://openai.com/index/jump-trading": {
       "url": "https://openai.com/index/jump-trading",
       "titleKey": "howjumptradingisscalingquantresearchwithchatgpt",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.474Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-ebb413cc",
       "publishedAt": "2026-10-06T12:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:25:20.653Z",
+      "promotedAt": "2026-12-30T15:31:57.253Z",
+      "promotedBatch": "batch-007-next-oldest-10"
     },
     "https://openai.com/index/sharing-ai-progress-in-mathematics": {
       "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
       "titleKey": "sharingaiprogressinmathematics",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.480Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-00427e47",
       "publishedAt": "2026-10-06T12:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:25:20.653Z",
+      "promotedAt": "2026-12-30T15:31:57.253Z",
+      "promotedBatch": "batch-007-next-oldest-10"
     },
     "https://openai.com/index/advancing-computer-use-with-ironclad": {
       "url": "https://openai.com/index/advancing-computer-use-with-ironclad",
       "titleKey": "advancingcomputerusewithironclad",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.483Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-f57eff9c",
       "publishedAt": "2026-10-06T10:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:25:20.653Z",
+      "promotedAt": "2026-12-30T15:31:57.253Z",
+      "promotedBatch": "batch-007-next-oldest-10"
     },
     "https://openai.com/index/eu-text-provenance": {
       "url": "https://openai.com/index/eu-text-provenance",
       "titleKey": "ourapproachtoeutextprovenancerules",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.486Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-d2b5b29b",
       "publishedAt": "2026-10-05T15:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:25:20.653Z",
+      "promotedAt": "2026-12-30T15:31:57.253Z",
+      "promotedBatch": "batch-007-next-oldest-10"
     },
     "https://openai.com/index/new-chatgpt-ads-format-and-measurement": {
       "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
       "titleKey": "buildingadvertisingforthewaypeopleuseai",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.492Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-2d8e70fb",
       "publishedAt": "2026-10-05T10:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:25:20.653Z",
+      "promotedAt": "2026-12-30T15:31:57.253Z",
+      "promotedBatch": "batch-007-next-oldest-10"
     },
     "https://openai.com/index/practical-guide-building-gpt-6": {
       "url": "https://openai.com/index/practical-guide-building-gpt-6",
       "titleKey": "amodelguideforthegpt6family",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.496Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-c38af6e5",
       "publishedAt": "2026-10-02T16:15:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:25:20.653Z",
+      "promotedAt": "2026-12-30T15:31:57.253Z",
+      "promotedBatch": "batch-007-next-oldest-10"
     },
     "https://openai.com/index/chatham-financial": {
       "url": "https://openai.com/index/chatham-financial",

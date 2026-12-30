@@ -1,9 +1,7 @@
 {
   "id": "openai-ebb413cc",
-  "untranslated": true,
-  "status": "raw",
-  "title": "How Jump Trading is scaling quant research with ChatGPT",
-  "dek": "Jump Trading uses OpenAI to expand quantitative research. See how longer-running AI workflows combine multiple data sources with human review.",
+  "title": "Jump Trading mở rộng nghiên cứu định lượng với ChatGPT",
+  "dek": "Jump Trading sử dụng OpenAI để mở rộng nghiên cứu định lượng. Xem cách các quy trình AI chạy dài kết hợp nhiều nguồn dữ liệu với rà soát của con người.",
   "category": "models",
   "source": {
     "id": "openai",
@@ -18,33 +16,48 @@
   "originalTitle": "How Jump Trading is scaling quant research with ChatGPT",
   "originalUrl": "https://openai.com/index/jump-trading",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-10-06T12:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.474Z",
-  "readingMinutes": 1,
-  "wordCount": 20,
-  "sourceWordCount": 20,
-  "bodyHtml": "<p>Jump Trading uses OpenAI to expand quantitative research. See how longer-running AI workflows combine multiple data sources with human review.</p>",
-  "summary": "Jump Trading uses OpenAI to expand quantitative research. See how longer-running AI workflows combine multiple data sources with human review.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:31:57.253Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.474Z",
+  "readingMinutes": 7,
+  "wordCount": 1338,
+  "sourceWordCount": 920,
+  "image": {
+    "src": "assets/illustrations/openai-ebb413cc.svg",
+    "alt": "Minh họa cho bài: Jump Trading mở rộng nghiên cứu định lượng với ChatGPT",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề mô hình & nghiên cứu."
+  },
+  "illustration": {
+    "scene": "models",
+    "label": "Mô hình & nghiên cứu",
+    "keywords": [
+      "MÔ HÌNH AI",
+      "NGHIÊN CỨU"
+    ]
+  },
+  "bodyHtml": "<div><div>\n<p><span>Là một công ty giao dịch định lượng, Jump Trading tạo ra các mô hình dự báo sử dụng dữ liệu thị trường, tin tức và sự kiện, cùng nhiều nguồn dữ liệu thay thế để đưa ra dự đoán tốt nhất có thể về giá tài sản. Vì thị trường phức tạp, nhiễu và thay đổi theo thời gian, hiếm khi có thể dự đoán chính xác điều gì sẽ xảy ra. Nhưng theo Lucas Baker, Trưởng bộ phận R&amp;D LLM tại Jump, dự đoán tốt hơn tung đồng xu dù chỉ một chút ở quy mô lớn cũng đủ để tạo ra một chiến lược thành công.</span></p>\n<p><span>Baker lãnh đạo nghiên cứu và phát triển tác tử, và ông tập trung vào việc xây dựng các tác nhân, bộ khung và hạ tầng cho phép các nhà nghiên cứu định lượng khám phá ý tưởng của họ với bề rộng và chiều sâu lớn hơn. Việc bổ sung GPT‑6 Astra đã mở rộng mạnh mẽ quy mô và độ phức tạp của những quy trình có thể giao cho tác nhân, từ lập trình hằng ngày tới các nghiên cứu định lượng nâng cao để kiểm chứng giả thuyết mới.</span></p>\n<div><blockquote>“Với dòng GPT-6, đặc biệt là GPT-6 Astra, OpenAI đã mở ra một tầng tự chủ mới cho các tác vụ dài hạn đòi hỏi sự phối hợp tác nhân linh hoạt và tính kiên trì cực cao trên những quy trình phức tạp. Nơi chúng tôi từng cần người hướng dẫn và can thiệp thường xuyên, giờ đây chúng tôi có thể tập trung hoàn toàn vào việc định nghĩa một môi trường an toàn, được giám sát tốt với mục tiêu rõ ràng và để các tác nhân tự tìm đường đi.”</blockquote><p>—Lucas Baker, Trưởng bộ phận R&amp;D LLM, Jump Trading</p></div>\n<p><span>Trong năm qua, AI đã chuyển mình từ một công cụ hữu ích, có ích cho việc viết các đoạn mã rời rạc hoặc tìm lỗi nhỏ, thành một hệ thống có năng lực và đa dụng, có thể tự phát triển toàn bộ cơ sở mã và dịch vụ. Giờ đây, Baker và nhóm của ông nhận thấy AI hoạt động tốt nhất khi được đối xử giống như một đồng nghiệp hơn. Các nhà nghiên cứu có thể định nghĩa một bài toán then chốt, một môi trường làm việc và một cách đánh giá chất lượng và tầm quan trọng của kết quả, rồi điều hướng một hoặc nhiều tác nhân trong thời gian thực về nơi cần tập trung phân tích hoặc tác vụ nào cần chạy tiếp theo.</span></p>\n<p><span>Baker nói rằng với GPT‑6 Astra, các tác nhân giờ không chỉ có khả năng tìm ra những thay đổi có ý nghĩa và thiết thực, mà còn có thể hợp nhất và xếp chồng những thành quả đó trong một quy trình cải thiện đệ quy. Trong suốt một tác vụ chạy dài duy nhất, hệ thống có thể phân tích phát hiện của mình, đánh giá chúng theo các tiêu chí đã thống nhất từ đề xuất ban đầu và chủ động chuyển hướng nỗ lực thay vì cần một người phân tích từng vòng thay đổi. Như ông diễn đạt: “Bạn có thể định nghĩa một công việc cần chạy trong nhiều ngày — nó cần kéo dữ liệu từ nhiều nguồn, đưa ra những phán đoán tinh tế về điều gì quan trọng và điều gì không, và liên hệ mọi thứ với nhau — để tạo ra một phân tích toàn diện thực sự có hiệu quả ngay bây giờ,” ông nói.</span></p>\n<p><span>Jump Trading hoạt động trên mọi khung thời gian và lớp tài sản. Mỗi bước của quy trình đều phức tạp, và trong một ngành được quản lý chặt chẽ như tài chính, sai sót có thể gây hậu quả cả về tài chính lẫn tuân thủ. Baker nói rằng điều quan trọng là phải nhận thức được những rủi ro phát sinh từ việc giao công việc cho AI, nhưng trí tuệ tác tử cũng có thể được áp dụng để cải thiện chất lượng, bảo mật và giám sát, chứ không chỉ thêm tính năng. Thiết kế hệ thống và ranh giới vững chắc, ràng buộc rõ ràng, hạ tầng thúc đẩy khả năng điều hướng và quan sát, cùng sự rà soát của con người đối với các thay đổi giúp nhóm Jump Trading đảm bảo rằng các quy trình được AI hỗ trợ sẵn sàng mở rộng quy mô trong môi trường được quản lý chặt chẽ.</span></p>\n<p><span>“Nếu bạn có một môi trường an toàn nơi tác nhân hoặc hệ thống được tự do tạo ra bất kỳ đầu ra nào nó cần, nhưng cũng có quy trình rà soát của con người ở cuối nơi diễn ra xác thực quan trọng với sự chấp thuận của con người, đó chính là điều mang lại cho chúng tôi sự tin cậy,” ông nói. Ví dụ, nếu một tác nhân tạo ra tín hiệu giao dịch, nó được xác định phạm vi và rà soát giống như bất kỳ đầu ra nào khác: là một tín hiệu, thường hữu ích nhưng có thể sai, và được tích hợp với mọi tín hiệu khác trong một môi trường thực thi được rà soát và kiểm soát nghiêm ngặt.</span></p>\n<p><span>Baker nói ông nghĩ chúng ta đang tiến tới một thế giới nơi “tự nghiên cứu” (autoresearch), tức việc cải thiện đệ quy các hệ thống có thể đo lường được bởi các nhà nghiên cứu tác tử, sẽ trở nên phổ biến đến mức được coi là một phần bình thường trong quy trình làm việc của một nhà nghiên cứu định lượng. Ngày nay, ngay cả công việc chạy dài nhất của GPT‑6 Astra vẫn có những lần trao đổi định kỳ với người định nghĩa tác vụ — không chỉ về dữ liệu nào cần kéo, chạy trong bao lâu và điều gì được coi là quan trọng, mà cả liệu các kết quả trung gian có hợp lý hay không. Tự nghiên cứu nâng cao vẫn sẽ bắt đầu bằng một hệ thống do con người định nghĩa, gồm đầu vào, định nghĩa môi trường, chỉ số đánh giá, sự đánh đổi và ưu tiên tổng thể, nhưng sẽ giao phần còn lại của quy trình cho một “đội” tác nhân được tổ chức linh hoạt, do các tác nhân khác phối hợp. Trong một quy trình nghiên cứu được cấu trúc tốt, các tác nhân này sẽ có thể đưa ra quyết định thông minh về cách khám phá ý tưởng, phân bổ thời gian tính toán và tích hợp những phát hiện đầy hứa hẹn, tất cả chỉ bắt đầu từ một câu hỏi mở.</span></p>\n<p><span>“Sẽ trông như thế nào khi bạn có thể đưa tất cả mọi thứ từ đầu đến cuối, đặt một câu hỏi tổng quát mà ngay cả bạn cũng không biết câu trả lời, và nhận lại một kết quả hữu ích?” ông hỏi. “Nếu bạn có thể giải một bài toán Thiên niên kỷ, bạn có lẽ cũng có thể tìm ra một số sự thật khá thú vị về tài chính định lượng.”</span></p>\n<p><span>Mỗi năm đều mang lại không chỉ những tiến bộ vững chắc trong các phép đo điểm chuẩn, mà còn những bước thay đổi trong loại công việc mà mô hình có thể thực hiện. Thường những phát triển này khó dự đoán ngay cả trước đó vài tháng: trong khi năm 2024 việc các tác nhân ban đầu viết một tệp mà không mắc lỗi đã được coi là ấn tượng, thì đến năm 2025 đã có thể tạo toàn bộ cơ sở mã từ đầu, và năm 2026 là tiến bộ trên các câu hỏi nghiên cứu mở với nhiều tác nhân phối hợp linh động song song. “Năm tới chúng ta sẽ có gì?” ông nói. “Đó là một viễn cảnh khá phi thường.”</span></p>\n</div></div>",
   "tags": [
     "models",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-007-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 11,
+    "totalBlocks": 11,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:31:57.253Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
     "totalImages": 0
   }
