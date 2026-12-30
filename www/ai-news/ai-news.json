@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T09:06:42.119Z",
+  "generatedAt": "2026-12-30T08:59:28.120Z",
   "generatedBy": "YUNIE × Last30Days",
   "version": 2,
   "description": "Tin AI mới nhất — tổng hợp từ Last30Days (HN, GitHub, DEV.to, Reddit, arXiv, HackerNoon) trong 30 ngày qua. Chủ đề: AI. Tự động cập nhật bởi YUNIE.",
   "last30days": {
     "enabled": true,
     "topic": "AI",
-    "since": "2026-11-29",
+    "since": "2026-11-30",
     "days": 30,
     "sources": [
       "Hacker News (Algolia, free)",
@@ -55,158 +55,113 @@
   ],
   "articles": [
     {
-      "id": "dev-5400892",
-      "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
-      "summary": "A thank you to the people in my comments, and to DEV for creating this space. Also, one bot.   TL;DR:... — 37 reactions, 6 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
-      "category": "products",
-      "date": "2026-12-29",
-      "hot": true,
-      "score": 37,
-      "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "community"
-      ]
-    },
-    {
-      "id": "hn-51100819",
-      "title": "Reality TV in China Has a New Cast. AI Plays Everyone",
-      "summary": "Reality TV in China Has a New Cast. AI Plays Everyone — 3 points, 0 comments on HN.",
+      "id": "hn-51114987",
+      "title": "Anthropic refused $100k refund to AI researcher",
+      "summary": "Anthropic refused $100k refund to AI researcher — 17 points, 3 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://www.sixthtone.com/news/1019419",
-      "category": "products",
-      "date": "2026-12-29",
-      "hot": false,
-      "score": 3,
-      "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_geox"
-      ]
-    },
-    {
-      "id": "hn-51100747",
-      "title": "Antigravity: Sandboxed run command resets umask, creates world writable files",
-      "summary": "Antigravity: Sandboxed run command resets umask, creates world writable files — 3 points, 0 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://discuss.ai.google.dev/t/sandboxed-run-command-resets-umask-to-0000-creating-world-writable-files/219418",
-      "category": "products",
-      "date": "2026-12-29",
-      "hot": false,
-      "score": 3,
-      "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_eVeechu7"
-      ]
-    },
-    {
-      "id": "hn-51100570",
-      "title": "56% of startups ship /llms.txt, 86% miss security.txt, 48% don't enforce DMARC",
-      "summary": "56% of startups ship /llms.txt, 86% miss security.txt, 48% don't enforce DMARC — 3 points, 0 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.worknproof.online/reports/startup-security-ai-crawler-benchmark-2026",
-      "category": "safety",
-      "date": "2026-12-29",
-      "hot": false,
-      "score": 3,
-      "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_Vakra"
-      ]
-    },
-    {
-      "id": "hn-51100256",
-      "title": "AI traffic light system called NoTraffic brings traffic to a standstill",
-      "summary": "AI traffic light system called NoTraffic brings traffic to a standstill — 3 points, 1 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
-      "category": "products",
-      "date": "2026-12-29",
-      "hot": false,
-      "score": 3,
-      "tags": [
-        "HN",
-        "AI",
-        "story",
-        "author_logxroot"
-      ]
-    },
-    {
-      "id": "hntop-51080837",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop — 2996 points, 786 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "sourceUrl": "https://twitter.com/VictorTaelin/status/2138069426578805175",
       "category": "big-tech",
-      "date": "2026-12-28",
-      "hot": true,
-      "score": 2996,
+      "date": "2026-12-30",
+      "hot": false,
+      "score": 17,
       "tags": [
         "HN",
-        "top"
+        "AI",
+        "story",
+        "author_wg0"
       ]
     },
     {
-      "id": "hntop-51083345",
-      "title": "I'm Exhausted",
-      "summary": "I&#x27;ll most likely end this post by blaming everything on AI, but I know very well that isn&#x27;t the case. Yes, a huge change is happening. I&#x27;ve been working in software for 15 years, and some habits need to ch — 2051 points, 854 comments on HN.",
+      "id": "hn-51116077",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "Google says cutting-edge AI code stolen in Christmas hack — 6 points, 1 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51083345",
-      "category": "products",
-      "date": "2026-12-28",
-      "hot": true,
-      "score": 2051,
-      "tags": [
-        "HN",
-        "top"
-      ]
-    },
-    {
-      "id": "hntop-51086611",
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "summary": "Anthropic is stealing researchers' work and banning their accounts? — 1974 points, 571 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
       "category": "big-tech",
-      "date": "2026-12-28",
-      "hot": true,
-      "score": 1974,
+      "date": "2026-12-30",
+      "hot": false,
+      "score": 6,
       "tags": [
         "HN",
-        "top"
+        "AI",
+        "story",
+        "author_latein"
       ]
     },
     {
-      "id": "hntop-51093837",
-      "title": "Time to DeClaude",
-      "summary": "Time to DeClaude — 1671 points, 376 comments on HN.",
+      "id": "hn-51115907",
+      "title": "Google warned top AI model, now raided by hackers, could cause 'harm at scale'",
+      "summary": "Google warned top AI model, now raided by hackers, could cause 'harm at scale' — 4 points, 1 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://de-claude.net/",
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856",
+      "category": "big-tech",
+      "date": "2026-12-30",
+      "hot": false,
+      "score": 4,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_nospi"
+      ]
+    },
+    {
+      "id": "hn-51115307",
+      "title": "Meta's Billion-Dollar Push to Gobble Up the Books",
+      "summary": "Meta's Billion-Dollar Push to Gobble Up the Books — 4 points, 0 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4",
+      "category": "big-tech",
+      "date": "2026-12-30",
+      "hot": false,
+      "score": 4,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_thm"
+      ]
+    },
+    {
+      "id": "hn-51115563",
+      "title": "Meta has been selling a sunny story about AI",
+      "summary": "Meta has been selling a sunny story about AI — 3 points, 0 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "category": "big-tech",
+      "date": "2026-12-30",
+      "hot": false,
+      "score": 3,
+      "tags": [
+        "HN",
+        "AI",
+        "story",
+        "author_asim"
+      ]
+    },
+    {
+      "id": "hntop-51104011",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.co — 1655 points, 831 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "category": "products",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "hot": true,
-      "score": 1671,
+      "score": 1655,
       "tags": [
         "HN",
         "top"
       ]
     },
     {
-      "id": "ax-2612.45343v1",
-      "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
-      "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of log",
+      "id": "ax-2612.47111v1",
+      "title": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
+      "summary": "It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and",
       "source": "arXiv",
-      "sourceUrl": "http://arxiv.org/abs/2612.45343v1",
-      "category": "self-improving",
-      "date": "2026-12-28",
+      "sourceUrl": "http://arxiv.org/abs/2612.47111v1",
+      "category": "products",
+      "date": "2026-12-29",
       "hot": true,
       "score": 800,
       "tags": [
@@ -216,96 +171,141 @@
       ]
     },
     {
-      "id": "dev-5388156",
-      "title": "Over 400 comments fixed my AI audit record",
-      "summary": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a... — 70 reactions, 68 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
+      "id": "ax-2612.47068v1",
+      "title": "Toward Calibrating Mental Models of LLM-Infused Search through Onboarding",
+      "summary": "Information seeking requires choosing what to look for and which sources to use. LLM-infused search now makes these choices for users, out of their sight. On controversial topics where no single answer is correct, these ",
+      "source": "arXiv",
+      "sourceUrl": "http://arxiv.org/abs/2612.47068v1",
       "category": "products",
-      "date": "2026-12-27",
+      "date": "2026-12-29",
       "hot": true,
-      "score": 70,
+      "score": 800,
       "tags": [
-        "DEV.to",
-        "ai",
-        "ai",
-        "discuss"
+        "arXiv",
+        "paper",
+        "AI"
       ]
     },
     {
-      "id": "hntop-51061881",
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using  — 1892 points, 1365 comments on HN.",
-      "source": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51061881",
+      "id": "hnoon-why-physics-simulators-are-the-biggest-bottleneck-in-autonom",
+      "title": "Why Physics Simulators Are the Biggest Bottleneck in Autonomous Drone Development; and How to Fix It",
+      "summary": "GPU-parallel RL solved simulator speed, but drone autonomy is still capped by bad aerodynamics, render gaps, stack mismatch, and install friction. — by vishwa vimukthi gammuduwaththage on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/why-physics-simulators-are-the-biggest-bottleneck-in-autonomous-drone-development-and-how-to-fix-it",
+      "category": "products",
+      "date": "2026-12-29",
+      "hot": true,
+      "score": 100,
+      "tags": [
+        "HackerNoon",
+        "drone-technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "hnoon-ai-cryptography-and-the-digital-transformation-nobody-wants-",
+      "title": "AI, Cryptography and the Digital Transformation Nobody Wants to Pay For",
+      "summary": "AI accelerates cryptographic risks. Could a mandatory Cryptographic Readiness Label create the economic incentives needed to protect digital trust? — by Sebastian Martinez Torregrosa on HackerNoon.",
+      "source": "HackerNoon",
+      "sourceUrl": "https://hackernoon.com/ai-cryptography-and-the-digital-transformation-nobody-wants-to-pay-for",
       "category": "safety",
-      "date": "2026-12-26",
+      "date": "2026-12-29",
       "hot": true,
-      "score": 1892,
+      "score": 100,
       "tags": [
-        "HN",
-        "top"
+        "HackerNoon",
+        "post-quantum-cryptography",
+        "AI"
       ]
     },
     {
-      "id": "hntop-51062875",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later — 1201 points, 476 comments on HN.",
+      "id": "hntop-51080837",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop — 3074 points, 810 comments on HN.",
       "source": "Hacker News",
-      "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "category": "products",
-      "date": "2026-12-26",
+      "sourceUrl": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "category": "big-tech",
+      "date": "2026-12-28",
       "hot": true,
-      "score": 1201,
+      "score": 3074,
       "tags": [
         "HN",
         "top"
       ]
     },
     {
-      "id": "dev-5357033",
-      "title": "Free Coffee for Anyone Who Doesn't Ask",
-      "summary": "At 9 PM on Christmas Eve, Dennis had a window seat, total confidence and no coffee. The confidence... — 62 reactions, 33 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/thethirdcup/free-coffee-for-anyone-who-doesnt-ask-2d1e",
+      "id": "hntop-51083345",
+      "title": "I'm Exhausted",
+      "summary": "I&#x27;ll most likely end this post by blaming everything on AI, but I know very well that isn&#x27;t the case. Yes, a huge change is happening. I&#x27;ve been working in software for 15 years, and some habits need to ch — 2114 points, 883 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51083345",
       "category": "products",
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "hot": true,
-      "score": 62,
+      "score": 2114,
       "tags": [
-        "DEV.to",
-        "ai",
-        "discuss",
-        "watercooler"
+        "HN",
+        "top"
       ]
     },
     {
-      "id": "dev-5367613",
-      "title": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
-      "summary": "Wishing you all a blessed Christmas! 🎄  I went to the trouble of over-explaining Singularity News... — 51 reactions, 19 comments on DEV.to.",
-      "source": "DEV.to",
-      "sourceUrl": "https://dev.to/thethirdcup/it-looks-like-a-game-but-its-an-experiment-interviewing-my-playing-cards-26ff",
-      "category": "products",
-      "date": "2026-12-25",
+      "id": "hntop-51086611",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "summary": "Anthropic is stealing researchers' work and banning their accounts? — 2052 points, 593 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "category": "big-tech",
+      "date": "2026-12-28",
       "hot": true,
-      "score": 51,
+      "score": 2052,
+      "tags": [
+        "HN",
+        "top"
+      ]
+    },
+    {
+      "id": "hntop-51093837",
+      "title": "Time to DeClaude",
+      "summary": "Time to DeClaude — 2037 points, 520 comments on HN.",
+      "source": "Hacker News",
+      "sourceUrl": "https://de-claude.net/",
+      "category": "products",
+      "date": "2026-12-28",
+      "hot": true,
+      "score": 2037,
+      "tags": [
+        "HN",
+        "top"
+      ]
+    },
+    {
+      "id": "dev-5386115",
+      "title": "Trying to Get Hired While AI Writes the Code?",
+      "summary": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if... — 38 reactions, 31 comments on DEV.to.",
+      "source": "DEV.to",
+      "sourceUrl": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
+      "category": "products",
+      "date": "2026-12-28",
+      "hot": true,
+      "score": 38,
       "tags": [
         "DEV.to",
         "ai",
-        "opensource",
-        "discuss"
+        "codenewbie",
+        "career"
       ]
     }
   ],
   "meta": {
-    "fetchedAt": "2026-12-29T09:06:42.119Z",
+    "fetchedAt": "2026-12-30T08:59:28.120Z",
     "topic": "AI",
     "total": 15,
-    "hot": 11,
+    "hot": 10,
     "sources": [
-      "DEV.to",
       "Hacker News",
-      "arXiv"
+      "arXiv",
+      "HackerNoon",
+      "DEV.to"
     ]
   }
 }
