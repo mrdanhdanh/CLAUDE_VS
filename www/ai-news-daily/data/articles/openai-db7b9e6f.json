@@ -1,9 +1,7 @@
 {
   "id": "openai-db7b9e6f",
-  "untranslated": true,
-  "status": "raw",
-  "title": "How Oracle turns days of work into minutes with ChatGPT and Codex",
-  "dek": "Across recruiting, engineering, and operations, Oracle turns specialist knowledge into fast, repeatable workflows with ChatGPT Work and Codex.",
+  "title": "Cách Oracle biến nhiều ngày công thành vài phút với ChatGPT và Codex",
+  "dek": "Trong tuyển dụng, kỹ thuật và vận hành, Oracle biến chuyên môn thành quy trình nhanh, lặp lại được với ChatGPT Work và Codex.",
   "category": "society",
   "source": {
     "id": "openai",
@@ -18,33 +16,48 @@
   "originalTitle": "How Oracle turns days of work into minutes with ChatGPT and Codex",
   "originalUrl": "https://openai.com/index/oracle",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-10-08T16:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.442Z",
-  "readingMinutes": 1,
-  "wordCount": 18,
-  "sourceWordCount": 18,
-  "bodyHtml": "<p>Across recruiting, engineering, and operations, Oracle turns specialist knowledge into fast, repeatable workflows with ChatGPT Work and Codex.</p>",
-  "summary": "Across recruiting, engineering, and operations, Oracle turns specialist knowledge into fast, repeatable workflows with ChatGPT Work and Codex.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:40:07.625Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.442Z",
+  "readingMinutes": 5,
+  "wordCount": 914,
+  "sourceWordCount": 732,
+  "image": {
+    "src": "assets/illustrations/openai-db7b9e6f.svg",
+    "alt": "Minh họa cho bài: Cách Oracle biến nhiều ngày công thành vài phút với ChatGPT và Codex",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+  },
+  "illustration": {
+    "scene": "chat",
+    "label": "Trợ lý AI & hội thoại",
+    "keywords": [
+      "TRỢ LÝ AI",
+      "HỘI THOẠI"
+    ]
+  },
+  "bodyHtml": "<div><div>\n<p><span>Hơn một trăm nghìn nhân viên tại Oracle đang dùng ChatGPT Work và Codex, từ tuyển dụng nhân tài đến Oracle Applications Lab và bộ phận IT. Trong mỗi trường hợp, công việc từng phụ thuộc vào chuyên gia và mất nhiều ngày giờ có thể được bất kỳ ai hoàn thành trong vài phút. Nhà tuyển dụng bỏ qua nhiều ngày nghiên cứu thị trường, người dùng nghiệp vụ mô tả kết quả thay vì lùng sục báo cáo, và trưởng nhóm kỹ thuật xây dựng công cụ mà trước đây cả một nhóm phải mất hàng tháng.</span></p>\n<div>\n<blockquote>“Chúng tôi đã xây dựng công cụ thông minh phân tích thị trường nhân tài bằng ChatGPT Work, và nó thực sự cách mạng hóa cách chúng tôi làm phần đầu của quy trình tuyển dụng.”</blockquote>\n<p>—Jan Ackerman, Phó Chủ tịch Cấp cao kiêm Giám đốc Tuyển dụng Nhân tài Toàn cầu, Oracle</p>\n</div>\n<p><span>Nhóm tuyển dụng nhân tài dùng ChatGPT Work để xây dựng công cụ thông minh phân tích thị trường nhân tài: nhận mô tả công việc, nghiên cứu các vai trò tương đương, đối chiếu mức lương và đánh giá nguồn nhân tài ở các địa điểm liên quan. Công cụ trang bị cho nhà tuyển dụng thông tin giá trị họ cần trước khi trao đổi với quản lý tuyển dụng — những thông tin trước đây phải mất 2–4 ngày để tổng hợp.</span></p>\n<p><span>“Chúng tôi đã đi từ con số không lên một trăm,” Jan Ackerman, Phó Chủ tịch Cấp cao kiêm Giám đốc Tuyển dụng Nhân tài Toàn cầu tại Oracle, nói. “Giờ chúng tôi có thể ngồi xuống và chuẩn bị trong khoảng 15 đến 20 phút bằng công cụ chúng tôi xây dựng với [ChatGPT] Work.”</span></p>\n<p><span>Quy trình không chỉ nhanh hơn mà còn nhất quán hơn. Nhà tuyển dụng từng xử lý quy trình tiếp nhận khác nhau ở mỗi lần tìm kiếm, nhưng với công cụ thông minh phân tích thị trường nhân tài, quy trình nhất quán nên mọi quản lý tuyển dụng đều nhận được chất lượng dữ liệu và thông tin như nhau, bất kể họ làm việc với nhà tuyển dụng nào.</span></p>\n<p><span>Nhóm Oracle Applications Lab, đơn vị giúp vận hành nhiều quy trình kinh doanh cốt lõi của Oracle, đã xây dựng một ontology về các đối tượng, quan hệ và quy tắc của công ty để câu hỏi kinh doanh bằng ngôn ngữ tự nhiên có thể chuyển thành truy vấn SQL đáng tin cậy với Codex. Người dùng nghiệp vụ mô tả kết quả họ muốn, và Codex quyết định hệ thống nội bộ nào cần gọi, thu thập thông tin, rồi trả về phân tích, báo cáo hoặc ứng dụng.</span></p>\n<p><span>Đó là thay đổi so với cách công việc từng được làm. Lam kể một người dùng đến gặp ông sau khi hỏi một câu mà bình thường cô phải mất vài giờ để trả lời. Cô nói với Lam: “Với công cụ mới, tôi đưa yêu cầu vào và nhận phản hồi gần như ngay lập tức.” Khi cô đối chiếu kết quả với quy trình thủ công cũ, các con số khớp hoàn toàn.</span></p>\n<p><span>Trong kỹ thuật vận hành, kỹ sư độ tin cậy hệ thống dùng Codex để thu thập ngữ cảnh liên quan về một sự cố và tự động mở đúng playbook. SRE dành nhiều thời gian hơn cho việc hướng dẫn quyết định và ít thời gian hơn cho việc lùng tìm thông tin. “Một sự cố đơn giản điển hình từng mất một giờ để xử lý giờ có thể được giải quyết trong vài phút,” Lam nói.</span></p>\n<p><span>Dù Codex đảm nhận nhiều việc hơn, Lam cẩn thận lưu ý rằng không có gì chạy ở chế độ tự động hoàn toàn. Ai đó vẫn phải đảm bảo hệ thống nền được xây đúng.</span></p>\n<div>\n<blockquote>“Người dùng nghiệp vụ giờ mô tả kết quả họ muốn thay vì lùng sục báo cáo. Đó là thay đổi lớn. Tôi thậm chí gọi đó là chuyển đổi kinh doanh.”</blockquote>\n<p>—Richard Lam, Phó Chủ tịch Tập đoàn, Oracle Applications Lab</p>\n</div>\n<p><span>Dù AI xây dựng công cụ, con người vẫn chịu trách nhiệm về kết quả. Vài bài học nổi bật:</span></p>\n<div><ul>\n<li><p><b><span>Đưa ra rào chắn đúng.</span></b> <span>“Bạn vẫn phải rất có trách nhiệm với thiết kế hệ thống, kiến trúc, bảo mật và cách bạn muốn Codex cấu trúc mã cho mình,” Lam nói.</span></p></li>\n<li><p><b><span>Cung cấp nguyên mẫu thay vì đặc tả.</span></b> <span>“Bình thường tôi đặt [ý tưởng] xuống giấy, nhưng giờ tôi đặt nó vào một nguyên mẫu,” Barry Shilmover, Phó Chủ tịch kiêm Cố vấn Kỹ thuật cho CIO, nói.</span></p></li>\n<li><p><b><span>Sở hữu mã.</span></b> <span>“Nếu bạn không làm việc cùng Codex, bạn sẽ rơi vào tình huống có rất nhiều mã không thể bảo trì,” Lam nói.</span></p></li>\n</ul></div>\n<p><span>Nhóm Oracle đang thay đổi hoàn toàn cách công ty vận hành với AI. Trong tuyển dụng, phân tích và kỹ thuật, mỗi bộ phận kinh doanh mô tả kết quả và để Codex cùng ChatGPT xử lý cách hoàn thành công việc. Với hàng nghìn người dùng ChatGPT và Codex hiện nay, nhân viên Oracle dùng AI trong vô số tác vụ công việc. Shilmover nói: “Tôi không biết câu trả lời là gì vì tôi không biết vấn đề tiếp theo mình phải giải là gì. Tôi chỉ biết một trong những việc đầu tiên tôi sẽ làm là tận dụng Codex để xử lý.”</span></p>\n</div></div>",
   "tags": [
     "society",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-008-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 20,
+    "totalBlocks": 20,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:40:07.625Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
     "totalImages": 0
   }

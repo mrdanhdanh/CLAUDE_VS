@@ -1,9 +1,7 @@
 {
   "id": "openai-855092fb",
-  "untranslated": true,
-  "status": "raw",
-  "title": "Pollo AI turns creative ideas into campaigns with OpenAI",
-  "dek": "With GPT-5.6, GPT-6 Astra, and GPT‑Image‑2.5, Pollo AI helps creators turn bold ideas into detailed images and cinematic video ads.",
+  "title": "Pollo AI biến ý tưởng sáng tạo thành chiến dịch với OpenAI",
+  "dek": "Với GPT-5.6, GPT-6 Astra và GPT‑Image‑2.5, Pollo AI giúp nhà sáng tạo biến ý tưởng táo bạo thành hình ảnh chi tiết và quảng cáo video điện ảnh.",
   "category": "models",
   "source": {
     "id": "openai",
@@ -18,34 +16,49 @@
   "originalTitle": "Pollo AI turns creative ideas into campaigns with OpenAI",
   "originalUrl": "https://openai.com/index/pollo-ai",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-10-08T12:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.451Z",
-  "readingMinutes": 1,
-  "wordCount": 20,
-  "sourceWordCount": 20,
-  "bodyHtml": "<p>With GPT-5.6, GPT-6 Astra, and GPT‑Image‑2.5, Pollo AI helps creators turn bold ideas into detailed images and cinematic video ads.</p>",
-  "summary": "With GPT-5.6, GPT-6 Astra, and GPT‑Image‑2.5, Pollo AI helps creators turn bold ideas into detailed images and cinematic video ads.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:40:07.625Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.451Z",
+  "readingMinutes": 6,
+  "wordCount": 1162,
+  "sourceWordCount": 897,
+  "image": {
+    "src": "assets/illustrations/openai-855092fb.svg",
+    "alt": "Minh họa cho bài: Pollo AI biến ý tưởng sáng tạo thành chiến dịch với OpenAI",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề nội dung số & sáng tạo."
+  },
+  "illustration": {
+    "scene": "media",
+    "label": "Nội dung số & sáng tạo",
+    "keywords": [
+      "SÁNG TẠO",
+      "HÌNH ẢNH"
+    ]
+  },
+  "bodyHtml": "<div><div>\n<p><a href=\"https://pollo.ai/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>Pollo AI</span></u>⁠<span>(mở trong cửa sổ mới)</span></a> <span>được thành lập trên tiền đề rằng mọi người nên có thể biến ý tưởng sáng tạo thành ảnh và video hoàn chỉnh mà không cần chuyên môn sản xuất. Kể cả với AI tạo sinh, nhà sáng tạo và nhà tiếp thị vẫn có thể gặp khó khi phải điều hướng nhiều công cụ và chọn giữa các mô hình để có kết quả mong muốn. Một số thậm chí có thể bỏ dở dự án vì thất vọng.</span></p>\n<p><span>“Chúng tôi muốn làm cho video những gì Canva đã làm cho thiết kế. Chúng tôi muốn làm nó đủ dễ để nhiều người thực sự dùng được, không chỉ những người đã biết làm,” Bill Zhu, nhà sáng lập kiêm CEO của Pollo AI, giải thích. Hôm nay, Pollo AI phục vụ hơn 26 triệu người dùng dùng nền tảng để tạo video, quảng cáo và nội dung hình ảnh.</span></p>\n<div>\n<blockquote>“Khi các mô hình của OpenAI tốt lên, ngày càng nhiều quy trình mà Pollo muốn hỗ trợ trở nên khả thi trong sản phẩm. Điều đó nghĩa là người dùng có thể bắt đầu từ đầu vào đơn giản hơn, tốn ít thời gian tìm hiểu quy trình hơn và đạt đầu ra tốt hơn đáng tin cậy hơn.”</blockquote>\n<p>—Bill Zhu, Nhà sáng lập kiêm CEO, Pollo AI</p>\n</div>\n<p><span>Đột phá đầu tiên của nhóm là mẫu video. Giờ đây, 30% phiên của nhà sáng tạo bắt đầu từ các mẫu này hoặc quy trình định dạng thịnh hành. Dựa trên thành công đó, sản phẩm mới nhất của công ty là Pollo Agent. Nó dùng các mô hình OpenAI, gồm GPT‑6 Astra và GPT‑Image‑2.5, để cung cấp quy trình hướng dẫn hoàn chỉnh cho việc tạo video, bao gồm cuộc phiêu lưu hậu tận thế này từ một người dùng Pollo AI.</span></p>\n<div><h2><span>Biến ý định sáng tạo của người dùng thành nội dung hoàn chỉnh</span></h2></div>\n<p><span>Pollo Agent diễn giải ý tưởng thô và tham chiếu hình ảnh của người dùng, rồi phát triển cốt truyện, luồng cảnh và kịch bản. CTO Peter Zhou nói các mô hình OpenAI nổi bật nhờ khả năng hiểu đầu vào sáng tạo mơ hồ và năng lực đa phương thức: “GPT‑5.6 thể hiện đặc biệt tốt ở đó.” Nhóm cũng cho biết họ coi trọng độ ổn định và nhịp phát hành của OpenAI API.</span></p>\n<p><span>Để cân bằng độ sâu suy luận, tốc độ và chi phí, Pollo AI dùng GPT‑5.6 để định tuyến và GPT‑6 Astra cho công việc khó hơn, như phát triển câu chuyện hoặc lập kế hoạch sửa cảnh. Cách kết hợp mô hình này cho phép hệ thống khớp mức độ suy luận với tác vụ dựa trên prompt của người dùng. Pollo AI báo cáo người dùng tốn ít hơn 50% thời gian chọn hoặc chuyển mô hình, dành thời gian nhiều hơn cho sáng tạo.</span></p>\n<p><span>Pollo AI kiểm thử các mô hình tạo sinh trên prompt và quy trình thực tế của người dùng, đánh giá chất lượng đầu ra, tính nhất quán, độ đa dạng phong cách, tốc độ và chi phí. GPT‑Image‑2.5 được chọn để xử lý tạo ảnh, giúp nhà sáng tạo làm poster, storyboard và hình ảnh chiến dịch.</span></p>\n<div>\n<blockquote>“Nếu chúng tôi nhận bất cứ tác vụ nào từ người dùng để tạo ảnh, chúng tôi luôn dùng GPT-Image-2.5. Nó đặc biệt giỏi xử lý nhiều loại nhân vật và chữ cái.”</blockquote>\n<p>—Peter Zhou, CTO, Pollo AI</p>\n</div>\n<p><span>Người dùng chính của Pollo AI là nhà sáng tạo nội dung, và nền tảng đặc biệt phổ biến với việc tạo phim ngắn bằng cả diễn viên AI lẫn người thật. Tuy nhiên, ngày càng nhiều nhà tiếp thị và chủ doanh nghiệp cũng bắt đầu dùng Pollo AI để phát triển nội dung video nhanh chóng và dễ dàng.</span></p>\n<p><span>Công cụ Photo to Video Ads của Pollo trong bộ Marketing Studio dùng các mô hình OpenAI để biến ảnh tĩnh và prompt thành video ngắn. Nó được thiết kế để giúp doanh nghiệp nhỏ và thương hiệu DTC tạo quảng cáo sản phẩm cho mạng xã hội trong vài phút thay vì vài ngày.</span></p>\n<p><span>Một người dùng Pollo AI muốn dùng ảnh sản phẩm để làm quảng cáo nước hoa mang cảm giác sang trọng. Ảnh tĩnh một mình không truyền được cảm xúc đó, còn buổi quay video chuyên nghiệp thì vượt ngân sách của họ.</span></p>\n<p><span>Dùng Photo to Video Ad, người dùng biến ảnh khởi đầu thành video quảng cáo dài khoảng 15 giây. Công cụ tạo chất liệu nhung, đèn rọi ấm và cận cảnh chai nước hoa để tạo không khí xuyên suốt, kết thúc bằng hình ảnh chai hương đặt trên nền vải đỏ thẫm.</span></p>\n<p><span>Một khách hàng khác, một thương hiệu trang sức, muốn có ảnh chiến dịch biên tập táo bạo nhưng ngân sách không đủ cho buổi chụp studio cao cấp.</span></p>\n<p><span>Dùng Pollo Agent và GPT‑Image‑2.5, thương hiệu đã biến tầm nhìn sáng tạo về món trang sức tuyên ngôn trên một người mẫu ngồi cạnh báo săn thành hiện thực. Công cụ dàn cảnh bằng rèm tối và ánh sáng ấm, đảm bảo sản phẩm trang sức của thương hiệu nổi bật.</span></p>\n<p><span>Khách hàng nhận được hình ảnh chiến dịch xa xỉ hoàn chỉnh với ít công sức sản xuất, thời gian và chi phí hơn so với quay thực tế.</span></p>\n<div><figure><div><p><img src=\"assets/originals/openai-855092fb/img-01.webp\" alt=\"Chiến dịch trang sức có người mẫu bên cạnh báo săn, dàn cảnh bằng rèm tối và ánh sáng ấm.\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p></div></figure></div>\n<p><span>Pollo AI cũng giúp khách hàng dễ dàng bắt đầu từ ảnh sản phẩm và dùng các mô hình OpenAI để biến nó thành ảnh sáng tạo hơn nhiều. Ví dụ, một thương hiệu nước giải khát muốn nước soda đào của mình trở nên vui tươi và giàu trí tưởng tượng trong chiến dịch quảng cáo, nhưng ảnh sản phẩm studio tiêu chuẩn không truyền được điều nhóm nghĩ trong đầu.</span></p>\n<p><span>Dùng Pollo Agent và GPT‑Image‑2.5, vốn mang chi tiết sắc nét hơn và tạo nhanh hơn cho quy trình sáng tạo, nhóm biến ảnh chai đơn giản thành một cảnh thu nhỏ phủ tuyết, đầy đủ tàu hỏa, thằn lằn và những giọt lấp lánh. Ảnh hoàn chỉnh tạo nên khung cảnh vui tươi thương hiệu có thể dùng trong chiến dịch.</span></p>\n<div><figure><div><p><img src=\"assets/originals/openai-855092fb/img-02.webp\" alt=\"Chai soda đào được biến thành cảnh thu nhỏ phủ tuyết với tàu hỏa, thằn lằn và giọt lấp lánh.\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p></div></figure></div>\n<p><span>Pollo muốn video AI trở thành một phần của việc sáng tạo nội dung hằng ngày trong 12 tháng tới. Với Zhu, điều đó phụ thuộc vào việc làm cho nó dễ hơn nữa để biến ý tưởng thành tài sản sẵn sàng đăng, thử nghiệm hoặc dùng trong chiến dịch — điều Pollo AI có thể làm được nhờ các mô hình OpenAI và tạo ảnh tiếp tục cải thiện.</span></p>\n<p><span>“Chúng tôi nghĩ sự dịch chuyển AI trong sáng tạo nội dung sẽ có lợi cho những sản phẩm giúp việc sáng tạo có thể lặp lại ngay từ đầu, với định dạng mạnh hơn, ít thử-sai hơn và quy trình đơn giản hơn quanh chính các mô hình,” ông nói.</span></p>\n</div></div>",
   "tags": [
     "models",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-008-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 24,
+    "totalBlocks": 24,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:40:07.625Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
-    "localImages": 0,
-    "totalImages": 0
+    "source": "raw-feed",
+    "usedFeedContent": false,
+    "localImages": 2,
+    "totalImages": 2
   }
 }

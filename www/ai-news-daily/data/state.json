@@ -7269,20 +7269,24 @@
       "titleKey": "themodelthatdidntexistsoyoumadeityourself",
       "sourceId": "huggingface",
       "firstSeenAt": "2026-12-28T14:12:17.343Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "huggingface-ffd28181",
       "publishedAt": "2026-10-08T00:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:34:13.728Z",
+      "promotedAt": "2026-12-30T15:40:07.625Z",
+      "promotedBatch": "batch-008-next-oldest-10"
     },
     "https://huggingface.co/blog/tiiuae/falcon-asr": {
       "url": "https://huggingface.co/blog/tiiuae/falcon-asr",
       "titleKey": "introducingfalconasr",
       "sourceId": "huggingface",
       "firstSeenAt": "2026-12-28T14:12:17.345Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "huggingface-16b7810a",
       "publishedAt": "2026-10-07T13:21:03.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:34:13.728Z",
+      "promotedAt": "2026-12-30T15:40:07.625Z",
+      "promotedBatch": "batch-008-next-oldest-10"
     },
     "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model": {
       "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model",
@@ -7487,80 +7491,96 @@
       "titleKey": "sophoscutsthreatinvestigationtimeby96withopenaidaybreak",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.439Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-570fe320",
       "publishedAt": "2026-10-09T07:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:34:13.728Z",
+      "promotedAt": "2026-12-30T15:40:07.625Z",
+      "promotedBatch": "batch-008-next-oldest-10"
     },
     "https://openai.com/index/oracle": {
       "url": "https://openai.com/index/oracle",
       "titleKey": "howoracleturnsdaysofworkintominuteswithchatgptandcodex",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.442Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-db7b9e6f",
       "publishedAt": "2026-10-08T16:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:34:13.728Z",
+      "promotedAt": "2026-12-30T15:40:07.625Z",
+      "promotedBatch": "batch-008-next-oldest-10"
     },
     "https://openai.com/index/legalon-halves-codex-costs": {
       "url": "https://openai.com/index/legalon-halves-codex-costs",
       "titleKey": "legalonhalvescodexcostswhilemaintainingdevelopmentspeed",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.446Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-45d6a2b7",
       "publishedAt": "2026-10-08T12:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:34:13.728Z",
+      "promotedAt": "2026-12-30T15:40:07.625Z",
+      "promotedBatch": "batch-008-next-oldest-10"
     },
     "https://openai.com/index/pollo-ai": {
       "url": "https://openai.com/index/pollo-ai",
       "titleKey": "polloaiturnscreativeideasintocampaignswithopenai",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.451Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-855092fb",
       "publishedAt": "2026-10-08T12:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:34:13.728Z",
+      "promotedAt": "2026-12-30T15:40:07.625Z",
+      "promotedBatch": "batch-008-next-oldest-10"
     },
     "https://openai.com/index/disrupting-ai-enabled-false-front-operations": {
       "url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
       "titleKey": "disruptingaienabledfalsefrontoperations",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.455Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-d9e485b4",
       "publishedAt": "2026-10-08T00:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:34:13.728Z",
+      "promotedAt": "2026-12-30T15:40:07.625Z",
+      "promotedBatch": "batch-008-next-oldest-10"
     },
     "https://openai.com/index/teens-learn-and-plan": {
       "url": "https://openai.com/index/teens-learn-and-plan",
       "titleKey": "helpingteenslearnplanandshapethefutureofai",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.458Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-661f64dd",
       "publishedAt": "2026-10-07T12:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:34:13.728Z",
+      "promotedAt": "2026-12-30T15:40:07.625Z",
+      "promotedBatch": "batch-008-next-oldest-10"
     },
     "https://openai.com/index/radisson": {
       "url": "https://openai.com/index/radisson",
       "titleKey": "radissonhotelgroupbringshoteldiscoveryintochatgpt",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.462Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-4e324623",
       "publishedAt": "2026-10-07T07:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:34:13.728Z",
+      "promotedAt": "2026-12-30T15:40:07.625Z",
+      "promotedBatch": "batch-008-next-oldest-10"
     },
     "https://openai.com/index/gpt-6-for-everyone": {
       "url": "https://openai.com/index/gpt-6-for-everyone",
       "titleKey": "gpt6andintelligentuiforeveryone",
       "sourceId": "openai",
       "firstSeenAt": "2026-12-28T14:18:25.466Z",
-      "status": "raw",
+      "status": "published",
       "articleId": "openai-a097ef0d",
       "publishedAt": "2026-10-07T00:00:00.000Z",
-      "untranslated": true
+      "fullFetchedAt": "2026-12-30T15:34:13.728Z",
+      "promotedAt": "2026-12-30T15:40:07.625Z",
+      "promotedBatch": "batch-008-next-oldest-10"
     },
     "https://openai.com/index/atlassian-partnership": {
       "url": "https://openai.com/index/atlassian-partnership",

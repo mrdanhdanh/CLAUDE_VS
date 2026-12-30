@@ -1,9 +1,7 @@
 {
   "id": "openai-a097ef0d",
-  "untranslated": true,
-  "status": "raw",
-  "title": "GPT-6 and Intelligent UI for everyone",
-  "dek": "GPT‑6 is rolling out globally in ChatGPT with Intelligent UI, delivering faster responses with visuals and interactive experiences you can explore and use directly.",
+  "title": "GPT-6 và Giao diện Thông minh cho mọi người",
+  "dek": "GPT‑6 đang được triển khai toàn cầu trong ChatGPT với Intelligent UI, mang lại câu trả lời nhanh hơn với hình ảnh trực quan và trải nghiệm tương tác bạn có thể khám phá và sử dụng trực tiếp.",
   "category": "models",
   "source": {
     "id": "openai",
@@ -18,33 +16,48 @@
   "originalTitle": "GPT-6 and Intelligent UI for everyone",
   "originalUrl": "https://openai.com/index/gpt-6-for-everyone",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-10-07T00:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.466Z",
-  "readingMinutes": 1,
-  "wordCount": 24,
-  "sourceWordCount": 24,
-  "bodyHtml": "<p>GPT‑6 is rolling out globally in ChatGPT with Intelligent UI, delivering faster responses with visuals and interactive experiences you can explore and use directly.</p>",
-  "summary": "GPT‑6 is rolling out globally in ChatGPT with Intelligent UI, delivering faster responses with visuals and interactive experiences you can explore and use directly.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:40:07.625Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.466Z",
+  "readingMinutes": 8,
+  "wordCount": 1632,
+  "sourceWordCount": 1129,
+  "image": {
+    "src": "assets/illustrations/openai-a097ef0d.svg",
+    "alt": "Minh họa cho bài: GPT-6 và Giao diện Thông minh cho mọi người",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+  },
+  "illustration": {
+    "scene": "chat",
+    "label": "Trợ lý AI & hội thoại",
+    "keywords": [
+      "TRỢ LÝ AI",
+      "HỘI THOẠI"
+    ]
+  },
+  "bodyHtml": "<div><div>\n<p><span>Tháng trước chúng tôi đã giới thiệu những mô hình GPT‑6 đầu tiên cho khách hàng trả phí và hôm nay chúng tôi đang mang thế hệ trí tuệ tiếp theo đó đến với nhiều người hơn bằng một mô hình GPT‑6 mới được xây dựng cho hơn 1,2 tỷ người dùng ChatGPT mỗi tuần.</span></p>\n<p><span>GPT‑6 trong ChatGPT giới thiệu Intelligent UI, một năng lực mới cho phép ChatGPT trả lời nhanh chóng với giao diện người dùng hoàn toàn tương tác, giúp câu trả lời hằng ngày trực quan hơn, giúp học các chủ đề phức tạp dễ dàng hơn và có thể nhanh chóng tạo một công cụ để giải một tác vụ ngay lập tức.</span></p>\n<p><span>Chúng tôi đã huấn luyện GPT‑6 soạn câu trả lời bằng văn bản, hình ảnh trực quan và các yếu tố tương tác, lựa chọn cách chúng kết hợp với nhau dựa trên câu hỏi của bạn. Với Intelligent UI, câu trả lời có thể gồm đồ họa, nút có thể nhấn, biểu mẫu, biểu đồ và các trải nghiệm tương tác bạn có thể dùng trực tiếp trong cuộc hội thoại.</span></p>\n<p><span>Định dạng phụ thuộc vào điều bạn đang hỏi. Một so sánh có thể hiệu quả nhất khi đặt cạnh nhau. Một lời giải thích có thể dễ hiểu hơn qua sơ đồ tương tác. Và khi một câu trả lời văn bản đơn giản là hữu ích nhất, ChatGPT có thể cung cấp điều đó.</span></p>\n<p><span>ChatGPT có thể làm cho một kế hoạch dễ theo dõi hơn bằng cách cho thấy các phần liên kết với nhau như thế nào.</span> <span>Thời gian nướng cho bữa tối Chủ nhật có thể nằm cạnh công thức, hoặc các điểm dừng trong một chuyến đi đường có thể hiện trên bản đồ, kèm ghi chú về nơi đáng ghé thăm.</span></p>\n<p><span>Các lời giải thích trực quan và tương tác cho phép bạn khám phá cách một thứ gì đó hoạt động, thay đổi đầu vào để xem điều gì xảy ra, hoặc giải một bài toán từng bước.</span></p>\n<p><span>Bạn cũng có thể yêu cầu ChatGPT tạo một công cụ cho tác vụ trước mắt, chẳng hạn máy tính để khám phá tiền tiết kiệm có thể tăng ra sao, công cụ chia hóa đơn cho bữa tối với bạn bè, hoặc một trò chơi bạn có thể chơi ngay trong cuộc hội thoại.</span></p>\n<p><span>Với Intelligent UI, chúng tôi trao cho GPT‑6 sự tự do tạo giao diện hữu ích nhất cho từng câu hỏi, trong khi vẫn giữ trải nghiệm nhanh và quen thuộc trên web lẫn di động.</span></p>\n<p><span>Chúng tôi đã xây dựng một thư viện các thành phần gốc, có thể truyền phát, cùng một trình biên dịch xử lý giao diện ngay khi mô hình tạo ra nó. Thư viện mang lại cho mỗi câu trả lời một nền tảng thiết kế quen thuộc trong khi để mô hình tự quyết định cách các thành phần kết hợp với nhau. Trình biên dịch cho phép giao diện xuất hiện dần dần khi mô hình tạo ra nó, không cần chờ toàn bộ câu trả lời hoàn tất.</span></p>\n<p><span>Chúng tôi đã mở rộng các phương pháp huấn luyện để giúp mô hình đưa ra quyết định chu đáo về nội dung, bố cục, hình ảnh trực quan và tương tác. Điều này bao gồm việc đánh giá các giao diện nó tạo ra về độ rõ ràng, tính hữu ích và tính đầy đủ. GPT‑6 đã học cách sử dụng thư viện thành phần và đưa ra các quyết định thiết kế tốt, gồm cách sắp xếp thông tin rõ ràng, khi nào nên dùng tính tương tác và khi nào câu trả lời văn bản đơn giản là đủ.</span></p>\n<p><span>Vẫn còn công việc phía trước để cải thiện phán đoán thiết kế của mô hình và mở rộng những gì nó có thể tạo ra, nhưng Intelligent UI đánh dấu một sự chuyển mình đáng kể trong cách mọi người tương tác với ChatGPT. Thay vì ép mọi câu hỏi vào cùng một định dạng hội thoại, ChatGPT có thể kết hợp UI, dữ liệu và hành động để tạo ra những cách hoàn toàn mới để mọi người khám phá, hiểu và tương tác với thông tin.</span></p>\n<p><span>Với GPT‑6, chúng tôi cũng làm cho ChatGPT có thể bắt đầu trả lời trong khi vẫn tiếp tục suy nghĩ.</span></p>\n<p><span>Khi các mô hình suy luận ra đời, người dùng có thể nhận được trợ giúp với những bài toán khó hơn nhiều, nhưng phải chờ mô hình suy nghĩ xong mới nhận được câu trả lời. Giờ đây, ChatGPT có thể xen kẽ suy nghĩ với trả lời. Chúng tôi đã huấn luyện nó tính đến thời gian chờ của người dùng và dần dần soạn câu trả lời bằng kiến thức cùng những phát hiện của mình cho đến thời điểm đó. Nó đã học cách xây dựng câu trả lời qua nhiều phần, mỗi phần bổ sung thông tin hữu ích mà không có nội dung độn không cần thiết, đồng thời giữ cho câu trả lời đầy đủ gắn kết và chính xác như thể được viết một lần.</span></p>\n<p><span>Trong một đánh giá nội bộ các tác vụ tác tử hằng ngày có giá trị cao, GPT‑6 Extra High có thể bắt đầu trả lời trong cùng khoảng thời gian như GPT‑5.6 Medium trong khi đạt điểm tổng thể tốt hơn GPT‑5.6 Extra High.</span></p>\n<p><span>Với các câu hỏi cần tìm kiếm trên web, GPT‑6 Instant bắt đầu trả lời sớm hơn trung bình 44% so với GPT‑5.6 Instant.</span></p>\n<p><span>GPT‑6 cũng cải thiện chất lượng câu trả lời cần tìm kiếm trên web. Nó đưa ra quyết định tốt hơn về thời điểm tra cứu và tìm thông tin hỗ trợ câu trả lời đáng tin cậy hơn. Trong một đánh giá nội bộ các bài toán khó, GPT‑6 giải quyết đúng khía cạnh then chốt trong câu hỏi của người dùng thường xuyên hơn GPT‑5.6.</span></p>\n<p><span>Khi mang AI thông minh hơn đến với nhiều người hơn, chúng tôi nỗ lực cải thiện cách nó nhận diện rủi ro trong thế giới thực, cách nó trả lời trung thực và mức độ nó tôn trọng những giới hạn con người đặt ra. GPT‑6 đạt tiến bộ trong từng lĩnh vực này, kế thừa nhiều tiến bộ an toàn của Astra để chống lại tốt hơn các nỗ lực vượt qua huấn luyện an toàn, tuân thủ các biện pháp bảo vệ và nói rõ hơn về những gì nó có thể và không thể làm so với GPT‑5.6 Sol. Chúng tôi đã cập nhật huấn luyện an toàn dựa trên bài học từ sử dụng thực tế để tăng cường các biện pháp bảo vệ trước lạm dụng có rủi ro cao liên quan tới tấn công mạng, mối đe dọa sinh học và bạo lực. Trong thử nghiệm đối kháng, GPT‑6 cho thấy khả năng chống lại tốt hơn các nỗ lực vượt qua huấn luyện an toàn, đặc biệt là các cuộc tấn công thích ứng qua nhiều lượt. GPT‑6 cũng được huấn luyện để trả lời an toàn trong các kịch bản rủi ro cao hơn trong khi tránh từ chối không cần thiết các yêu cầu vô hại. Điều này bao gồm việc sử dụng lịch sử hội thoại và ngữ cảnh liên quan để nhận diện rủi ro có thể không rõ ràng từ một prompt đơn lẻ.</span></p>\n<p><span>Chúng tôi đã chạy các đánh giá căn chỉnh xuyên suốt quá trình huấn luyện, đánh giá tính trung thực và phản hồi với các giới hạn an toàn. GPT‑6 nhận biết và truyền đạt tốt hơn những giới hạn trong năng lực của chính mình, bao gồm khi nó thiếu thông tin hoặc công cụ cần thiết để trả lời. Chi tiết thêm về kết quả và rà soát của chúng tôi có trong </span><a href=\"https://deploymentsafety.openai.com/gpt-6-october\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><b><span>thẻ hệ thống</span></b>⁠<span>(mở trong cửa sổ mới)</span></a><span>.</span></p>\n<p><span>GPT‑6 với Intelligent UI bắt đầu được triển khai trên toàn cầu cho các gói ChatGPT Plus, Pro, Business và Enterprise từ hôm nay trong thẻ Chat. Bắt đầu từ ngày mai, việc triển khai mở rộng sang gói Free và Go. Tính khả dụng cho Enterprise phụ thuộc vào cài đặt quản trị của nơi làm việc.</span></p>\n<p><span>GPT‑6 trong ChatGPT được vận hành bởi GPT‑6 Sol cho các gói Plus, Pro, Business và Enterprise, và GPT‑6 Luna cho gói Free và Go. Cả hai đều được tinh chỉnh cho hội thoại hằng ngày.</span></p>\n<p><span>Cập nhật này áp dụng cho trải nghiệm Chat trong ChatGPT. Các mô hình vận hành Work và Codex không thay đổi trong bản phát hành này.</span></p>\n<p><span>Sứ mệnh của chúng tôi là mang lợi ích của trí tuệ nhân tạo tổng quát đến một cách an toàn cho toàn nhân loại. GPT‑6 mang những tiến bộ trí tuệ mới nhất của chúng tôi đến hơn 1,2 tỷ người dùng ChatGPT mỗi tuần.</span></p>\n<p><span>Intelligent UI là một bước tiến tới một ChatGPT có thể định hình giao diện xoay quanh điều bạn đang cố gắng làm.</span></p>\n<p><span>Theo thời gian, chúng tôi muốn ChatGPT tạo ra nhiều hơn những giao diện con người cần cho công việc hằng ngày. Bạn sẽ có thể mô tả điều bạn muốn hoàn thành và làm việc với một trải nghiệm được xây dựng xoay quanh nó.</span></p>\n<p><span>Trong nhiều thập kỷ, con người đã phải học cách sử dụng phần mềm, điều hướng những giao diện cố định được thiết kế cho các tác vụ cụ thể. Chúng tôi tin tương lai sẽ khác đi. Thay vì con người thích nghi với phần mềm, phần mềm sẽ thích nghi với con người.</span></p>\n</div></div>",
   "tags": [
     "models",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-008-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 25,
+    "totalBlocks": 25,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:40:07.625Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
     "totalImages": 0
   }

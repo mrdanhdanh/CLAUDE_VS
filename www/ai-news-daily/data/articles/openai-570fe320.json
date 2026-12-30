@@ -1,9 +1,7 @@
 {
   "id": "openai-570fe320",
-  "untranslated": true,
-  "status": "raw",
-  "title": "Sophos cuts threat investigation time by 96% with OpenAI Daybreak",
-  "dek": "Discover how Sophos uses OpenAI’s Daybreak to cut cyber-threat investigation time by 96% and automate 52% of MDR cases while preserving human oversight.",
+  "title": "Sophos giảm 96% thời gian điều tra mối đe dọa với OpenAI Daybreak",
+  "dek": "Khám phá cách Sophos dùng Daybreak của OpenAI để giảm 96% thời gian điều tra mối đe dọa mạng và tự động hóa 52% vụ việc MDR trong khi vẫn giữ giám sát của con người.",
   "category": "policy",
   "source": {
     "id": "openai",
@@ -18,33 +16,48 @@
   "originalTitle": "Sophos cuts threat investigation time by 96% with OpenAI Daybreak",
   "originalUrl": "https://openai.com/index/sophos",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-10-09T07:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.439Z",
-  "readingMinutes": 1,
-  "wordCount": 23,
-  "sourceWordCount": 23,
-  "bodyHtml": "<p>Discover how Sophos uses OpenAI’s Daybreak to cut cyber-threat investigation time by 96% and automate 52% of MDR cases while preserving human oversight.</p>",
-  "summary": "Discover how Sophos uses OpenAI’s Daybreak to cut cyber-threat investigation time by 96% and automate 52% of MDR cases while preserving human oversight.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:40:07.625Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.439Z",
+  "readingMinutes": 5,
+  "wordCount": 1034,
+  "sourceWordCount": 743,
+  "image": {
+    "src": "assets/illustrations/openai-570fe320.svg",
+    "alt": "Minh họa cho bài: Sophos giảm 96% thời gian điều tra mối đe dọa với OpenAI Daybreak",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề chính sách & pháp lý."
+  },
+  "illustration": {
+    "scene": "law",
+    "label": "Chính sách & pháp lý",
+    "keywords": [
+      "QUY ĐỊNH",
+      "LUẬT CHƠI"
+    ]
+  },
+  "bodyHtml": "<div><div>\n<p><span>AI tiên phong đang </span><a href=\"https://www.youtube.com/watch?v=3jDhHA9JGUE&amp;list=PLEMCKj4AZ_iI&amp;index=3\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>thay đổi an ninh mạng ở cả hai phía</span></u>⁠<span>(mở trong cửa sổ mới)</span></a><span>. Các mô hình tiên tiến có thể giúp bên phòng thủ tìm và điều tra mối đe dọa nhanh hơn. Nhưng những năng lực đó cũng đang lan sang các mô hình trọng số mở, cho kẻ tấn công cách mới để phát hiện lỗ hổng và tăng tốc khai thác.</span></p>\n<p><a href=\"https://www.sophos.com/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>Sophos</span></u>⁠<span>(mở trong cửa sổ mới)</span></a><span> là một trong những công ty đứng chặn đường chúng, bảo vệ hơn 625.000 tổ chức trên nhiều ngành và khu vực. “Chúng tôi thấy vô cùng nhiều kiểu tấn công khác nhau,” John Peterson, CTO của công ty, nói. “Chúng tôi đã tích lũy chuyên môn sâu rộng trong việc chống lại chúng suốt bốn thập kỷ làm an ninh mạng.”</span></p>\n<p><span>Thông qua </span><a href=\"https://openai.com/daybreak/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>OpenAI Daybreak</span></u></a><span>, Sophos đang kết hợp các mô hình OpenAI với thông tin tình báo mối đe dọa, playbook ứng phó và chuyên môn bảo mật của chính mình. Mục tiêu không chỉ là đưa cho nhà phân tích thêm một công cụ, mà là tăng tác động chuyên môn của Sophos trên mọi khách hàng được bảo vệ.</span></p>\n<div>\n<blockquote><p><i>“Sophos mang lại chuyên môn lĩnh vực và bí quyết chống tấn công trên quy mô lớn. Các chương trình như Daybreak, và những công ty như OpenAI, mang lại trí tuệ tiên phong cho phép chúng tôi lấy chuyên môn đó và mở rộng để hỗ trợ toàn bộ khách hàng.”</i></p></blockquote>\n<p>—John Peterson, CTO, Sophos</p>\n</div>\n<p><span>Trung tâm của công việc là Sophos Fusion, hệ thống phòng thủ mạng AI-native của Sophos bao gồm Sophos Managed Detection and Response (MDR). Nó kết hợp dữ liệu cảm biến từ hơn 500 tích hợp bên thứ ba cùng sản phẩm của chính Sophos. Cùng nhau, các cảm biến tạo ra hàng nghìn tỷ sự kiện mỗi ngày, mà Sophos chưng cất thành khoảng 1.000 đến 2.000 vụ việc cho chín trung tâm vận hành bảo mật của mình điều tra.</span></p>\n<p><span>Các tác nhân xây dựng qua Daybreak đã thay đổi cách xử lý các vụ việc đó. Một tác nhân điều tra thu thập ngữ cảnh khách hàng, phát hiện, chỉ dấu xâm nhập (IoC) và thông tin tình báo mối đe dọa liên quan cho mỗi vụ việc. Sau đó một mô hình lập kế hoạch tạo vòng lặp lập kế hoạch–thực thi–rà soát: dựng kế hoạch điều tra, thực hiện các bước và tạo bản tóm tắt kèm hành động ứng phó đề xuất cho nhà phân tích rà soát. Các tác nhân khác có thể thực hiện một phần ứng phó.</span></p>\n<p><span>Trước Daybreak, việc điều tra và ứng phó một vụ việc phụ thuộc chủ yếu vào chuyên môn con người. Quy trình hiện có của Sophos mất trung bình khoảng 38 phút — Peterson nói hiệu suất đó tốt hơn 96% các trung tâm vận hành bảo mật chuyên nghiệp.</span></p>\n<div>\n<blockquote><p><i>“Giờ, nhờ các tác nhân chúng tôi xây dựng được qua chương trình Daybreak, thời gian ứng phó trung bình cho các vụ việc dùng tác nhân đã giảm xuống khoảng 89 giây. Khoảng một nửa số vụ việc chúng tôi xử lý giờ được tự động hóa bởi các tác nhân phát triển bằng mô hình Daybreak.”</i></p></blockquote>\n<p>—John Peterson, CTO, Sophos</p>\n</div>\n<p><span>Sophos đã tích hợp quyền kiểm soát của khách hàng vào dịch vụ MDR qua ba chế độ vận hành:</span></p>\n<div><ul>\n<li><p><b><span>Thông báo</span></b><span>: Sophos điều tra vụ việc và đề xuất ứng phó, nhưng khách hàng hành động.</span></p></li>\n<li><p><b><span>Hợp tác</span></b><span>: Sophos và khách hàng làm việc cùng nhau trước khi hành động.</span></p></li>\n<li><p><b><span>Ủy quyền</span></b><span>: Sophos có thể ứng phó trực tiếp thay mặt khách hàng.</span></p></li>\n</ul></div>\n<p><span>Cùng một ranh giới được áp dụng dù công việc do người hay tác nhân hoàn thành. Sophos dùng tự động hóa để di chuyển nhanh và tận dụng thời gian của nhà phân tích tốt hơn, nhưng các hành động có khả năng phá hoại vẫn cần mức giám sát con người phù hợp.</span></p>\n<p><span>“Bất cứ điều gì chúng tôi không thấy thoải mái khi để tác nhân xử lý đều được chuyển cho phán đoán con người,” Peterson xác nhận.</span></p>\n<div><ul>\n<li><p><span>Giảm thời gian ứng phó trung bình cho các vụ việc dùng tác nhân từ khoảng 38 phút xuống 89 giây.</span></p></li>\n<li><p><span>Cho phép Sophos giải quyết 52% vụ việc MDR đầu-cuối bằng AI, trong ranh giới do nhà phân tích Sophos hiệu chỉnh.</span></p></li>\n<li><p><span>Đem lại cho khách hàng trải nghiệm điều tra nhanh hơn và nhất quán hơn.</span></p></li>\n<li><p><span>Giúp Sophos mở rộng tính toán thay vì dựa vào tăng trưởng tương đương nhân sự an ninh mạng khan hiếm.</span></p></li>\n<li><p><span>Trả sự tập trung của nhà phân tích về những mối đe dọa, ngoại lệ và quyết định nơi chuyên môn của họ quan trọng nhất.</span></p></li>\n</ul></div>\n<p><span>Peterson nói Sophos sẽ tiếp tục mở rộng những gì tác nhân của mình làm được. “Năng lực ứng phó sẽ tiếp tục tinh vi hơn, và chúng tôi sẽ mở rộng phạm vi trường hợp sử dụng mà tác nhân đã xây dựng đảm nhận.”</span></p>\n<div>\n<blockquote><p><i>“Với các chương trình như Daybreak, chúng tôi có cơ hội đi trước cộng đồng kẻ tấn công một bước.”</i></p></blockquote>\n<p>—John Peterson, CTO, Sophos</p>\n</div>\n<p><span>Lời khuyên của ông cho các nhà lãnh đạo bảo mật khác rất đơn giản: “</span><span>Điều duy nhất các nhà lãnh đạo bảo mật nên làm vào ngày mai là thực sự quay lại tập trung vào các nguyên tắc bảo mật cơ bản cho tổ chức của họ,</span><span>” ông nói. “</span><span>Tất nhiên điều đó gồm vá lỗi. Nhưng bản vá chỉ bao giờ chứa các lỗ hổng mà nhà cung cấp đã biết.”</span></p>\n<p><span>Câu trả lời là duy trì “cách tiếp cận bảo mật nhiều lớp” bao gồm </span><span>bảo vệ điểm cuối, xác thực đa yếu tố (MFA), phân đoạn mạng và vận hành bảo mật mạnh. “</span><span>Các lỗ hổng đang được phát hiện với tốc độ đáng báo động và bị khai thác ở quy mô chưa từng thấy. Vì vậy tôi nghĩ làm tốt các nguyên tắc cơ bản quan trọng hôm nay hơn bao giờ hết.”</span></p>\n</div></div>",
   "tags": [
     "policy",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-008-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 37,
+    "totalBlocks": 37,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:40:07.625Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
     "totalImages": 0
   }

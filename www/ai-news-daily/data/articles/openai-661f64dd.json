@@ -1,9 +1,7 @@
 {
   "id": "openai-661f64dd",
-  "untranslated": true,
-  "status": "raw",
-  "title": "Helping teens learn, plan, and shape the future of AI",
-  "dek": "College Planner is coming to ChatGPT for Teens to help students manage college applications, alongside new flashcards, quizzes, and a teen AI council.",
+  "title": "Giúp thanh thiếu niên học, lập kế hoạch và định hình tương lai AI",
+  "dek": "College Planner sắp có trong ChatGPT for Teens để giúp học sinh quản lý hồ sơ đại học, cùng với thẻ ghi nhớ, bài trắc nghiệm và hội đồng AI cho thanh thiếu niên.",
   "category": "society",
   "source": {
     "id": "openai",
@@ -18,34 +16,49 @@
   "originalTitle": "Helping teens learn, plan, and shape the future of AI",
   "originalUrl": "https://openai.com/index/teens-learn-and-plan",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-10-07T12:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.458Z",
-  "readingMinutes": 1,
-  "wordCount": 23,
-  "sourceWordCount": 23,
-  "bodyHtml": "<p>College Planner is coming to ChatGPT for Teens to help students manage college applications, alongside new flashcards, quizzes, and a teen AI council.</p>",
-  "summary": "College Planner is coming to ChatGPT for Teens to help students manage college applications, alongside new flashcards, quizzes, and a teen AI council.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:40:07.625Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.458Z",
+  "readingMinutes": 9,
+  "wordCount": 1807,
+  "sourceWordCount": 1219,
+  "image": {
+    "src": "assets/illustrations/openai-661f64dd.svg",
+    "alt": "Minh họa cho bài: Giúp thanh thiếu niên học, lập kế hoạch và định hình tương lai AI",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề giáo dục & đào tạo."
+  },
+  "illustration": {
+    "scene": "education",
+    "label": "Giáo dục & đào tạo",
+    "keywords": [
+      "GIÁO DỤC",
+      "ĐÀO TẠO"
+    ]
+  },
+  "bodyHtml": "<div><div>\n<p><b><i><span>Ngày 1 tháng 12 năm 2026: </span></i></b><i><span>College Planner hiện đã có sẵn cho tất cả người dùng ChatGPT đủ điều kiện tại Mỹ.</span></i></p>\n<p><span>Kể từ khi chúng tôi giới thiệu </span><a href=\"https://openai.com/index/chatgpt-for-teens/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>ChatGPT for Teens</span></u></a><span> — trải nghiệm mặc định được tự động áp dụng cho các tài khoản được xác định dưới 18 tuổi — chúng tôi đã thấy người trẻ dùng nó để học, khám phá ý tưởng và giải quyết các vấn đề hằng ngày. Hôm nay, chúng tôi chia sẻ tiến bộ ban đầu của ChatGPT for Teens, bao gồm cách thanh thiếu niên đang dùng các công cụ học tập của nó, cùng những cách mới để thanh thiếu niên học tập và chuẩn bị vào đại học.</span></p>\n<p><span>1,2 tỷ người dùng ChatGPT trải rộng nhiều quốc gia, cộng đồng và hoàn cảnh. Sự tiếp cận đó khiến việc xây dựng các công cụ giúp người trẻ với nguồn lực và cơ hội khác nhau học tập và chuẩn bị cho tương lai đặc biệt quan trọng.</span></p>\n<p><span>ChatGPT for Teens được thiết kế để giúp người trẻ học, tư duy phản biện và hiểu sâu hơn. Khi ChatGPT for Teens trở nên khả dụng cho nhiều thanh thiếu niên hơn trên toàn cầu, những người được tiếp cận đã gửi trung bình nhiều hơn khoảng 2,7 triệu tin nhắn liên quan tới học tập so với những người chưa có.</span></p>\n<p><span>Sau khi đăng ký, thanh thiếu niên sử dụng các công cụ học tập của ChatGPT for Teens ở quy mô lớn. Các câu mở đầu hội thoại được chọn nhiều nhất là “đặt câu hỏi để phát triển ý tưởng của tôi,” “cho nhận xét về bản nháp của tôi” và “giúp tôi kiểm tra bằng chứng.” Trong một tuần, gần 1,2 triệu thanh thiếu niên đã dùng Learning Visualizations để hiểu rõ hơn các khái niệm toán học và khoa học, và hơn 180.000 người đã dùng Study Mode để được hỗ trợ học tập từng bước.</span></p>\n<p><span>ChatGPT for Teens bao gồm </span><a href=\"https://openai.com/index/why-teens-deserve-access-safe-ai/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>nhắc nhở tích hợp sẵn</span></u></a><span> để khuyến khích thanh thiếu niên nghỉ ngơi. Trung bình thanh thiếu niên dành dưới 15 phút mỗi ngày trên ChatGPT. Trong khi dưới 2% thanh thiếu niên dành hơn ba giờ liên tục trên ChatGPT, ở gần một nửa các cuộc hội thoại của thanh thiếu niên có nhắc nhở nghỉ, các em đã nghỉ hoặc kết thúc cuộc hội thoại trong vòng năm phút. Những mẫu sử dụng này vẫn thấp hơn nhiều so với mức trung bình </span><a href=\"https://www.apa.org/monitor/2024/04/teen-social-use-mental-health\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>được công bố công khai</span></u>⁠<span>(mở trong cửa sổ mới)</span></a> <span>là 5 giờ dành cho truyền thông xã hội ở thanh thiếu niên, và phản ánh một loại trải nghiệm khác: ChatGPT được thiết kế cho học tập, xây dựng và sáng tạo, chứ không phải cuộn xem thụ động. Trong số thanh thiếu niên có phiên dài hơn ba giờ liên tục, hơn 80% có ít nhất một prompt liên quan tới học tập.</span></p>\n<p><span>Những dấu hiệu ban đầu này rất khích lệ và chúng tôi sẽ tiếp tục đánh giá trải nghiệm và học hỏi từ thanh thiếu niên, gia đình và nhà giáo dục để cải thiện ChatGPT for Teens.</span></p>\n<div><figure><div><p><img src=\"assets/originals/openai-661f64dd/img-01.webp\" alt=\"ChatGPT hiển thị lời nhắc “Sẵn sàng nghỉ ngơi chưa?” trong một cuộc hội thoại.\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p></div></figure></div>\n<p><span>Hàng trăm nghìn thanh thiếu niên Mỹ dùng ChatGPT mỗi tuần để lên kế hoạch vào đại học. Các em dùng nó để lập kế hoạch hồ sơ, theo dõi hạn chót, tìm hiểu trường và hiểu về trợ cấp tài chính.</span></p>\n<p><span>Đó là lý do chúng tôi sẽ sớm bổ sung College Planner vào ChatGPT for Teens. Chúng tôi đang thiết kế nó để giúp học sinh quản lý các bước thực tế của việc nộp hồ sơ đại học, mà không nắm việc cá nhân là xác định nơi các em muốn nộp. Học sinh có mức độ tiếp cận khác nhau với sự hỗ trợ nộp hồ sơ đại học. Mục tiêu của chúng tôi là làm cho sự trợ giúp dễ tiếp cận hơn, bất kể hoàn cảnh tài chính, bên cạnh hướng dẫn từ cố vấn, người tư vấn và gia đình.</span></p>\n<p><span>College Planner tập hợp các yêu cầu nộp hồ sơ, hạn chót, nhiệm vụ và các bước trợ cấp tài chính cho các trường trong danh sách của học sinh vào một kế hoạch. Học sinh nộp hồ sơ nhiều trường có thể quay lại để cập nhật tiến độ, dùng dòng thời gian để lập kế hoạch trước và xem còn việc gì chưa làm. Các em cũng có thể đặt câu hỏi cho ChatGPT trong quá trình đó, từ một yêu cầu có nghĩa là gì tới cách bắt đầu. Bằng cách tập hợp các bước này lại, chúng tôi hướng tới tiết kiệm thời gian cho học sinh và gia đình và làm cho một quá trình căng thẳng trở nên dễ quản lý hơn.</span></p>\n<p><span>Chúng tôi đang thiết kế trải nghiệm ban đầu tại Mỹ cho học sinh trung học phổ thông lớp 10–12 đang lên kế hoạch học đại học bốn năm. Chúng tôi dự định mang College Planner đến học sinh ở nhiều quốc gia hơn và mở rộng hỗ trợ cho trường cao đẳng hai năm, cao đẳng kỹ thuật, trường dạy nghề và nhiều hơn nữa theo thời gian.</span></p>\n<p><span>College Planner cũng giúp học sinh tìm hiểu cách chi trả cho đại học. Các em có thể nhận trợ giúp hiểu yêu cầu trợ cấp tài chính, theo dõi hạn chót trợ cấp của từng trường và khám phá học bổng cùng miễn phí hồ sơ.</span></p>\n<div><figure><div><p><img src=\"assets/originals/openai-661f64dd/img-02.webp\" alt=\"College Planner hiển thị danh sách trường của học sinh, tiến độ nộp hồ sơ, nhiệm vụ sắp tới và dòng thời gian.\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\"></p></div></figure></div>\n<p><span>Theo dõi một hồ sơ ứng tuyển chỉ là một phần của việc chuẩn bị vào đại học. Nhiều học sinh cũng cần ai đó giúp các em hiểu rõ các lựa chọn của mình. Cùng với College Planner, chúng tôi đang hỗ trợ </span><a href=\"https://collegeadvisingcorps.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>College Advising Corps</span></u>⁠<span>(mở trong cửa sổ mới)</span></a><span>, một tổ chức phi lợi nhuận đưa các sinh viên đại học mới tốt nghiệp làm cố vấn tại các trường trung học phổ thông ít nguồn lực để giúp học sinh định hướng con đường tới giáo dục đại học. Khoản đóng góp của OpenAI sẽ giúp tổ chức mở rộng sang các bang mới và tạo một chương trình học bổng AI. Thông qua chương trình học bổng, các cố vấn ở những bang tham gia sẽ thử nghiệm và chia sẻ các cách thực tế để dùng AI giúp nhiều học sinh hơn định hướng con đường vào đại học. AI có thể giúp học sinh quản lý các nhiệm vụ nộp hồ sơ và nhập học. Cố vấn có thể giúp các em cân nhắc lựa chọn và quyết định điều nên làm tiếp theo.</span></p>\n<div><p><span>Khi chúng tôi </span><a href=\"https://openai.com/index/chatgpt-for-teens/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>giới thiệu ChatGPT for Teens</span></u></a><span>, chúng tôi cam kết tiếp tục cải thiện trải nghiệm. Chúng tôi đang hỗ trợ </span><a href=\"https://digitalwellnesslab.org/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>Digital Wellness Lab của Bệnh viện Nhi Boston</span></u>⁠<span>(mở trong cửa sổ mới)</span></a> <span>và </span><a href=\"https://digitalwellnesslab.org/student-advisory-council/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>Hội đồng Cố vấn Học sinh</span></u>⁠<span>(mở trong cửa sổ mới)</span></a> <span>độc lập của họ trong ba năm tới để học trực tiếp từ người trẻ về cách AI phù hợp với cuộc sống của các em và trao cho thanh thiếu niên tiếng nói có ý nghĩa tại bàn khi AI đang được thiết kế.</span></p></div>\n<p><span>Cho năm học 2026–27, Lab sẽ quy tụ khoảng 22 học sinh trong hai nhóm: khoảng 12 học sinh độ tuổi 14–18 làm các dự án an lành kỹ thuật số trong cộng đồng của mình và khoảng 10 học sinh độ tuổi 16–20 tập trung vào xây dựng chatbot AI và công nghệ mới nổi. Những học sinh này sẽ làm việc cùng các nhà nghiên cứu và bác sĩ lâm sàng trong các dự án an lành kỹ thuật số và AI. Học sinh trong nhóm AI sẽ thử nghiệm công cụ và đề xuất thay đổi dựa trên cách các em dùng AI trong học tập và đời sống cá nhân. Chúng tôi dự kiến lấy phản hồi về mặc định an toàn cho thanh thiếu niên, kiểm soát của phụ huynh và thông báo, cùng kỹ năng hiểu biết AI.</span></p>\n<p><span>Thanh thiếu niên nên đóng vai trò trung tâm trong việc phát triển các công cụ định hình tương lai của các em. </span><span>Thanh thiếu niên sẽ thử nghiệm công cụ và phát triển khuyến nghị cho những người xây dựng chúng. Mục tiêu của chúng tôi là đưa những khuyến nghị đó vào quyết định về sản phẩm và mô hình từ sớm và báo cáo lại cho học sinh về những gì chúng tôi thay đổi và vì sao. Hội đồng cố vấn này sẽ cho các em tiếng nói trực tiếp trong công việc đó và chia sẻ hiểu biết cùng khuyến nghị của các em để giúp ngành rộng lớn hơn xây dựng công cụ tốt hơn cho người trẻ.</span></p>\n<p><span>Chúng tôi nghe từ học sinh rằng chụp ảnh và tải ghi chú lên ChatGPT có thể mất hàng giờ. Chúng tôi đang làm cho việc biến ghi chú của học sinh thành tài liệu học tập như thẻ ghi nhớ và bài trắc nghiệm trở nên dễ dàng hơn.</span></p>\n<p><span>Với tính năng chụp liên tục nhiều ảnh, học sinh có thể chụp nhiều trang ghi chú và tự động kết hợp chúng thành một PDF duy nhất, sẵn sàng tải lên ChatGPT. Tính năng này hiện có trên iOS, và chúng tôi đang nỗ lực mang nó đến Android.</span></p>\n<p><span>Chúng tôi cũng đang thêm thẻ ghi nhớ để giúp thanh thiếu niên luyện tập những gì đang học. Ví dụ, một học sinh chuẩn bị cho bài kiểm tra sinh học có thể tải ghi chú lớp hoặc chọn một chủ đề, và ChatGPT có thể biến tài liệu thành thẻ để ôn tập. Các em có thể đánh dấu những thẻ đã biết, quay lại những thẻ bị lỡ hoặc xáo bộ thẻ để làm thêm vòng. Bộ thẻ được lưu trong Library của thanh thiếu niên, nên dễ dàng tiếp tục từ chỗ đã dừng. Học sinh cũng có thể yêu cầu ChatGPT mở thẻ ghi nhớ và tạo một tác vụ đã lên lịch để luyện tập chúng.</span></p>\n<p><span>Cùng với thẻ ghi nhớ, chúng tôi đã làm cho việc tạo Bài trắc nghiệm trong ChatGPT dễ dàng hơn. Học sinh giờ có thể tải ghi chú của mình để biến chúng thành bài trắc nghiệm tương tác, và ChatGPT nhận biết tốt hơn khi bạn muốn một bài trắc nghiệm và tạo trực tiếp trong chat.</span></p>\n<p><span>Chúng tôi sẽ tiếp tục học hỏi từ thanh thiếu niên, gia đình và nhà giáo dục, kiểm tra cách các biện pháp bảo vệ hoạt động trên thực tế và chia sẻ những gì học được khi ChatGPT for Teens phát triển.</span></p>\n</div></div>",
   "tags": [
     "society",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-008-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 23,
+    "totalBlocks": 23,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:40:07.625Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
-    "localImages": 0,
-    "totalImages": 0
+    "source": "raw-feed",
+    "usedFeedContent": false,
+    "localImages": 2,
+    "totalImages": 2
   }
 }

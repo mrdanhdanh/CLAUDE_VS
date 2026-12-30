@@ -1,9 +1,7 @@
 {
   "id": "openai-4e324623",
-  "untranslated": true,
-  "status": "raw",
-  "title": "Radisson Hotel Group brings hotel discovery into ChatGPT",
-  "dek": "Radisson partnered with Accenture to build a ChatGPT plugin using OpenAI technology, helping travelers find, compare, and book hotels while planning their trips.",
+  "title": "Radisson Hotel Group đưa việc khám phá khách sạn vào ChatGPT",
+  "dek": "Radisson hợp tác với Accenture xây dựng plugin ChatGPT bằng công nghệ OpenAI, giúp du khách tìm, so sánh và đặt khách sạn trong lúc lên kế hoạch du lịch.",
   "category": "products",
   "source": {
     "id": "openai",
@@ -18,33 +16,48 @@
   "originalTitle": "Radisson Hotel Group brings hotel discovery into ChatGPT",
   "originalUrl": "https://openai.com/index/radisson",
   "author": "",
-  "region": "us",
-  "lang": "en",
   "publishedAt": "2026-10-07T07:00:00.000Z",
-  "ingestedAt": "2026-12-28T14:18:25.462Z",
-  "readingMinutes": 1,
-  "wordCount": 23,
-  "sourceWordCount": 23,
-  "bodyHtml": "<p>Radisson partnered with Accenture to build a ChatGPT plugin using OpenAI technology, helping travelers find, compare, and book hotels while planning their trips.</p>",
-  "summary": "Radisson partnered with Accenture to build a ChatGPT plugin using OpenAI technology, helping travelers find, compare, and book hotels while planning their trips.",
-  "contentSource": "feed",
+  "ingestedAt": "2026-12-30T15:40:07.625Z",
+  "originalIngestedAt": "2026-12-28T14:18:25.462Z",
+  "readingMinutes": 7,
+  "wordCount": 1410,
+  "sourceWordCount": 975,
+  "image": {
+    "src": "assets/illustrations/openai-4e324623.svg",
+    "alt": "Minh họa cho bài: Radisson Hotel Group đưa việc khám phá khách sạn vào ChatGPT",
+    "caption": "Hình minh họa tự tạo bởi AI Thời Đại — chủ đề trợ lý ai & hội thoại."
+  },
+  "illustration": {
+    "scene": "chat",
+    "label": "Trợ lý AI & hội thoại",
+    "keywords": [
+      "TRỢ LÝ AI",
+      "HỘI THOẠI"
+    ]
+  },
+  "bodyHtml": "<div><div>\n<p><span>Du khách ngày càng dùng AI để quyết định nơi lưu trú, thường lập danh sách khách sạn hoặc xây dựng cả hành trình trước khi họ từng truy cập trang web của khách sạn. Thông qua quan hệ đối tác với Accenture Song, Radisson Hotel Group đang dùng công nghệ OpenAI để tiếp cận khách sớm hơn trong hành trình lập kế hoạch đó. </span><a href=\"https://chatgpt.com/plugins/plugin_asdk_app_6a9a8d3450b88191835993047364a53b\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>Plugin Radisson Hotels trên ChatGPT</span></u>⁠<span>(mở trong cửa sổ mới)</span></a> <span>giúp du khách so sánh khách sạn và khám phá các lựa chọn du lịch qua một trải nghiệm tương tác, và kết quả ban đầu cho thấy tỷ lệ chuyển đổi đặt phòng xấp xỉ 1,5 lần so với tìm kiếm tự nhiên của Radisson. Cùng với plugin, Radisson là một trong những đơn vị tiên phong trong ngành khách sạn chạy </span><a href=\"https://openai.com/ads/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>quảng cáo tài trợ trong ChatGPT</span></u>⁠</a><span>, kết hợp plugin mang thương hiệu và quảng cáo trả phí thành một phần của chiến lược khám phá tích hợp.</span></p>\n<div><div>\n<figure><blockquote><span>“</span><span>AI đang thay đổi tận gốc cách mọi người tìm kiếm và đặt chỗ khách sạn, và chúng tôi cam kết đi đầu trong sự chuyển dịch này. Với Accenture và OpenAI, chúng tôi đang tái tưởng tượng việc khám phá khách sạn cho thế hệ du khách tiếp theo, gặp gỡ khách vào thời điểm lập kế hoạch bằng một trải nghiệm mang thương hiệu giúp tìm, so sánh và đặt các cơ sở của Radisson Hotels dễ dàng hơn.</span>”</blockquote><figcaption><span>—Gianni Di Fede, Giám đốc Thương mại, Radisson Hotel Group</span></figcaption></figure>\n</div><div>\n<figure><blockquote><span>“</span><span>Chúng tôi muốn khách hàng chuyển một cách tự nhiên từ ý tưởng du lịch sang một khách sạn họ có thể đặt với sự tin cậy. Làm việc với Accenture Song và OpenAI, chúng tôi đang đưa ứng dụng mang thương hiệu và quảng cáo tài trợ của mình lại cùng nhau trong ChatGPT như một phần của chiến lược khám phá duy nhất. Trọng tâm của chúng tôi là kết nối những cuộc hội thoại đó với trải nghiệm đặt phòng trực tiếp của mình, làm cho hành trình dễ dàng hơn cho khách và xây dựng một kênh chúng tôi có thể phát triển khi việc lập kế hoạch du lịch phát triển.</span>”</blockquote><figcaption><span>—Velit Dundar, Phó Chủ tịch, Thương mại điện tử Toàn cầu, Radisson Hotel Group</span></figcaption></figure>\n</div></div>\n<p><span>Radisson Hotel Group quy tụ mười thương hiệu khách sạn đặc trưng trên khắp EMEA và APAC, với hơn 1.640 khách sạn đang vận hành và đang phát triển. Trong bảy năm qua, Accenture đã giúp Radisson tăng trưởng đặt phòng qua kênh kỹ thuật số trực tiếp của mình, kết hợp chiến lược và thực thi truyền thông kỹ thuật số với lộ trình chuyển đổi cho các năng lực kỹ thuật số cốt lõi. Một kênh kỹ thuật số trực tiếp mạnh hơn giúp Radisson thu hút khách hiệu quả hơn và xây dựng quan hệ khuyến khích lưu trú lặp lại. Với chủ khách sạn, điều này chuyển thành hiệu quả thương mại mạnh hơn và giá trị dài hạn lớn hơn từ quan hệ đối tác với Radisson Hotel Group.</span></p>\n<p><span>Công việc này đồng nghĩa Accenture có chỗ ngồi hàng đầu để chứng kiến tác động chuyển đổi của AI đối với ngành du lịch. “Gần như chỉ trong một đêm, đã có một bề mặt mới nơi khách hàng tiềm năng được truyền cảm hứng, so sánh các lựa chọn khác nhau và gần như đưa ra quyết định trước khi thậm chí đến trang web của khách sạn,” Borja Lizarraga Rodríguez, Trưởng Dữ liệu &amp; AI tại Accenture Song, giải thích. “Điều quan trọng đối với chúng tôi là đảm bảo sự hiện diện của Radisson trên trải nghiệm mới này.”</span></p>\n<p><span>Là Đối tác Hạng đặc biệt của </span><a href=\"https://openai.com/business/partners/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>Mạng lưới Đối tác OpenAI</span></u></a><span>, Accenture đã hợp tác với OpenAI để khám phá các chiến lược định vị tự nhiên trong ChatGPT. Từ những cuộc trao đổi này, Accenture phát triển ý tưởng về một </span><a href=\"https://chatgpt.com/plugins/plugin_asdk_app_6a9a8d3450b88191835993047364a53b?openaicom_referred=true\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>plugin</span></u>⁠<span>(mở trong cửa sổ mới)</span></a> <span>ChatGPT: “Chúng tôi muốn mang giá trị của Radisson vào ChatGPT và làm cho nó cực kỳ thân thiện với người dùng, đảm bảo những thứ như bản đồ, chi tiết khách sạn và giá được tích hợp theo cách đơn giản nhất,” Lizarraga nói.</span></p>\n<p><span>Với sự trợ giúp của phát triển tác tử, nhóm đã xây dựng và ra mắt </span><a href=\"https://chatgpt.com/plugins/plugin_asdk_app_6a9a8d3450b88191835993047364a53b?openaicom_referred=true\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><u><span>plugin</span></u>⁠<span>(mở trong cửa sổ mới)</span></a> <span>Radisson Hotels chỉ trong sáu tuần. Nó cho phép người dùng xem gợi ý khách sạn Radisson trên bản đồ, so sánh giá và xem chi tiết tiện nghi khách sạn ngay trong ChatGPT, sau đó tiếp tục sang trang web Radisson để hoàn tất đặt phòng.</span></p>\n<p><span>Kết quả ban đầu từ plugin Radisson Hotels trong ChatGPT cho thấy tỷ lệ chuyển đổi từ truy cập sang đặt phòng xấp xỉ 1,5 lần so với tìm kiếm tự nhiên của Radisson trong khoảng tháng 7–8/2026. Plugin mang lại cho du khách con đường trực tiếp từ khám phá khách sạn qua hội thoại tới kênh đặt phòng của chính Radisson.</span></p>\n<p><span>Một bản cập nhật ChatGPT gần đây có nghĩa người dùng không còn phải gõ @RadissonHotels trước truy vấn của mình; nếu đã cài plugin, ChatGPT sẽ tự động hiển thị nó bất cứ khi nào liên quan. “Nếu bạn đang lên kế hoạch cho một chuyến đi tới Madrid, và có một khách sạn Radisson mới bạn có thể muốn cân nhắc, giờ trong ChatGPT nó sẽ tự động hoạt động,” Brittny Cantor, Trưởng Thương mại Tác tử tại Accenture, nói. “Chúng tôi thực sự hào hứng với thay đổi đó để tăng khả năng khám phá.”</span></p>\n<p><span>Plugin mang lại cho Radisson một cách mới để tiếp cận du khách một cách tự nhiên trong ChatGPT. Radisson cũng là một trong những đơn vị tiên phong trong ngành khách sạn ra mắt các chiến dịch quảng cáo tài trợ trong ChatGPT như một phần của chiến lược khám phá tích hợp. Kể từ khi ra mắt vào tháng Bảy, các chiến dịch của họ đã mở rộng sang nhiều thị trường hơn trên khắp châu Âu và xa hơn. Hơn một nửa số sự kiện thanh toán và đặt phòng được ghi nhận của chiến dịch được quy kết thông qua đo lường view-through, mở rộng đánh giá khám phá của Radisson vượt ra ngoài các cú nhấp quảng cáo trực tiếp.</span></p>\n<p><span>Accenture đã thiết kế hạ tầng nền tảng để hỗ trợ nhiều hơn một ứng dụng. Máy chủ MCP và các API mà Accenture phát triển cho plugin Radisson cũng đang vận hành trải nghiệm quảng cáo và sẽ đóng vai trò trong các tính năng mới khác sắp tới.</span></p>\n<p><span>Radisson nhận thức rằng với AI, cách người dùng ra quyết định về du lịch đã thay đổi mạnh mẽ và sẽ tiếp tục phát triển. Họ quyết tâm trở thành người đầu tiên trong số các đối thủ khai thác những thay đổi này, không chỉ trở thành một chuỗi khách sạn mà còn là một cố vấn cho toàn bộ trải nghiệm du lịch. Các ưu tiên tiếp theo của họ gồm khuyến khích áp dụng plugin và phát triển thêm chức năng trong trải nghiệm ChatGPT.</span></p>\n<p><span>“Điều nổi bật ở Radisson là khả năng di chuyển nhanh trong khi vẫn tập trung rõ ràng vào khách hàng và chủ khách sạn. Cùng nhau, chúng tôi đang áp dụng công nghệ mới ở nơi nó có thể tạo ra khác biệt có ý nghĩa: giúp du khách tìm đúng khách sạn, củng cố quan hệ trực tiếp với khách và hỗ trợ tăng trưởng có lợi nhuận hơn,” Borja Lizarraga nói.</span></p>\n<p><span>“Những kỳ nghỉ tuyệt vời luôn bắt đầu bằng lời khuyên tốt. Ngày nay, nhiều lời khuyên đó diễn ra trong hội thoại hơn, và chúng tôi đã nhanh chóng có mặt ở đó. Kết quả ban đầu rất khích lệ, với plugin ChatGPT của chúng tôi chuyển đổi khoảng 1,5 lần tìm kiếm tự nhiên. Đây chỉ là khởi đầu: bất cứ nơi nào hành trình bắt đầu, chúng tôi muốn Radisson là cố vấn khách tin cậy và là kênh trực tiếp mang lại giá trị lâu dài cho khách sạn và chủ sở hữu của chúng tôi,” Velit Dundar, Phó Chủ tịch, Thương mại điện tử Toàn cầu, Radisson Hotel Group, nói.</span></p>\n</div></div>",
   "tags": [
     "products",
     "us",
-    "en",
-    "raw"
+    "en"
   ],
+  "region": "us",
+  "lang": "en",
   "translation": {
-    "status": "pending",
-    "engine": null,
-    "mode": "none",
+    "engine": "OpenCode chat · DeepSeek V4.1 Flash 1214 Free",
+    "mode": "chat",
+    "batch": "batch-008-next-oldest-10",
     "sourceLang": "en",
     "sourceLangName": "tiếng Anh",
-    "disclaimer": "Bài gốc chưa dịch — nội dung hiển thị nguyên văn theo ngôn ngữ gốc từ bảng tin RSS của nguồn, không qua dịch máy. Vui lòng đối chiếu bài gốc."
+    "translatedBlocks": 16,
+    "totalBlocks": 16,
+    "failedBlocks": 0,
+    "translatedAt": "2026-12-30T15:40:07.625Z",
+    "disclaimer": "Bản dịch thực hiện trong phiên chat OpenCode bằng mô hình AI (không qua Google Translate). Nội dung có thể có sai lệch nhỏ; vui lòng đối chiếu bài gốc."
   },
   "extraction": {
-    "source": "feed",
-    "usedFeedContent": true,
+    "source": "raw-feed",
+    "usedFeedContent": false,
     "localImages": 0,
     "totalImages": 0
   }
